@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonStartResource extends TouchButtonResource
+var TouchButtonStartResource__sinit: i64 = 0;
+var TouchButtonStartResource__sv_instance: i64 = 0;
+fun TouchButtonStartResource__sget_instance() i64 {
+    TouchButtonStartResource__clinit();
+    ret TouchButtonStartResource__sv_instance;
+    ret 0;
+}
+fun TouchButtonStartResource__sset_instance(v: i64) i64 {
+    TouchButtonStartResource__clinit();
+    TouchButtonStartResource__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TouchButtonStartResource__clinit() i64 {
+    if ((TouchButtonStartResource__sinit != 0)) {
+        ret 0;
+    }
+    TouchButtonStartResource__sinit = 1;
+    TouchButtonResource__clinit();
+    TouchButtonStartResource__sv_instance = TouchButtonStartResource__new_0();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonStartResource__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TouchButtonStartResource__s_getInstance_0() i64 {
+    TouchButtonStartResource__clinit();
+    ret TouchButtonStartResource__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonStartResource__init_0(this: i64) i64 {
+    TouchButtonResource__init_2(this, jr_literal(?jls_a2edbfa5c2a0, "/touch_button_start_64_by_64.png\0", 32), jr_literal(?jls_14a5eca33e95, "/touch_button_start_hint_64_by_64.png\0", 37));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonStartResource__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TouchButtonStartResource__new_0() i64 {
+    TouchButtonStartResource__clinit();
+    var this: i64 = jnew(jcid_TouchButtonStartResource, jsize_TouchButtonStartResource);
+    TouchButtonStartResource__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_a2edbfa5c2a0: i64 = 0;
+var jls_14a5eca33e95: i64 = 0;
+

@@ -1,0 +1,294 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass AbFile extends Object implements AbFileInterface
+# jfield AbFile file
+var AbFile__sinit: i64 = 0;
+var AbFile__sv_NULL_FILE: i64 = 0;
+fun AbFile__sget_NULL_FILE() i64 {
+    AbFile__clinit();
+    ret AbFile__sv_NULL_FILE;
+    ret 0;
+}
+fun AbFile__sset_NULL_FILE(v: i64) i64 {
+    AbFile__clinit();
+    AbFile__sv_NULL_FILE = v;
+    ret v;
+    ret 0;
+}
+fun AbFile__clinit() i64 {
+    if ((AbFile__sinit != 0)) {
+        ret 0;
+    }
+    AbFile__sinit = 1;
+    Object__clinit();
+    AbFile__sv_NULL_FILE = AbFile__s_createAbFileFromRawPath_1__hS(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    ret 0;
+    ret 0;
+}
+fun AbFile__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AbFile__s_createAbFileWithChild_2__pOS(p_file: i64, p_childPathName: i64) i64 {
+    AbFile__clinit();
+    var l_file: i64 = p_file;
+    var l_childPathName: i64 = p_childPathName;
+    ret AbFile__new_1(File__new_2(jm_getFile_0(l_file), l_childPathName));
+    ret 0;
+    ret 0;
+}
+fun AbFile__s_createAbFile_1__pS(p_filePath: i64) i64 {
+    AbFile__clinit();
+    var l_filePath: i64 = p_filePath;
+    ret AbFile__new_1(File__new_1(jm_toFileSystemString_0(AbPath__new_2(l_filePath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))));
+    ret 0;
+    ret 0;
+}
+fun AbFile__s_createAbFilePathAndName_2__pSS(p_filePath: i64, p_fileName: i64) i64 {
+    AbFile__clinit();
+    var l_filePath: i64 = p_filePath;
+    var l_fileName: i64 = p_fileName;
+    ret AbFile__new_1(File__new_2(jm_toFileSystemString_0(AbPath__new_2(l_filePath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))), l_fileName));
+    ret 0;
+    ret 0;
+}
+fun AbFile__s_createAbFileFromAbPath_1__pO(p_abPath: i64) i64 {
+    AbFile__clinit();
+    var l_abPath: i64 = p_abPath;
+    ret AbFile__new_1(File__new_1(jm_toFileSystemString_0(l_abPath)));
+    ret 0;
+    ret 0;
+}
+fun AbFile__s_createAbFileFromRawPath_1__pS(p_filePath: i64) i64 {
+    AbFile__clinit();
+    var l_filePath: i64 = p_filePath;
+    ret AbFile__new_1(File__new_1(l_filePath));
+    ret 0;
+    ret 0;
+}
+fun AbFile__init_1(this: i64, p_file: i64) i64 {
+    var l_file: i64 = p_file;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbFile__initFields(this);
+    AbFile__uset_file(this, l_file);
+    ret 0;
+    ret 0;
+}
+fun AbFile__new_1(p_file: i64) i64 {
+    AbFile__clinit();
+    var this: i64 = jnew(jcid_AbFile, jsize_AbFile);
+    AbFile__init_1(this, p_file);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AbFile__m_getFile_0(this: i64) i64 {
+    ret AbFile__uget_file(this);
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_getName_0(this: i64) i64 {
+    ret jm_getName_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_getParent_0(this: i64) i64 {
+    ret jm_getParent_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_getParentFile_0(this: i64) i64 {
+    ret jm_getParentFile_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_getPath_0(this: i64) i64 {
+    ret jm_getPath_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_isAbsolute_0(this: i64) i64 {
+    ret jm_isAbsolute_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_getAbsolutePath_0(this: i64) i64 {
+    ret jm_getAbsolutePath_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_getAbsoluteFile_0(this: i64) i64 {
+    ret jm_getAbsoluteFile_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_getCanonicalPath_0(this: i64) i64 {
+    ret jm_getCanonicalPath_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_getCanonicalFile_0(this: i64) i64 {
+    ret jm_getCanonicalFile_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_toURI_0(this: i64) i64 {
+    ret jm_toURI_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_canRead_0(this: i64) i64 {
+    ret jm_canRead_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_canWrite_0(this: i64) i64 {
+    ret jm_canWrite_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_exists_0(this: i64) i64 {
+    ret jm_exists_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_isDirectory_0(this: i64) i64 {
+    ret jm_isDirectory_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_isFile_0(this: i64) i64 {
+    ret jm_isFile_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_isHidden_0(this: i64) i64 {
+    ret jm_isHidden_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_lastModified_0(this: i64) i64 {
+    ret jm_lastModified_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_length_0(this: i64) i64 {
+    ret jm_length_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_createNewFile_0(this: i64) i64 {
+    ret jm_createNewFile_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_delete_0(this: i64) i64 {
+    ret jm_delete_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_deleteOnExit_0(this: i64) i64 {
+    jm_deleteOnExit_0(AbFile__uget_file(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_list_0(this: i64) i64 {
+    ret jm_list_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_listWithFilter_1__pO(this: i64, p_filter: i64) i64 {
+    var l_filter: i64 = p_filter;
+    ret jm_list_1__hO(AbFile__uget_file(this), l_filter);
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_listFiles_0(this: i64) i64 {
+    ret jm_listFiles_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_listFilesFileNameFilter_1__pO(this: i64, p_filter: i64) i64 {
+    var l_filter: i64 = p_filter;
+    ret jm_listFiles_1__hO(AbFile__uget_file(this), l_filter);
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_listFilesFileFilter_1__pO(this: i64, p_filter: i64) i64 {
+    var l_filter: i64 = p_filter;
+    ret jm_listFiles_1__hO(AbFile__uget_file(this), l_filter);
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_mkdir_0(this: i64) i64 {
+    ret jm_mkdir_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_mkdirs_0(this: i64) i64 {
+    ret jm_mkdirs_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_renameTo_1__pO(this: i64, p_dest: i64) i64 {
+    var l_dest: i64 = p_dest;
+    ret jm_renameTo_1__hO(AbFile__uget_file(this), jm_getFile_0(l_dest));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_setLastModified_1__pL(this: i64, p_time: i64) i64 {
+    var l_time: i64 = p_time;
+    ret jm_setLastModified_1__hL(AbFile__uget_file(this), l_time);
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_setReadOnly_0(this: i64) i64 {
+    ret jm_setReadOnly_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_compareTo_1__pO(this: i64, p_pathname: i64) i64 {
+    var l_pathname: i64 = p_pathname;
+    ret jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname);
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_equals_1__pO(this: i64, p_obj: i64) i64 {
+    var l_obj: i64 = p_obj;
+    ret jm_equalsNotstring_2__hOO(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj);
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_hashCode_0(this: i64) i64 {
+    ret jm_hashCode_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun AbFile__m_toString_0(this: i64) i64 {
+    ret jm_toString_0(AbFile__uget_file(this));
+    ret 0;
+    ret 0;
+}
+

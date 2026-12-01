@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonTurnLeftResource extends TouchButtonResource
+var TouchButtonTurnLeftResource__sinit: i64 = 0;
+var TouchButtonTurnLeftResource__sv_instance: i64 = 0;
+fun TouchButtonTurnLeftResource__sget_instance() i64 {
+    TouchButtonTurnLeftResource__clinit();
+    ret TouchButtonTurnLeftResource__sv_instance;
+    ret 0;
+}
+fun TouchButtonTurnLeftResource__sset_instance(v: i64) i64 {
+    TouchButtonTurnLeftResource__clinit();
+    TouchButtonTurnLeftResource__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TouchButtonTurnLeftResource__clinit() i64 {
+    if ((TouchButtonTurnLeftResource__sinit != 0)) {
+        ret 0;
+    }
+    TouchButtonTurnLeftResource__sinit = 1;
+    TouchButtonResource__clinit();
+    TouchButtonTurnLeftResource__sv_instance = TouchButtonTurnLeftResource__new_0();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonTurnLeftResource__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TouchButtonTurnLeftResource__s_getInstance_0() i64 {
+    TouchButtonTurnLeftResource__clinit();
+    ret TouchButtonTurnLeftResource__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonTurnLeftResource__init_0(this: i64) i64 {
+    TouchButtonResource__init_2(this, jr_literal(?jls_e4999fd35c76, "/touch_button_turn_left_arrow_64_by_64.png\0", 42), jr_literal(?jls_282d4552a7df, "/touch_button_turn_left_arrow_hint_64_by_64.png\0", 47));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonTurnLeftResource__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TouchButtonTurnLeftResource__new_0() i64 {
+    TouchButtonTurnLeftResource__clinit();
+    var this: i64 = jnew(jcid_TouchButtonTurnLeftResource, jsize_TouchButtonTurnLeftResource);
+    TouchButtonTurnLeftResource__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_e4999fd35c76: i64 = 0;
+var jls_282d4552a7df: i64 = 0;
+

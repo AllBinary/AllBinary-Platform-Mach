@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.string
+# jclass ServletStrings extends Object
+# jfield ServletStrings DOPOST DOGET REQUEST_EXCEPTION
+var ServletStrings__sinit: i64 = 0;
+var ServletStrings__sv_instance: i64 = 0;
+fun ServletStrings__sget_instance() i64 {
+    ServletStrings__clinit();
+    ret ServletStrings__sv_instance;
+    ret 0;
+}
+fun ServletStrings__sset_instance(v: i64) i64 {
+    ServletStrings__clinit();
+    ServletStrings__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ServletStrings__clinit() i64 {
+    if ((ServletStrings__sinit != 0)) {
+        ret 0;
+    }
+    ServletStrings__sinit = 1;
+    Object__clinit();
+    ServletStrings__sv_instance = ServletStrings__new_0();
+    ret 0;
+    ret 0;
+}
+fun ServletStrings__initFields(this: i64) i64 {
+    ServletStrings__uset_DOPOST(this, jr_literal(?jls_469a0ab9e8df, "doPost\0", 6));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ServletStrings__uset_DOGET(this, jr_literal(?jls_52bb20d0aa8c, "doGet\0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ServletStrings__uset_REQUEST_EXCEPTION(this, jr_literal(?jls_effe1669109f, "Request Failed\0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ServletStrings__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ServletStrings__initFields(this);
+    ret 0;
+}
+fun ServletStrings__new_0() i64 {
+    ServletStrings__clinit();
+    var this: i64 = jnew(jcid_ServletStrings, jsize_ServletStrings);
+    ServletStrings__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ServletStrings__s_getInstance_0() i64 {
+    ServletStrings__clinit();
+    ret ServletStrings__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_469a0ab9e8df: i64 = 0;
+var jls_52bb20d0aa8c: i64 = 0;
+var jls_effe1669109f: i64 = 0;
+

@@ -1,0 +1,197 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log.config.type
+# jclass LogConfigTypes extends Object
+var LogConfigTypes__sinit: i64 = 0;
+var LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION: i64 = 0;
+fun LogConfigTypes__sget_JSP_ERROR_NO_FUNCTION() i64 {
+    LogConfigTypes__clinit();
+    ret LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION;
+    ret 0;
+}
+fun LogConfigTypes__sset_JSP_ERROR_NO_FUNCTION(v: i64) i64 {
+    LogConfigTypes__clinit();
+    LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION = v;
+    ret v;
+    ret 0;
+}
+var LogConfigTypes__sv_LOGGING: i64 = 0;
+fun LogConfigTypes__sget_LOGGING() i64 {
+    LogConfigTypes__clinit();
+    ret LogConfigTypes__sv_LOGGING;
+    ret 0;
+}
+fun LogConfigTypes__sset_LOGGING(v: i64) i64 {
+    LogConfigTypes__clinit();
+    LogConfigTypes__sv_LOGGING = v;
+    ret v;
+    ret 0;
+}
+fun LogConfigTypes__clinit() i64 {
+    if ((LogConfigTypes__sinit != 0)) {
+        ret 0;
+    }
+    LogConfigTypes__sinit = 1;
+    Object__clinit();
+    LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION = jr_literal(?jls_58e77e84e955, "in JSP Not In Function\0", 22);
+    LogConfigTypes__sv_LOGGING = BasicArrayListD__new_0();
+    LogConfigTypes__s_init_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LogConfigTypes__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun LogConfigTypes__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogConfigTypes__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun LogConfigTypes__new_0() i64 {
+    LogConfigTypes__clinit();
+    var this: i64 = jnew(jcid_LogConfigTypes, jsize_LogConfigTypes);
+    LogConfigTypes__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LogConfigTypes__s_init_0() i64 {
+    LogConfigTypes__clinit();
+    for {
+        PreLogUtil__s_put_3__hSSS(jr_literal(?jls_788963da53a4, "Initialize LogconfigTypes\0", 25), jr_literal(?jls_e46dddc8503f, "LogConfigTypes\0", 14), jr_literal(?jls_21cd8f4273ef, "init()\0", 6));
+        if ((jexc != 0)) {
+            brk;
+        }
+        LogConfigTypeFactory__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_loggingInitInfo: i64 = LoggingInitInfo__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_logConfigTypeVector: i64 = jm_getTypeList_0(l_loggingInitInfo);
+        if ((jexc != 0)) {
+            brk;
+        }
+        PreLogUtil__s_put_3__hSSS(jr_concat(jr_literal(?jls_447bf57c6e24, "Number Of Log Configs: \0", 23), jr_strOfLong(jm_getNumberOfLogConfigs_0(l_loggingInitInfo))), jr_literal(?jls_e46dddc8503f, "LogConfigTypes\0", 14), jr_literal(?jls_21cd8f4273ef, "init()\0", 6));
+        if ((jexc != 0)) {
+            brk;
+        }
+        PreLogUtil__s_put_3__hSSS(jr_concat(jr_literal(?jls_c17e56d1522b, "Number Of Log Config Type Names: \0", 33), jr_strOfLong(jm_size_0(l_logConfigTypeVector))), jr_literal(?jls_e46dddc8503f, "LogConfigTypes\0", 14), jr_literal(?jls_21cd8f4273ef, "init()\0", 6));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_addAllList_1__hO(LogConfigTypes__sget_LOGGING(), l_logConfigTypeVector);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_NETBEANS_MODULE(LogConfigTypeFactory__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        PreLogUtil__s_putSE_4__hSSSU(jr_literal(?jls_66d22e07a08b, "Unable to initialize LogConfigTypes\0", 35), jr_literal(?jls_e46dddc8503f, "LogConfigTypes\0", 14), jr_literal(?jls_21cd8f4273ef, "init()\0", 6), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LogConfigTypes__s_getInstance_1__pO(p_node: i64) i64 {
+    LogConfigTypes__clinit();
+    var l_node: i64 = p_node;
+    var l_nameValueNode: i64 = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(LogConfigTypeData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_name: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_descriptionValueNode: i64 = DomSearchHelper__s_getNodeNoThrow_2__hSU(jgetf_DESCRIPTION(LogConfigTypeData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_descriptionValueNode != 0)))) {
+        var l_description: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_availableLogConfigTypes: i64 = LogConfigType__sget_availableLogConfigTypes();
+    var l_size: i64 = jm_size_0(l_availableLogConfigTypes);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_logConfigType: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N69269: u1 = jtrue;
+        for {
+            if ((!jfirst_N69269)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N69269 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_logConfigType = jm_get_1__hI(l_availableLogConfigTypes, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jm_compareTo_1__hS(jm_getName_0(l_logConfigType), l_name) == 0)))) {
+                ret l_logConfigType;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jthrow(Exception__new_1(jr_concat(jr_literal(?jls_c3e396355066, "No Such LogConfigType: \0", 23), l_name)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_58e77e84e955: i64 = 0;
+var jls_788963da53a4: i64 = 0;
+var jls_e46dddc8503f: i64 = 0;
+var jls_21cd8f4273ef: i64 = 0;
+var jls_447bf57c6e24: i64 = 0;
+var jls_c17e56d1522b: i64 = 0;
+var jls_66d22e07a08b: i64 = 0;
+var jls_c3e396355066: i64 = 0;
+

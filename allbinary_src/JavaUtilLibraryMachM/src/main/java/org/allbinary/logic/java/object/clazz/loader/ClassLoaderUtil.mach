@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.java.anyType.clazz.loader
+# jclass ClassLoaderUtil extends Object
+var ClassLoaderUtil__sinit: i64 = 0;
+fun ClassLoaderUtil__clinit() i64 {
+    if ((ClassLoaderUtil__sinit != 0)) {
+        ret 0;
+    }
+    ClassLoaderUtil__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ClassLoaderUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ClassLoaderUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ClassLoaderUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ClassLoaderUtil__new_0() i64 {
+    ClassLoaderUtil__clinit();
+    var this: i64 = jnew(jcid_ClassLoaderUtil, jsize_ClassLoaderUtil);
+    ClassLoaderUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ClassLoaderUtil__s_getName_1__pO(p_anyType: i64) i64 {
+    ClassLoaderUtil__clinit();
+    var l_anyType: i64 = p_anyType;
+    var l_classLoader: i64 = jm_getClassLoader_0(jr_classNameOf(l_anyType));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_classLoader != 0)))) {
+        ret jr_concat(jr_literal(?jls_23f84e1b071a, "ClassLoader: \0", 13), jr_classNameOf(l_classLoader));
+    }
+    jthrow(Exception__new_1(jr_literal(?jls_c707bfa7ddd4, "Unable to get ClassLoader\0", 25)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_23f84e1b071a: i64 = 0;
+var jls_c707bfa7ddd4: i64 = 0;
+

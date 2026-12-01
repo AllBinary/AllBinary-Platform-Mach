@@ -1,0 +1,69 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage javax.microedition.lcdui
+# jclass PostLoadPlatformImage extends PlatformImage
+var PostLoadPlatformImage__sinit: i64 = 0;
+var PostLoadPlatformImage__sv_instance: i64 = 0;
+fun PostLoadPlatformImage__sget_instance() i64 {
+    PostLoadPlatformImage__clinit();
+    ret PostLoadPlatformImage__sv_instance;
+    ret 0;
+}
+fun PostLoadPlatformImage__sset_instance(v: i64) i64 {
+    PostLoadPlatformImage__clinit();
+    PostLoadPlatformImage__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun PostLoadPlatformImage__clinit() i64 {
+    if ((PostLoadPlatformImage__sinit != 0)) {
+        ret 0;
+    }
+    PostLoadPlatformImage__sinit = 1;
+    PlatformImage__clinit();
+    PostLoadPlatformImage__sv_instance = PostLoadPlatformImage__new_0();
+    ret 0;
+    ret 0;
+}
+fun PostLoadPlatformImage__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun PostLoadPlatformImage__init_0(this: i64) i64 {
+    PlatformImage__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret PostLoadPlatformImage__initFields(this);
+    ret 0;
+}
+fun PostLoadPlatformImage__new_0() i64 {
+    PostLoadPlatformImage__clinit();
+    var this: i64 = jnew(jcid_PostLoadPlatformImage, jsize_PostLoadPlatformImage);
+    PostLoadPlatformImage__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PostLoadPlatformImage__s_getInstance_0() i64 {
+    PostLoadPlatformImage__clinit();
+    ret PostLoadPlatformImage__sget_instance();
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,89 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.j2me.workarea.canvas.event
+# jclass MyCanvasEvent extends EventObject
+var MyCanvasEvent__sinit: i64 = 0;
+fun MyCanvasEvent__clinit() i64 {
+    if ((MyCanvasEvent__sinit != 0)) {
+        ret 0;
+    }
+    MyCanvasEvent__sinit = 1;
+    EventObject__clinit();
+    ret 0;
+    ret 0;
+}
+fun MyCanvasEvent__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MyCanvasEvent__init_1(this: i64, p_source: i64) i64 {
+    var l_source: i64 = p_source;
+    EventObject__init_1(this, l_source);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MyCanvasEvent__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun MyCanvasEvent__new_1(p_source: i64) i64 {
+    MyCanvasEvent__clinit();
+    var this: i64 = jnew(jcid_MyCanvasEvent, jsize_MyCanvasEvent);
+    MyCanvasEvent__init_1(this, p_source);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MyCanvasEvent__m_getSource_0(this: i64) i64 {
+    ret EventObject__m_getSource_0(this);
+    ret 0;
+    ret 0;
+}
+fun MyCanvasEvent__m_toString_0(this: i64) i64 {
+    ret EventObject__m_toString_0(this);
+    ret 0;
+    ret 0;
+}
+fun MyCanvasEvent__m_getCommand_0(this: i64) i64 {
+    var l_myEventSource: i64 = jm_getSource_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_getCommand_0(l_myEventSource);
+    ret 0;
+    ret 0;
+}
+fun MyCanvasEvent__m_getTreeNode_0(this: i64) i64 {
+    var l_myEventSource: i64 = jm_getSource_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_getTreeNode_0(l_myEventSource);
+    ret 0;
+    ret 0;
+}
+fun MyCanvasEvent__m_getAngle_0(this: i64) i64 {
+    var l_myEventSource: i64 = jm_getSource_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_getAngle_0(l_myEventSource);
+    ret 0;
+    ret 0;
+}
+

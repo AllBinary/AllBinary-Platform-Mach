@@ -1,0 +1,123 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass TileLayerItem extends ABCustomItem implements ABCustomItemInterface
+# jfield TileLayerItem tiledLayer
+var TileLayerItem__sinit: i64 = 0;
+fun TileLayerItem__clinit() i64 {
+    if ((TileLayerItem__sinit != 0)) {
+        ret 0;
+    }
+    TileLayerItem__sinit = 1;
+    ABCustomItem__clinit();
+    ret 0;
+    ret 0;
+}
+fun TileLayerItem__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TileLayerItem__init_6(this: i64, p_label: i64, p_tiledLayer: i64, p_layout: i64, p_altText: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) i64 {
+    var l_label: i64 = p_label;
+    var l_tiledLayer: i64 = p_tiledLayer;
+    var l_layout: i64 = p_layout;
+    var l_altText: i64 = p_altText;
+    var l_backgroundBasicColor: i64 = p_backgroundBasicColor;
+    var l_foregroundBasicColor: i64 = p_foregroundBasicColor;
+    ABCustomItem__init_3(this, l_label, l_backgroundBasicColor, l_foregroundBasicColor);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TileLayerItem__initFields(this);
+    TileLayerItem__uset_tiledLayer(this, l_tiledLayer);
+    ret 0;
+    ret 0;
+}
+fun TileLayerItem__new_6(p_label: i64, p_tiledLayer: i64, p_layout: i64, p_altText: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) i64 {
+    TileLayerItem__clinit();
+    var this: i64 = jnew(jcid_TileLayerItem, jsize_TileLayerItem);
+    TileLayerItem__init_6(this, p_label, p_tiledLayer, p_layout, p_altText, p_backgroundBasicColor, p_foregroundBasicColor);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TileLayerItem__m_setOwner_1__pO(this: i64, p_owner: i64) i64 {
+    var l_owner: i64 = p_owner;
+    ret 0;
+    ret 0;
+}
+fun TileLayerItem__m_getMinimumWidth_0(this: i64) i64 {
+    ret jm_getWidth_0(TileLayerItem__uget_tiledLayer(this));
+    ret 0;
+    ret 0;
+}
+fun TileLayerItem__m_getMinimumHeight_0(this: i64) i64 {
+    ret jm_getHeight_0(TileLayerItem__uget_tiledLayer(this));
+    ret 0;
+    ret 0;
+}
+fun TileLayerItem__m_getMinContentHeight_0(this: i64) i64 {
+    ret jm_getHeight_0(TileLayerItem__uget_tiledLayer(this));
+    ret 0;
+    ret 0;
+}
+fun TileLayerItem__m_getMinContentWidth_0(this: i64) i64 {
+    ret jm_getWidth_0(TileLayerItem__uget_tiledLayer(this));
+    ret 0;
+    ret 0;
+}
+fun TileLayerItem__m_getPrefContentHeight_1__pI(this: i64, p_width: i64) i64 {
+    var l_width: i64 = p_width;
+    ret jm_getHeight_0(TileLayerItem__uget_tiledLayer(this));
+    ret 0;
+    ret 0;
+}
+fun TileLayerItem__m_getPrefContentWidth_1__pI(this: i64, p_height: i64) i64 {
+    var l_height: i64 = p_height;
+    ret jm_getWidth_0(TileLayerItem__uget_tiledLayer(this));
+    ret 0;
+    ret 0;
+}
+fun TileLayerItem__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    jm_setPosition_3__hIII(TileLayerItem__uget_tiledLayer(this), l_x, l_y, jm_getZP_0(TileLayerItem__uget_tiledLayer(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_paint_1__hO(TileLayerItem__uget_tiledLayer(this), l_graphics);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TileLayerItem__m_paintUnselected_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    ret 0;
+    ret 0;
+}
+fun TileLayerItem__m_getLabel_0(this: i64) i64 {
+    ret ABCustomItem__m_getLabel_0(this);
+    ret 0;
+    ret 0;
+}
+

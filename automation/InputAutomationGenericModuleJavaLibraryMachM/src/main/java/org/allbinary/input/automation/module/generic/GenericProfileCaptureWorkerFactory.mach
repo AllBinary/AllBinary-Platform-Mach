@@ -1,0 +1,95 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic
+# jclass GenericProfileCaptureWorkerFactory extends Object
+var GenericProfileCaptureWorkerFactory__sinit: i64 = 0;
+fun GenericProfileCaptureWorkerFactory__clinit() i64 {
+    if ((GenericProfileCaptureWorkerFactory__sinit != 0)) {
+        ret 0;
+    }
+    GenericProfileCaptureWorkerFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun GenericProfileCaptureWorkerFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GenericProfileCaptureWorkerFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GenericProfileCaptureWorkerFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GenericProfileCaptureWorkerFactory__new_0() i64 {
+    GenericProfileCaptureWorkerFactory__clinit();
+    var this: i64 = jnew(jcid_GenericProfileCaptureWorkerFactory, jsize_GenericProfileCaptureWorkerFactory);
+    GenericProfileCaptureWorkerFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GenericProfileCaptureWorkerFactory__s_getInstance_1__pO(p_genericProfile: i64) i64 {
+    GenericProfileCaptureWorkerFactory__clinit();
+    var l_genericProfile: i64 = p_genericProfile;
+    var l_vector: i64 = jm_getGenericProfileDataWorkerTypeVector_0(l_genericProfile);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_vector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N68048: u1 = jtrue;
+        for {
+            if ((!jfirst_N68048)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N68048 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_genericProfileDataWorkerType: i64 = jm_get_1__hI(l_vector, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_genericProfileDataWorkerType == GenericProfileDataWorkerType__sget_SCREEN_CAPTURE())))) {
+                ret ScreenCaptureImagesWorker__new_0();
+            } or (jt(jb((l_genericProfileDataWorkerType == GenericProfileDataWorkerType__sget_SAVED_CAPTURE())))) {
+                ret SavedCaptureImagesWorker__new_1(l_genericProfileDataWorkerType);
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jthrow(Exception__new_1(jr_literal(?jls_467848a6c926, "No CaptureWorkerInterface specified in GenericProfile\0", 53)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_467848a6c926: i64 = 0;
+

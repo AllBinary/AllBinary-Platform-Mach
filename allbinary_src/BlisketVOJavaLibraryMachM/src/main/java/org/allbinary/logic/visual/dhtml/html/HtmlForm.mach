@@ -1,0 +1,172 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.html
+# jclass HtmlForm extends Object
+# jfield HtmlForm FORMBEGIN END FORMEND ACTION GET POST METHODS METHOD method action inputs
+var HtmlForm__sinit: i64 = 0;
+fun HtmlForm__clinit() i64 {
+    if ((HtmlForm__sinit != 0)) {
+        ret 0;
+    }
+    HtmlForm__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun HtmlForm__initFields(this: i64) i64 {
+    HtmlForm__uset_FORMBEGIN(this, jr_literal(?jls_c8a91b4198bc, "<form \0", 6));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlForm__uset_END(this, jr_literal(?jls_2943b8a7f6d0, ">\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlForm__uset_FORMEND(this, jr_literal(?jls_a8f7de9e54e9, "</form>\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlForm__uset_ACTION(this, jr_literal(?jls_c516959fcc09, "ACTION=\"\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlForm__uset_GET(this, jr_literal(?jls_5839ba6a6612, "GET\"\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlForm__uset_POST(this, jr_literal(?jls_906a1b247d9d, "POST\"\0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlForm__uset_METHODS(this, jr_aput(jr_aput(jr_newArray(2), 0, HtmlForm__uget_GET(this)), 1, HtmlForm__uget_POST(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlForm__uset_METHOD(this, jr_literal(?jls_079cb3a5e4e5, "METHOD=\"\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HtmlForm__init_1(this: i64, p_action: i64) i64 {
+    var l_action: i64 = p_action;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlForm__initFields(this);
+    HtmlForm__uset_action(this, l_action);
+    HtmlForm__uset_inputs(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HtmlForm__new_1(p_action: i64) i64 {
+    HtmlForm__clinit();
+    var this: i64 = jnew(jcid_HtmlForm, jsize_HtmlForm);
+    HtmlForm__init_1(this, p_action);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun HtmlForm__m_setPost_0(this: i64) i64 {
+    HtmlForm__uset_method(this, HtmlForm__uget_POST(this));
+    ret 0;
+    ret 0;
+}
+fun HtmlForm__m_setGet_0(this: i64) i64 {
+    HtmlForm__uset_method(this, HtmlForm__uget_GET(this));
+    ret 0;
+    ret 0;
+}
+fun HtmlForm__m_addInput_1__pO(this: i64, p_htmlInput: i64) i64 {
+    var l_htmlInput: i64 = p_htmlInput;
+    jm_add_1__hO(HtmlForm__uget_inputs(this), l_htmlInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HtmlForm__m_addTable_1__pO(this: i64, p_htmlTable: i64) i64 {
+    var l_htmlTable: i64 = p_htmlTable;
+    jm_add_1__hO(HtmlForm__uget_inputs(this), l_htmlTable);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HtmlForm__m_toString_0(this: i64) i64 {
+    var l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_result: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+    var l_inputArray: i64 = jm_toArray_0(HtmlForm__uget_inputs(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_inputSize: i64 = jr_alen(l_inputArray);
+    l_result = HtmlForm__uget_FORMBEGIN(this);
+    l_result = jr_concat(l_result, HtmlForm__uget_METHOD(this));
+    l_result = jr_concat(l_result, HtmlForm__uget_method(this));
+    l_result = jr_concat(l_result, jr_literal(?jls_ece83cd66cd8, "\" \0", 2));
+    l_result = jr_concat(l_result, HtmlForm__uget_ACTION(this));
+    l_result = jr_concat(l_result, HtmlForm__uget_action(this));
+    l_result = jr_concat(l_result, jr_literal(?jls_ece83cd66cd8, "\" \0", 2));
+    l_result = jr_concat(l_result, HtmlForm__uget_END(this));
+    {
+        var l_i: i64 = 0;
+        var jfirst_N69034: u1 = jtrue;
+        for {
+            if ((!jfirst_N69034)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N69034 = jfalse;
+            if ((!jt(jb((l_i < l_inputSize))))) {
+                brk;
+            }
+            l_result = jr_concat(l_result, jm_toString_0(jr_aget(l_inputArray, l_i)));
+            if ((jexc != 0)) {
+                brk;
+            }
+            l_result = jr_concat(l_result, jr_literal(?jls_2d2eb730d6df, " \0", 1));
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    l_result = jr_concat(l_result, HtmlForm__uget_FORMEND(this));
+    ret l_result;
+    ret 0;
+    ret 0;
+}
+var jls_c8a91b4198bc: i64 = 0;
+var jls_2943b8a7f6d0: i64 = 0;
+var jls_a8f7de9e54e9: i64 = 0;
+var jls_c516959fcc09: i64 = 0;
+var jls_5839ba6a6612: i64 = 0;
+var jls_906a1b247d9d: i64 = 0;
+var jls_079cb3a5e4e5: i64 = 0;
+var jls_ece83cd66cd8: i64 = 0;
+var jls_2d2eb730d6df: i64 = 0;
+

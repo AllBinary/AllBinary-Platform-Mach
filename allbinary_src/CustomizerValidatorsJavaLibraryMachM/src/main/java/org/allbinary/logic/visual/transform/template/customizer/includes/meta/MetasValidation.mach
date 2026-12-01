@@ -1,0 +1,224 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * II
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.template.customizer.includes.meta
+# jclass MetasValidation extends Validation implements DomNodeInterface
+# jfield MetasValidation logUtil storeFrontInterface metaValidationVector
+var MetasValidation__sinit: i64 = 0;
+fun MetasValidation__clinit() i64 {
+    if ((MetasValidation__sinit != 0)) {
+        ret 0;
+    }
+    MetasValidation__sinit = 1;
+    Validation__clinit();
+    ret 0;
+    ret 0;
+}
+fun MetasValidation__initFields(this: i64) i64 {
+    MetasValidation__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MetasValidation__init_1(this: i64, p_storeName: i64) i64 {
+    var l_storeName: i64 = p_storeName;
+    Validation__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MetasValidation__initFields(this);
+    MetasValidation__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(l_storeName));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MetasValidation__uset_metaValidationVector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_contentValue: i64 = jr_concat(jm_getName_0(MetasValidation__uget_storeFrontInterface(this)), jr_literal(?jls_8561911cb9fb, " E-Commerce Site\0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_keywordsMetaValidation: i64 = MetaValidation__new_4(jgetf_NAME(HtmlMetaAttributeDataFactory__s_getInstance_0()), jr_literal(?jls_a05eb851e40d, "Keywords\0", 8), jgetf_KEYWORDS(HtmlMetaAttributeValuesData__s_getInstance_0()), l_contentValue);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_abstractMetaValidation: i64 = MetaValidation__new_4(jgetf_NAME(HtmlMetaAttributeDataFactory__s_getInstance_0()), jr_literal(?jls_eb6f743d30a2, "Abstract\0", 8), jgetf_ABSTRACT(HtmlMetaAttributeValuesData__s_getInstance_0()), l_contentValue);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_descriptionMetaValidation: i64 = MetaValidation__new_4(jgetf_NAME(HtmlMetaAttributeDataFactory__s_getInstance_0()), jr_literal(?jls_3cd44934ea95, "Description\0", 11), jgetf_DESCRIPTION(HtmlMetaAttributeValuesData__s_getInstance_0()), l_contentValue);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_keywordsMetaValidation);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_abstractMetaValidation);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_descriptionMetaValidation);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MetasValidation__new_1(p_storeName: i64) i64 {
+    MetasValidation__clinit();
+    var this: i64 = jnew(jcid_MetasValidation, jsize_MetasValidation);
+    MetasValidation__init_1(this, p_storeName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MetasValidation__init_b_1(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    Validation__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MetasValidation__initFields(this);
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MetasValidation__new_b_1(p_document: i64) i64 {
+    MetasValidation__clinit();
+    var this: i64 = jnew(jcid_MetasValidation, jsize_MetasValidation);
+    MetasValidation__init_b_1(this, p_document);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MetasValidation__m_isValid_0(this: i64) i64 {
+    for {
+        var l_valid: i64 = 1;
+        ret l_valid;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(MetasValidation__uget_logUtil(this), jr_literal(?jls_2162a029ef52, "Failed to validate form\0", 23), this, jgetf_IS_VALID(MetasValidation__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MetasValidation__m_validationInfo_0(this: i64) i64 {
+    for {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret jm_toString_0(l_stringBuffer);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(MetasValidation__uget_logUtil(this), jr_literal(?jls_294a13797aa9, "Failed to generate validation error info\0", 40), this, jr_literal(?jls_8f49f401fdce, "validationInfo()\0", 16), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret jr_literal(?jls_da95caae2a0d, "Error Validating Form\0", 21);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MetasValidation__m_toValidationInfoDoc_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun MetasValidation__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun MetasValidation__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    var l_node: i64 = jm_createElement_1__hU(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_metaArray: i64 = jm_toArrayType_1__hA(MetasValidation__uget_metaValidationVector(this), jr_newArray(jm_size_0(MetasValidation__uget_metaValidationVector(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jr_alen(l_metaArray);
+    {
+        var l_i: i64 = 0;
+        var jfirst_N73285: u1 = jtrue;
+        for {
+            if ((!jfirst_N73285)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N73285 = jfalse;
+            if ((!jt(jb((l_i < l_size))))) {
+                brk;
+            }
+            var l_metaValidation: i64 = jr_aget(l_metaArray, l_i);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_metaValidation, l_document));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_node;
+    ret 0;
+    ret 0;
+}
+var jls_8561911cb9fb: i64 = 0;
+var jls_a05eb851e40d: i64 = 0;
+var jls_eb6f743d30a2: i64 = 0;
+var jls_3cd44934ea95: i64 = 0;
+var jls_2162a029ef52: i64 = 0;
+var jls_294a13797aa9: i64 = 0;
+var jls_8f49f401fdce: i64 = 0;
+var jls_da95caae2a0d: i64 = 0;
+

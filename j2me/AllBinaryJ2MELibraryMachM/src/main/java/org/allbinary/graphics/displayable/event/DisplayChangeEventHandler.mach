@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.displayable.event
+# jclass DisplayChangeEventHandler extends BasicEventHandler
+var DisplayChangeEventHandler__sinit: i64 = 0;
+var DisplayChangeEventHandler__sv_SINGLETON: i64 = 0;
+fun DisplayChangeEventHandler__sget_SINGLETON() i64 {
+    DisplayChangeEventHandler__clinit();
+    ret DisplayChangeEventHandler__sv_SINGLETON;
+    ret 0;
+}
+fun DisplayChangeEventHandler__sset_SINGLETON(v: i64) i64 {
+    DisplayChangeEventHandler__clinit();
+    DisplayChangeEventHandler__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun DisplayChangeEventHandler__clinit() i64 {
+    if ((DisplayChangeEventHandler__sinit != 0)) {
+        ret 0;
+    }
+    DisplayChangeEventHandler__sinit = 1;
+    BasicEventHandler__clinit();
+    DisplayChangeEventHandler__sv_SINGLETON = DisplayChangeEventHandler__new_0();
+    ret 0;
+    ret 0;
+}
+fun DisplayChangeEventHandler__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DisplayChangeEventHandler__s_getInstance_0() i64 {
+    DisplayChangeEventHandler__clinit();
+    ret DisplayChangeEventHandler__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+fun DisplayChangeEventHandler__init_0(this: i64) i64 {
+    BasicEventHandler__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DisplayChangeEventHandler__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun DisplayChangeEventHandler__new_0() i64 {
+    DisplayChangeEventHandler__clinit();
+    var this: i64 = jnew(jcid_DisplayChangeEventHandler, jsize_DisplayChangeEventHandler);
+    DisplayChangeEventHandler__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DisplayChangeEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
+    var l_eventObject: i64 = p_eventObject;
+    var l_eventListenerInterface: i64 = p_eventListenerInterface;
+    var l_displayChangeEventListener: i64 = (l_eventListenerInterface);
+    jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener, l_eventObject);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,121 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.osgi
+# jclass DesktopBundle extends Object
+# jfield DesktopBundle bundle
+var DesktopBundle__sinit: i64 = 0;
+var DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME: i64 = 0;
+fun DesktopBundle__sget_DESKTOP_SYMBOLIC_NAME() i64 {
+    DesktopBundle__clinit();
+    ret DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME;
+    ret 0;
+}
+fun DesktopBundle__sset_DESKTOP_SYMBOLIC_NAME(v: i64) i64 {
+    DesktopBundle__clinit();
+    DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME = v;
+    ret v;
+    ret 0;
+}
+fun DesktopBundle__clinit() i64 {
+    if ((DesktopBundle__sinit != 0)) {
+        ret 0;
+    }
+    DesktopBundle__sinit = 1;
+    Object__clinit();
+    DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME = jr_literal(?jls_c7402dbc60aa, "org.knopflerfish.bundle.desktop\0", 31);
+    ret 0;
+    ret 0;
+}
+fun DesktopBundle__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DesktopBundle__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DesktopBundle__initFields(this);
+    var l_bundleContext: i64 = InputAutomationBundleActivator__s_getBundleContext_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_bundleContext != 0)))) {
+        var l_bundleArray: i64 = jm_getBundles_0(l_bundleContext);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N67271: u1 = jtrue;
+            for {
+                if ((!jfirst_N67271)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N67271 = jfalse;
+                if ((!jt(jb((l_index < jr_alen(l_bundleArray)))))) {
+                    brk;
+                }
+                var l_bundle: i64 = jr_aget(l_bundleArray, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_symbolicName: i64 = jm_getSymbolicName_0(l_bundle);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((jm_compareTo_1__hS(l_symbolicName, DesktopBundle__sget_DESKTOP_SYMBOLIC_NAME()) == 0)))) {
+                    DesktopBundle__uset_bundle(this, l_bundle);
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        var l_textJDialog: i64 = BasicTextJDialog__new_1(jr_literal(?jls_eced72eaaaab, "BundlContext is Null\0", 20));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_setVisible_1__hZ(l_textJDialog, 1);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun DesktopBundle__new_0() i64 {
+    DesktopBundle__clinit();
+    var this: i64 = jnew(jcid_DesktopBundle, jsize_DesktopBundle);
+    DesktopBundle__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DesktopBundle__m_start_0(this: i64) i64 {
+    jm_start_0(DesktopBundle__uget_bundle(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_c7402dbc60aa: i64 = 0;
+var jls_eced72eaaaab: i64 = 0;
+

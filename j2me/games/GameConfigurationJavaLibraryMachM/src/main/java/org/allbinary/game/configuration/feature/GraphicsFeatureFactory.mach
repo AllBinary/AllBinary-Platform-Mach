@@ -1,0 +1,115 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.feature
+# jclass GraphicsFeatureFactory extends Object
+# jfield GraphicsFeatureFactory NONE TRANSPARENT_IMAGE_CREATION IMAGE_GRAPHICS IMAGE_ROTATION_ON_THE_FLY IMAGE_TO_ARRAY_GRAPHICS SPRITE_QUARTER_ROTATION_GRAPHICS SPRITE_FULL_GRAPHICS VECTOR_GRAPHICS VECTOR_TO_IMAGE_GRAPHICS
+var GraphicsFeatureFactory__sinit: i64 = 0;
+var GraphicsFeatureFactory__sv_instance: i64 = 0;
+fun GraphicsFeatureFactory__sget_instance() i64 {
+    GraphicsFeatureFactory__clinit();
+    ret GraphicsFeatureFactory__sv_instance;
+    ret 0;
+}
+fun GraphicsFeatureFactory__sset_instance(v: i64) i64 {
+    GraphicsFeatureFactory__clinit();
+    GraphicsFeatureFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun GraphicsFeatureFactory__clinit() i64 {
+    if ((GraphicsFeatureFactory__sinit != 0)) {
+        ret 0;
+    }
+    GraphicsFeatureFactory__sinit = 1;
+    Object__clinit();
+    GraphicsFeatureFactory__sv_instance = GraphicsFeatureFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun GraphicsFeatureFactory__initFields(this: i64) i64 {
+    GraphicsFeatureFactory__uset_NONE(this, GraphicsFeature__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GraphicsFeatureFactory__uset_TRANSPARENT_IMAGE_CREATION(this, GraphicsFeature__new_1(jr_literal(?jls_66e06be16663, "Transparent Image Creation\0", 26)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GraphicsFeatureFactory__uset_IMAGE_GRAPHICS(this, GraphicsFeature__new_1(jr_literal(?jls_08d77d492ee1, "Image Graphics\0", 14)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GraphicsFeatureFactory__uset_IMAGE_ROTATION_ON_THE_FLY(this, GraphicsFeature__new_1(jr_literal(?jls_07f2d2e60836, "Image Rotated On The Fly\0", 24)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GraphicsFeatureFactory__uset_IMAGE_TO_ARRAY_GRAPHICS(this, GraphicsFeature__new_1(jr_literal(?jls_f7235257a415, "Image To Array Graphics\0", 23)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GraphicsFeatureFactory__uset_SPRITE_QUARTER_ROTATION_GRAPHICS(this, GraphicsFeature__new_1(jr_literal(?jls_7601c6c3193c, "Sprite Quarter Rotation Graphics\0", 32)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GraphicsFeatureFactory__uset_SPRITE_FULL_GRAPHICS(this, GraphicsFeature__new_1(jr_literal(?jls_107b800974ad, "Sprite Full Rotation Graphics\0", 29)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GraphicsFeatureFactory__uset_VECTOR_GRAPHICS(this, GraphicsFeature__new_1(jr_literal(?jls_d8597e4484ec, "BasicArrayList Graphics\0", 23)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GraphicsFeatureFactory__uset_VECTOR_TO_IMAGE_GRAPHICS(this, GraphicsFeature__new_1(jr_literal(?jls_660cf5d824e7, "BasicArrayList To Image Graphics\0", 32)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GraphicsFeatureFactory__s_getInstance_0() i64 {
+    GraphicsFeatureFactory__clinit();
+    ret GraphicsFeatureFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun GraphicsFeatureFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GraphicsFeatureFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GraphicsFeatureFactory__new_0() i64 {
+    GraphicsFeatureFactory__clinit();
+    var this: i64 = jnew(jcid_GraphicsFeatureFactory, jsize_GraphicsFeatureFactory);
+    GraphicsFeatureFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_66e06be16663: i64 = 0;
+var jls_08d77d492ee1: i64 = 0;
+var jls_07f2d2e60836: i64 = 0;
+var jls_f7235257a415: i64 = 0;
+var jls_7601c6c3193c: i64 = 0;
+var jls_107b800974ad: i64 = 0;
+var jls_d8597e4484ec: i64 = 0;
+var jls_660cf5d824e7: i64 = 0;
+

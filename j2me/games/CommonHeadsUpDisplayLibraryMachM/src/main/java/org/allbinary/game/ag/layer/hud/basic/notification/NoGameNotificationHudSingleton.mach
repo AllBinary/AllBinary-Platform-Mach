@@ -1,0 +1,110 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.layer.hud.basic.notification
+# jclass NoGameNotificationHudSingleton extends Object
+# jfield NoGameNotificationHudSingleton logUtil gameNotificationHud
+var NoGameNotificationHudSingleton__sinit: i64 = 0;
+var NoGameNotificationHudSingleton__sv_instance: i64 = 0;
+fun NoGameNotificationHudSingleton__sget_instance() i64 {
+    NoGameNotificationHudSingleton__clinit();
+    ret NoGameNotificationHudSingleton__sv_instance;
+    ret 0;
+}
+fun NoGameNotificationHudSingleton__sset_instance(v: i64) i64 {
+    NoGameNotificationHudSingleton__clinit();
+    NoGameNotificationHudSingleton__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun NoGameNotificationHudSingleton__clinit() i64 {
+    if ((NoGameNotificationHudSingleton__sinit != 0)) {
+        ret 0;
+    }
+    NoGameNotificationHudSingleton__sinit = 1;
+    Object__clinit();
+    NoGameNotificationHudSingleton__sv_instance = NoGameNotificationHudSingleton__new_0();
+    ret 0;
+    ret 0;
+}
+fun NoGameNotificationHudSingleton__initFields(this: i64) i64 {
+    NoGameNotificationHudSingleton__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    NoGameNotificationHudSingleton__uset_gameNotificationHud(this, GameNotificationHud__sget_NULL_GAME_NOTIFICATION());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun NoGameNotificationHudSingleton__s_getInstance_0() i64 {
+    NoGameNotificationHudSingleton__clinit();
+    ret NoGameNotificationHudSingleton__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun NoGameNotificationHudSingleton__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    NoGameNotificationHudSingleton__initFields(this);
+    for {
+        var l_basicHudFactory: i64 = BasicHudFactory__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        NoGameNotificationHudSingleton__uset_gameNotificationHud(this, NoGameGameNotificationHud__new_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(NoGameNotificationHudSingleton__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun NoGameNotificationHudSingleton__new_0() i64 {
+    NoGameNotificationHudSingleton__clinit();
+    var this: i64 = jnew(jcid_NoGameNotificationHudSingleton, jsize_NoGameNotificationHudSingleton);
+    NoGameNotificationHudSingleton__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun NoGameNotificationHudSingleton__m_getGameNotificationHud_0(this: i64) i64 {
+    ret NoGameNotificationHudSingleton__uget_gameNotificationHud(this);
+    ret 0;
+    ret 0;
+}
+

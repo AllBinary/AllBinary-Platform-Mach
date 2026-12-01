@@ -1,0 +1,84 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles.shader
+# jclass ShaderUpdater extends Object
+# jfield ShaderUpdater commonStrings rendererStrings
+var ShaderUpdater__sinit: i64 = 0;
+var ShaderUpdater__sv_instance: i64 = 0;
+fun ShaderUpdater__sget_instance() i64 {
+    ShaderUpdater__clinit();
+    ret ShaderUpdater__sv_instance;
+    ret 0;
+}
+fun ShaderUpdater__sset_instance(v: i64) i64 {
+    ShaderUpdater__clinit();
+    ShaderUpdater__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ShaderUpdater__clinit() i64 {
+    if ((ShaderUpdater__sinit != 0)) {
+        ret 0;
+    }
+    ShaderUpdater__sinit = 1;
+    Object__clinit();
+    ShaderUpdater__sv_instance = ShaderUpdater__new_0();
+    ret 0;
+    ret 0;
+}
+fun ShaderUpdater__initFields(this: i64) i64 {
+    ShaderUpdater__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShaderUpdater__uset_rendererStrings(this, RendererStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ShaderUpdater__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ShaderUpdater__initFields(this);
+    ret 0;
+}
+fun ShaderUpdater__new_0() i64 {
+    ShaderUpdater__clinit();
+    var this: i64 = jnew(jcid_ShaderUpdater, jsize_ShaderUpdater);
+    ShaderUpdater__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ShaderUpdater__s_getInstance_0() i64 {
+    ShaderUpdater__clinit();
+    ret ShaderUpdater__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ShaderUpdater__m_onSurfaceCreated_2__pOO(this: i64, p_gl: i64, p_eglConfig: i64) i64 {
+    var l_gl: i64 = p_gl;
+    var l_eglConfig: i64 = p_eglConfig;
+    ret 0;
+    ret 0;
+}
+

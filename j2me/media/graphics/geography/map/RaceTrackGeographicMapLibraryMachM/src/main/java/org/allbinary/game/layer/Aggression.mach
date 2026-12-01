@@ -1,0 +1,112 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass Aggression extends Object
+# jfield Aggression ram projectile drops
+var Aggression__sinit: i64 = 0;
+fun Aggression__clinit() i64 {
+    if ((Aggression__sinit != 0)) {
+        ret 0;
+    }
+    Aggression__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun Aggression__initFields(this: i64) i64 {
+    Aggression__uset_ram(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Aggression__uset_projectile(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Aggression__uset_drops(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun Aggression__init_3(this: i64, p_ram: i64, p_projectile: i64, p_drops: i64) i64 {
+    var l_ram: i64 = p_ram;
+    var l_projectile: i64 = p_projectile;
+    var l_drops: i64 = p_drops;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Aggression__initFields(this);
+    jm_setRam_1__hO(this, l_ram);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setProjectile_1__hO(this, l_projectile);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setDrops_1__hO(this, l_drops);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun Aggression__new_3(p_ram: i64, p_projectile: i64, p_drops: i64) i64 {
+    Aggression__clinit();
+    var this: i64 = jnew(jcid_Aggression, jsize_Aggression);
+    Aggression__init_3(this, p_ram, p_projectile, p_drops);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun Aggression__m_getRam_0(this: i64) i64 {
+    ret Aggression__uget_ram(this);
+    ret 0;
+    ret 0;
+}
+fun Aggression__m_setRam_1__pO(this: i64, p_ram: i64) i64 {
+    var l_ram: i64 = p_ram;
+    Aggression__uset_ram(this, l_ram);
+    ret 0;
+    ret 0;
+}
+fun Aggression__m_getProjectile_0(this: i64) i64 {
+    ret Aggression__uget_projectile(this);
+    ret 0;
+    ret 0;
+}
+fun Aggression__m_setProjectile_1__pO(this: i64, p_projectile: i64) i64 {
+    var l_projectile: i64 = p_projectile;
+    Aggression__uset_projectile(this, l_projectile);
+    ret 0;
+    ret 0;
+}
+fun Aggression__m_getDrops_0(this: i64) i64 {
+    ret Aggression__uget_drops(this);
+    ret 0;
+    ret 0;
+}
+fun Aggression__m_setDrops_1__pO(this: i64, p_drops: i64) i64 {
+    var l_drops: i64 = p_drops;
+    Aggression__uset_drops(this, l_drops);
+    ret 0;
+    ret 0;
+}
+

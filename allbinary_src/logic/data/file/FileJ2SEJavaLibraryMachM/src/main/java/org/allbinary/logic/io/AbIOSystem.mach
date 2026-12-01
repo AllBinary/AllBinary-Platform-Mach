@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass AbIOSystem extends Object
+# jfield AbIOSystem type
+var AbIOSystem__sinit: i64 = 0;
+var AbIOSystem__sv_instance: i64 = 0;
+fun AbIOSystem__sget_instance() i64 {
+    AbIOSystem__clinit();
+    ret AbIOSystem__sv_instance;
+    ret 0;
+}
+fun AbIOSystem__sset_instance(v: i64) i64 {
+    AbIOSystem__clinit();
+    AbIOSystem__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AbIOSystem__clinit() i64 {
+    if ((AbIOSystem__sinit != 0)) {
+        ret 0;
+    }
+    AbIOSystem__sinit = 1;
+    Object__clinit();
+    AbIOSystem__sv_instance = AbIOSystem__new_0();
+    ret 0;
+    ret 0;
+}
+fun AbIOSystem__initFields(this: i64) i64 {
+    AbIOSystem__uset_type(this, jr_literal(?jls_c2fdd167fed8, "java.io\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbIOSystem__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AbIOSystem__initFields(this);
+    ret 0;
+}
+fun AbIOSystem__new_0() i64 {
+    AbIOSystem__clinit();
+    var this: i64 = jnew(jcid_AbIOSystem, jsize_AbIOSystem);
+    AbIOSystem__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AbIOSystem__s_getInstance_0() i64 {
+    AbIOSystem__clinit();
+    ret AbIOSystem__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun AbIOSystem__m_getType_0(this: i64) i64 {
+    ret AbIOSystem__uget_type(this);
+    ret 0;
+    ret 0;
+}
+fun AbIOSystem__m_isType_1__pS(this: i64, p_type: i64) i64 {
+    var l_type: i64 = p_type;
+    if (jt(jb((jm_compareTo_1__hS(AbIOSystem__uget_type(this), l_type) == 0)))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_c2fdd167fed8: i64 = 0;
+

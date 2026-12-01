@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.time.created
+# jclass TimeCreated extends Time
+var TimeCreated__sinit: i64 = 0;
+fun TimeCreated__clinit() i64 {
+    if ((TimeCreated__sinit != 0)) {
+        ret 0;
+    }
+    TimeCreated__sinit = 1;
+    Time__clinit();
+    ret 0;
+    ret 0;
+}
+fun TimeCreated__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TimeCreated__init_1(this: i64, p_time: i64) i64 {
+    var l_time: i64 = p_time;
+    Time__init_1(this, Long__s_parseLong_1__hS(l_time));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TimeCreated__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TimeCreated__new_1(p_time: i64) i64 {
+    TimeCreated__clinit();
+    var this: i64 = jnew(jcid_TimeCreated, jsize_TimeCreated);
+    TimeCreated__init_1(this, p_time);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TimeCreated__init_b_1(this: i64, p_time: i64) i64 {
+    var l_time: i64 = p_time;
+    Time__init_1(this, l_time);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TimeCreated__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TimeCreated__new_b_1(p_time: i64) i64 {
+    TimeCreated__clinit();
+    var this: i64 = jnew(jcid_TimeCreated, jsize_TimeCreated);
+    TimeCreated__init_b_1(this, p_time);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+

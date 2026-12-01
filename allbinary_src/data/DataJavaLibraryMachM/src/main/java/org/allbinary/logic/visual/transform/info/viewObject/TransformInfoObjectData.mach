@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info.viewObject
+# jclass TransformInfoObjectData extends Object
+# jfield TransformInfoObjectData UNCRYPTED_EXTENSION ENCRYPTED_EXTENSION
+var TransformInfoObjectData__sinit: i64 = 0;
+var TransformInfoObjectData__sv_instance: i64 = 0;
+fun TransformInfoObjectData__sget_instance() i64 {
+    TransformInfoObjectData__clinit();
+    ret TransformInfoObjectData__sv_instance;
+    ret 0;
+}
+fun TransformInfoObjectData__sset_instance(v: i64) i64 {
+    TransformInfoObjectData__clinit();
+    TransformInfoObjectData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TransformInfoObjectData__clinit() i64 {
+    if ((TransformInfoObjectData__sinit != 0)) {
+        ret 0;
+    }
+    TransformInfoObjectData__sinit = 1;
+    Object__clinit();
+    TransformInfoObjectData__sv_instance = TransformInfoObjectData__new_0();
+    ret 0;
+    ret 0;
+}
+fun TransformInfoObjectData__initFields(this: i64) i64 {
+    TransformInfoObjectData__uset_UNCRYPTED_EXTENSION(this, jr_literal(?jls_963f9ef4c53d, "class\0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfoObjectData__uset_ENCRYPTED_EXTENSION(this, jr_literal(?jls_1efe529b2119, "abw\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformInfoObjectData__s_getInstance_0() i64 {
+    TransformInfoObjectData__clinit();
+    ret TransformInfoObjectData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TransformInfoObjectData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfoObjectData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TransformInfoObjectData__new_0() i64 {
+    TransformInfoObjectData__clinit();
+    var this: i64 = jnew(jcid_TransformInfoObjectData, jsize_TransformInfoObjectData);
+    TransformInfoObjectData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_963f9ef4c53d: i64 = 0;
+var jls_1efe529b2119: i64 = 0;
+

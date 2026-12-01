@@ -1,0 +1,95 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.licensing
+# jclass LicenseTypeFactory extends Object
+# jfield LicenseTypeFactory UNKNOWN DEMO NORMAL
+var LicenseTypeFactory__sinit: i64 = 0;
+var LicenseTypeFactory__sv_instance: i64 = 0;
+fun LicenseTypeFactory__sget_instance() i64 {
+    LicenseTypeFactory__clinit();
+    ret LicenseTypeFactory__sv_instance;
+    ret 0;
+}
+fun LicenseTypeFactory__sset_instance(v: i64) i64 {
+    LicenseTypeFactory__clinit();
+    LicenseTypeFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun LicenseTypeFactory__clinit() i64 {
+    if ((LicenseTypeFactory__sinit != 0)) {
+        ret 0;
+    }
+    LicenseTypeFactory__sinit = 1;
+    Object__clinit();
+    LicenseTypeFactory__sv_instance = LicenseTypeFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun LicenseTypeFactory__initFields(this: i64) i64 {
+    LicenseTypeFactory__uset_UNKNOWN(this, LicenseType__new_1(jgetf_UNKNOWN(CommonStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LicenseTypeFactory__uset_DEMO(this, LicenseType__new_1(jr_literal(?jls_9e3a0aef271f, "Demo\0", 4)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LicenseTypeFactory__uset_NORMAL(this, LicenseType__new_1(jr_literal(?jls_8e6149561a6c, "Normal\0", 6)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LicenseTypeFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret LicenseTypeFactory__initFields(this);
+    ret 0;
+}
+fun LicenseTypeFactory__new_0() i64 {
+    LicenseTypeFactory__clinit();
+    var this: i64 = jnew(jcid_LicenseTypeFactory, jsize_LicenseTypeFactory);
+    LicenseTypeFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LicenseTypeFactory__s_getInstance_0() i64 {
+    LicenseTypeFactory__clinit();
+    ret LicenseTypeFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun LicenseTypeFactory__m_getInstance_1__pS(this: i64, p_name: i64) i64 {
+    var l_name: i64 = p_name;
+    if (jt(jb((jm_compareTo_1__hS(jm_getName_0(LicenseTypeFactory__uget_DEMO(this)), l_name) == 0)))) {
+        ret LicenseTypeFactory__uget_DEMO(this);
+    } or (jt(jb((jm_compareTo_1__hS(jm_getName_0(LicenseTypeFactory__uget_NORMAL(this)), l_name) == 0)))) {
+        ret LicenseTypeFactory__uget_NORMAL(this);
+    }
+    ret LicenseTypeFactory__uget_UNKNOWN(this);
+    ret 0;
+    ret 0;
+}
+var jls_9e3a0aef271f: i64 = 0;
+var jls_8e6149561a6c: i64 = 0;
+

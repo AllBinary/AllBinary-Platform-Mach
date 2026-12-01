@@ -1,0 +1,65 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.geological.resources
+# jclass GeologicalGeographicMapCellPosition extends GeographicMapCellPosition
+# jfield GeologicalGeographicMapCellPosition geologicalResource
+var GeologicalGeographicMapCellPosition__sinit: i64 = 0;
+fun GeologicalGeographicMapCellPosition__clinit() i64 {
+    if ((GeologicalGeographicMapCellPosition__sinit != 0)) {
+        ret 0;
+    }
+    GeologicalGeographicMapCellPosition__sinit = 1;
+    GeographicMapCellPosition__clinit();
+    ret 0;
+    ret 0;
+}
+fun GeologicalGeographicMapCellPosition__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GeologicalGeographicMapCellPosition__init_7(this: i64, p_column: i64, p_row: i64, p_columns: i64, p_rows: i64, p_width: i64, p_height: i64, p_geologicalResource: i64) i64 {
+    var l_column: i64 = p_column;
+    var l_row: i64 = p_row;
+    var l_columns: i64 = p_columns;
+    var l_rows: i64 = p_rows;
+    var l_width: i64 = p_width;
+    var l_height: i64 = p_height;
+    var l_geologicalResource: i64 = p_geologicalResource;
+    GeographicMapCellPosition__init_6(this, l_column, l_row, l_columns, l_rows, l_width, l_height);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GeologicalGeographicMapCellPosition__initFields(this);
+    GeologicalGeographicMapCellPosition__uset_geologicalResource(this, l_geologicalResource);
+    ret 0;
+    ret 0;
+}
+fun GeologicalGeographicMapCellPosition__new_7(p_column: i64, p_row: i64, p_columns: i64, p_rows: i64, p_width: i64, p_height: i64, p_geologicalResource: i64) i64 {
+    GeologicalGeographicMapCellPosition__clinit();
+    var this: i64 = jnew(jcid_GeologicalGeographicMapCellPosition, jsize_GeologicalGeographicMapCellPosition);
+    GeologicalGeographicMapCellPosition__init_7(this, p_column, p_row, p_columns, p_rows, p_width, p_height, p_geologicalResource);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GeologicalGeographicMapCellPosition__m_getGeologicalResource_0(this: i64) i64 {
+    ret GeologicalGeographicMapCellPosition__uget_geologicalResource(this);
+    ret 0;
+    ret 0;
+}
+

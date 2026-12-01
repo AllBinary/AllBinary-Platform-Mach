@@ -1,0 +1,184 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.licensing
+# jclass LicenseServerInitFileUtil extends Object
+# jfield LicenseServerInitFileUtil logUtil commonStrings NULL_OUTPUT_STREAM
+var LicenseServerInitFileUtil__sinit: i64 = 0;
+fun LicenseServerInitFileUtil__clinit() i64 {
+    if ((LicenseServerInitFileUtil__sinit != 0)) {
+        ret 0;
+    }
+    LicenseServerInitFileUtil__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun LicenseServerInitFileUtil__initFields(this: i64) i64 {
+    LicenseServerInitFileUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LicenseServerInitFileUtil__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LicenseServerInitFileUtil__uset_NULL_OUTPUT_STREAM(this, SimpleFileUtil__s_nullOutputStream_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LicenseServerInitFileUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret LicenseServerInitFileUtil__initFields(this);
+    ret 0;
+}
+fun LicenseServerInitFileUtil__new_0() i64 {
+    LicenseServerInitFileUtil__clinit();
+    var this: i64 = jnew(jcid_LicenseServerInitFileUtil, jsize_LicenseServerInitFileUtil);
+    LicenseServerInitFileUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LicenseServerInitFileUtil__m_init_0(this: i64) i64 {
+    for {
+        var l_filePath: i64 = jgetf_INITFILENAME(LicenseInitInfoUtil__s_getInstance_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_setFilePath_1__hS(LicenseInitInfoUtil__s_getInstance_0(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), l_filePath))) {
+            jm_putF_3__hSOS(LicenseServerInitFileUtil__uget_logUtil(this), jr_literal(?jls_af7231aa972c, "Using Existing License File\0", 27), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        } or {
+            jm_write_0(this);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(LicenseServerInitFileUtil__uget_logUtil(this), jgetf_EXCEPTION(LicenseServerInitFileUtil__uget_commonStrings(this)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LicenseServerInitFileUtil__m_write_0(this: i64) i64 {
+    var l_fileOutputStream: i64 = LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM(this);
+    for {
+        var l_resourceUtil: i64 = ResourceUtil__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_filePath: i64 = jgetf_INITFILENAME(LicenseInitInfoUtil__s_getInstance_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_inputStream: i64 = jm_getResourceAsStream_1__hS(l_resourceUtil, l_filePath);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_putF_3__hSOS(LicenseServerInitFileUtil__uget_logUtil(this), jr_literal(?jls_0e4e1b9657ce, "Writing Default License File\0", 28), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_fileStreamFactory: i64 = FileStreamFactory__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_filePath);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_b: i64 = 0;
+        var l_index: i64 = 0;
+        for (jt(1)) {
+            l_b = jm_read_0(l_inputStream);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_b == ((-1)))))) {
+                brk;
+            }
+            jm_write_1__hI(l_fileOutputStream, l_b);
+            if ((jexc != 0)) {
+                brk;
+            }
+            l_index = ji((l_index + 1));
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_putF_3__hSOS(LicenseServerInitFileUtil__uget_logUtil(this), jr_concat(jr_literal(?jls_66505c7ff5dc, "Wrote Bytes: \0", 13), jr_strOfLong(l_index)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_flush_0(l_fileOutputStream);
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(LicenseServerInitFileUtil__uget_logUtil(this), jgetf_EXCEPTION(LicenseServerInitFileUtil__uget_commonStrings(this)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    {
+        var jsave_N71670: i64 = jexc;
+        jexc = 0;
+        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if ((jexc == 0)) {
+            jexc = jsave_N71670;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_af7231aa972c: i64 = 0;
+var jls_0e4e1b9657ce: i64 = 0;
+var jls_66505c7ff5dc: i64 = 0;
+

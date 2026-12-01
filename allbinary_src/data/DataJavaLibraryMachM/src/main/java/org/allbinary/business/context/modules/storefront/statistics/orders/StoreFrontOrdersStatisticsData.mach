@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.modules.storefront.statistics.orders
+# jclass StoreFrontOrdersStatisticsData extends Object
+# jfield StoreFrontOrdersStatisticsData NAME
+var StoreFrontOrdersStatisticsData__sinit: i64 = 0;
+var StoreFrontOrdersStatisticsData__sv_instance: i64 = 0;
+fun StoreFrontOrdersStatisticsData__sget_instance() i64 {
+    StoreFrontOrdersStatisticsData__clinit();
+    ret StoreFrontOrdersStatisticsData__sv_instance;
+    ret 0;
+}
+fun StoreFrontOrdersStatisticsData__sset_instance(v: i64) i64 {
+    StoreFrontOrdersStatisticsData__clinit();
+    StoreFrontOrdersStatisticsData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun StoreFrontOrdersStatisticsData__clinit() i64 {
+    if ((StoreFrontOrdersStatisticsData__sinit != 0)) {
+        ret 0;
+    }
+    StoreFrontOrdersStatisticsData__sinit = 1;
+    Object__clinit();
+    StoreFrontOrdersStatisticsData__sv_instance = StoreFrontOrdersStatisticsData__new_0();
+    ret 0;
+    ret 0;
+}
+fun StoreFrontOrdersStatisticsData__initFields(this: i64) i64 {
+    StoreFrontOrdersStatisticsData__uset_NAME(this, jr_literal(?jls_e943d9f7cb11, "STOREFRONT_ORDERS_STATISTICS_NAME\0", 33));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StoreFrontOrdersStatisticsData__s_getInstance_0() i64 {
+    StoreFrontOrdersStatisticsData__clinit();
+    ret StoreFrontOrdersStatisticsData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun StoreFrontOrdersStatisticsData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontOrdersStatisticsData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun StoreFrontOrdersStatisticsData__new_0() i64 {
+    StoreFrontOrdersStatisticsData__clinit();
+    var this: i64 = jnew(jcid_StoreFrontOrdersStatisticsData, jsize_StoreFrontOrdersStatisticsData);
+    StoreFrontOrdersStatisticsData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_e943d9f7cb11: i64 = 0;
+

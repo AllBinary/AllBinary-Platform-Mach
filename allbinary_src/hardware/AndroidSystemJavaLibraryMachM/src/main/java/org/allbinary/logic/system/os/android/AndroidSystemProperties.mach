@@ -1,0 +1,211 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.os.android
+# jclass AndroidSystemProperties extends Object
+# jfield AndroidSystemProperties commonStrings
+var AndroidSystemProperties__sinit: i64 = 0;
+var AndroidSystemProperties__sv_SINGLETON: i64 = 0;
+fun AndroidSystemProperties__sget_SINGLETON() i64 {
+    AndroidSystemProperties__clinit();
+    ret AndroidSystemProperties__sv_SINGLETON;
+    ret 0;
+}
+fun AndroidSystemProperties__sset_SINGLETON(v: i64) i64 {
+    AndroidSystemProperties__clinit();
+    AndroidSystemProperties__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun AndroidSystemProperties__clinit() i64 {
+    if ((AndroidSystemProperties__sinit != 0)) {
+        ret 0;
+    }
+    AndroidSystemProperties__sinit = 1;
+    Object__clinit();
+    AndroidSystemProperties__sv_SINGLETON = AndroidSystemProperties__new_1(jm_getContext_0(ResourceUtil__s_getInstance_0()));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__initFields(this: i64) i64 {
+    AndroidSystemProperties__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__s_getInstance_0() i64 {
+    AndroidSystemProperties__clinit();
+    ret AndroidSystemProperties__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__init_1(this: i64, p_context: i64) i64 {
+    var l_context: i64 = p_context;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AndroidSystemProperties__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__new_1(p_context: i64) i64 {
+    AndroidSystemProperties__clinit();
+    var this: i64 = jnew(jcid_AndroidSystemProperties, jsize_AndroidSystemProperties);
+    AndroidSystemProperties__init_1(this, p_context);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getDeviceId_0(this: i64) i64 {
+    ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getDeviceSoftwareVersion_0(this: i64) i64 {
+    ret jgetf_DISABLE(AndroidSystemProperties__uget_commonStrings(this));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getLine1Number_0(this: i64) i64 {
+    ret jgetf_DISABLE(AndroidSystemProperties__uget_commonStrings(this));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getNetworkCountryIso_0(this: i64) i64 {
+    ret jgetf_DISABLE(AndroidSystemProperties__uget_commonStrings(this));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getNetworkOperator_0(this: i64) i64 {
+    ret jgetf_DISABLE(AndroidSystemProperties__uget_commonStrings(this));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getNetworkOperatorName_0(this: i64) i64 {
+    ret jgetf_DISABLE(AndroidSystemProperties__uget_commonStrings(this));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getSimCountryIso_0(this: i64) i64 {
+    ret jgetf_DISABLE(AndroidSystemProperties__uget_commonStrings(this));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getSimOperator_0(this: i64) i64 {
+    ret jgetf_DISABLE(AndroidSystemProperties__uget_commonStrings(this));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getSimOperatorName_0(this: i64) i64 {
+    ret jgetf_DISABLE(AndroidSystemProperties__uget_commonStrings(this));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getSimSerialNumber_0(this: i64) i64 {
+    ret jgetf_DISABLE(AndroidSystemProperties__uget_commonStrings(this));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getSubscriberId_0(this: i64) i64 {
+    ret jgetf_DISABLE(AndroidSystemProperties__uget_commonStrings(this));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getVoiceMailAlphaTag_0(this: i64) i64 {
+    ret jgetf_DISABLE(AndroidSystemProperties__uget_commonStrings(this));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getVoiceMailNumber_0(this: i64) i64 {
+    ret jgetf_DISABLE(AndroidSystemProperties__uget_commonStrings(this));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getNetworkType_0(this: i64) i64 {
+    ret ((-1));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getPhoneType_0(this: i64) i64 {
+    ret ((-1));
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getBoard_0(this: i64) i64 {
+    ret Build__sget_BOARD();
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getBrand_0(this: i64) i64 {
+    ret Build__sget_BRAND();
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getDevice_0(this: i64) i64 {
+    ret Build__sget_DEVICE();
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getFingerprint_0(this: i64) i64 {
+    ret Build__sget_FINGERPRINT();
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getHost_0(this: i64) i64 {
+    ret Build__sget_HOST();
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getId_0(this: i64) i64 {
+    ret Build__sget_ID();
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getModel_0(this: i64) i64 {
+    ret Build__sget_MODEL();
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getProduct_0(this: i64) i64 {
+    ret Build__sget_PRODUCT();
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getTags_0(this: i64) i64 {
+    ret Build__sget_TAGS();
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getTime_0(this: i64) i64 {
+    ret Build__sget_TIME();
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getType_0(this: i64) i64 {
+    ret Build__sget_TYPE();
+    ret 0;
+    ret 0;
+}
+fun AndroidSystemProperties__m_getUser_0(this: i64) i64 {
+    ret Build__sget_USER();
+    ret 0;
+    ret 0;
+}
+

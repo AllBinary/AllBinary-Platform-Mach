@@ -1,0 +1,96 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.time
+# jclass Time extends Object
+# jfield Time timeLong
+var Time__sinit: i64 = 0;
+fun Time__clinit() i64 {
+    if ((Time__sinit != 0)) {
+        ret 0;
+    }
+    Time__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun Time__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun Time__init_1(this: i64, p_time: i64) i64 {
+    var l_time: i64 = p_time;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Time__initFields(this);
+    Time__uset_timeLong(this, Long__new_1(l_time));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun Time__new_1(p_time: i64) i64 {
+    Time__clinit();
+    var this: i64 = jnew(jcid_Time, jsize_Time);
+    Time__init_1(this, p_time);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun Time__init_b_1(this: i64, p_time: i64) i64 {
+    var l_time: i64 = p_time;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Time__initFields(this);
+    Time__uset_timeLong(this, Long__new_1(l_time));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun Time__new_b_1(p_time: i64) i64 {
+    Time__clinit();
+    var this: i64 = jnew(jcid_Time, jsize_Time);
+    Time__init_b_1(this, p_time);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun Time__m_getLong_0(this: i64) i64 {
+    ret Time__uget_timeLong(this);
+    ret 0;
+    ret 0;
+}
+fun Time__m_getlong_0(this: i64) i64 {
+    ret jm_longValue_0(Time__uget_timeLong(this));
+    ret 0;
+    ret 0;
+}
+fun Time__m_toString_0(this: i64) i64 {
+    ret jm_toString_0(jm_getLong_0(this));
+    ret 0;
+    ret 0;
+}
+

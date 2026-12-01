@@ -1,0 +1,101 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.http.request
+# jclass AbeHttpRequestInfoData extends Object
+# jfield AbeHttpRequestInfoData HTTP_USER_AGENT REMOTE_ADDRESS REMOTE_HOST REMOTE_HOST_BY_ADDRESS REMOTE_PORT REQUEST_FILE_PATH
+var AbeHttpRequestInfoData__sinit: i64 = 0;
+var AbeHttpRequestInfoData__sv_instance: i64 = 0;
+fun AbeHttpRequestInfoData__sget_instance() i64 {
+    AbeHttpRequestInfoData__clinit();
+    ret AbeHttpRequestInfoData__sv_instance;
+    ret 0;
+}
+fun AbeHttpRequestInfoData__sset_instance(v: i64) i64 {
+    AbeHttpRequestInfoData__clinit();
+    AbeHttpRequestInfoData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AbeHttpRequestInfoData__clinit() i64 {
+    if ((AbeHttpRequestInfoData__sinit != 0)) {
+        ret 0;
+    }
+    AbeHttpRequestInfoData__sinit = 1;
+    Object__clinit();
+    AbeHttpRequestInfoData__sv_instance = AbeHttpRequestInfoData__new_0();
+    ret 0;
+    ret 0;
+}
+fun AbeHttpRequestInfoData__initFields(this: i64) i64 {
+    AbeHttpRequestInfoData__uset_HTTP_USER_AGENT(this, jr_literal(?jls_418bb5b5578d, "HTTP_USER_AGENT\0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbeHttpRequestInfoData__uset_REMOTE_ADDRESS(this, jr_literal(?jls_2676243e8b7e, "REMOTE_ADDRESS\0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbeHttpRequestInfoData__uset_REMOTE_HOST(this, jr_literal(?jls_596e1118f31c, "REMOTE_HOST\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbeHttpRequestInfoData__uset_REMOTE_HOST_BY_ADDRESS(this, jr_literal(?jls_c0651e9fbe75, "REMOTE_HOST_BY_ADDRESS\0", 22));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbeHttpRequestInfoData__uset_REMOTE_PORT(this, jr_literal(?jls_9ae091e46669, "REMOTE_PORT\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbeHttpRequestInfoData__uset_REQUEST_FILE_PATH(this, jr_literal(?jls_4d7f65d4c196, "REQUEST_FILE_PATH\0", 17));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbeHttpRequestInfoData__s_getInstance_0() i64 {
+    AbeHttpRequestInfoData__clinit();
+    ret AbeHttpRequestInfoData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun AbeHttpRequestInfoData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbeHttpRequestInfoData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun AbeHttpRequestInfoData__new_0() i64 {
+    AbeHttpRequestInfoData__clinit();
+    var this: i64 = jnew(jcid_AbeHttpRequestInfoData, jsize_AbeHttpRequestInfoData);
+    AbeHttpRequestInfoData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_418bb5b5578d: i64 = 0;
+var jls_2676243e8b7e: i64 = 0;
+var jls_596e1118f31c: i64 = 0;
+var jls_c0651e9fbe75: i64 = 0;
+var jls_9ae091e46669: i64 = 0;
+var jls_4d7f65d4c196: i64 = 0;
+

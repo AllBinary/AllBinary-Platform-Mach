@@ -1,0 +1,66 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.opengles
+# jclass OpenGLStrings extends Object
+# jfield OpenGLStrings GL_ERROR_LABEL SET
+var OpenGLStrings__sinit: i64 = 0;
+var OpenGLStrings__sv_instance: i64 = 0;
+fun OpenGLStrings__sget_instance() i64 {
+    OpenGLStrings__clinit();
+    ret OpenGLStrings__sv_instance;
+    ret 0;
+}
+fun OpenGLStrings__sset_instance(v: i64) i64 {
+    OpenGLStrings__clinit();
+    OpenGLStrings__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun OpenGLStrings__clinit() i64 {
+    if ((OpenGLStrings__sinit != 0)) {
+        ret 0;
+    }
+    OpenGLStrings__sinit = 1;
+    Object__clinit();
+    OpenGLStrings__sv_instance = OpenGLStrings__new_0();
+    ret 0;
+    ret 0;
+}
+fun OpenGLStrings__initFields(this: i64) i64 {
+    OpenGLStrings__uset_GL_ERROR_LABEL(this, jr_literal(?jls_d1e404a0cd9d, "GLError: \0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OpenGLStrings__uset_SET(this, jr_literal(?jls_ac3d2641d670, "set(GL10)\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OpenGLStrings__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret OpenGLStrings__initFields(this);
+    ret 0;
+}
+fun OpenGLStrings__new_0() i64 {
+    OpenGLStrings__clinit();
+    var this: i64 = jnew(jcid_OpenGLStrings, jsize_OpenGLStrings);
+    OpenGLStrings__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OpenGLStrings__s_getInstance_0() i64 {
+    OpenGLStrings__clinit();
+    ret OpenGLStrings__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_d1e404a0cd9d: i64 = 0;
+var jls_ac3d2641d670: i64 = 0;
+

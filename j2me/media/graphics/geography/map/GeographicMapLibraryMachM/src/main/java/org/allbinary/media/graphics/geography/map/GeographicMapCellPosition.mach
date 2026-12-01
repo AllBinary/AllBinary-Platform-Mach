@@ -1,0 +1,94 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map
+# jclass GeographicMapCellPosition extends CellPosition
+# jfield GeographicMapCellPosition point midPoint
+var GeographicMapCellPosition__sinit: i64 = 0;
+fun GeographicMapCellPosition__clinit() i64 {
+    if ((GeographicMapCellPosition__sinit != 0)) {
+        ret 0;
+    }
+    GeographicMapCellPosition__sinit = 1;
+    CellPosition__clinit();
+    ret 0;
+    ret 0;
+}
+fun GeographicMapCellPosition__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GeographicMapCellPosition__init_6(this: i64, p_column: i64, p_row: i64, p_columns: i64, p_rows: i64, p_width: i64, p_height: i64) i64 {
+    var l_column: i64 = p_column;
+    var l_row: i64 = p_row;
+    var l_columns: i64 = p_columns;
+    var l_rows: i64 = p_rows;
+    var l_width: i64 = p_width;
+    var l_height: i64 = p_height;
+    CellPosition__init_4(this, l_column, l_row, l_columns, l_rows);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GeographicMapCellPosition__initFields(this);
+    var l_x: i64 = ji((jm_getColumn_0(this) * l_width));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_y: i64 = ji((jm_getRow_0(this) * l_height));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_pointFactory: i64 = PointFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GeographicMapCellPosition__uset_point(this, jm_createXY_2__hII(l_pointFactory, l_x, l_y));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GeographicMapCellPosition__uset_midPoint(this, jm_createXY_2__hII(l_pointFactory, ji((l_x + (jishr(l_width, 1)))), ji((l_y + (jishr(l_height, 1))))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GeographicMapCellPosition__new_6(p_column: i64, p_row: i64, p_columns: i64, p_rows: i64, p_width: i64, p_height: i64) i64 {
+    GeographicMapCellPosition__clinit();
+    var this: i64 = jnew(jcid_GeographicMapCellPosition, jsize_GeographicMapCellPosition);
+    GeographicMapCellPosition__init_6(this, p_column, p_row, p_columns, p_rows, p_width, p_height);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GeographicMapCellPosition__m_getPoint_0(this: i64) i64 {
+    ret GeographicMapCellPosition__uget_point(this);
+    ret 0;
+    ret 0;
+}
+fun GeographicMapCellPosition__m_getMidPoint_0(this: i64) i64 {
+    ret GeographicMapCellPosition__uget_midPoint(this);
+    ret 0;
+    ret 0;
+}
+fun GeographicMapCellPosition__m_setMidPoint_1__pO(this: i64, p_midPoint: i64) i64 {
+    var l_midPoint: i64 = p_midPoint;
+    GeographicMapCellPosition__uset_midPoint(this, l_midPoint);
+    ret 0;
+    ret 0;
+}
+

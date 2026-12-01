@@ -1,0 +1,230 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.waypoint
+# jclass FlagGameResources extends BasicGameResources
+# jfield FlagGameResources NAME RESOURCE_ICON_ANIMATION RESOURCE_ICON_BUILD RESOURCE_ICON ICON_SIZE
+var FlagGameResources__sinit: i64 = 0;
+var FlagGameResources__sv_ICON: i64 = 0;
+fun FlagGameResources__sget_ICON() i64 {
+    FlagGameResources__clinit();
+    ret FlagGameResources__sv_ICON;
+    ret 0;
+}
+fun FlagGameResources__sset_ICON(v: i64) i64 {
+    FlagGameResources__clinit();
+    FlagGameResources__sv_ICON = v;
+    ret v;
+    ret 0;
+}
+var FlagGameResources__sv_BUILD: i64 = 0;
+fun FlagGameResources__sget_BUILD() i64 {
+    FlagGameResources__clinit();
+    ret FlagGameResources__sv_BUILD;
+    ret 0;
+}
+fun FlagGameResources__sset_BUILD(v: i64) i64 {
+    FlagGameResources__clinit();
+    FlagGameResources__sv_BUILD = v;
+    ret v;
+    ret 0;
+}
+var FlagGameResources__sv_DESTROY: i64 = 0;
+fun FlagGameResources__sget_DESTROY() i64 {
+    FlagGameResources__clinit();
+    ret FlagGameResources__sv_DESTROY;
+    ret 0;
+}
+fun FlagGameResources__sset_DESTROY(v: i64) i64 {
+    FlagGameResources__clinit();
+    FlagGameResources__sv_DESTROY = v;
+    ret v;
+    ret 0;
+}
+var FlagGameResources__sv_ICON_BUILD: i64 = 0;
+fun FlagGameResources__sget_ICON_BUILD() i64 {
+    FlagGameResources__clinit();
+    ret FlagGameResources__sv_ICON_BUILD;
+    ret 0;
+}
+fun FlagGameResources__sset_ICON_BUILD(v: i64) i64 {
+    FlagGameResources__clinit();
+    FlagGameResources__sv_ICON_BUILD = v;
+    ret v;
+    ret 0;
+}
+fun FlagGameResources__clinit() i64 {
+    if ((FlagGameResources__sinit != 0)) {
+        ret 0;
+    }
+    FlagGameResources__sinit = 1;
+    BasicGameResources__clinit();
+    FlagGameResources__sv_ICON = jr_literal(?jls_22bbfa869f24, "_icon\0", 5);
+    FlagGameResources__sv_BUILD = jr_literal(?jls_e7af421f494e, "_build\0", 6);
+    FlagGameResources__sv_DESTROY = jr_literal(?jls_9afa56e9fbc0, "_destroy\0", 8);
+    FlagGameResources__sv_ICON_BUILD = jr_concat(jr_literal(?jls_22bbfa869f24, "_icon\0", 5), FlagGameResources__sget_BUILD());
+    ret 0;
+    ret 0;
+}
+fun FlagGameResources__initFields(this: i64) i64 {
+    FlagGameResources__uset_NAME(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FlagGameResources__uset_RESOURCE_ICON_ANIMATION(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FlagGameResources__uset_RESOURCE_ICON_BUILD(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FlagGameResources__uset_RESOURCE_ICON(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FlagGameResources__uset_ICON_SIZE(this, jr_literal(?jls_51ac2047f0d1, "_64_by_64.png\0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun FlagGameResources__init_0(this: i64) i64 {
+    BasicGameResources__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FlagGameResources__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun FlagGameResources__new_0() i64 {
+    FlagGameResources__clinit();
+    var this: i64 = jnew(jcid_FlagGameResources, jsize_FlagGameResources);
+    FlagGameResources__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun FlagGameResources__m_append_2__pSS(this: i64, p_ROOT: i64, p_sizeString: i64) i64 {
+    var l_ROOT: i64 = p_ROOT;
+    var l_sizeString: i64 = p_sizeString;
+    BasicGameResources__m_append_2__hSS(this, l_ROOT, l_sizeString);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_string: i64 = jm_getName_0(GameGraphicsResourceUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), FlagGameResources__sget_DESTROY());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_sizeString);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FlagGameResources__uset_RESOURCE_DESTROY(this, jm_toString_0(BasicGameResources__sget_stringBuffer()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), FlagGameResources__sget_ICON());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FlagGameResources__uset_RESOURCE_ICON_ANIMATION(this, jm_toString_0(BasicGameResources__sget_stringBuffer()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), FlagGameResources__sget_ICON());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), FlagGameResources__uget_ICON_SIZE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FlagGameResources__uset_RESOURCE_ICON(this, jm_toString_0(BasicGameResources__sget_stringBuffer()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), FlagGameResources__sget_ICON_BUILD());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(BasicGameResources__sget_stringBuffer(), FlagGameResources__uget_ICON_SIZE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FlagGameResources__uset_RESOURCE_ICON_BUILD(this, jm_toString_0(BasicGameResources__sget_stringBuffer()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_22bbfa869f24: i64 = 0;
+var jls_e7af421f494e: i64 = 0;
+var jls_9afa56e9fbc0: i64 = 0;
+var jls_51ac2047f0d1: i64 = 0;
+

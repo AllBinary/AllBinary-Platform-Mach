@@ -1,0 +1,113 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass CurrentlyPressedTouchButtonSingleton extends Object
+# jfield CurrentlyPressedTouchButtonSingleton list
+var CurrentlyPressedTouchButtonSingleton__sinit: i64 = 0;
+var CurrentlyPressedTouchButtonSingleton__sv_instance: i64 = 0;
+fun CurrentlyPressedTouchButtonSingleton__sget_instance() i64 {
+    CurrentlyPressedTouchButtonSingleton__clinit();
+    ret CurrentlyPressedTouchButtonSingleton__sv_instance;
+    ret 0;
+}
+fun CurrentlyPressedTouchButtonSingleton__sset_instance(v: i64) i64 {
+    CurrentlyPressedTouchButtonSingleton__clinit();
+    CurrentlyPressedTouchButtonSingleton__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun CurrentlyPressedTouchButtonSingleton__clinit() i64 {
+    if ((CurrentlyPressedTouchButtonSingleton__sinit != 0)) {
+        ret 0;
+    }
+    CurrentlyPressedTouchButtonSingleton__sinit = 1;
+    Object__clinit();
+    CurrentlyPressedTouchButtonSingleton__sv_instance = CurrentlyPressedTouchButtonSingleton__new_0();
+    ret 0;
+    ret 0;
+}
+fun CurrentlyPressedTouchButtonSingleton__initFields(this: i64) i64 {
+    CurrentlyPressedTouchButtonSingleton__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CurrentlyPressedTouchButtonSingleton__s_getInstance_0() i64 {
+    CurrentlyPressedTouchButtonSingleton__clinit();
+    ret CurrentlyPressedTouchButtonSingleton__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun CurrentlyPressedTouchButtonSingleton__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CurrentlyPressedTouchButtonSingleton__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun CurrentlyPressedTouchButtonSingleton__new_0() i64 {
+    CurrentlyPressedTouchButtonSingleton__clinit();
+    var this: i64 = jnew(jcid_CurrentlyPressedTouchButtonSingleton, jsize_CurrentlyPressedTouchButtonSingleton);
+    CurrentlyPressedTouchButtonSingleton__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CurrentlyPressedTouchButtonSingleton__m_size_0(this: i64) i64 {
+    ret jm_size_0(CurrentlyPressedTouchButtonSingleton__uget_list(this));
+    ret 0;
+    ret 0;
+}
+fun CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI(this: i64, p_index: i64) i64 {
+    var l_index: i64 = p_index;
+    ret jm_removeAt_1__hI(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_index);
+    ret 0;
+    ret 0;
+}
+fun CurrentlyPressedTouchButtonSingleton__m_remove_1__pO(this: i64, p_touchButtonInput: i64) i64 {
+    var l_touchButtonInput: i64 = p_touchButtonInput;
+    ret jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+    ret 0;
+    ret 0;
+}
+fun CurrentlyPressedTouchButtonSingleton__m_get_1__pI(this: i64, p_index: i64) i64 {
+    var l_index: i64 = p_index;
+    ret jr_aget(jgetf_objectArray(CurrentlyPressedTouchButtonSingleton__uget_list(this)), l_index);
+    ret 0;
+    ret 0;
+}
+fun CurrentlyPressedTouchButtonSingleton__m_contains_1__pO(this: i64, p_touchButtonInput: i64) i64 {
+    var l_touchButtonInput: i64 = p_touchButtonInput;
+    ret jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+    ret 0;
+    ret 0;
+}
+fun CurrentlyPressedTouchButtonSingleton__m_add_1__pO(this: i64, p_touchButtonInput: i64) i64 {
+    var l_touchButtonInput: i64 = p_touchButtonInput;
+    jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

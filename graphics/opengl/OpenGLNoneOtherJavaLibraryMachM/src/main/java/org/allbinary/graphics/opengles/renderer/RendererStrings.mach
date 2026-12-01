@@ -1,0 +1,95 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles.renderer
+# jclass RendererStrings extends Object
+# jfield RendererStrings ON_SURFACE_CREATED ON_SURFACE_CHANGED ON_DRAW_FRAME ON_DRAW_FRAME_THREED ON_DRAW_FRAME_2D
+var RendererStrings__sinit: i64 = 0;
+var RendererStrings__sv_instance: i64 = 0;
+fun RendererStrings__sget_instance() i64 {
+    RendererStrings__clinit();
+    ret RendererStrings__sv_instance;
+    ret 0;
+}
+fun RendererStrings__sset_instance(v: i64) i64 {
+    RendererStrings__clinit();
+    RendererStrings__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun RendererStrings__clinit() i64 {
+    if ((RendererStrings__sinit != 0)) {
+        ret 0;
+    }
+    RendererStrings__sinit = 1;
+    Object__clinit();
+    RendererStrings__sv_instance = RendererStrings__new_0();
+    ret 0;
+    ret 0;
+}
+fun RendererStrings__initFields(this: i64) i64 {
+    RendererStrings__uset_ON_SURFACE_CREATED(this, jr_literal(?jls_356e7becb41f, "onSurfaceCreated\0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RendererStrings__uset_ON_SURFACE_CHANGED(this, jr_literal(?jls_2d3e30f4e6a2, "onSurfaceChanged\0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RendererStrings__uset_ON_DRAW_FRAME(this, jr_literal(?jls_dc519e9670b5, "onDrawFrame\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RendererStrings__uset_ON_DRAW_FRAME_THREED(this, jr_literal(?jls_05ed3c14c39d, "onDrawFrameThreed\0", 17));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RendererStrings__uset_ON_DRAW_FRAME_2D(this, jr_literal(?jls_10df2d543921, "onDrawFrame2d\0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RendererStrings__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret RendererStrings__initFields(this);
+    ret 0;
+}
+fun RendererStrings__new_0() i64 {
+    RendererStrings__clinit();
+    var this: i64 = jnew(jcid_RendererStrings, jsize_RendererStrings);
+    RendererStrings__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun RendererStrings__s_getInstance_0() i64 {
+    RendererStrings__clinit();
+    ret RendererStrings__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_356e7becb41f: i64 = 0;
+var jls_2d3e30f4e6a2: i64 = 0;
+var jls_dc519e9670b5: i64 = 0;
+var jls_05ed3c14c39d: i64 = 0;
+var jls_10df2d543921: i64 = 0;
+

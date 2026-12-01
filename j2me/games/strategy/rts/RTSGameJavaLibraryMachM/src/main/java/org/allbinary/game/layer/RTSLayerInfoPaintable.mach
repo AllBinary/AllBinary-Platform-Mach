@@ -1,0 +1,89 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2003 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass RTSLayerInfoPaintable extends InitUpdatePaintable
+# jfield RTSLayerInfoPaintable initUpdatePaintable
+var RTSLayerInfoPaintable__sinit: i64 = 0;
+fun RTSLayerInfoPaintable__clinit() i64 {
+    if ((RTSLayerInfoPaintable__sinit != 0)) {
+        ret 0;
+    }
+    RTSLayerInfoPaintable__sinit = 1;
+    InitUpdatePaintable__clinit();
+    ret 0;
+    ret 0;
+}
+fun RTSLayerInfoPaintable__initFields(this: i64) i64 {
+    RTSLayerInfoPaintable__uset_initUpdatePaintable(this, NullInitUpdatePaintable__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSLayerInfoPaintable__init_0(this: i64) i64 {
+    InitUpdatePaintable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSLayerInfoPaintable__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun RTSLayerInfoPaintable__new_0() i64 {
+    RTSLayerInfoPaintable__clinit();
+    var this: i64 = jnew(jcid_RTSLayerInfoPaintable, jsize_RTSLayerInfoPaintable);
+    RTSLayerInfoPaintable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun RTSLayerInfoPaintable__m_update_0(this: i64) i64 {
+    jm_update_0(RTSLayerInfoPaintable__uget_initUpdatePaintable(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSLayerInfoPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    jm_paint_1__hO(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO(this: i64, p_hudPaintable: i64) i64 {
+    var l_hudPaintable: i64 = p_hudPaintable;
+    RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable);
+    ret 0;
+    ret 0;
+}
+fun RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO(this: i64, p_hudPaintable: i64) i64 {
+    var l_hudPaintable: i64 = p_hudPaintable;
+    jm_updateSelectionInfo_0(l_hudPaintable);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable);
+    ret 0;
+    ret 0;
+}
+

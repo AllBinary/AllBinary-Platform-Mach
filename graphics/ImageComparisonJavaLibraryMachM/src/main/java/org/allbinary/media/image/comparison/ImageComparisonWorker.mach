@@ -1,0 +1,209 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.comparison
+# jclass ImageComparisonWorker extends BasicEventHandler implements CapturedImageWorkerResultsListener
+# jfield ImageComparisonWorker logUtil commonStrings bufferedImageVector imageComparatorConstraintsInterface imageComparator running index2
+var ImageComparisonWorker__sinit: i64 = 0;
+fun ImageComparisonWorker__clinit() i64 {
+    if ((ImageComparisonWorker__sinit != 0)) {
+        ret 0;
+    }
+    ImageComparisonWorker__sinit = 1;
+    BasicEventHandler__clinit();
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonWorker__initFields(this: i64) i64 {
+    ImageComparisonWorker__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageComparisonWorker__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageComparisonWorker__uset_bufferedImageVector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonWorker__init_1(this: i64, p_imageComparatorConstraintsInterface: i64) i64 {
+    var l_imageComparatorConstraintsInterface: i64 = p_imageComparatorConstraintsInterface;
+    BasicEventHandler__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageComparisonWorker__initFields(this);
+    ImageComparisonWorker__uset_imageComparatorConstraintsInterface(this, l_imageComparatorConstraintsInterface);
+    ImageComparisonWorker__uset_imageComparator(this, ImageComparator__new_1(l_imageComparatorConstraintsInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonWorker__new_1(p_imageComparatorConstraintsInterface: i64) i64 {
+    ImageComparisonWorker__clinit();
+    var this: i64 = jnew(jcid_ImageComparisonWorker, jsize_ImageComparisonWorker);
+    ImageComparisonWorker__init_1(this, p_imageComparatorConstraintsInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ImageComparisonWorker__m_isRunning_0(this: i64) i64 {
+    ret ImageComparisonWorker__uget_running(this);
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonWorker__m_setRunning_1__pZ(this: i64, p_running: i64) i64 {
+    var l_running: i64 = p_running;
+    ImageComparisonWorker__uset_running(this, l_running);
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonWorker__m_onCaptureEvent_1__pO(this: i64, p_capturedImageWorkerResultsEvent: i64) i64 {
+    var l_capturedImageWorkerResultsEvent: i64 = p_capturedImageWorkerResultsEvent;
+    jm_add_1__hO(ImageComparisonWorker__uget_bufferedImageVector(this), l_capturedImageWorkerResultsEvent);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jm_size_0(ImageComparisonWorker__uget_bufferedImageVector(this)) > 1)))) {
+        jm_run_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonWorker__m_onEvent_1__pO(this: i64, p_allBinaryEventObject: i64) i64 {
+    var l_allBinaryEventObject: i64 = p_allBinaryEventObject;
+    jm_onCaptureEvent_1__hO(this, l_allBinaryEventObject);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonWorker__m_run_0(this: i64) i64 {
+    for {
+        jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), jgetf_START(ImageComparisonWorker__uget_commonStrings(this)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_setRunning_1__hZ(this, 1);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_timeHelper: i64 = TimeDelayHelper__new_1(1000);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_setStartTimeTNT_0(l_timeHelper);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_isFrameAllowed_1__hI(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), ImageComparisonWorker__uget_index2(this)))) {
+            var l_capturedImageWorkerResultsEvent: i64 = jr_newArray(2);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jr_aset(l_capturedImageWorkerResultsEvent, 0, jm_get_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 0));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jr_aset(l_capturedImageWorkerResultsEvent, 1, jm_get_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 1));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jt(jm_isImageValid_1__hU(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)))) && jt(jm_isImageValid_1__hU(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)))))))) {
+                var l_imageComparisonResult: i64 = jm_compare_5__hUUUUI(ImageComparisonWorker__uget_imageComparator(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), 0);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_frame: i64 = jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_imageComparisonResultFrameCacheable: i64 = ImageComparisonResultFrameCacheable__new_2(l_imageComparisonResult, l_frame);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_add_1__hO(ImageComparisonResultCacheSingleton__s_getInstance_0(), l_imageComparisonResultFrameCacheable);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_fireEvent_1__hO(this, ImageComparisonResultsEvent__new_2(this, l_imageComparisonResult));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hO(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_3191edbb525c, "Image Comparison Result: \0", 25)), jm_toString_0(l_imageComparisonResult)), jr_literal(?jls_504c212dd5ff, " for frame: \0", 12)), l_frame)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or {
+                jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), jr_literal(?jls_7fe8270a83df, "An Image Was Not Valid: Image Worker Event Processing terminated\0", 64), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        jm_removeAt_1(ImageComparisonWorker__uget_bufferedImageVector(this), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ImageComparisonWorker__uset_index2(this, ji((ImageComparisonWorker__uget_index2(this) + 1)));
+        var l_message: i64 = jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_1fc5c3e78b26, "Frame: \0", 7)), ImageComparisonWorker__uget_index2(this)), jgetf_ELAPSED(CommonLabels__s_getInstance_0())), jm_getElapsedTNT_0(l_timeHelper)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), l_message, this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_setRunning_1__hZ(this, 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), jgetf_END(ImageComparisonWorker__uget_commonStrings(this)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(ImageComparisonWorker__uget_logUtil(this), jgetf_EXCEPTION(ImageComparisonWorker__uget_commonStrings(this)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_3191edbb525c: i64 = 0;
+var jls_504c212dd5ff: i64 = 0;
+var jls_7fe8270a83df: i64 = 0;
+var jls_1fc5c3e78b26: i64 = 0;
+

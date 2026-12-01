@@ -1,0 +1,156 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai.tactical
+# jclass HorizontalManeuverAI extends BasicAI
+# jfield HorizontalManeuverAI currentRelativeAngle currentSpeed
+var HorizontalManeuverAI__sinit: i64 = 0;
+fun HorizontalManeuverAI__clinit() i64 {
+    if ((HorizontalManeuverAI__sinit != 0)) {
+        ret 0;
+    }
+    HorizontalManeuverAI__sinit = 1;
+    BasicAI__clinit();
+    ret 0;
+    ret 0;
+}
+fun HorizontalManeuverAI__initFields(this: i64) i64 {
+    HorizontalManeuverAI__uset_currentRelativeAngle(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HorizontalManeuverAI__init_2(this: i64, p_ownerLayerInterface: i64, p_gameInput: i64) i64 {
+    var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
+    var l_gameInput: i64 = p_gameInput;
+    BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HorizontalManeuverAI__initFields(this);
+    HorizontalManeuverAI__uset_currentSpeed(this, 5);
+    ret 0;
+    ret 0;
+}
+fun HorizontalManeuverAI__new_2(p_ownerLayerInterface: i64, p_gameInput: i64) i64 {
+    HorizontalManeuverAI__clinit();
+    var this: i64 = jnew(jcid_HorizontalManeuverAI, jsize_HorizontalManeuverAI);
+    HorizontalManeuverAI__init_2(this, p_ownerLayerInterface, p_gameInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun HorizontalManeuverAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 {
+    var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    var l_ownerLayerInterface: i64 = jm_getOwnerLayerInterface_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_x: i64 = jm_getXP_0(l_ownerLayerInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((ji((jm_getXP_0(l_ownerLayerInterface) - HorizontalManeuverAI__uget_currentSpeed(this))) <= 0)))) {
+        jm_reverse_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_drop_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jb((ji((jm_getX2_0(l_ownerLayerInterface) + HorizontalManeuverAI__uget_currentSpeed(this))) > jm_getLastWidth_0(DisplayInfoSingleton__s_getInstance_0()))))) {
+        jm_reverse_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_accelerate_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_drop_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jb((HorizontalManeuverAI__uget_currentRelativeAngle(this) == 0)))) {
+        l_x = ji((l_x + HorizontalManeuverAI__uget_currentSpeed(this)));
+    } or (jt(jb((HorizontalManeuverAI__uget_currentRelativeAngle(this) == 180)))) {
+        l_x = ji((l_x - HorizontalManeuverAI__uget_currentSpeed(this)));
+    }
+    jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, jm_getYP_0(l_ownerLayerInterface), jm_getZP_0(l_ownerLayerInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((HorizontalManeuverAI__uget_currentRelativeAngle(this) == 0)))) {
+        BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (jt(jb((HorizontalManeuverAI__uget_currentRelativeAngle(this) == 180)))) {
+        BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_POUND());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun HorizontalManeuverAI__m_reverse_0(this: i64) i64 {
+    if (jt(jb((HorizontalManeuverAI__uget_currentRelativeAngle(this) == 180)))) {
+        HorizontalManeuverAI__uset_currentRelativeAngle(this, 0);
+    } or (jt(jb((HorizontalManeuverAI__uget_currentRelativeAngle(this) == 0)))) {
+        HorizontalManeuverAI__uset_currentRelativeAngle(this, 180);
+    }
+    ret 0;
+    ret 0;
+}
+fun HorizontalManeuverAI__m_accelerate_0(this: i64) i64 {
+    if (jt(jb((HorizontalManeuverAI__uget_currentSpeed(this) < 20)))) {
+        HorizontalManeuverAI__uset_currentSpeed(this, ji((HorizontalManeuverAI__uget_currentSpeed(this) + 1)));
+    }
+    ret 0;
+    ret 0;
+}
+fun HorizontalManeuverAI__m_drop_0(this: i64) i64 {
+    var l_ownerLayerInterface: i64 = jm_getOwnerLayerInterface_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_y: i64 = jm_getYP_0(l_ownerLayerInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((ji((jm_getY2_0(l_ownerLayerInterface) + jm_getHeight_0(l_ownerLayerInterface))) > jm_getLastHeight_0(DisplayInfoSingleton__s_getInstance_0()))))) {
+        l_y = 0;
+    } or {
+        l_y = ji((l_y + ji((jm_getHeight_0(l_ownerLayerInterface) + 1))));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    jm_setPosition_3__hIII(l_ownerLayerInterface, jm_getXP_0(l_ownerLayerInterface), l_y, jm_getZP_0(l_ownerLayerInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

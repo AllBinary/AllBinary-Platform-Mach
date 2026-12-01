@@ -1,0 +1,108 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.geological.resources
+# jclass GeologicalGameResources extends BasicGameResources
+var GeologicalGameResources__sinit: i64 = 0;
+var GeologicalGameResources__sv_instance: i64 = 0;
+fun GeologicalGameResources__sget_instance() i64 {
+    GeologicalGameResources__clinit();
+    ret GeologicalGameResources__sv_instance;
+    ret 0;
+}
+fun GeologicalGameResources__sset_instance(v: i64) i64 {
+    GeologicalGameResources__clinit();
+    GeologicalGameResources__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun GeologicalGameResources__clinit() i64 {
+    if ((GeologicalGameResources__sinit != 0)) {
+        ret 0;
+    }
+    GeologicalGameResources__sinit = 1;
+    BasicGameResources__clinit();
+    GeologicalGameResources__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun GeologicalGameResources__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GeologicalGameResources__s_getInstance_0() i64 {
+    GeologicalGameResources__clinit();
+    if (jt(jb((GeologicalGameResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
+        GeologicalGameResources__sset_instance(GeologicalGameResources__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret GeologicalGameResources__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun GeologicalGameResources__init_0(this: i64) i64 {
+    BasicGameResources__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GeologicalGameResources__initFields(this);
+    var l_ROOT: i64 = jr_literal(?jls_614c522e972f, "/resource\0", 9);
+    var l_SMALL: i64 = jr_literal(?jls_a58ff21f9c24, "_20_by_20.png\0", 13);
+    var l_MEDIUM: i64 = l_SMALL;
+    var l_SIZE_FOUR: i64 = l_SMALL;
+    var l_SIZE_FIVE: i64 = l_SMALL;
+    var l_SIZE_SIX: i64 = l_SMALL;
+    var l_SIZE: i64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(5), 0, l_SMALL), 1, l_MEDIUM), 2, l_SIZE_FOUR), 3, l_SIZE_FIVE), 4, l_SIZE_SIX);
+    BasicGameResources__m_init_2__hSA(this, l_ROOT, l_SIZE);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GeologicalGameResources__new_0() i64 {
+    GeologicalGameResources__clinit();
+    var this: i64 = jnew(jcid_GeologicalGameResources, jsize_GeologicalGameResources);
+    GeologicalGameResources__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GeologicalGameResources__m_append_2__pSS(this: i64, p_ROOT: i64, p_sizeString: i64) i64 {
+    var l_ROOT: i64 = p_ROOT;
+    var l_sizeString: i64 = p_sizeString;
+    BasicGameResources__m_append_2__hSS(this, l_ROOT, l_sizeString);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GeologicalGameResources__m_getString_0(this: i64) i64 {
+    if (jt(AndroidUtil__s_isAndroid_0())) {
+        ret jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()));
+    } or {
+        ret BasicGameResources__m_getString_0(this);
+    }
+    ret 0;
+    ret 0;
+}
+var jls_614c522e972f: i64 = 0;
+var jls_a58ff21f9c24: i64 = 0;
+

@@ -1,0 +1,78 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.item.special
+# jclass SpecialItemData extends Object
+var SpecialItemData__sinit: i64 = 0;
+var SpecialItemData__sv_START_TIME: i64 = 0;
+fun SpecialItemData__sget_START_TIME() i64 {
+    SpecialItemData__clinit();
+    ret SpecialItemData__sv_START_TIME;
+    ret 0;
+}
+fun SpecialItemData__sset_START_TIME(v: i64) i64 {
+    SpecialItemData__clinit();
+    SpecialItemData__sv_START_TIME = v;
+    ret v;
+    ret 0;
+}
+var SpecialItemData__sv_END_TIME: i64 = 0;
+fun SpecialItemData__sget_END_TIME() i64 {
+    SpecialItemData__clinit();
+    ret SpecialItemData__sv_END_TIME;
+    ret 0;
+}
+fun SpecialItemData__sset_END_TIME(v: i64) i64 {
+    SpecialItemData__clinit();
+    SpecialItemData__sv_END_TIME = v;
+    ret v;
+    ret 0;
+}
+fun SpecialItemData__clinit() i64 {
+    if ((SpecialItemData__sinit != 0)) {
+        ret 0;
+    }
+    SpecialItemData__sinit = 1;
+    Object__clinit();
+    SpecialItemData__sv_START_TIME = jr_literal(?jls_fa57e7dcec1e, "SPECIALITEM_START_TIME\0", 22);
+    SpecialItemData__sv_END_TIME = jr_literal(?jls_7976e8c13fbb, "SPECIALITEM_END_TIME\0", 20);
+    ret 0;
+    ret 0;
+}
+fun SpecialItemData__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SpecialItemData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret SpecialItemData__initFields(this);
+    ret 0;
+}
+fun SpecialItemData__new_0() i64 {
+    SpecialItemData__clinit();
+    var this: i64 = jnew(jcid_SpecialItemData, jsize_SpecialItemData);
+    SpecialItemData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_fa57e7dcec1e: i64 = 0;
+var jls_7976e8c13fbb: i64 = 0;
+

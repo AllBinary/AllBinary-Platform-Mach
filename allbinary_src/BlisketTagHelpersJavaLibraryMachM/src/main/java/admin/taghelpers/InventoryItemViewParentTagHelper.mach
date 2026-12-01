@@ -1,0 +1,248 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass InventoryItemViewParentTagHelper extends Object
+var InventoryItemViewParentTagHelper__sinit: i64 = 0;
+var InventoryItemViewParentTagHelper__sv_instance: i64 = 0;
+fun InventoryItemViewParentTagHelper__sget_instance() i64 {
+    InventoryItemViewParentTagHelper__clinit();
+    ret InventoryItemViewParentTagHelper__sv_instance;
+    ret 0;
+}
+fun InventoryItemViewParentTagHelper__sset_instance(v: i64) i64 {
+    InventoryItemViewParentTagHelper__clinit();
+    InventoryItemViewParentTagHelper__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun InventoryItemViewParentTagHelper__clinit() i64 {
+    if ((InventoryItemViewParentTagHelper__sinit != 0)) {
+        ret 0;
+    }
+    InventoryItemViewParentTagHelper__sinit = 1;
+    Object__clinit();
+    InventoryItemViewParentTagHelper__sv_instance = InventoryItemViewParentTagHelper__new_0();
+    ret 0;
+    ret 0;
+}
+fun InventoryItemViewParentTagHelper__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun InventoryItemViewParentTagHelper__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret InventoryItemViewParentTagHelper__initFields(this);
+    ret 0;
+}
+fun InventoryItemViewParentTagHelper__new_0() i64 {
+    InventoryItemViewParentTagHelper__clinit();
+    var this: i64 = jnew(jcid_InventoryItemViewParentTagHelper, jsize_InventoryItemViewParentTagHelper);
+    InventoryItemViewParentTagHelper__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InventoryItemViewParentTagHelper__s_getInstance_0() i64 {
+    InventoryItemViewParentTagHelper__clinit();
+    ret InventoryItemViewParentTagHelper__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO(this: i64, p_inventoryTag: i64) i64 {
+    var l_inventoryTag: i64 = p_inventoryTag;
+    if (jt(jb((l_inventoryTag != 0)))) {
+        jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_validationViewHelper: i64 = jm_getHelper_0(l_inventoryTag);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_viewObject: i64 = jm_getViewObject_0(l_validationViewHelper);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jb((jm_getTypeId_0(l_viewObject) != InventoryItemView__sget_TYPE_ID())))) {
+            var l_stringBuffer: i64 = StringMaker__new_0();
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_1c80a316c3ae, "Must have \0", 10));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_9bc2086decd5, "InventoryItemView and not: \0", 27));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag)));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_viewObject;
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_b521b477fdec, "Must have parent tag.\0", 21)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO(this: i64, p_inventoryTag: i64) i64 {
+    var l_inventoryTag: i64 = p_inventoryTag;
+    if (jt(jb((l_inventoryTag != 0)))) {
+        jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_validationViewHelper: i64 = jm_getHelper_0(l_inventoryTag);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_viewObject: i64 = jm_getViewObject_0(l_validationViewHelper);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jb((jm_getTypeId_0(l_viewObject) != DownloadableInventoryItemView__sget_TYPE_ID())))) {
+            var l_stringBuffer: i64 = StringMaker__new_0();
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_1c80a316c3ae, "Must have \0", 10));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_73c5a639b3d0, "DownloadableInventoryItemView and not: \0", 39));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag)));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_viewObject;
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_b521b477fdec, "Must have parent tag.\0", 21)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO(this: i64, p_inventoryTag: i64) i64 {
+    var l_inventoryTag: i64 = p_inventoryTag;
+    if (jt(jb((l_inventoryTag != 0)))) {
+        jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_validationViewHelper: i64 = jm_getHelper_0(l_inventoryTag);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_viewObject: i64 = jm_getViewObject_0(l_validationViewHelper);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jb((jt(jb((jm_getTypeId_0(l_viewObject) != InventoryItemView__sget_TYPE_ID()))) && jt(jb((jm_getTypeId_0(l_viewObject) != DownloadableInventoryItemView__sget_TYPE_ID()))))))) {
+            var l_stringBuffer: i64 = StringMaker__new_0();
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_1c80a316c3ae, "Must have \0", 10));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_5bd7b9e827b4, "specific TYPE_ID and not: \0", 26));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag)));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_viewObject;
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_b521b477fdec, "Must have parent tag.\0", 21)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO(this: i64, p_helperObject: i64) i64 {
+    var l_helperObject: i64 = p_helperObject;
+    if (jt(jnot((jb(jisa(jclass(l_helperObject), jcid_ValidationViewHelper)))))) {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_1c80a316c3ae, "Must have \0", 10));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_ba62780971fc, "ValidationViewHelper\0", 20));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_2b2657b5614d, "and not: \0", 9));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_helperObject));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_1c80a316c3ae: i64 = 0;
+var jls_9bc2086decd5: i64 = 0;
+var jls_b521b477fdec: i64 = 0;
+var jls_73c5a639b3d0: i64 = 0;
+var jls_5bd7b9e827b4: i64 = 0;
+var jls_ba62780971fc: i64 = 0;
+var jls_2b2657b5614d: i64 = 0;
+

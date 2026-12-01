@@ -1,0 +1,111 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.licensing
+# jclass AbeNoLicense extends Object implements AbeLicenseInterface
+# jfield AbeNoLicense serverVector
+var AbeNoLicense__sinit: i64 = 0;
+var AbeNoLicense__sv_abeNoLicense: i64 = 0;
+fun AbeNoLicense__sget_abeNoLicense() i64 {
+    AbeNoLicense__clinit();
+    ret AbeNoLicense__sv_abeNoLicense;
+    ret 0;
+}
+fun AbeNoLicense__sset_abeNoLicense(v: i64) i64 {
+    AbeNoLicense__clinit();
+    AbeNoLicense__sv_abeNoLicense = v;
+    ret v;
+    ret 0;
+}
+fun AbeNoLicense__clinit() i64 {
+    if ((AbeNoLicense__sinit != 0)) {
+        ret 0;
+    }
+    AbeNoLicense__sinit = 1;
+    Object__clinit();
+    AbeNoLicense__sv_abeNoLicense = AbeNoLicense__new_0();
+    ret 0;
+    ret 0;
+}
+fun AbeNoLicense__initFields(this: i64) i64 {
+    AbeNoLicense__uset_serverVector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbeNoLicense__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbeNoLicense__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun AbeNoLicense__new_0() i64 {
+    AbeNoLicense__clinit();
+    var this: i64 = jnew(jcid_AbeNoLicense, jsize_AbeNoLicense);
+    AbeNoLicense__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AbeNoLicense__s_getInstance_0() i64 {
+    AbeNoLicense__clinit();
+    ret AbeNoLicense__sget_abeNoLicense();
+    ret 0;
+    ret 0;
+}
+fun AbeNoLicense__m_hasKey_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun AbeNoLicense__m_getKey_1__pS(this: i64, p_keyName: i64) i64 {
+    var l_keyName: i64 = p_keyName;
+    ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun AbeNoLicense__m_getLicenseId_0(this: i64) i64 {
+    ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun AbeNoLicense__m_getSpecial_0(this: i64) i64 {
+    ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun AbeNoLicense__m_getServers_0(this: i64) i64 {
+    ret AbeNoLicense__uget_serverVector(this);
+    ret 0;
+    ret 0;
+}
+fun AbeNoLicense__m_isValid_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun AbeNoLicense__m_getLicenseType_0(this: i64) i64 {
+    ret jgetf_UNKNOWN(LicenseTypeFactory__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+

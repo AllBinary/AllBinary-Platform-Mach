@@ -1,0 +1,69 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score.remote
+# jclass RemoteHighScoresProcessorFactory extends Object
+var RemoteHighScoresProcessorFactory__sinit: i64 = 0;
+var RemoteHighScoresProcessorFactory__sv_SINGLETON: i64 = 0;
+fun RemoteHighScoresProcessorFactory__sget_SINGLETON() i64 {
+    RemoteHighScoresProcessorFactory__clinit();
+    ret RemoteHighScoresProcessorFactory__sv_SINGLETON;
+    ret 0;
+}
+fun RemoteHighScoresProcessorFactory__sset_SINGLETON(v: i64) i64 {
+    RemoteHighScoresProcessorFactory__clinit();
+    RemoteHighScoresProcessorFactory__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun RemoteHighScoresProcessorFactory__clinit() i64 {
+    if ((RemoteHighScoresProcessorFactory__sinit != 0)) {
+        ret 0;
+    }
+    RemoteHighScoresProcessorFactory__sinit = 1;
+    Object__clinit();
+    RemoteHighScoresProcessorFactory__sv_SINGLETON = RemoteHighScoresProcessor__new_0();
+    ret 0;
+    ret 0;
+}
+fun RemoteHighScoresProcessorFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun RemoteHighScoresProcessorFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret RemoteHighScoresProcessorFactory__initFields(this);
+    ret 0;
+}
+fun RemoteHighScoresProcessorFactory__new_0() i64 {
+    RemoteHighScoresProcessorFactory__clinit();
+    var this: i64 = jnew(jcid_RemoteHighScoresProcessorFactory, jsize_RemoteHighScoresProcessorFactory);
+    RemoteHighScoresProcessorFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun RemoteHighScoresProcessorFactory__s_getInstance_0() i64 {
+    RemoteHighScoresProcessorFactory__clinit();
+    ret RemoteHighScoresProcessorFactory__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+

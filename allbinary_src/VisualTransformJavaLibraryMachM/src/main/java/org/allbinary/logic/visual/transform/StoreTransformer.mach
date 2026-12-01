@@ -1,0 +1,57 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform
+# jclass StoreTransformer extends BasicTransformer
+var StoreTransformer__sinit: i64 = 0;
+fun StoreTransformer__clinit() i64 {
+    if ((StoreTransformer__sinit != 0)) {
+        ret 0;
+    }
+    StoreTransformer__sinit = 1;
+    BasicTransformer__clinit();
+    ret 0;
+    ret 0;
+}
+fun StoreTransformer__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun StoreTransformer__init_2(this: i64, p_abeClientInformation: i64, p_transformInfoInterface: i64) i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    BasicTransformer__init_2(this, l_abeClientInformation, l_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreTransformer__initFields(this);
+    jm_setURIResolver_1__hO(this, StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this), jm_getURIResolver_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StoreTransformer__new_2(p_abeClientInformation: i64, p_transformInfoInterface: i64) i64 {
+    StoreTransformer__clinit();
+    var this: i64 = jnew(jcid_StoreTransformer, jsize_StoreTransformer);
+    StoreTransformer__init_2(this, p_abeClientInformation, p_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+

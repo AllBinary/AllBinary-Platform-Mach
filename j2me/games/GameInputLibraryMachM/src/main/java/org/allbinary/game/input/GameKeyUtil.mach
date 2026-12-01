@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass GameKeyUtil extends Object
+var GameKeyUtil__sinit: i64 = 0;
+var GameKeyUtil__sv_instance: i64 = 0;
+fun GameKeyUtil__sget_instance() i64 {
+    GameKeyUtil__clinit();
+    ret GameKeyUtil__sv_instance;
+    ret 0;
+}
+fun GameKeyUtil__sset_instance(v: i64) i64 {
+    GameKeyUtil__clinit();
+    GameKeyUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun GameKeyUtil__clinit() i64 {
+    if ((GameKeyUtil__sinit != 0)) {
+        ret 0;
+    }
+    GameKeyUtil__sinit = 1;
+    Object__clinit();
+    GameKeyUtil__sv_instance = GameKeyUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun GameKeyUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GameKeyUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret GameKeyUtil__initFields(this);
+    ret 0;
+}
+fun GameKeyUtil__new_0() i64 {
+    GameKeyUtil__clinit();
+    var this: i64 = jnew(jcid_GameKeyUtil, jsize_GameKeyUtil);
+    GameKeyUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GameKeyUtil__m_isDirectionKey_1__pI(this: i64, p_key: i64) i64 {
+    var l_key: i64 = p_key;
+    if (jt(jb((jt(jb((jt(jb((jt(jb((l_key == Canvas__sget_UP()))) || jt(jb((l_key == Canvas__sget_DOWN())))))) || jt(jb((l_key == Canvas__sget_LEFT())))))) || jt(jb((l_key == Canvas__sget_RIGHT()))))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GameKeyUtil__s_getInstance_0() i64 {
+    GameKeyUtil__clinit();
+    ret GameKeyUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+

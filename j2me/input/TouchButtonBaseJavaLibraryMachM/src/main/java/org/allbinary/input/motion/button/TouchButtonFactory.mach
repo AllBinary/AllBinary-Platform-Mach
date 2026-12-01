@@ -1,0 +1,138 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonFactory extends Object
+# jfield TouchButtonFactory LIST list savedList saved
+var TouchButtonFactory__sinit: i64 = 0;
+var TouchButtonFactory__sv_SINGLETON: i64 = 0;
+fun TouchButtonFactory__sget_SINGLETON() i64 {
+    TouchButtonFactory__clinit();
+    ret TouchButtonFactory__sv_SINGLETON;
+    ret 0;
+}
+fun TouchButtonFactory__sset_SINGLETON(v: i64) i64 {
+    TouchButtonFactory__clinit();
+    TouchButtonFactory__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun TouchButtonFactory__clinit() i64 {
+    if ((TouchButtonFactory__sinit != 0)) {
+        ret 0;
+    }
+    TouchButtonFactory__sinit = 1;
+    Object__clinit();
+    TouchButtonFactory__sv_SINGLETON = TouchButtonFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonFactory__initFields(this: i64) i64 {
+    TouchButtonFactory__uset_LIST(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_LIST(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonFactory__uset_savedList(this, TouchButtonFactory__uget_LIST(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonFactory__uset_saved(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TouchButtonFactory__s_getInstance_0() i64 {
+    TouchButtonFactory__clinit();
+    ret TouchButtonFactory__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TouchButtonFactory__new_0() i64 {
+    TouchButtonFactory__clinit();
+    var this: i64 = jnew(jcid_TouchButtonFactory, jsize_TouchButtonFactory);
+    TouchButtonFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TouchButtonFactory__m_defaultList_0(this: i64) i64 {
+    TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_LIST(this));
+    jm_toggle_2__hZO(this, 0, TouchButtonFactory__uget_LIST(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TouchButtonFactory__m_toggle_2__pZO(this: i64, p_save: i64, p_list: i64) i64 {
+    var l_save: i64 = p_save;
+    var l_list: i64 = p_list;
+    if (jt(jb((l_list != jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))))) {
+        TouchButtonFactory__uset_savedList(this, l_list);
+        if (jt(jnot(TouchButtonFactory__uget_saved(this)))) {
+            TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_savedList(this));
+        }
+    } or {
+        if (jt(l_save)) {
+            if (jt(jnot(TouchButtonFactory__uget_saved(this)))) {
+                TouchButtonFactory__uset_saved(this, 1);
+                TouchButtonFactory__uset_savedList(this, TouchButtonFactory__uget_list(this));
+                TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_LIST(this));
+            } or {
+            }
+        } or {
+            TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_savedList(this));
+            TouchButtonFactory__uset_saved(this, 0);
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun TouchButtonFactory__m_setList_1__pO(this: i64, p_list: i64) i64 {
+    var l_list: i64 = p_list;
+    if (jt(jb((l_list == 0)))) {
+        jthrow(Exception__new_1(jr_literal(?jls_5c10369ae0a4, "Null List\0", 9)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    TouchButtonFactory__uset_list(this, l_list);
+    ret 0;
+    ret 0;
+}
+fun TouchButtonFactory__m_getList_0(this: i64) i64 {
+    ret TouchButtonFactory__uget_list(this);
+    ret 0;
+    ret 0;
+}
+var jls_5c10369ae0a4: i64 = 0;
+

@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.modules.storefront.statistics.inventory
+# jclass StoreFrontInventoryStatisticsData extends Object
+# jfield StoreFrontInventoryStatisticsData NAME NUMBEROFITEMS TOTALVALUE
+var StoreFrontInventoryStatisticsData__sinit: i64 = 0;
+var StoreFrontInventoryStatisticsData__sv_instance: i64 = 0;
+fun StoreFrontInventoryStatisticsData__sget_instance() i64 {
+    StoreFrontInventoryStatisticsData__clinit();
+    ret StoreFrontInventoryStatisticsData__sv_instance;
+    ret 0;
+}
+fun StoreFrontInventoryStatisticsData__sset_instance(v: i64) i64 {
+    StoreFrontInventoryStatisticsData__clinit();
+    StoreFrontInventoryStatisticsData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun StoreFrontInventoryStatisticsData__clinit() i64 {
+    if ((StoreFrontInventoryStatisticsData__sinit != 0)) {
+        ret 0;
+    }
+    StoreFrontInventoryStatisticsData__sinit = 1;
+    Object__clinit();
+    StoreFrontInventoryStatisticsData__sv_instance = StoreFrontInventoryStatisticsData__new_0();
+    ret 0;
+    ret 0;
+}
+fun StoreFrontInventoryStatisticsData__initFields(this: i64) i64 {
+    StoreFrontInventoryStatisticsData__uset_NAME(this, jr_literal(?jls_7b5df0bb7625, "STOREFRONT_INVENTORY_STATISTICS_NAME\0", 36));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontInventoryStatisticsData__uset_NUMBEROFITEMS(this, jr_literal(?jls_9456abd5d5d6, "STOREFRONT_INVENTORY_STATISTICS_NUMBER_OF_ITEMS\0", 47));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontInventoryStatisticsData__uset_TOTALVALUE(this, jr_literal(?jls_658280a29c2d, "STOREFRONT_INVENTORY_STATISTICS_TOTAL_VALUE\0", 43));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StoreFrontInventoryStatisticsData__s_getInstance_0() i64 {
+    StoreFrontInventoryStatisticsData__clinit();
+    ret StoreFrontInventoryStatisticsData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun StoreFrontInventoryStatisticsData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontInventoryStatisticsData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun StoreFrontInventoryStatisticsData__new_0() i64 {
+    StoreFrontInventoryStatisticsData__clinit();
+    var this: i64 = jnew(jcid_StoreFrontInventoryStatisticsData, jsize_StoreFrontInventoryStatisticsData);
+    StoreFrontInventoryStatisticsData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_7b5df0bb7625: i64 = 0;
+var jls_9456abd5d5d6: i64 = 0;
+var jls_658280a29c2d: i64 = 0;
+

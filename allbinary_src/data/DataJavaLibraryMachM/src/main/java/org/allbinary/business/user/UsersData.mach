@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user
+# jclass UsersData extends Object
+var UsersData__sinit: i64 = 0;
+var UsersData__sv_NAME: i64 = 0;
+fun UsersData__sget_NAME() i64 {
+    UsersData__clinit();
+    ret UsersData__sv_NAME;
+    ret 0;
+}
+fun UsersData__sset_NAME(v: i64) i64 {
+    UsersData__clinit();
+    UsersData__sv_NAME = v;
+    ret v;
+    ret 0;
+}
+fun UsersData__clinit() i64 {
+    if ((UsersData__sinit != 0)) {
+        ret 0;
+    }
+    UsersData__sinit = 1;
+    Object__clinit();
+    UsersData__sv_NAME = jr_literal(?jls_dd9189e4f59a, "USERS_NAME\0", 10);
+    ret 0;
+    ret 0;
+}
+fun UsersData__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun UsersData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UsersData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun UsersData__new_0() i64 {
+    UsersData__clinit();
+    var this: i64 = jnew(jcid_UsersData, jsize_UsersData);
+    UsersData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_dd9189e4f59a: i64 = 0;
+

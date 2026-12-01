@@ -1,0 +1,53 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.robot.osgi
+# jclass InputAutomationRobotServiceConsumer extends InputAutomationServiceConsumer
+var InputAutomationRobotServiceConsumer__sinit: i64 = 0;
+fun InputAutomationRobotServiceConsumer__clinit() i64 {
+    if ((InputAutomationRobotServiceConsumer__sinit != 0)) {
+        ret 0;
+    }
+    InputAutomationRobotServiceConsumer__sinit = 1;
+    InputAutomationServiceConsumer__clinit();
+    ret 0;
+    ret 0;
+}
+fun InputAutomationRobotServiceConsumer__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun InputAutomationRobotServiceConsumer__init_1(this: i64, p_bundleContext: i64) i64 {
+    var l_bundleContext: i64 = p_bundleContext;
+    InputAutomationServiceConsumer__init_3(this, jm_getName_0(jr_literal(?jls_cc9dca88fa6a, "InputAutomationRobotServiceInterface\0", 36)), l_bundleContext, InputAutomationRobotOSGIServiceVisitor__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InputAutomationRobotServiceConsumer__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun InputAutomationRobotServiceConsumer__new_1(p_bundleContext: i64) i64 {
+    InputAutomationRobotServiceConsumer__clinit();
+    var this: i64 = jnew(jcid_InputAutomationRobotServiceConsumer, jsize_InputAutomationRobotServiceConsumer);
+    InputAutomationRobotServiceConsumer__init_1(this, p_bundleContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_cc9dca88fa6a: i64 = 0;
+

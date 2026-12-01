@@ -1,0 +1,73 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.installer
+# jclass Portion extends Object
+# jfield Portion current total
+var Portion__sinit: i64 = 0;
+fun Portion__clinit() i64 {
+    if ((Portion__sinit != 0)) {
+        ret 0;
+    }
+    Portion__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun Portion__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun Portion__init_1(this: i64, p_hashMap: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Portion__initFields(this);
+    Portion__uset_current(this, jm_get_1__hS(l_hashMap, jr_literal(?jls_537eca6d7831, "current\0", 7)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Portion__uset_total(this, jm_get_1__hS(l_hashMap, jr_literal(?jls_32b26ebe877e, "total\0", 5)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun Portion__new_1(p_hashMap: i64) i64 {
+    Portion__clinit();
+    var this: i64 = jnew(jcid_Portion, jsize_Portion);
+    Portion__init_1(this, p_hashMap);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun Portion__m_getCurrent_0(this: i64) i64 {
+    ret Portion__uget_current(this);
+    ret 0;
+    ret 0;
+}
+fun Portion__m_getTotal_0(this: i64) i64 {
+    ret Portion__uget_total(this);
+    ret 0;
+    ret 0;
+}
+var jls_537eca6d7831: i64 = 0;
+var jls_32b26ebe877e: i64 = 0;
+

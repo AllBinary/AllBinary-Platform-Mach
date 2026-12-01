@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score
+# jclass RemoteErrorHighScoresSingletonFactory extends Object
+var RemoteErrorHighScoresSingletonFactory__sinit: i64 = 0;
+var RemoteErrorHighScoresSingletonFactory__sv_SINGLETON: i64 = 0;
+fun RemoteErrorHighScoresSingletonFactory__sget_SINGLETON() i64 {
+    RemoteErrorHighScoresSingletonFactory__clinit();
+    ret RemoteErrorHighScoresSingletonFactory__sv_SINGLETON;
+    ret 0;
+}
+fun RemoteErrorHighScoresSingletonFactory__sset_SINGLETON(v: i64) i64 {
+    RemoteErrorHighScoresSingletonFactory__clinit();
+    RemoteErrorHighScoresSingletonFactory__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun RemoteErrorHighScoresSingletonFactory__clinit() i64 {
+    if ((RemoteErrorHighScoresSingletonFactory__sinit != 0)) {
+        ret 0;
+    }
+    RemoteErrorHighScoresSingletonFactory__sinit = 1;
+    Object__clinit();
+    RemoteErrorHighScoresSingletonFactory__sv_SINGLETON = HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_literal(?jls_d822a836f82a, "Remote High Scores Did Not Load\0", 31), jgetf_PERIODS(CommonStrings__s_getInstance_0()));
+    ret 0;
+    ret 0;
+}
+fun RemoteErrorHighScoresSingletonFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun RemoteErrorHighScoresSingletonFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret RemoteErrorHighScoresSingletonFactory__initFields(this);
+    ret 0;
+}
+fun RemoteErrorHighScoresSingletonFactory__new_0() i64 {
+    RemoteErrorHighScoresSingletonFactory__clinit();
+    var this: i64 = jnew(jcid_RemoteErrorHighScoresSingletonFactory, jsize_RemoteErrorHighScoresSingletonFactory);
+    RemoteErrorHighScoresSingletonFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun RemoteErrorHighScoresSingletonFactory__s_getInstance_0() i64 {
+    RemoteErrorHighScoresSingletonFactory__clinit();
+    ret RemoteErrorHighScoresSingletonFactory__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+var jls_d822a836f82a: i64 = 0;
+

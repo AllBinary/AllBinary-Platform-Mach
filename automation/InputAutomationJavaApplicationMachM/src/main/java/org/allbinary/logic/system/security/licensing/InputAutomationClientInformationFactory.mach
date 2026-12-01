@@ -1,0 +1,69 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.licensing
+# jclass InputAutomationClientInformationFactory extends Object
+var InputAutomationClientInformationFactory__sinit: i64 = 0;
+var InputAutomationClientInformationFactory__sv_instance: i64 = 0;
+fun InputAutomationClientInformationFactory__sget_instance() i64 {
+    InputAutomationClientInformationFactory__clinit();
+    ret InputAutomationClientInformationFactory__sv_instance;
+    ret 0;
+}
+fun InputAutomationClientInformationFactory__sset_instance(v: i64) i64 {
+    InputAutomationClientInformationFactory__clinit();
+    InputAutomationClientInformationFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun InputAutomationClientInformationFactory__clinit() i64 {
+    if ((InputAutomationClientInformationFactory__sinit != 0)) {
+        ret 0;
+    }
+    InputAutomationClientInformationFactory__sinit = 1;
+    Object__clinit();
+    InputAutomationClientInformationFactory__sv_instance = InputAutomationClientInformation__new_0();
+    ret 0;
+    ret 0;
+}
+fun InputAutomationClientInformationFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun InputAutomationClientInformationFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret InputAutomationClientInformationFactory__initFields(this);
+    ret 0;
+}
+fun InputAutomationClientInformationFactory__new_0() i64 {
+    InputAutomationClientInformationFactory__clinit();
+    var this: i64 = jnew(jcid_InputAutomationClientInformationFactory, jsize_InputAutomationClientInformationFactory);
+    InputAutomationClientInformationFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InputAutomationClientInformationFactory__s_getInstance_0() i64 {
+    InputAutomationClientInformationFactory__clinit();
+    ret InputAutomationClientInformationFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+

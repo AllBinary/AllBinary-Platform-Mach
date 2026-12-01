@@ -1,0 +1,88 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log
+# jclass LogFactory extends Object
+var LogFactory__sinit: i64 = 0;
+var LogFactory__sv_LOG: i64 = 0;
+fun LogFactory__sget_LOG() i64 {
+    LogFactory__clinit();
+    ret LogFactory__sv_LOG;
+    ret 0;
+}
+fun LogFactory__sset_LOG(v: i64) i64 {
+    LogFactory__clinit();
+    LogFactory__sv_LOG = v;
+    ret v;
+    ret 0;
+}
+fun LogFactory__clinit() i64 {
+    if ((LogFactory__sinit != 0)) {
+        ret 0;
+    }
+    LogFactory__sinit = 1;
+    Object__clinit();
+    LogFactory__sv_LOG = Log__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+    ret 0;
+    ret 0;
+}
+fun LogFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun LogFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret LogFactory__initFields(this);
+    ret 0;
+}
+fun LogFactory__new_0() i64 {
+    LogFactory__clinit();
+    var this: i64 = jnew(jcid_LogFactory, jsize_LogFactory);
+    LogFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LogFactory__s_getInstance_4__pSOSO(p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) i64 {
+    LogFactory__clinit();
+    var l_specialMessage: i64 = p_specialMessage;
+    var l_anyType: i64 = p_anyType;
+    var l_functionName: i64 = p_functionName;
+    var l_exception: i64 = p_exception;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LogFactory__s_getInstanceF_3__pSOS(p_specialMessage: i64, p_anyType: i64, p_functionName: i64) i64 {
+    LogFactory__clinit();
+    var l_specialMessage: i64 = p_specialMessage;
+    var l_anyType: i64 = p_anyType;
+    var l_functionName: i64 = p_functionName;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

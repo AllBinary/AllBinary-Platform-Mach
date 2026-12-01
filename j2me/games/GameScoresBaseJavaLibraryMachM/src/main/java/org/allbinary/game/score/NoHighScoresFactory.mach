@@ -1,0 +1,100 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score
+# jclass NoHighScoresFactory extends HighScoresBase
+# jfield NoHighScoresFactory logUtil NO_HIGH_SCORES
+var NoHighScoresFactory__sinit: i64 = 0;
+var NoHighScoresFactory__sv_instance: i64 = 0;
+fun NoHighScoresFactory__sget_instance() i64 {
+    NoHighScoresFactory__clinit();
+    ret NoHighScoresFactory__sv_instance;
+    ret 0;
+}
+fun NoHighScoresFactory__sset_instance(v: i64) i64 {
+    NoHighScoresFactory__clinit();
+    NoHighScoresFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun NoHighScoresFactory__clinit() i64 {
+    if ((NoHighScoresFactory__sinit != 0)) {
+        ret 0;
+    }
+    NoHighScoresFactory__sinit = 1;
+    HighScoresBase__clinit();
+    NoHighScoresFactory__sv_instance = NoHighScoresFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun NoHighScoresFactory__initFields(this: i64) i64 {
+    NoHighScoresFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    NoHighScoresFactory__uset_NO_HIGH_SCORES(this, jr_newArray(0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun NoHighScoresFactory__s_getInstance_0() i64 {
+    NoHighScoresFactory__clinit();
+    ret NoHighScoresFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun NoHighScoresFactory__init_0(this: i64) i64 {
+    HighScoresBase__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    NoHighScoresFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun NoHighScoresFactory__new_0() i64 {
+    NoHighScoresFactory__clinit();
+    var this: i64 = jnew(jcid_NoHighScoresFactory, jsize_NoHighScoresFactory);
+    NoHighScoresFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun NoHighScoresFactory__m_fetchHighScores_2__pOO(this: i64, p_gameInfo: i64, p_highScoresResultsListener: i64) i64 {
+    var l_gameInfo: i64 = p_gameInfo;
+    var l_highScoresResultsListener: i64 = p_highScoresResultsListener;
+    jm_putF_3__hSOS(NoHighScoresFactory__uget_logUtil(this), jr_literal(?jls_c4a7f350deb5, "Getting No HighScores\0", 21), this, jr_literal(?jls_9ac2538f5d30, "fetchHighScores\0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setHighScoresArray_1__hA(l_highScoresResultsListener, NoHighScoresFactory__uget_NO_HIGH_SCORES(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun NoHighScoresFactory__m_createHighScoresHelper_0(this: i64) i64 {
+    ret HighScoresHelperBase__new_0();
+    ret 0;
+    ret 0;
+}
+var jls_c4a7f350deb5: i64 = 0;
+var jls_9ac2538f5d30: i64 = 0;
+

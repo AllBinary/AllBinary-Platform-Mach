@@ -1,0 +1,177 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass QuoteRequestHelper extends ModifyTable
+# jfield QuoteRequestHelper logUtil weblisketSession storeFrontInterface quoteRequest
+var QuoteRequestHelper__sinit: i64 = 0;
+fun QuoteRequestHelper__clinit() i64 {
+    if ((QuoteRequestHelper__sinit != 0)) {
+        ret 0;
+    }
+    QuoteRequestHelper__sinit = 1;
+    ModifyTable__clinit();
+    ret 0;
+    ret 0;
+}
+fun QuoteRequestHelper__initFields(this: i64) i64 {
+    QuoteRequestHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun QuoteRequestHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    var l_pageContext: i64 = p_pageContext;
+    ModifyTable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    QuoteRequestHelper__initFields(this);
+    var l_request: i64 = jm_getRequest_0(l_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    QuoteRequestHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    QuoteRequestHelper__uset_quoteRequest(this, QuoteRequest__new_2(jm_getUserName_0(QuoteRequestHelper__uget_weblisketSession(this)), l_request));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_storeName: i64 = jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_storeName != 0)))) {
+        QuoteRequestHelper__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(l_storeName));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun QuoteRequestHelper__new_2(p_hashMap: i64, p_pageContext: i64) i64 {
+    QuoteRequestHelper__clinit();
+    var this: i64 = jnew(jcid_QuoteRequestHelper, jsize_QuoteRequestHelper);
+    QuoteRequestHelper__init_2(this, p_hashMap, p_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun QuoteRequestHelper__m_isValid_0(this: i64) i64 {
+    ret jm_isValid_0(QuoteRequestHelper__uget_quoteRequest(this));
+    ret 0;
+    ret 0;
+}
+fun QuoteRequestHelper__m_validationInfo_0(this: i64) i64 {
+    ret jm_validationInfo_0(QuoteRequestHelper__uget_quoteRequest(this));
+    ret 0;
+    ret 0;
+}
+fun QuoteRequestHelper__m_insert_0(this: i64) i64 {
+    for {
+        var l_values: i64 = jm_toVector_0(QuoteRequestHelper__uget_quoteRequest(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_insert_1__hO(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), l_values);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_success: i64 = jr_literal(?jls_c86daa586499, "New QuoteRequest Successfully added to the QuoteRequest Table\0", 61);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(QuoteRequestHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_b38c1c91a1a5, "add()\0", 5));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_7e8f067420ca, "Failed to add QuoteRequest\0", 26);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(QuoteRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(QuoteRequestHelper__uget_commonStrings(this)), this, jr_literal(?jls_b38c1c91a1a5, "add()\0", 5), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun QuoteRequestHelper__m_update_0(this: i64) i64 {
+    for {
+        var l_values: i64 = jm_toHashMap_0(QuoteRequestHelper__uget_quoteRequest(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_update_2__hSO(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), jm_getUserName_0(QuoteRequestHelper__uget_quoteRequest(this)), l_values);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_success: i64 = jr_literal(?jls_075034ea3eea, "New QuoteRequest Successfully updated\0", 37);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(QuoteRequestHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_9d7e32d7d148, "update()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_a1cb3a62351e, "Failed to update QuoteRequest\0", 29);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(QuoteRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(QuoteRequestHelper__uget_commonStrings(this)), this, jr_literal(?jls_9d7e32d7d148, "update()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun QuoteRequestHelper__m_delete_0(this: i64) i64 {
+    ret jgetf_NOT_IMPLEMENTED(QuoteRequestHelper__uget_commonStrings(this));
+    ret 0;
+    ret 0;
+}
+var jls_c86daa586499: i64 = 0;
+var jls_b38c1c91a1a5: i64 = 0;
+var jls_7e8f067420ca: i64 = 0;
+var jls_075034ea3eea: i64 = 0;
+var jls_9d7e32d7d148: i64 = 0;
+var jls_a1cb3a62351e: i64 = 0;
+

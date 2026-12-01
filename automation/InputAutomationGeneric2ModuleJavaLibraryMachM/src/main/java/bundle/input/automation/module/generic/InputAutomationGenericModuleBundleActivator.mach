@@ -1,0 +1,67 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage bundle.input.automation.module.generic
+# jclass InputAutomationGenericModuleBundleActivator extends InputAutomationModuleBundleActivator
+var InputAutomationGenericModuleBundleActivator__sinit: i64 = 0;
+fun InputAutomationGenericModuleBundleActivator__clinit() i64 {
+    if ((InputAutomationGenericModuleBundleActivator__sinit != 0)) {
+        ret 0;
+    }
+    InputAutomationGenericModuleBundleActivator__sinit = 1;
+    InputAutomationModuleBundleActivator__clinit();
+    ret 0;
+    ret 0;
+}
+fun InputAutomationGenericModuleBundleActivator__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun InputAutomationGenericModuleBundleActivator__init_0(this: i64) i64 {
+    InputAutomationModuleBundleActivator__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InputAutomationGenericModuleBundleActivator__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun InputAutomationGenericModuleBundleActivator__new_0() i64 {
+    InputAutomationGenericModuleBundleActivator__clinit();
+    var this: i64 = jnew(jcid_InputAutomationGenericModuleBundleActivator, jsize_InputAutomationGenericModuleBundleActivator);
+    InputAutomationGenericModuleBundleActivator__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InputAutomationGenericModuleBundleActivator__m_init_0(this: i64) i64 {
+    var l_inputAutomationGenericModuleServiceFactory: i64 = InputAutomationGenericModuleServiceFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setInputAutomationModuleInterface_1__hU(this, jm_getInputAutomationModuleInterfaceArray_0(l_inputAutomationGenericModuleServiceFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setServiceFactory_1__hO(this, l_inputAutomationGenericModuleServiceFactory);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

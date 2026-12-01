@@ -1,0 +1,92 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.debug
+# jclass NoDebug extends Object implements DebugInterface
+var NoDebug__sinit: i64 = 0;
+var NoDebug__sv_SINGLETON: i64 = 0;
+fun NoDebug__sget_SINGLETON() i64 {
+    NoDebug__clinit();
+    ret NoDebug__sv_SINGLETON;
+    ret 0;
+}
+fun NoDebug__sset_SINGLETON(v: i64) i64 {
+    NoDebug__clinit();
+    NoDebug__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun NoDebug__clinit() i64 {
+    if ((NoDebug__sinit != 0)) {
+        ret 0;
+    }
+    NoDebug__sinit = 1;
+    Object__clinit();
+    NoDebug__sv_SINGLETON = NoDebug__new_0();
+    ret 0;
+    ret 0;
+}
+fun NoDebug__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun NoDebug__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret NoDebug__initFields(this);
+    ret 0;
+}
+fun NoDebug__new_0() i64 {
+    NoDebug__clinit();
+    var this: i64 = jnew(jcid_NoDebug, jsize_NoDebug);
+    NoDebug__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun NoDebug__s_getInstance_0() i64 {
+    NoDebug__clinit();
+    ret NoDebug__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+fun NoDebug__m_start_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun NoDebug__m_stop_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun NoDebug__m_getMaxTime_0(this: i64) i64 {
+    ret 10000;
+    ret 0;
+    ret 0;
+}
+fun NoDebug__m_getStartTime_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun NoDebug__m_isRunning_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+

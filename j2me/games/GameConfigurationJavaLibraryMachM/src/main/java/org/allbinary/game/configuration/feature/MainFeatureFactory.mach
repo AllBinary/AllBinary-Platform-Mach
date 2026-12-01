@@ -1,0 +1,95 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.feature
+# jclass MainFeatureFactory extends Object
+# jfield MainFeatureFactory FULL_SCREEN TITLE_BAR STATIC LOAD_ONDEMAND LOAD_ALL
+var MainFeatureFactory__sinit: i64 = 0;
+var MainFeatureFactory__sv_instance: i64 = 0;
+fun MainFeatureFactory__sget_instance() i64 {
+    MainFeatureFactory__clinit();
+    ret MainFeatureFactory__sv_instance;
+    ret 0;
+}
+fun MainFeatureFactory__sset_instance(v: i64) i64 {
+    MainFeatureFactory__clinit();
+    MainFeatureFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun MainFeatureFactory__clinit() i64 {
+    if ((MainFeatureFactory__sinit != 0)) {
+        ret 0;
+    }
+    MainFeatureFactory__sinit = 1;
+    Object__clinit();
+    MainFeatureFactory__sv_instance = MainFeatureFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun MainFeatureFactory__initFields(this: i64) i64 {
+    MainFeatureFactory__uset_FULL_SCREEN(this, Feature__new_1(jr_literal(?jls_8261794bd352, "Full Screen\0", 11)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MainFeatureFactory__uset_TITLE_BAR(this, Feature__new_1(jr_literal(?jls_b3db1c8358e4, "Title Bar\0", 9)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MainFeatureFactory__uset_STATIC(this, Feature__new_1(jr_literal(?jls_95860841545a, "Static Dependent Feature\0", 24)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MainFeatureFactory__uset_LOAD_ONDEMAND(this, Feature__new_1(jr_literal(?jls_2afa41e411a3, "Load OnDemand\0", 13)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MainFeatureFactory__uset_LOAD_ALL(this, Feature__new_1(jr_literal(?jls_87876579cd64, "Load All\0", 8)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MainFeatureFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret MainFeatureFactory__initFields(this);
+    ret 0;
+}
+fun MainFeatureFactory__new_0() i64 {
+    MainFeatureFactory__clinit();
+    var this: i64 = jnew(jcid_MainFeatureFactory, jsize_MainFeatureFactory);
+    MainFeatureFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MainFeatureFactory__s_getInstance_0() i64 {
+    MainFeatureFactory__clinit();
+    ret MainFeatureFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_8261794bd352: i64 = 0;
+var jls_b3db1c8358e4: i64 = 0;
+var jls_95860841545a: i64 = 0;
+var jls_2afa41e411a3: i64 = 0;
+var jls_87876579cd64: i64 = 0;
+

@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.combat.damage
+# jclass DamageableBaseBehavior extends Object implements DamageableInterface
+var DamageableBaseBehavior__sinit: i64 = 0;
+var DamageableBaseBehavior__sv_instance: i64 = 0;
+fun DamageableBaseBehavior__sget_instance() i64 {
+    DamageableBaseBehavior__clinit();
+    ret DamageableBaseBehavior__sv_instance;
+    ret 0;
+}
+fun DamageableBaseBehavior__sset_instance(v: i64) i64 {
+    DamageableBaseBehavior__clinit();
+    DamageableBaseBehavior__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun DamageableBaseBehavior__clinit() i64 {
+    if ((DamageableBaseBehavior__sinit != 0)) {
+        ret 0;
+    }
+    DamageableBaseBehavior__sinit = 1;
+    Object__clinit();
+    DamageableBaseBehavior__sv_instance = DamageableBaseBehavior__new_0();
+    ret 0;
+    ret 0;
+}
+fun DamageableBaseBehavior__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DamageableBaseBehavior__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret DamageableBaseBehavior__initFields(this);
+    ret 0;
+}
+fun DamageableBaseBehavior__new_0() i64 {
+    DamageableBaseBehavior__clinit();
+    var this: i64 = jnew(jcid_DamageableBaseBehavior, jsize_DamageableBaseBehavior);
+    DamageableBaseBehavior__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DamageableBaseBehavior__s_getInstance_0() i64 {
+    DamageableBaseBehavior__clinit();
+    ret DamageableBaseBehavior__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun DamageableBaseBehavior__m_getName_0(this: i64) i64 {
+    ret jr_classNameOf(this);
+    ret 0;
+    ret 0;
+}
+fun DamageableBaseBehavior__m_damage_2__pII(this: i64, p_damage: i64, p_damageType: i64) i64 {
+    var l_damage: i64 = p_damage;
+    var l_damageType: i64 = p_damageType;
+    ret 0;
+    ret 0;
+}
+fun DamageableBaseBehavior__m_getDamage_1__pI(this: i64, p_damageType: i64) i64 {
+    var l_damageType: i64 = p_damageType;
+    ret 6000;
+    ret 0;
+    ret 0;
+}
+

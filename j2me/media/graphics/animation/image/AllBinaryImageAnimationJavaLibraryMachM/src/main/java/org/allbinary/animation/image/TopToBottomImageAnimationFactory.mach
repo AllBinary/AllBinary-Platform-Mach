@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass TopToBottomImageAnimationFactory extends BaseImageAnimationFactory
+var TopToBottomImageAnimationFactory__sinit: i64 = 0;
+fun TopToBottomImageAnimationFactory__clinit() i64 {
+    if ((TopToBottomImageAnimationFactory__sinit != 0)) {
+        ret 0;
+    }
+    TopToBottomImageAnimationFactory__sinit = 1;
+    BaseImageAnimationFactory__clinit();
+    ret 0;
+    ret 0;
+}
+fun TopToBottomImageAnimationFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TopToBottomImageAnimationFactory__init_3(this: i64, p_image: i64, p_sequenceArray: i64, p_animationBehaviorFactory: i64) i64 {
+    var l_image: i64 = p_image;
+    var l_sequenceArray: i64 = p_sequenceArray;
+    var l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    BaseImageAnimationFactory__init_7(this, l_image, l_sequenceArray, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, l_animationBehaviorFactory);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TopToBottomImageAnimationFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TopToBottomImageAnimationFactory__new_3(p_image: i64, p_sequenceArray: i64, p_animationBehaviorFactory: i64) i64 {
+    TopToBottomImageAnimationFactory__clinit();
+    var this: i64 = jnew(jcid_TopToBottomImageAnimationFactory, jsize_TopToBottomImageAnimationFactory);
+    TopToBottomImageAnimationFactory__init_3(this, p_image, p_sequenceArray, p_animationBehaviorFactory);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TopToBottomImageAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) i64 {
+    var l_instanceId: i64 = p_instanceId;
+    var l_scaledImage: i64 = jm_createImage_5__hUIIII(TopToBottomImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), jm_getImage_0(this), jgetf_width(TopToBottomImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(TopToBottomImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(TopToBottomImageAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(TopToBottomImageAnimationFactory__uget_scaleProperties(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret TopToBottomImageAnimation__new_3(l_scaledImage, jm_getSequenceArray_0(this), jm_getOrCreateInstance_0(TopToBottomImageAnimationFactory__uget_animationBehaviorFactory(this)));
+    ret 0;
+    ret 0;
+}
+

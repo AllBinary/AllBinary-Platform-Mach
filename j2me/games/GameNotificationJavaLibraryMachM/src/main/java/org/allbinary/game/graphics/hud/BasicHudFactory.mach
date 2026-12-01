@@ -1,0 +1,112 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.graphics.hud
+# jclass BasicHudFactory extends Object
+# jfield BasicHudFactory DIRECTION_EXCEPTION VERTICAL HORIZONTAL BOTTOMLEFT BOTTOMRIGHT TOPLEFT TOPRIGHT BOTTOMCENTER TOPCENTER ABSOLUTE
+var BasicHudFactory__sinit: i64 = 0;
+var BasicHudFactory__sv_instance: i64 = 0;
+fun BasicHudFactory__sget_instance() i64 {
+    BasicHudFactory__clinit();
+    ret BasicHudFactory__sv_instance;
+    ret 0;
+}
+fun BasicHudFactory__sset_instance(v: i64) i64 {
+    BasicHudFactory__clinit();
+    BasicHudFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun BasicHudFactory__clinit() i64 {
+    if ((BasicHudFactory__sinit != 0)) {
+        ret 0;
+    }
+    BasicHudFactory__sinit = 1;
+    Object__clinit();
+    BasicHudFactory__sv_instance = BasicHudFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun BasicHudFactory__initFields(this: i64) i64 {
+    BasicHudFactory__uset_DIRECTION_EXCEPTION(this, jr_literal(?jls_7aea72721452, "Only Horizontal Direction is Allowed Currently\0", 46));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicHudFactory__uset_VERTICAL(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicHudFactory__uset_HORIZONTAL(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicHudFactory__uset_BOTTOMLEFT(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicHudFactory__uset_BOTTOMRIGHT(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicHudFactory__uset_TOPLEFT(this, 2);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicHudFactory__uset_TOPRIGHT(this, 3);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicHudFactory__uset_BOTTOMCENTER(this, 4);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicHudFactory__uset_TOPCENTER(this, 5);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicHudFactory__uset_ABSOLUTE(this, 6);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicHudFactory__s_getInstance_0() i64 {
+    BasicHudFactory__clinit();
+    ret BasicHudFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun BasicHudFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicHudFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun BasicHudFactory__new_0() i64 {
+    BasicHudFactory__clinit();
+    var this: i64 = jnew(jcid_BasicHudFactory, jsize_BasicHudFactory);
+    BasicHudFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_7aea72721452: i64 = 0;
+

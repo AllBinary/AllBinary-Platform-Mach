@@ -1,0 +1,68 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android.input.motion
+# jclass SingleAnalogControllerVisitor extends AnalogControllerVisitor
+# jfield SingleAnalogControllerVisitor playerInputId
+var SingleAnalogControllerVisitor__sinit: i64 = 0;
+fun SingleAnalogControllerVisitor__clinit() i64 {
+    if ((SingleAnalogControllerVisitor__sinit != 0)) {
+        ret 0;
+    }
+    SingleAnalogControllerVisitor__sinit = 1;
+    AnalogControllerVisitor__clinit();
+    ret 0;
+    ret 0;
+}
+fun SingleAnalogControllerVisitor__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SingleAnalogControllerVisitor__init_1(this: i64, p_playerInputId: i64) i64 {
+    var l_playerInputId: i64 = p_playerInputId;
+    AnalogControllerVisitor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SingleAnalogControllerVisitor__initFields(this);
+    SingleAnalogControllerVisitor__uset_playerInputId(this, l_playerInputId);
+    ret 0;
+    ret 0;
+}
+fun SingleAnalogControllerVisitor__new_1(p_playerInputId: i64) i64 {
+    SingleAnalogControllerVisitor__clinit();
+    var this: i64 = jnew(jcid_SingleAnalogControllerVisitor, jsize_SingleAnalogControllerVisitor);
+    SingleAnalogControllerVisitor__init_1(this, p_playerInputId);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SingleAnalogControllerVisitor__m_process_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_analogLocationInputProcessor: i64) i64 {
+    var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
+    var l_analogLocationInputProcessor: i64 = p_analogLocationInputProcessor;
+    var l_analogLocationInput: i64 = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

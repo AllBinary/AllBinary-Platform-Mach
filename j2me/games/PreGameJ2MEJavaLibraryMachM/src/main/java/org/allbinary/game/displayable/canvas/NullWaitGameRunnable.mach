@@ -1,0 +1,69 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass NullWaitGameRunnable extends GameRunnable
+var NullWaitGameRunnable__sinit: i64 = 0;
+var NullWaitGameRunnable__sv_instance: i64 = 0;
+fun NullWaitGameRunnable__sget_instance() i64 {
+    NullWaitGameRunnable__clinit();
+    ret NullWaitGameRunnable__sv_instance;
+    ret 0;
+}
+fun NullWaitGameRunnable__sset_instance(v: i64) i64 {
+    NullWaitGameRunnable__clinit();
+    NullWaitGameRunnable__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun NullWaitGameRunnable__clinit() i64 {
+    if ((NullWaitGameRunnable__sinit != 0)) {
+        ret 0;
+    }
+    NullWaitGameRunnable__sinit = 1;
+    GameRunnable__clinit();
+    NullWaitGameRunnable__sv_instance = NullWaitGameRunnable__new_0();
+    ret 0;
+    ret 0;
+}
+fun NullWaitGameRunnable__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun NullWaitGameRunnable__init_0(this: i64) i64 {
+    GameRunnable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret NullWaitGameRunnable__initFields(this);
+    ret 0;
+}
+fun NullWaitGameRunnable__new_0() i64 {
+    NullWaitGameRunnable__clinit();
+    var this: i64 = jnew(jcid_NullWaitGameRunnable, jsize_NullWaitGameRunnable);
+    NullWaitGameRunnable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun NullWaitGameRunnable__s_getInstance_0() i64 {
+    NullWaitGameRunnable__clinit();
+    ret NullWaitGameRunnable__sget_instance();
+    ret 0;
+    ret 0;
+}
+

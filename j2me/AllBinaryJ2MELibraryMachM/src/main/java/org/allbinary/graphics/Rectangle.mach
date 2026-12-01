@@ -1,0 +1,156 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics
+# jclass Rectangle extends Object
+# jfield Rectangle point width height
+var Rectangle__sinit: i64 = 0;
+fun Rectangle__clinit() i64 {
+    if ((Rectangle__sinit != 0)) {
+        ret 0;
+    }
+    Rectangle__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun Rectangle__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun Rectangle__init_3(this: i64, p_point: i64, p_width: i64, p_height: i64) i64 {
+    var l_point: i64 = p_point;
+    var l_width: i64 = p_width;
+    var l_height: i64 = p_height;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Rectangle__initFields(this);
+    Rectangle__uset_point(this, l_point);
+    Rectangle__uset_width(this, l_width);
+    Rectangle__uset_height(this, l_height);
+    ret 0;
+    ret 0;
+}
+fun Rectangle__new_3(p_point: i64, p_width: i64, p_height: i64) i64 {
+    Rectangle__clinit();
+    var this: i64 = jnew(jcid_Rectangle, jsize_Rectangle);
+    Rectangle__init_3(this, p_point, p_width, p_height);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun Rectangle__m_getPoint_0(this: i64) i64 {
+    ret Rectangle__uget_point(this);
+    ret 0;
+    ret 0;
+}
+fun Rectangle__m_setPoint_1__pO(this: i64, p_point: i64) i64 {
+    var l_point: i64 = p_point;
+    Rectangle__uset_point(this, l_point);
+    ret 0;
+    ret 0;
+}
+fun Rectangle__m_getMaxX_0(this: i64) i64 {
+    ret ji((jm_getX_0(Rectangle__uget_point(this)) + Rectangle__uget_width(this)));
+    ret 0;
+    ret 0;
+}
+fun Rectangle__m_getMaxY_0(this: i64) i64 {
+    ret ji((jm_getY_0(Rectangle__uget_point(this)) + Rectangle__uget_height(this)));
+    ret 0;
+    ret 0;
+}
+fun Rectangle__m_getWidth_0(this: i64) i64 {
+    ret Rectangle__uget_width(this);
+    ret 0;
+    ret 0;
+}
+fun Rectangle__m_setWidth_1__pI(this: i64, p_width: i64) i64 {
+    var l_width: i64 = p_width;
+    Rectangle__uset_width(this, l_width);
+    ret 0;
+    ret 0;
+}
+fun Rectangle__m_getHeight_0(this: i64) i64 {
+    ret Rectangle__uget_height(this);
+    ret 0;
+    ret 0;
+}
+fun Rectangle__m_setHeight_1__pI(this: i64, p_height: i64) i64 {
+    var l_height: i64 = p_height;
+    Rectangle__uset_height(this, l_height);
+    ret 0;
+    ret 0;
+}
+fun Rectangle__m_toString_0(this: i64) i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getPoint_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(CommonLabels__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getWidth_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(CommonLabels__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getHeight_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_a03c4b581b8c, " MaxX: \0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMaxX_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_e1da3683647b, " MaxY: \0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMaxY_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_a03c4b581b8c: i64 = 0;
+var jls_e1da3683647b: i64 = 0;
+

@@ -1,0 +1,84 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image
+# jclass PaintableToImageUtil extends Object
+var PaintableToImageUtil__sinit: i64 = 0;
+var PaintableToImageUtil__sv_instance: i64 = 0;
+fun PaintableToImageUtil__sget_instance() i64 {
+    PaintableToImageUtil__clinit();
+    ret PaintableToImageUtil__sv_instance;
+    ret 0;
+}
+fun PaintableToImageUtil__sset_instance(v: i64) i64 {
+    PaintableToImageUtil__clinit();
+    PaintableToImageUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun PaintableToImageUtil__clinit() i64 {
+    if ((PaintableToImageUtil__sinit != 0)) {
+        ret 0;
+    }
+    PaintableToImageUtil__sinit = 1;
+    Object__clinit();
+    PaintableToImageUtil__sv_instance = PaintableToImageUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun PaintableToImageUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun PaintableToImageUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret PaintableToImageUtil__initFields(this);
+    ret 0;
+}
+fun PaintableToImageUtil__new_0() i64 {
+    PaintableToImageUtil__clinit();
+    var this: i64 = jnew(jcid_PaintableToImageUtil, jsize_PaintableToImageUtil);
+    PaintableToImageUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PaintableToImageUtil__s_getImage_3__pOII(p_paintableInterface: i64, p_width: i64, p_height: i64) i64 {
+    PaintableToImageUtil__clinit();
+    var l_paintableInterface: i64 = p_paintableInterface;
+    var l_width: i64 = p_width;
+    var l_height: i64 = p_height;
+    var l_image: i64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(PaintableToImageUtil__sget_instance()), l_width, l_height);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_graphics: i64 = jm_getGraphics_0(l_image);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_paint_1__hO(l_paintableInterface, l_graphics);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_image;
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2009 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android.input.motion.api5
+# jclass GameInputMotionInfoAPI5 extends GameInputMotionInfo
+var GameInputMotionInfoAPI5__sinit: i64 = 0;
+var GameInputMotionInfoAPI5__sv_instance: i64 = 0;
+fun GameInputMotionInfoAPI5__sget_instance() i64 {
+    GameInputMotionInfoAPI5__clinit();
+    ret GameInputMotionInfoAPI5__sv_instance;
+    ret 0;
+}
+fun GameInputMotionInfoAPI5__sset_instance(v: i64) i64 {
+    GameInputMotionInfoAPI5__clinit();
+    GameInputMotionInfoAPI5__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun GameInputMotionInfoAPI5__clinit() i64 {
+    if ((GameInputMotionInfoAPI5__sinit != 0)) {
+        ret 0;
+    }
+    GameInputMotionInfoAPI5__sinit = 1;
+    GameInputMotionInfo__clinit();
+    GameInputMotionInfoAPI5__sv_instance = GameInputMotionInfoAPI5__new_0();
+    ret 0;
+    ret 0;
+}
+fun GameInputMotionInfoAPI5__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GameInputMotionInfoAPI5__s_getInstance_0() i64 {
+    GameInputMotionInfoAPI5__clinit();
+    ret GameInputMotionInfoAPI5__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun GameInputMotionInfoAPI5__init_0(this: i64) i64 {
+    GameInputMotionInfo__init_2(this, Integer__sget_MAX_VALUE(), 10);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameInputMotionInfoAPI5__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GameInputMotionInfoAPI5__new_0() i64 {
+    GameInputMotionInfoAPI5__clinit();
+    var this: i64 = jnew(jcid_GameInputMotionInfoAPI5, jsize_GameInputMotionInfoAPI5);
+    GameInputMotionInfoAPI5__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+

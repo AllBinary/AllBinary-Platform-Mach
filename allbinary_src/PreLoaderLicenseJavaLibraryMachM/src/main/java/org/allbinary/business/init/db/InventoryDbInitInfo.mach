@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.init.db
+# jclass InventoryDbInitInfo extends DbInitInfo
+var InventoryDbInitInfo__sinit: i64 = 0;
+var InventoryDbInitInfo__sv_INITFILE: i64 = 0;
+fun InventoryDbInitInfo__sget_INITFILE() i64 {
+    InventoryDbInitInfo__clinit();
+    ret InventoryDbInitInfo__sv_INITFILE;
+    ret 0;
+}
+fun InventoryDbInitInfo__sset_INITFILE(v: i64) i64 {
+    InventoryDbInitInfo__clinit();
+    InventoryDbInitInfo__sv_INITFILE = v;
+    ret v;
+    ret 0;
+}
+fun InventoryDbInitInfo__clinit() i64 {
+    if ((InventoryDbInitInfo__sinit != 0)) {
+        ret 0;
+    }
+    InventoryDbInitInfo__sinit = 1;
+    DbInitInfo__clinit();
+    InventoryDbInitInfo__sv_INITFILE = jr_literal(?jls_c5104a0dea80, "inventorydbinitdata.dat\0", 23);
+    ret 0;
+    ret 0;
+}
+fun InventoryDbInitInfo__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun InventoryDbInitInfo__init_0(this: i64) i64 {
+    DbInitInfo__init_2(this, InventoryDbInitInfo__uget_INITFILE(this), 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InventoryDbInitInfo__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun InventoryDbInitInfo__new_0() i64 {
+    InventoryDbInitInfo__clinit();
+    var this: i64 = jnew(jcid_InventoryDbInitInfo, jsize_InventoryDbInitInfo);
+    InventoryDbInitInfo__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InventoryDbInitInfo__init_1(this: i64, p_read: i64) i64 {
+    var l_read: i64 = p_read;
+    DbInitInfo__init_2(this, InventoryDbInitInfo__uget_INITFILE(this), l_read);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InventoryDbInitInfo__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun InventoryDbInitInfo__new_1(p_read: i64) i64 {
+    InventoryDbInitInfo__clinit();
+    var this: i64 = jnew(jcid_InventoryDbInitInfo, jsize_InventoryDbInitInfo);
+    InventoryDbInitInfo__init_1(this, p_read);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_c5104a0dea80: i64 = 0;
+

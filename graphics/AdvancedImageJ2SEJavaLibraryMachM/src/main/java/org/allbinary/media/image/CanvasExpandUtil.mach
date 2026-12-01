@@ -1,0 +1,128 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass CanvasExpandUtil extends Object
+# jfield CanvasExpandUtil logUtil stringUtil
+var CanvasExpandUtil__sinit: i64 = 0;
+var CanvasExpandUtil__sv_instance: i64 = 0;
+fun CanvasExpandUtil__sget_instance() i64 {
+    CanvasExpandUtil__clinit();
+    ret CanvasExpandUtil__sv_instance;
+    ret 0;
+}
+fun CanvasExpandUtil__sset_instance(v: i64) i64 {
+    CanvasExpandUtil__clinit();
+    CanvasExpandUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun CanvasExpandUtil__clinit() i64 {
+    if ((CanvasExpandUtil__sinit != 0)) {
+        ret 0;
+    }
+    CanvasExpandUtil__sinit = 1;
+    Object__clinit();
+    CanvasExpandUtil__sv_instance = CanvasExpandUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun CanvasExpandUtil__initFields(this: i64) i64 {
+    CanvasExpandUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasExpandUtil__uset_stringUtil(this, StringUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CanvasExpandUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret CanvasExpandUtil__initFields(this);
+    ret 0;
+}
+fun CanvasExpandUtil__new_0() i64 {
+    CanvasExpandUtil__clinit();
+    var this: i64 = jnew(jcid_CanvasExpandUtil, jsize_CanvasExpandUtil);
+    CanvasExpandUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CanvasExpandUtil__s_getInstance_0() i64 {
+    CanvasExpandUtil__clinit();
+    ret CanvasExpandUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun CanvasExpandUtil__m_process_4__pOIIO(this: i64, p_imageProcessorInput: i64, p_increaseX: i64, p_increaseY: i64, p_visitor: i64) i64 {
+    var l_imageProcessorInput: i64 = p_imageProcessorInput;
+    var l_increaseX: i64 = p_increaseX;
+    var l_increaseY: i64 = p_increaseY;
+    var l_visitor: i64 = p_visitor;
+    var l_imageUtil: i64 = ImageUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_bufferedImageArray: i64 = jm_getBufferedImageArray_0(l_imageProcessorInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_subBufferedImageArray: i64 = jr_newArray(jr_alen(l_bufferedImageArray));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jr_alen(l_bufferedImageArray);
+    var l_bufferedImage: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N69664: u1 = jtrue;
+        for {
+            if ((!jfirst_N69664)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N69664 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_bufferedImage = jr_aget(l_bufferedImageArray, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jr_aset(l_subBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ(l_imageUtil, l_bufferedImage, ji((jm_getWidth_0(l_bufferedImage) + l_increaseX)), ji((jm_getHeight_0(l_bufferedImage) + l_increaseY)), 0));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_visit_3__hOSI(l_visitor, jr_aget(l_subBufferedImageArray, l_index), jgetf_EMPTY_STRING(CanvasExpandUtil__uget_stringUtil(this)), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,168 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tables.staticpages
+# jclass StaticPagesEntity extends AbSqlBean implements StaticPagesEntityInterface
+# jfield StaticPagesEntity logUtil basicItemData TABLENAME
+var StaticPagesEntity__sinit: i64 = 0;
+fun StaticPagesEntity__clinit() i64 {
+    if ((StaticPagesEntity__sinit != 0)) {
+        ret 0;
+    }
+    StaticPagesEntity__sinit = 1;
+    AbSqlBean__clinit();
+    ret 0;
+    ret 0;
+}
+fun StaticPagesEntity__initFields(this: i64) i64 {
+    StaticPagesEntity__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StaticPagesEntity__uset_basicItemData(this, BasicItemData__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StaticPagesEntity__uset_TABLENAME(this, jr_literal(?jls_993467dbc46a, "staticpages\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StaticPagesEntity__init_0(this: i64) i64 {
+    AbSqlBean__init_1(this, StaticPagesDbInitInfo__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StaticPagesEntity__initFields(this);
+    jm_setTableName_1__hS(this, StaticPagesEntity__uget_TABLENAME(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StaticPagesEntity__new_0() i64 {
+    StaticPagesEntity__clinit();
+    var this: i64 = jnew(jcid_StaticPagesEntity, jsize_StaticPagesEntity);
+    StaticPagesEntity__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun StaticPagesEntity__m_insert_1__pO(this: i64, p_values: i64) i64 {
+    var l_values: i64 = p_values;
+    for {
+        AbSqlBean__m_insert_1__hO(this, l_values);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOU(StaticPagesEntity__uget_logUtil(this), jgetf_SUCCESS(StaticPagesEntity__uget_commonStrings(this)), this, StaticPagesEntity__uget_INSERT(this));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOUU(StaticPagesEntity__uget_logUtil(this), jgetf_FAILURE(StaticPagesEntity__uget_commonStrings(this)), this, StaticPagesEntity__uget_INSERT(this), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StaticPagesEntity__m_getFile_2__pSS(this: i64, p_store: i64, p_keywords: i64) i64 {
+    var l_store: i64 = p_store;
+    var l_keywords: i64 = p_keywords;
+    var l_whereHashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_whereHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()), l_store);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_whereHashMap, jgetf_KEYWORDS(StaticPagesEntity__uget_basicItemData(this)), l_keywords);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_file: i64 = AbSqlBean__m_getField_2__hOS(this, l_whereHashMap, SearchData__sget_PAGE());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_file;
+    ret 0;
+    ret 0;
+}
+fun StaticPagesEntity__m_delete_1__pS(this: i64, p_keywords: i64) i64 {
+    var l_keywords: i64 = p_keywords;
+    AbSqlBean__m_deleteWhere_2__hSS(this, jgetf_KEYWORDS(StaticPagesEntity__uget_basicItemData(this)), l_keywords);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StaticPagesEntity__m_dropTable_0(this: i64) i64 {
+    var l_returnStr: i64 = AbSqlBean__m_dropTable_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_returnStr;
+    ret 0;
+    ret 0;
+}
+fun StaticPagesEntity__m_update_1__pO(this: i64, p_updatedValues: i64) i64 {
+    var l_updatedValues: i64 = p_updatedValues;
+    AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_KEYWORDS(StaticPagesEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_KEYWORDS(StaticPagesEntity__uget_basicItemData(this))), l_updatedValues);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StaticPagesEntity__m_createTableStatement_0(this: i64) i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_CREATE_TABLE(StaticPagesEntity__uget_sqlStrings(this))), StaticPagesEntity__uget_TABLENAME(this)), jgetf_START(StaticPagesEntity__uget_sqlStrings(this))), jgetf_NAME(StoreFrontData__s_getInstance_0())), jgetf_SIXTY_CHAR_COLUMN_NOT_NULL(StaticPagesEntity__uget_sqlTypeStrings(this))), jgetf_KEYWORDS(StaticPagesEntity__uget_basicItemData(this))), jgetf_MAX_CHAR_COLUMN_NOT_NULL(StaticPagesEntity__uget_sqlTypeStrings(this))), SearchData__sget_PAGE()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(StaticPagesEntity__uget_sqlTypeStrings(this))), jgetf_PRIMARY_KEY(StaticPagesEntity__uget_sqlStrings(this))), jgetf_NAME(StoreFrontData__s_getInstance_0())), jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())), jgetf_KEYWORDS(StaticPagesEntity__uget_basicItemData(this))), jgetf_END(StaticPagesEntity__uget_sqlStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+fun StaticPagesEntity__m_createTable_0(this: i64) i64 {
+    ret AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
+    ret 0;
+    ret 0;
+}
+var jls_993467dbc46a: i64 = 0;
+

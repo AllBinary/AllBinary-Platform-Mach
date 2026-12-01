@@ -1,0 +1,92 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass AllBinaryTiledLayerFactory extends Object implements AllBinaryTiledLayerFactoryInterface
+var AllBinaryTiledLayerFactory__sinit: i64 = 0;
+fun AllBinaryTiledLayerFactory__clinit() i64 {
+    if ((AllBinaryTiledLayerFactory__sinit != 0)) {
+        ret 0;
+    }
+    AllBinaryTiledLayerFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun AllBinaryTiledLayerFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AllBinaryTiledLayerFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AllBinaryTiledLayerFactory__initFields(this);
+    ret 0;
+}
+fun AllBinaryTiledLayerFactory__new_0() i64 {
+    AllBinaryTiledLayerFactory__clinit();
+    var this: i64 = jnew(jcid_AllBinaryTiledLayerFactory, jsize_AllBinaryTiledLayerFactory);
+    AllBinaryTiledLayerFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AllBinaryTiledLayerFactory__m_getInstance_2__pOO(this: i64, p_raceTrackInfo: i64, p_raceTrackData: i64) i64 {
+    var l_raceTrackInfo: i64 = p_raceTrackInfo;
+    var l_raceTrackData: i64 = p_raceTrackData;
+    var l_allbinaryTiledLayer: i64 = 0;
+    var l_tiledLayer: i64 = jm_getInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    l_allbinaryTiledLayer = AllBinaryJ2METiledLayer__new_4(jm_getId_0(l_raceTrackData), l_tiledLayer, jm_getMapArray_0(l_raceTrackData), jm_intValue_0(jgetf_RED(BasicColorFactory__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setCells_1__hU(l_allbinaryTiledLayer, jm_getMapArray_0(l_raceTrackData));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_allbinaryTiledLayer;
+    ret 0;
+    ret 0;
+}
+fun AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO(this: i64, p_raceTrackData: i64) i64 {
+    var l_raceTrackData: i64 = p_raceTrackData;
+    var l_smallIntegerSingletonFactory: i64 = SmallIntegerSingletonFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_tiledLayer: i64 = jm_getMiniInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_allbinaryTiledLayer: i64 = AllBinaryJ2METiledLayer__new_4(jm_getAt_1__hI(l_smallIntegerSingletonFactory, ji((ji((jm_intValue_0(jm_getId_0(l_raceTrackData)) + 100)) + 1))), l_tiledLayer, jm_getMapArray_0(l_raceTrackData), jm_intValue_0(jgetf_RED(BasicColorFactory__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setCells_1__hU(l_allbinaryTiledLayer, jm_getMapArray_0(l_raceTrackData));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_allbinaryTiledLayer;
+    ret 0;
+    ret 0;
+}
+

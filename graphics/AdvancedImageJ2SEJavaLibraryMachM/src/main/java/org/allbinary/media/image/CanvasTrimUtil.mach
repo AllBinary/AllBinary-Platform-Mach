@@ -1,0 +1,126 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass CanvasTrimUtil extends Object
+# jfield CanvasTrimUtil logUtil stringUtil
+var CanvasTrimUtil__sinit: i64 = 0;
+var CanvasTrimUtil__sv_instance: i64 = 0;
+fun CanvasTrimUtil__sget_instance() i64 {
+    CanvasTrimUtil__clinit();
+    ret CanvasTrimUtil__sv_instance;
+    ret 0;
+}
+fun CanvasTrimUtil__sset_instance(v: i64) i64 {
+    CanvasTrimUtil__clinit();
+    CanvasTrimUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun CanvasTrimUtil__clinit() i64 {
+    if ((CanvasTrimUtil__sinit != 0)) {
+        ret 0;
+    }
+    CanvasTrimUtil__sinit = 1;
+    Object__clinit();
+    CanvasTrimUtil__sv_instance = CanvasTrimUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun CanvasTrimUtil__initFields(this: i64) i64 {
+    CanvasTrimUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasTrimUtil__uset_stringUtil(this, StringUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CanvasTrimUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret CanvasTrimUtil__initFields(this);
+    ret 0;
+}
+fun CanvasTrimUtil__new_0() i64 {
+    CanvasTrimUtil__clinit();
+    var this: i64 = jnew(jcid_CanvasTrimUtil, jsize_CanvasTrimUtil);
+    CanvasTrimUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CanvasTrimUtil__s_getInstance_0() i64 {
+    CanvasTrimUtil__clinit();
+    ret CanvasTrimUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun CanvasTrimUtil__m_process_6__pOIIIIO(this: i64, p_imageProcessorInput: i64, p_cutCanvasFromLeftReduction: i64, p_cutCanvasFromTopReduction: i64, p_cutCanvasFromRightReduction: i64, p_cutCanvasFromBottomReduction: i64, p_visitor: i64) i64 {
+    var l_imageProcessorInput: i64 = p_imageProcessorInput;
+    var l_cutCanvasFromLeftReduction: i64 = p_cutCanvasFromLeftReduction;
+    var l_cutCanvasFromTopReduction: i64 = p_cutCanvasFromTopReduction;
+    var l_cutCanvasFromRightReduction: i64 = p_cutCanvasFromRightReduction;
+    var l_cutCanvasFromBottomReduction: i64 = p_cutCanvasFromBottomReduction;
+    var l_visitor: i64 = p_visitor;
+    var l_bufferedImageArray: i64 = jm_getBufferedImageArray_0(l_imageProcessorInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_subBufferedImageArray: i64 = jr_newArray(jr_alen(l_bufferedImageArray));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jr_alen(l_bufferedImageArray);
+    var l_bufferedImage: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N67711: u1 = jtrue;
+        for {
+            if ((!jfirst_N67711)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N67711 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_bufferedImage = jr_aget(l_bufferedImageArray, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jr_aset(l_subBufferedImageArray, l_index, jm_getSubimage_4__hIIUU(l_bufferedImage, l_cutCanvasFromLeftReduction, l_cutCanvasFromTopReduction, ji((ji((jm_getWidth_0(l_bufferedImage) - l_cutCanvasFromLeftReduction)) - l_cutCanvasFromRightReduction)), ji((ji((jm_getHeight_0(l_bufferedImage) - l_cutCanvasFromTopReduction)) - l_cutCanvasFromBottomReduction))));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_visit_3__hOSI(l_visitor, jr_aget(l_subBufferedImageArray, l_index), jgetf_EMPTY_STRING(CanvasTrimUtil__uget_stringUtil(this)), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

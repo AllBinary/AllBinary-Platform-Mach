@@ -1,0 +1,57 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.os.linux
+# jclass LinuxOS extends GenericOperatingSystem
+var LinuxOS__sinit: i64 = 0;
+fun LinuxOS__clinit() i64 {
+    if ((LinuxOS__sinit != 0)) {
+        ret 0;
+    }
+    LinuxOS__sinit = 1;
+    GenericOperatingSystem__clinit();
+    ret 0;
+    ret 0;
+}
+fun LinuxOS__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun LinuxOS__init_0(this: i64) i64 {
+    GenericOperatingSystem__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LinuxOS__initFields(this);
+    LinuxOS__uset_scalable(this, 1);
+    ret 0;
+    ret 0;
+}
+fun LinuxOS__new_0() i64 {
+    LinuxOS__clinit();
+    var this: i64 = jnew(jcid_LinuxOS, jsize_LinuxOS);
+    LinuxOS__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LinuxOS__m_isAutoHide_0(this: i64) i64 {
+    ret 1;
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,341 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.vector
+# jclass VectorCenterGenerator extends Object
+# jfield VectorCenterGenerator logUtil commonStrings minX minY maxX maxY dx dy width height
+var VectorCenterGenerator__sinit: i64 = 0;
+fun VectorCenterGenerator__clinit() i64 {
+    if ((VectorCenterGenerator__sinit != 0)) {
+        ret 0;
+    }
+    VectorCenterGenerator__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun VectorCenterGenerator__initFields(this: i64) i64 {
+    VectorCenterGenerator__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VectorCenterGenerator__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VectorCenterGenerator__uset_minX(this, Integer__sget_MAX_VALUE());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VectorCenterGenerator__uset_minY(this, Integer__sget_MAX_VALUE());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VectorCenterGenerator__uset_maxX(this, Integer__sget_MIN_VALUE());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VectorCenterGenerator__uset_maxY(this, Integer__sget_MIN_VALUE());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VectorCenterGenerator__uset_dx(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VectorCenterGenerator__uset_dy(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun VectorCenterGenerator__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VectorCenterGenerator__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun VectorCenterGenerator__new_0() i64 {
+    VectorCenterGenerator__clinit();
+    var this: i64 = jnew(jcid_VectorCenterGenerator, jsize_VectorCenterGenerator);
+    VectorCenterGenerator__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun VectorCenterGenerator__m_calculate_1__pO(this: i64, p_hashMap: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    var l_graphicItemArray: i64 = jm_toArray_0(jm_keySet_0(l_hashMap));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jr_alen(l_graphicItemArray);
+    {
+        var l_index: i64 = 0;
+        var jfirst_N69946: u1 = jtrue;
+        for {
+            if ((!jfirst_N69946)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N69946 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_item: i64 = jm_get_1__hO(l_hashMap, jr_aget(l_graphicItemArray, l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0())))) {
+                jm_getInstance_1__hU(this, jm_getPoints_0(jm_getPointsInterface_0(l_item)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_literal(?jls_ccf99cc57885, "minX: \0", 6), jr_strOfLong(VectorCenterGenerator__uget_minX(this))), jr_literal(?jls_195c942bd31d, " minY: \0", 7)), jr_strOfLong(VectorCenterGenerator__uget_minY(this))), jr_literal(?jls_0a435a26ccf5, " maxX: \0", 7)), jr_strOfLong(VectorCenterGenerator__uget_maxX(this))), jr_literal(?jls_c2815b922153, " maxY: \0", 7)), jr_strOfLong(VectorCenterGenerator__uget_maxY(this))), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setWidth_1__hI(this, ji((VectorCenterGenerator__uget_maxX(this) - VectorCenterGenerator__uget_minX(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setHeight_1__hI(this, ji((VectorCenterGenerator__uget_maxY(this) - VectorCenterGenerator__uget_minY(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_max: i64 = jm_getWidth_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((VectorCenterGenerator__u_getHeight_0(this) > l_max)))) {
+        l_max = jm_getHeight_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_middle: i64 = jidiv(l_max, 2);
+    var l_commonLabels: i64 = CommonLabels__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_s: i64 = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_WIDTH_LABEL(l_commonLabels)), VectorCenterGenerator__u_getWidth_0(this)), jgetf_HEIGHT_LABEL(l_commonLabels)), VectorCenterGenerator__u_getHeight_0(this)), jr_literal(?jls_5e9b08eb59ac, " max: \0", 6)), l_max), jr_literal(?jls_007a6e05de35, " middle: \0", 9)), l_middle));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(this), l_s, this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_currentMiddleX: i64 = ji((VectorCenterGenerator__uget_minX(this) + jidiv(jm_getWidth_0(this), 2)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_currentMiddleY: i64 = ji((VectorCenterGenerator__uget_minY(this) + jidiv(jm_getHeight_0(this), 2)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VectorCenterGenerator__uset_dx(this, ji((l_middle - l_currentMiddleX)));
+    VectorCenterGenerator__uset_dy(this, ji((l_middle - l_currentMiddleY)));
+    ret 0;
+    ret 0;
+}
+fun VectorCenterGenerator__m_transform_1__pO(this: i64, p_hashMap: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    jm_calculate_1__hO(this, l_hashMap);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_b53052f597a7, " dx: \0", 5)), VectorCenterGenerator__uget_dx(this)), jr_literal(?jls_0cec73036681, " dy: \0", 5)), VectorCenterGenerator__uget_dy(this))), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_graphicItemArray: i64 = jm_toArray_0(jm_keySet_0(l_hashMap));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jr_alen(l_graphicItemArray);
+    {
+        var l_index: i64 = 0;
+        var jfirst_N71412: u1 = jtrue;
+        for {
+            if ((!jfirst_N71412)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N71412 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_item: i64 = jm_get_1__hO(l_hashMap, jr_aget(l_graphicItemArray, l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_list: i64 = VectorCenterGenerator__s_translate_3__hUII(jm_getPoints_0(jm_getPointsInterface_0(l_item)), VectorCenterGenerator__uget_dx(this), VectorCenterGenerator__uget_dy(this));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_newPoints: i64 = Points__new_0();
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_addPoints_1__hO(l_newPoints, l_list);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setPointsInterface_1__hO(l_item, l_newPoints);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun VectorCenterGenerator__m_getInstance_1__pO(this: i64, p_pointVector: i64) i64 {
+    var l_pointVector: i64 = p_pointVector;
+    for {
+        var l_size: i64 = jm_size_0(l_pointVector);
+        if ((jexc != 0)) {
+            brk;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N71861: u1 = jtrue;
+            for {
+                if ((!jfirst_N71861)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N71861 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_point: i64 = jm_get_1__hI(l_pointVector, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((jm_getX_0(l_point) < VectorCenterGenerator__uget_minX(this))))) {
+                    VectorCenterGenerator__uset_minX(this, jm_getX_0(l_point));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+                if (jt(jb((jm_getX_0(l_point) > VectorCenterGenerator__uget_maxX(this))))) {
+                    VectorCenterGenerator__uset_maxX(this, jm_getX_0(l_point));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+                if (jt(jb((jm_getY_0(l_point) < VectorCenterGenerator__uget_minY(this))))) {
+                    VectorCenterGenerator__uset_minY(this, jm_getY_0(l_point));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+                if (jt(jb((jm_getY_0(l_point) > VectorCenterGenerator__uget_maxY(this))))) {
+                    VectorCenterGenerator__uset_maxY(this, jm_getY_0(l_point));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(VectorCenterGenerator__uget_logUtil(this), jgetf_EXCEPTION(VectorCenterGenerator__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this)), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun VectorCenterGenerator__s_translate_3__pOII(p_list: i64, p_x: i64, p_y: i64) i64 {
+    VectorCenterGenerator__clinit();
+    var l_list: i64 = p_list;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    var l_graphicsPipe: i64 = BasicGraphicsPipeline__new_1(l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_createMatrix_0(l_graphicsPipe);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_translate_2__hII(l_graphicsPipe, l_x, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_getMatrix_0(l_graphicsPipe);
+    ret 0;
+    ret 0;
+}
+fun VectorCenterGenerator__m_getWidth_0(this: i64) i64 {
+    ret VectorCenterGenerator__uget_width(this);
+    ret 0;
+    ret 0;
+}
+fun VectorCenterGenerator__m_setWidth_1__pI(this: i64, p_width: i64) i64 {
+    var l_width: i64 = p_width;
+    VectorCenterGenerator__uset_width(this, l_width);
+    ret 0;
+    ret 0;
+}
+fun VectorCenterGenerator__m_getHeight_0(this: i64) i64 {
+    ret VectorCenterGenerator__uget_height(this);
+    ret 0;
+    ret 0;
+}
+fun VectorCenterGenerator__m_setHeight_1__pI(this: i64, p_height: i64) i64 {
+    var l_height: i64 = p_height;
+    VectorCenterGenerator__uset_height(this, l_height);
+    ret 0;
+    ret 0;
+}
+var jls_ccf99cc57885: i64 = 0;
+var jls_195c942bd31d: i64 = 0;
+var jls_0a435a26ccf5: i64 = 0;
+var jls_c2815b922153: i64 = 0;
+var jls_5e9b08eb59ac: i64 = 0;
+var jls_007a6e05de35: i64 = 0;
+var jls_b53052f597a7: i64 = 0;
+var jls_0cec73036681: i64 = 0;
+

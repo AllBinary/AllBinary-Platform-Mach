@@ -1,0 +1,425 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio.music
+# jclass MusicManager extends Object
+# jfield MusicManager commonStrings commonSeps basicArrayListUtil gameTickTimeDelayHelper playerStateUtil timeDelayHelper playerListener PLAY SONG NEXT_SONG STOPPING ENDING WAITING_FOR_MEDIA_TO_END ALREADY_PLAYING ALREADY_ENDED songList currentSongSound nextSongSound reset noDuration stopped
+var MusicManager__sinit: i64 = 0;
+fun MusicManager__clinit() i64 {
+    if ((MusicManager__sinit != 0)) {
+        ret 0;
+    }
+    MusicManager__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun MusicManager__initFields(this: i64) i64 {
+    MusicManager__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_commonSeps(this, CommonSeps__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_gameTickTimeDelayHelper(this, GameTickTimeDelayHelperFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_playerStateUtil(this, PlayerStateUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_timeDelayHelper(this, TimeDelayHelper__new_1(0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_playerListener(this, MusicManagerPlayerListener__new_2(this, this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_PLAY(this, jr_literal(?jls_fd953ae54d64, "Play \0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_SONG(this, jr_literal(?jls_3cd449a64ccf, " for: \0", 6));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_NEXT_SONG(this, jr_concat(jgetf_NEXT(CommonLabels__s_getInstance_0()), jr_literal(?jls_2715a5c43a9f, " Song: \0", 7)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_STOPPING(this, jr_literal(?jls_57b70a932507, "Stopping Current Song: \0", 23));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_ENDING(this, jr_literal(?jls_7f5492b7bdb4, "Ending Current Song: \0", 21));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_WAITING_FOR_MEDIA_TO_END(this, jr_literal(?jls_1cd8b9b944d4, "Waiting for media to end\0", 24));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_ALREADY_PLAYING(this, jr_literal(?jls_79e338a88835, "Already Playing: \0", 17));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_ALREADY_ENDED(this, jr_literal(?jls_c0c09a5d2dd6, "Last Song already ended: \0", 25));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_currentSongSound(this, NoSound__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_nextSongSound(this, NoSound__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_stopped(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MusicManager__init_2(this: i64, p_musicServiceClass: i64, p_songList: i64) i64 {
+    var l_musicServiceClass: i64 = p_musicServiceClass;
+    var l_songList: i64 = p_songList;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__initFields(this);
+    MusicManager__uset_songList(this, l_songList);
+    ret 0;
+    ret 0;
+}
+fun MusicManager__new_2(p_musicServiceClass: i64, p_songList: i64) i64 {
+    MusicManager__clinit();
+    var this: i64 = jnew(jcid_MusicManager, jsize_MusicManager);
+    MusicManager__init_2(this, p_musicServiceClass, p_songList);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MusicManager__m_startNewSong_0(this: i64) i64 {
+    if (jt(jb((MusicManager__uget_nextSongSound(this) == NoSound__s_getInstance_0())))) {
+        var l_randomSongSound: i64 = jm_getRandom_1__hO(MusicManager__uget_basicArrayListUtil(this), MusicManager__uget_songList(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_nextSong_3__hOII(this, l_randomSongSound, 0, 0);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    jm_process_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MusicManager__m_nextSong_3__pOII(this: i64, p_nextSongSound: i64, p_leftVolume: i64, p_rightVolume: i64) i64 {
+    var l_nextSongSound: i64 = p_nextSongSound;
+    var l_leftVolume: i64 = p_leftVolume;
+    var l_rightVolume: i64 = p_rightVolume;
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_NEXT_SONG(this)), jm_getResource_0(l_nextSongSound))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_nextSongSound(this, l_nextSongSound);
+    jm_reset_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__uset_stopped(this, 0);
+    ret 0;
+    ret 0;
+}
+fun MusicManager__m_reset_0(this: i64) i64 {
+    MusicManager__uset_reset(this, 1);
+    ret 0;
+    ret 0;
+}
+fun MusicManager__m_process_0(this: i64) i64 {
+    for {
+        if (jt(MusicManager__uget_stopped(this))) {
+            ret 0;
+        }
+        if (jt(jb((jm_size_0(MusicManager__uget_songList(this)) == 0)))) {
+            ret 0;
+        }
+        if (jt(jb((jt((jb((jt(jm_isTime_1__hL(MusicManager__uget_timeDelayHelper(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this)))) && jt(jnot(MusicManager__uget_noDuration(this))))))) || jt(MusicManager__uget_reset(this)))))) {
+            MusicManager__uset_reset(this, 0);
+            MusicManager__uset_noDuration(this, 0);
+            var l_endingCurrentSongSound: i64 = MusicManager__uget_currentSongSound(this);
+            var l_nextSongSound: i64 = MusicManager__uget_nextSongSound(this);
+            MusicManager__uset_nextSongSound(this, NoSound__s_getInstance_0());
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_nextSongSound == NoSound__s_getInstance_0())))) {
+                MusicManager__uset_currentSongSound(this, jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), MusicManager__uget_songList(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or {
+                MusicManager__uset_currentSongSound(this, l_nextSongSound);
+            }
+            var l_startingCurrentSongSound: i64 = MusicManager__uget_currentSongSound(this);
+            var l_duration: i64 = jm_getDuration_0(MusicManager__uget_currentSongSound(this));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jsetf_delay(MusicManager__uget_timeDelayHelper(this), ji(l_duration));
+            if (jt(jb((l_duration <= 0)))) {
+                var l_NO_DURATION_FOR: i64 = jr_literal(?jls_18ae665112bf, "No Duration for: \0", 17);
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_NO_DURATION_FOR), jm_getResource_0(MusicManager__uget_currentSongSound(this)))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_addPlayerListener_1__hO(jm_getPlayerP_0(MusicManager__uget_currentSongSound(this)), MusicManager__uget_playerListener(this));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                MusicManager__uset_noDuration(this, 1);
+            }
+            if (jt(jb((l_endingCurrentSongSound != NoSound__s_getInstance_0())))) {
+                if (jt(jb((jt(jb((l_endingCurrentSongSound == l_startingCurrentSongSound))) && jt(jb((jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED()))))))) {
+                    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_ALREADY_PLAYING(this)), jm_getResource_0(l_endingCurrentSongSound))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_STOPPING(this)), jm_getResource_0(l_endingCurrentSongSound)), MusicManager__uget_SONG(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_stop_0(jm_getPlayerP_0(l_endingCurrentSongSound));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_waitForStateChange_2__hOO(this, l_endingCurrentSongSound, l_startingCurrentSongSound);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                } or {
+                    if (jt(jb((jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED())))) {
+                        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_STOPPING(this)), jm_getResource_0(l_endingCurrentSongSound)), MusicManager__uget_SONG(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        jm_stop_0(jm_getPlayerP_0(l_endingCurrentSongSound));
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        jm_waitForStateChange_2__hOO(this, l_endingCurrentSongSound, l_startingCurrentSongSound);
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                    } or {
+                        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_ALREADY_ENDED(this)), MusicManager__uget_PLAY(this)), jm_getResource_0(l_startingCurrentSongSound))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        if (jt(AvianUtil__s_isAvian_0())) {
+                            jm_stop_0(jm_getPlayerP_0(l_endingCurrentSongSound));
+                            if ((jexc != 0)) {
+                                brk;
+                            }
+                            jm_stop_0(jm_getPlayerP_0(l_startingCurrentSongSound));
+                            if ((jexc != 0)) {
+                                brk;
+                            }
+                        }
+                        jm_start_0(jm_getPlayerP_0(l_startingCurrentSongSound));
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                    }
+                }
+            } or {
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_PLAY(this)), jm_getResource_0(MusicManager__uget_currentSongSound(this))), MusicManager__uget_SONG(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_start_0(jm_getPlayerP_0(MusicManager__uget_currentSongSound(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_resource: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jb((MusicManager__uget_currentSongSound(this) != NoSound__s_getInstance_0())))) {
+            l_resource = jm_getResource_0(MusicManager__uget_currentSongSound(this));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        PreLogUtil__s_putOE_4__hSOSU(jr_concat(jgetf_EXCEPTION_LABEL(MusicManager__uget_commonStrings(this)), l_resource), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MusicManager__m_waitForStateChange_2__pOO(this: i64, p_endingCurrentSongSound: i64, p_startingCurrentSongSound: i64) i64 {
+    var l_endingCurrentSongSound: i64 = p_endingCurrentSongSound;
+    var l_startingCurrentSongSound: i64 = p_startingCurrentSongSound;
+    for (jt(jb((jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED())))) {
+        PreLogUtil__s_put_3__hSOS(MusicManager__uget_WAITING_FOR_MEDIA_TO_END(this), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        Thread__s_sleep_1__hI(100);
+        if ((jexc != 0)) {
+            brk;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_convert_1__hI(MusicManager__uget_playerStateUtil(this), jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)))), jgetf_SPACE(MusicManager__uget_commonSeps(this))), MusicManager__uget_PLAY(this)), jm_getResource_0(l_startingCurrentSongSound))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_start_0(jm_getPlayerP_0(l_startingCurrentSongSound));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MusicManager__m_stop_0(this: i64) i64 {
+    for {
+        var l_currentSongSound: i64 = MusicManager__uget_currentSongSound(this);
+        if (jt(jb((l_currentSongSound != NoSound__s_getInstance_0())))) {
+            MusicManager__uset_stopped(this, 1);
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_ENDING(this)), jm_getResource_0(l_currentSongSound))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_stop_0(jm_getPlayerP_0(l_currentSongSound));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        jm_setStartTime_1__hI(MusicManager__uget_timeDelayHelper(this), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_END(MusicManager__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_currentSongSound))), this, jgetf_END(MusicManager__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_resource: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jb((l_currentSongSound != NoSound__s_getInstance_0())))) {
+            l_resource = jm_getResource_0(l_currentSongSound);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        PreLogUtil__s_putOE_4__hSOSU(jr_concat(jgetf_EXCEPTION_LABEL(MusicManager__uget_commonStrings(this)), l_resource), this, jgetf_END(MusicManager__uget_commonStrings(this)), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+# jclass MusicManagerPlayerListener extends Object implements PlayerListener
+# jfield MusicManagerPlayerListener jouter musicManager
+# jouter MusicManagerPlayerListener MusicManager
+var MusicManagerPlayerListener__sinit: i64 = 0;
+fun MusicManagerPlayerListener__clinit() i64 {
+    if ((MusicManagerPlayerListener__sinit != 0)) {
+        ret 0;
+    }
+    MusicManagerPlayerListener__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun MusicManagerPlayerListener__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MusicManager__init_1(this: i64, p_musicManager: i64) i64 {
+    var l_musicManager: i64 = p_musicManager;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicManager__initFields(this);
+    MusicManager__uset_musicManager(this, l_musicManager);
+    ret 0;
+    ret 0;
+}
+fun MusicManager__new_1(p_musicManager: i64) i64 {
+    MusicManager__clinit();
+    var this: i64 = jnew(jcid_MusicManager, jsize_MusicManager);
+    MusicManager__init_1(this, p_musicManager);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MusicManager__m_playerUpdate_3__pOSO(this: i64, p_player: i64, p_event: i64, p_eventData: i64) i64 {
+    var l_player: i64 = p_player;
+    var l_event: i64 = p_event;
+    var l_eventData: i64 = p_eventData;
+    PreLogUtil__s_put_3__hSOS(l_event, this, jgetf_PROCESS(jgetf_commonStrings(MusicManager__uget_musicManager(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jt(jb((jt(jb((l_event == PlayerListener__sget_END_OF_MEDIA()))) || jt(jb((l_event == PlayerListener__sget_STOPPED())))))) || jt(jb((l_event == PlayerListener__sget_CLOSED()))))))) {
+        jm_reset_0(MusicManager__uget_musicManager(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_fd953ae54d64: i64 = 0;
+var jls_3cd449a64ccf: i64 = 0;
+var jls_2715a5c43a9f: i64 = 0;
+var jls_57b70a932507: i64 = 0;
+var jls_7f5492b7bdb4: i64 = 0;
+var jls_1cd8b9b944d4: i64 = 0;
+var jls_79e338a88835: i64 = 0;
+var jls_c0c09a5d2dd6: i64 = 0;
+var jls_18ae665112bf: i64 = 0;
+

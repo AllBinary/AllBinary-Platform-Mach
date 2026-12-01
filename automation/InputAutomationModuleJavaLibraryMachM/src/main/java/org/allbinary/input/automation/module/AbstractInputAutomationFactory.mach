@@ -1,0 +1,105 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module
+# jclass AbstractInputAutomationFactory extends InputAutomationModuleFactoryInterface
+# jfield AbstractInputAutomationFactory name jPanel helpSet
+var AbstractInputAutomationFactory__sinit: i64 = 0;
+fun AbstractInputAutomationFactory__clinit() i64 {
+    if ((AbstractInputAutomationFactory__sinit != 0)) {
+        ret 0;
+    }
+    AbstractInputAutomationFactory__sinit = 1;
+    InputAutomationModuleFactoryInterface__clinit();
+    ret 0;
+    ret 0;
+}
+fun AbstractInputAutomationFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AbstractInputAutomationFactory__init_3(this: i64, p_name: i64, p_jPanel: i64, p_helpSet: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_jPanel: i64 = p_jPanel;
+    var l_helpSet: i64 = p_helpSet;
+    InputAutomationModuleFactoryInterface__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbstractInputAutomationFactory__initFields(this);
+    AbstractInputAutomationFactory__uset_name(this, l_name);
+    AbstractInputAutomationFactory__uset_jPanel(this, l_jPanel);
+    AbstractInputAutomationFactory__uset_helpSet(this, l_helpSet);
+    ret 0;
+    ret 0;
+}
+fun AbstractInputAutomationFactory__new_3(p_name: i64, p_jPanel: i64, p_helpSet: i64) i64 {
+    AbstractInputAutomationFactory__clinit();
+    var this: i64 = jnew(jcid_AbstractInputAutomationFactory, jsize_AbstractInputAutomationFactory);
+    AbstractInputAutomationFactory__init_3(this, p_name, p_jPanel, p_helpSet);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AbstractInputAutomationFactory__init_2(this: i64, p_name: i64, p_jPanel: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_jPanel: i64 = p_jPanel;
+    InputAutomationModuleFactoryInterface__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbstractInputAutomationFactory__initFields(this);
+    AbstractInputAutomationFactory__uset_name(this, l_name);
+    AbstractInputAutomationFactory__uset_jPanel(this, l_jPanel);
+    var l_url: i64 = jm_getResource_1__hS(jr_classNameOf(this), jr_literal(?jls_08304c931e27, "/help/Help.hs\0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbstractInputAutomationFactory__uset_helpSet(this, jm_getHelpSet_1__hO(JavaHelpUtil__s_getInstance_0(), l_url));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbstractInputAutomationFactory__new_2(p_name: i64, p_jPanel: i64) i64 {
+    AbstractInputAutomationFactory__clinit();
+    var this: i64 = jnew(jcid_AbstractInputAutomationFactory, jsize_AbstractInputAutomationFactory);
+    AbstractInputAutomationFactory__init_2(this, p_name, p_jPanel);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AbstractInputAutomationFactory__m_getName_0(this: i64) i64 {
+    ret AbstractInputAutomationFactory__uget_name(this);
+    ret 0;
+    ret 0;
+}
+fun AbstractInputAutomationFactory__m_getConfigurationJPanel_0(this: i64) i64 {
+    ret AbstractInputAutomationFactory__uget_jPanel(this);
+    ret 0;
+    ret 0;
+}
+fun AbstractInputAutomationFactory__m_getHelpSet_0(this: i64) i64 {
+    ret AbstractInputAutomationFactory__uget_helpSet(this);
+    ret 0;
+    ret 0;
+}
+var jls_08304c931e27: i64 = 0;
+

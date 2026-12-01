@@ -1,0 +1,137 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.media
+# jclass MediaData extends Object
+# jfield MediaData name type extension
+var MediaData__sinit: i64 = 0;
+var MediaData__sv_hashMap: i64 = 0;
+fun MediaData__sget_hashMap() i64 {
+    MediaData__clinit();
+    ret MediaData__sv_hashMap;
+    ret 0;
+}
+fun MediaData__sset_hashMap(v: i64) i64 {
+    MediaData__clinit();
+    MediaData__sv_hashMap = v;
+    ret v;
+    ret 0;
+}
+fun MediaData__clinit() i64 {
+    if ((MediaData__sinit != 0)) {
+        ret 0;
+    }
+    MediaData__sinit = 1;
+    Object__clinit();
+    MediaData__sv_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun MediaData__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MediaData__init_1(this: i64, p_a_Name: i64) i64 {
+    var l_a_Name: i64 = p_a_Name;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MediaData__initFields(this);
+    MediaData__uset_name(this, l_a_Name);
+    MediaData__uset_extension(this, jr_concat(jr_literal(?jls_d302cf8f4def, ".\0", 1), MediaData__uget_name(this)));
+    MediaData__uset_type(this, jgetf_NOT_RESIZABLE_MEDIA(MediaTypeData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSO(MediaData__sget_hashMap(), l_a_Name, this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MediaData__new_1(p_a_Name: i64) i64 {
+    MediaData__clinit();
+    var this: i64 = jnew(jcid_MediaData, jsize_MediaData);
+    MediaData__init_1(this, p_a_Name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MediaData__m_getName_0(this: i64) i64 {
+    ret MediaData__uget_name(this);
+    ret 0;
+    ret 0;
+}
+fun MediaData__m_getType_0(this: i64) i64 {
+    ret MediaData__uget_type(this);
+    ret 0;
+    ret 0;
+}
+fun MediaData__m_getExtension_0(this: i64) i64 {
+    ret MediaData__uget_extension(this);
+    ret 0;
+    ret 0;
+}
+fun MediaData__m_isConvertableTo_1__pO(this: i64, p_mediaData: i64) i64 {
+    var l_mediaData: i64 = p_mediaData;
+    if (jt(jb((jt(jb((this == jgetf_GIF(MediaDataFactory__s_getInstance_0())))) && jt(jb((l_mediaData == jgetf_JPG(MediaDataFactory__s_getInstance_0())))))))) {
+        ret 1;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun MediaData__m_toString_0(this: i64) i64 {
+    ret jm_getName_0(this);
+    ret 0;
+    ret 0;
+}
+fun MediaData__s_get_1__pS(p_a_Name: i64) i64 {
+    MediaData__clinit();
+    var l_a_Name: i64 = p_a_Name;
+    var l_mediaData: i64 = jm_get_1__hS(MediaData__sget_hashMap(), l_a_Name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_mediaData != 0)))) {
+        ret l_mediaData;
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_9354e930e68a, "No Such MediaData\0", 17)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun MediaData__s_getDefault_0() i64 {
+    MediaData__clinit();
+    ret jgetf_JPG(MediaDataFactory__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun MediaData__s_toHashMap_0() i64 {
+    MediaData__clinit();
+    ret MediaData__sget_hashMap();
+    ret 0;
+    ret 0;
+}
+var jls_d302cf8f4def: i64 = 0;
+var jls_9354e930e68a: i64 = 0;
+

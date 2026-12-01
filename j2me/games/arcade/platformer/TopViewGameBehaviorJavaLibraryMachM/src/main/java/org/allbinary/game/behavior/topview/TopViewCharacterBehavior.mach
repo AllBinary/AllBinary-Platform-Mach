@@ -1,0 +1,100 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.behavior.topview
+# jclass TopViewCharacterBehavior extends Object
+var TopViewCharacterBehavior__sinit: i64 = 0;
+fun TopViewCharacterBehavior__clinit() i64 {
+    if ((TopViewCharacterBehavior__sinit != 0)) {
+        ret 0;
+    }
+    TopViewCharacterBehavior__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun TopViewCharacterBehavior__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TopViewCharacterBehavior__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret TopViewCharacterBehavior__initFields(this);
+    ret 0;
+}
+fun TopViewCharacterBehavior__new_0() i64 {
+    TopViewCharacterBehavior__clinit();
+    var this: i64 = jnew(jcid_TopViewCharacterBehavior, jsize_TopViewCharacterBehavior);
+    TopViewCharacterBehavior__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(this: i64, p_layer: i64, p_direction: i64, p_x: i64, p_y: i64, p_geographicMapInterfaceArray: i64, p_geographicMapCellPosition: i64) i64 {
+    var l_layer: i64 = p_layer;
+    var l_direction: i64 = p_direction;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
+    var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    ret 0;
+    ret 0;
+}
+fun TopViewCharacterBehavior__m_terrainMove_4__pOAII(this: i64, p_layer: i64, p_geographicMapInterfaceArray: i64, p_x: i64, p_y: i64) i64 {
+    var l_layer: i64 = p_layer;
+    var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    ret 0;
+    ret 0;
+}
+fun TopViewCharacterBehavior__m_hasSolidBlock_2__pAA(this: i64, p_geographicMapInterfaceArray: i64, p_geographicMapCellTypeArray: i64) i64 {
+    var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
+    var l_geographicMapCellTypeArray: i64 = p_geographicMapCellTypeArray;
+    var l_size: i64 = jr_alen(l_geographicMapInterfaceArray);
+    var l_basicTopViewGeographicMapCellTypeFactory: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N70375: u1 = jtrue;
+        for {
+            if ((!jfirst_N70375)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N70375 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_isType_1__hO(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index)))) {
+                ret 1;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+

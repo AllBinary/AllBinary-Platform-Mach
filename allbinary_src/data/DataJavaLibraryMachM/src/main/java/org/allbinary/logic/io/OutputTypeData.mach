@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass OutputTypeData extends Object
+# jfield OutputTypeData NAME
+var OutputTypeData__sinit: i64 = 0;
+var OutputTypeData__sv_instance: i64 = 0;
+fun OutputTypeData__sget_instance() i64 {
+    OutputTypeData__clinit();
+    ret OutputTypeData__sv_instance;
+    ret 0;
+}
+fun OutputTypeData__sset_instance(v: i64) i64 {
+    OutputTypeData__clinit();
+    OutputTypeData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun OutputTypeData__clinit() i64 {
+    if ((OutputTypeData__sinit != 0)) {
+        ret 0;
+    }
+    OutputTypeData__sinit = 1;
+    Object__clinit();
+    OutputTypeData__sv_instance = OutputTypeData__new_0();
+    ret 0;
+    ret 0;
+}
+fun OutputTypeData__initFields(this: i64) i64 {
+    OutputTypeData__uset_NAME(this, jr_literal(?jls_92ba303f8e65, "OUTPUT_TYPE_NAME\0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OutputTypeData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OutputTypeData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun OutputTypeData__new_0() i64 {
+    OutputTypeData__clinit();
+    var this: i64 = jnew(jcid_OutputTypeData, jsize_OutputTypeData);
+    OutputTypeData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OutputTypeData__s_getInstance_0() i64 {
+    OutputTypeData__clinit();
+    ret OutputTypeData__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_92ba303f8e65: i64 = 0;
+

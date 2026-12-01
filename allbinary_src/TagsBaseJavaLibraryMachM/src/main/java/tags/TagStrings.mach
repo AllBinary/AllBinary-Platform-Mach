@@ -1,0 +1,75 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage tags
+# jclass TagStrings extends Object
+# jfield TagStrings DO_START_TAG
+var TagStrings__sinit: i64 = 0;
+var TagStrings__sv_instance: i64 = 0;
+fun TagStrings__sget_instance() i64 {
+    TagStrings__clinit();
+    ret TagStrings__sv_instance;
+    ret 0;
+}
+fun TagStrings__sset_instance(v: i64) i64 {
+    TagStrings__clinit();
+    TagStrings__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TagStrings__clinit() i64 {
+    if ((TagStrings__sinit != 0)) {
+        ret 0;
+    }
+    TagStrings__sinit = 1;
+    Object__clinit();
+    TagStrings__sv_instance = TagStrings__new_0();
+    ret 0;
+    ret 0;
+}
+fun TagStrings__initFields(this: i64) i64 {
+    TagStrings__uset_DO_START_TAG(this, jr_literal(?jls_8d906e2e4711, "doStartTag\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TagStrings__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret TagStrings__initFields(this);
+    ret 0;
+}
+fun TagStrings__new_0() i64 {
+    TagStrings__clinit();
+    var this: i64 = jnew(jcid_TagStrings, jsize_TagStrings);
+    TagStrings__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TagStrings__s_getInstance_0() i64 {
+    TagStrings__clinit();
+    ret TagStrings__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_8d906e2e4711: i64 = 0;
+

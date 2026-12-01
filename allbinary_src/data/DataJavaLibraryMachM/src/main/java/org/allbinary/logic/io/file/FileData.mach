@@ -1,0 +1,145 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass FileData extends Object
+# jfield FileData NAME ISFILE ISDIRECTORY ISHIDDEN ISABSOLUTE ROOT_NAME PATH ABSOLUTE_PATH CANONICAL_PATH PARENT MINLEN MAXLEN MAXIMAGEFILESIZE MINIMAGEFILESIZE MAXDOWNLOADABLEFILESIZE MINDOWNLOADABLEFILESIZE
+var FileData__sinit: i64 = 0;
+var FileData__sv_instance: i64 = 0;
+fun FileData__sget_instance() i64 {
+    FileData__clinit();
+    ret FileData__sv_instance;
+    ret 0;
+}
+fun FileData__sset_instance(v: i64) i64 {
+    FileData__clinit();
+    FileData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun FileData__clinit() i64 {
+    if ((FileData__sinit != 0)) {
+        ret 0;
+    }
+    FileData__sinit = 1;
+    Object__clinit();
+    FileData__sv_instance = FileData__new_0();
+    ret 0;
+    ret 0;
+}
+fun FileData__initFields(this: i64) i64 {
+    FileData__uset_NAME(this, jr_literal(?jls_c6148ff51cd3, "FILE_NAME\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_ISFILE(this, jr_literal(?jls_55c857cbed86, "FILE_ISFILE\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_ISDIRECTORY(this, jr_literal(?jls_20f1e640c628, "FILE_ISDIRECTORY\0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_ISHIDDEN(this, jr_literal(?jls_17627a778d06, "FILE_ISHIDDEN\0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_ISABSOLUTE(this, jr_literal(?jls_42b706541ba6, "FILE_ISABSOLUTE\0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_ROOT_NAME(this, jr_literal(?jls_73b10114837c, "FILE_ROOT_NAME\0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_PATH(this, jr_literal(?jls_6c8eb5601ad5, "FILE_PATH\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_ABSOLUTE_PATH(this, jr_literal(?jls_057a40340ba8, "FILE_ABSOLUTE_PATH\0", 18));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_CANONICAL_PATH(this, jr_literal(?jls_c8f238ede37c, "FILE_CANONICAL_PATH\0", 19));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_PARENT(this, jr_literal(?jls_34cf88a78a8b, "FILE_PARENT\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_MINLEN(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_MAXLEN(this, 120);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_MAXIMAGEFILESIZE(this, 1048576);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_MINIMAGEFILESIZE(this, 32);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_MAXDOWNLOADABLEFILESIZE(this, ji((1048576 * 20)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__uset_MINDOWNLOADABLEFILESIZE(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun FileData__s_getInstance_0() i64 {
+    FileData__clinit();
+    ret FileData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun FileData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun FileData__new_0() i64 {
+    FileData__clinit();
+    var this: i64 = jnew(jcid_FileData, jsize_FileData);
+    FileData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_c6148ff51cd3: i64 = 0;
+var jls_55c857cbed86: i64 = 0;
+var jls_20f1e640c628: i64 = 0;
+var jls_17627a778d06: i64 = 0;
+var jls_42b706541ba6: i64 = 0;
+var jls_73b10114837c: i64 = 0;
+var jls_6c8eb5601ad5: i64 = 0;
+var jls_057a40340ba8: i64 = 0;
+var jls_c8f238ede37c: i64 = 0;
+var jls_34cf88a78a8b: i64 = 0;
+

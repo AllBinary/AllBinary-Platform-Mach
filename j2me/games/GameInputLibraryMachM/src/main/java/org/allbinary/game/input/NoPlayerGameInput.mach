@@ -1,0 +1,80 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass NoPlayerGameInput extends PlayerGameInput
+var NoPlayerGameInput__sinit: i64 = 0;
+var NoPlayerGameInput__sv_SINGLETON: i64 = 0;
+fun NoPlayerGameInput__sget_SINGLETON() i64 {
+    NoPlayerGameInput__clinit();
+    ret NoPlayerGameInput__sv_SINGLETON;
+    ret 0;
+}
+fun NoPlayerGameInput__sset_SINGLETON(v: i64) i64 {
+    NoPlayerGameInput__clinit();
+    NoPlayerGameInput__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun NoPlayerGameInput__clinit() i64 {
+    if ((NoPlayerGameInput__sinit != 0)) {
+        ret 0;
+    }
+    NoPlayerGameInput__sinit = 1;
+    PlayerGameInput__clinit();
+    NoPlayerGameInput__sv_SINGLETON = NoPlayerGameInput__new_0();
+    ret 0;
+    ret 0;
+}
+fun NoPlayerGameInput__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun NoPlayerGameInput__s_getInstance_0() i64 {
+    NoPlayerGameInput__clinit();
+    ret NoPlayerGameInput__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+fun NoPlayerGameInput__init_0(this: i64) i64 {
+    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    NoPlayerGameInput__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun NoPlayerGameInput__new_0() i64 {
+    NoPlayerGameInput__clinit();
+    var this: i64 = jnew(jcid_NoPlayerGameInput, jsize_NoPlayerGameInput);
+    NoPlayerGameInput__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun NoPlayerGameInput__m_onDownGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) i64 {
+    var l_gameKeyEvent: i64 = p_gameKeyEvent;
+    ret 0;
+    ret 0;
+}
+fun NoPlayerGameInput__m_onUpGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) i64 {
+    var l_gameKeyEvent: i64 = p_gameKeyEvent;
+    ret 0;
+    ret 0;
+}
+

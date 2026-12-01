@@ -1,0 +1,195 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info.objectConfig
+# jclass TransformInfoObjectConfigAndManipulatorFactory extends TransformInfoObjectConfigAndManipulatorFactoryBase
+# jfield TransformInfoObjectConfigAndManipulatorFactory logUtil
+var TransformInfoObjectConfigAndManipulatorFactory__sinit: i64 = 0;
+var TransformInfoObjectConfigAndManipulatorFactory__sv_instance: i64 = 0;
+fun TransformInfoObjectConfigAndManipulatorFactory__sget_instance() i64 {
+    TransformInfoObjectConfigAndManipulatorFactory__clinit();
+    ret TransformInfoObjectConfigAndManipulatorFactory__sv_instance;
+    ret 0;
+}
+fun TransformInfoObjectConfigAndManipulatorFactory__sset_instance(v: i64) i64 {
+    TransformInfoObjectConfigAndManipulatorFactory__clinit();
+    TransformInfoObjectConfigAndManipulatorFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TransformInfoObjectConfigAndManipulatorFactory__clinit() i64 {
+    if ((TransformInfoObjectConfigAndManipulatorFactory__sinit != 0)) {
+        ret 0;
+    }
+    TransformInfoObjectConfigAndManipulatorFactory__sinit = 1;
+    TransformInfoObjectConfigAndManipulatorFactoryBase__clinit();
+    TransformInfoObjectConfigAndManipulatorFactory__sv_instance = TransformInfoObjectConfigAndManipulatorFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun TransformInfoObjectConfigAndManipulatorFactory__initFields(this: i64) i64 {
+    TransformInfoObjectConfigAndManipulatorFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0() i64 {
+    TransformInfoObjectConfigAndManipulatorFactory__clinit();
+    ret TransformInfoObjectConfigAndManipulatorFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TransformInfoObjectConfigAndManipulatorFactory__init_0(this: i64) i64 {
+    TransformInfoObjectConfigAndManipulatorFactoryBase__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfoObjectConfigAndManipulatorFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TransformInfoObjectConfigAndManipulatorFactory__new_0() i64 {
+    TransformInfoObjectConfigAndManipulatorFactory__clinit();
+    var this: i64 = jnew(jcid_TransformInfoObjectConfigAndManipulatorFactory, jsize_TransformInfoObjectConfigAndManipulatorFactory);
+    TransformInfoObjectConfigAndManipulatorFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO(this: i64, p_abeClientInformation: i64, p_transformInfoInterface: i64, p_objectConfigFileAbPath: i64) i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    var l_objectConfigFileAbPath: i64 = p_objectConfigFileAbPath;
+    for {
+        var l_data: i64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_objectConfigFileAbPath);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret jm_getInstance_3__hOOU(this, l_abeClientInformation, l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data));
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jr_literal(?jls_f3bdcb4181bb, "Could Not Load Object Config\0", 28), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jgetf_GET_INSTANCE(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO(this: i64, p_abeClientInformation: i64, p_transformInfoInterface: i64) i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    for {
+        var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((jt(jb((l_transformInfoInterface != 0))) && jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getStoreName_0(l_transformInfoInterface)))))))) {
+            ret GenericStoreTransformInfoObjectConfig__new_2(l_abeClientInformation, l_transformInfoInterface);
+        } or {
+            ret TransformInfoObjectConfig__new_1(l_transformInfoInterface);
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_31c94b7f58b6, "Failed To Get Instance: \0", 24);
+        if (jt(jb((l_transformInfoInterface != 0)))) {
+            l_error = jr_concat(l_error, jm_getName_0(l_transformInfoInterface));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jgetf_GET_INSTANCE(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO(this: i64, p_abeClientInformation: i64, p_transformInfoInterface: i64, p_document: i64) i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    var l_document: i64 = p_document;
+    for {
+        var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((jt(jb((l_transformInfoInterface != 0))) && jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getStoreName_0(l_transformInfoInterface)))))))) {
+            ret GenericStoreTransformInfoObjectConfig__new_3(l_abeClientInformation, l_transformInfoInterface, l_document);
+        } or {
+            ret TransformInfoObjectConfig__new_2(l_transformInfoInterface, l_document);
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_31c94b7f58b6, "Failed To Get Instance: \0", 24);
+        if (jt(jb((l_transformInfoInterface != 0)))) {
+            l_error = jr_concat(l_error, jm_getName_0(l_transformInfoInterface));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jr_literal(?jls_703ca7562654, "getInstance(document)\0", 21), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_f3bdcb4181bb: i64 = 0;
+var jls_31c94b7f58b6: i64 = 0;
+var jls_703ca7562654: i64 = 0;
+

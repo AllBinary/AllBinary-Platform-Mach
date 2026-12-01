@@ -1,0 +1,72 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2007 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.resource
+# jclass TouchButtonUpgradeResource extends TouchButtonResource
+var TouchButtonUpgradeResource__sinit: i64 = 0;
+var TouchButtonUpgradeResource__sv_instance: i64 = 0;
+fun TouchButtonUpgradeResource__sget_instance() i64 {
+    TouchButtonUpgradeResource__clinit();
+    ret TouchButtonUpgradeResource__sv_instance;
+    ret 0;
+}
+fun TouchButtonUpgradeResource__sset_instance(v: i64) i64 {
+    TouchButtonUpgradeResource__clinit();
+    TouchButtonUpgradeResource__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TouchButtonUpgradeResource__clinit() i64 {
+    if ((TouchButtonUpgradeResource__sinit != 0)) {
+        ret 0;
+    }
+    TouchButtonUpgradeResource__sinit = 1;
+    TouchButtonResource__clinit();
+    TouchButtonUpgradeResource__sv_instance = TouchButtonUpgradeResource__new_0();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonUpgradeResource__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TouchButtonUpgradeResource__s_getInstance_0() i64 {
+    TouchButtonUpgradeResource__clinit();
+    ret TouchButtonUpgradeResource__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonUpgradeResource__init_0(this: i64) i64 {
+    TouchButtonResource__init_2(this, jr_literal(?jls_fa6ea3cf5b09, "/touch_button_upgrade_64_by_64.png\0", 34), jr_literal(?jls_1e1f19b13691, "/touch_button_upgrade_hint_64_by_64.png\0", 39));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonUpgradeResource__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TouchButtonUpgradeResource__new_0() i64 {
+    TouchButtonUpgradeResource__clinit();
+    var this: i64 = jnew(jcid_TouchButtonUpgradeResource, jsize_TouchButtonUpgradeResource);
+    TouchButtonUpgradeResource__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_fa6ea3cf5b09: i64 = 0;
+var jls_1e1f19b13691: i64 = 0;
+

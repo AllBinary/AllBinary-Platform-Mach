@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.comparison.motion
+# jclass MotionRectanglesResultsEvent extends AllBinaryEventObject
+# jfield MotionRectanglesResultsEvent frame motionRectangles
+var MotionRectanglesResultsEvent__sinit: i64 = 0;
+fun MotionRectanglesResultsEvent__clinit() i64 {
+    if ((MotionRectanglesResultsEvent__sinit != 0)) {
+        ret 0;
+    }
+    MotionRectanglesResultsEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    ret 0;
+    ret 0;
+}
+fun MotionRectanglesResultsEvent__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MotionRectanglesResultsEvent__init_3(this: i64, p_anyType: i64, p_frame: i64, p_motionRectangles: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    var l_frame: i64 = p_frame;
+    var l_motionRectangles: i64 = p_motionRectangles;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MotionRectanglesResultsEvent__initFields(this);
+    MotionRectanglesResultsEvent__uset_frame(this, l_frame);
+    jm_setMotionRectangles_1__hO(this, l_motionRectangles);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MotionRectanglesResultsEvent__new_3(p_anyType: i64, p_frame: i64, p_motionRectangles: i64) i64 {
+    MotionRectanglesResultsEvent__clinit();
+    var this: i64 = jnew(jcid_MotionRectanglesResultsEvent, jsize_MotionRectanglesResultsEvent);
+    MotionRectanglesResultsEvent__init_3(this, p_anyType, p_frame, p_motionRectangles);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MotionRectanglesResultsEvent__m_getMotionRectangles_0(this: i64) i64 {
+    ret MotionRectanglesResultsEvent__uget_motionRectangles(this);
+    ret 0;
+    ret 0;
+}
+fun MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO(this: i64, p_motionRectangles: i64) i64 {
+    var l_motionRectangles: i64 = p_motionRectangles;
+    MotionRectanglesResultsEvent__uset_motionRectangles(this, l_motionRectangles);
+    ret 0;
+    ret 0;
+}
+fun MotionRectanglesResultsEvent__m_getFrame_0(this: i64) i64 {
+    ret MotionRectanglesResultsEvent__uget_frame(this);
+    ret 0;
+    ret 0;
+}
+

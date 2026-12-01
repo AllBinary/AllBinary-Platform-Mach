@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.group
+# jclass GroupData extends Object
+var GroupData__sinit: i64 = 0;
+var GroupData__sv_NAME: i64 = 0;
+fun GroupData__sget_NAME() i64 {
+    GroupData__clinit();
+    ret GroupData__sv_NAME;
+    ret 0;
+}
+fun GroupData__sset_NAME(v: i64) i64 {
+    GroupData__clinit();
+    GroupData__sv_NAME = v;
+    ret v;
+    ret 0;
+}
+fun GroupData__clinit() i64 {
+    if ((GroupData__sinit != 0)) {
+        ret 0;
+    }
+    GroupData__sinit = 1;
+    Object__clinit();
+    GroupData__sv_NAME = jr_literal(?jls_442325fe3938, "GROUP_NAME\0", 10);
+    ret 0;
+    ret 0;
+}
+fun GroupData__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GroupData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GroupData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GroupData__new_0() i64 {
+    GroupData__clinit();
+    var this: i64 = jnew(jcid_GroupData, jsize_GroupData);
+    GroupData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_442325fe3938: i64 = 0;
+

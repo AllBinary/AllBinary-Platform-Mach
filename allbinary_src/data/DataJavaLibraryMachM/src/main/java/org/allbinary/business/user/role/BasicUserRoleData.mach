@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.role
+# jclass BasicUserRoleData extends Object
+var BasicUserRoleData__sinit: i64 = 0;
+var BasicUserRoleData__sv_NAME: i64 = 0;
+fun BasicUserRoleData__sget_NAME() i64 {
+    BasicUserRoleData__clinit();
+    ret BasicUserRoleData__sv_NAME;
+    ret 0;
+}
+fun BasicUserRoleData__sset_NAME(v: i64) i64 {
+    BasicUserRoleData__clinit();
+    BasicUserRoleData__sv_NAME = v;
+    ret v;
+    ret 0;
+}
+fun BasicUserRoleData__clinit() i64 {
+    if ((BasicUserRoleData__sinit != 0)) {
+        ret 0;
+    }
+    BasicUserRoleData__sinit = 1;
+    Object__clinit();
+    BasicUserRoleData__sv_NAME = jr_literal(?jls_e26c825dce46, "BASIC_USER_ROLE_NAME\0", 20);
+    ret 0;
+    ret 0;
+}
+fun BasicUserRoleData__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun BasicUserRoleData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicUserRoleData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun BasicUserRoleData__new_0() i64 {
+    BasicUserRoleData__clinit();
+    var this: i64 = jnew(jcid_BasicUserRoleData, jsize_BasicUserRoleData);
+    BasicUserRoleData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_e26c825dce46: i64 = 0;
+

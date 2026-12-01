@@ -1,0 +1,87 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage taghelpers
+# jclass InventoryHelperFactory extends Object
+var InventoryHelperFactory__sinit: i64 = 0;
+var InventoryHelperFactory__sv_CLASSNAME: i64 = 0;
+fun InventoryHelperFactory__sget_CLASSNAME() i64 {
+    InventoryHelperFactory__clinit();
+    ret InventoryHelperFactory__sv_CLASSNAME;
+    ret 0;
+}
+fun InventoryHelperFactory__sset_CLASSNAME(v: i64) i64 {
+    InventoryHelperFactory__clinit();
+    InventoryHelperFactory__sv_CLASSNAME = v;
+    ret v;
+    ret 0;
+}
+var InventoryHelperFactory__sv_FACTORYNAME: i64 = 0;
+fun InventoryHelperFactory__sget_FACTORYNAME() i64 {
+    InventoryHelperFactory__clinit();
+    ret InventoryHelperFactory__sv_FACTORYNAME;
+    ret 0;
+}
+fun InventoryHelperFactory__sset_FACTORYNAME(v: i64) i64 {
+    InventoryHelperFactory__clinit();
+    InventoryHelperFactory__sv_FACTORYNAME = v;
+    ret v;
+    ret 0;
+}
+fun InventoryHelperFactory__clinit() i64 {
+    if ((InventoryHelperFactory__sinit != 0)) {
+        ret 0;
+    }
+    InventoryHelperFactory__sinit = 1;
+    Object__clinit();
+    InventoryHelperFactory__sv_CLASSNAME = jr_literal(?jls_9459253fd7f4, "taghelpers.InventoryHelper\0", 26);
+    InventoryHelperFactory__sv_FACTORYNAME = jr_literal(?jls_23cdcf6ebae5, "taghelpers.InventoryHelperFactory\0", 33);
+    ret 0;
+    ret 0;
+}
+fun InventoryHelperFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun InventoryHelperFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InventoryHelperFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun InventoryHelperFactory__new_0() i64 {
+    InventoryHelperFactory__clinit();
+    var this: i64 = jnew(jcid_InventoryHelperFactory, jsize_InventoryHelperFactory);
+    InventoryHelperFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InventoryHelperFactory__s_getInstance_2__pOO(p_hashMap: i64, p_pageContext: i64) i64 {
+    InventoryHelperFactory__clinit();
+    var l_hashMap: i64 = p_hashMap;
+    var l_pageContext: i64 = p_pageContext;
+    ret HelperFactory__s_getInstance_4__hSSOO(InventoryHelperFactory__uget_FACTORYNAME(0), InventoryHelperFactory__uget_CLASSNAME(0), l_hashMap, l_pageContext);
+    ret 0;
+    ret 0;
+}
+var jls_9459253fd7f4: i64 = 0;
+var jls_23cdcf6ebae5: i64 = 0;
+

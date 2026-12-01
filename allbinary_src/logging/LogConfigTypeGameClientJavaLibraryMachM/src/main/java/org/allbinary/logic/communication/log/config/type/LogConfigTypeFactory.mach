@@ -1,0 +1,94 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log.config.type
+# jclass LogConfigTypeFactory extends Object
+# jfield LogConfigTypeFactory NO_DESCRIPTION OS FACTORYERROR
+var LogConfigTypeFactory__sinit: i64 = 0;
+var LogConfigTypeFactory__sv_instance: i64 = 0;
+fun LogConfigTypeFactory__sget_instance() i64 {
+    LogConfigTypeFactory__clinit();
+    ret LogConfigTypeFactory__sv_instance;
+    ret 0;
+}
+fun LogConfigTypeFactory__sset_instance(v: i64) i64 {
+    LogConfigTypeFactory__clinit();
+    LogConfigTypeFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun LogConfigTypeFactory__clinit() i64 {
+    if ((LogConfigTypeFactory__sinit != 0)) {
+        ret 0;
+    }
+    LogConfigTypeFactory__sinit = 1;
+    Object__clinit();
+    LogConfigTypeFactory__sv_instance = LogConfigTypeFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun LogConfigTypeFactory__initFields(this: i64) i64 {
+    LogConfigTypeFactory__uset_NO_DESCRIPTION(this, jr_literal(?jls_43d5f0f4eddd, "No Description\0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogConfigTypeFactory__uset_OS(this, LogConfigType__new_2(jr_literal(?jls_ecd878a3210f, "Operating System\0", 16), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogConfigTypeFactory__uset_FACTORYERROR(this, LogConfigType__new_2(jr_literal(?jls_649272b8c484, "Factory Error\0", 13), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LogConfigTypeFactory__s_getInstance_0() i64 {
+    LogConfigTypeFactory__clinit();
+    ret LogConfigTypeFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun LogConfigTypeFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogConfigTypeFactory__initFields(this);
+    jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_FACTORYERROR(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LogConfigTypeFactory__new_0() i64 {
+    LogConfigTypeFactory__clinit();
+    var this: i64 = jnew(jcid_LogConfigTypeFactory, jsize_LogConfigTypeFactory);
+    LogConfigTypeFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_43d5f0f4eddd: i64 = 0;
+var jls_ecd878a3210f: i64 = 0;
+var jls_649272b8c484: i64 = 0;
+

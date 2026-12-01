@@ -1,0 +1,214 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.combat.canvas
+# jclass CombatGameCanvas extends AllBinaryGameCanvas
+var CombatGameCanvas__sinit: i64 = 0;
+var CombatGameCanvas__sv_basicLayerProcessor: i64 = 0;
+fun CombatGameCanvas__sget_basicLayerProcessor() i64 {
+    CombatGameCanvas__clinit();
+    ret CombatGameCanvas__sv_basicLayerProcessor;
+    ret 0;
+}
+fun CombatGameCanvas__sset_basicLayerProcessor(v: i64) i64 {
+    CombatGameCanvas__clinit();
+    CombatGameCanvas__sv_basicLayerProcessor = v;
+    ret v;
+    ret 0;
+}
+fun CombatGameCanvas__clinit() i64 {
+    if ((CombatGameCanvas__sinit != 0)) {
+        ret 0;
+    }
+    CombatGameCanvas__sinit = 1;
+    AllBinaryGameCanvas__clinit();
+    CombatGameCanvas__sv_basicLayerProcessor = jr_newArray(0);
+    ret 0;
+    ret 0;
+}
+fun CombatGameCanvas__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun CombatGameCanvas__init_5(this: i64, p_cmdListener: i64, p_gameLayerManager: i64, p_highScoresFactoryInterface: i64, p_gameInitializationInterfaceFactoryInterface: i64, p_buffered: i64) i64 {
+    var l_cmdListener: i64 = p_cmdListener;
+    var l_gameLayerManager: i64 = p_gameLayerManager;
+    var l_highScoresFactoryInterface: i64 = p_highScoresFactoryInterface;
+    var l_gameInitializationInterfaceFactoryInterface: i64 = p_gameInitializationInterfaceFactoryInterface;
+    var l_buffered: i64 = p_buffered;
+    AllBinaryGameCanvas__init_5(this, l_cmdListener, l_gameLayerManager, l_highScoresFactoryInterface, l_gameInitializationInterfaceFactoryInterface, l_buffered);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CombatGameCanvas__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun CombatGameCanvas__new_5(p_cmdListener: i64, p_gameLayerManager: i64, p_highScoresFactoryInterface: i64, p_gameInitializationInterfaceFactoryInterface: i64, p_buffered: i64) i64 {
+    CombatGameCanvas__clinit();
+    var this: i64 = jnew(jcid_CombatGameCanvas, jsize_CombatGameCanvas);
+    CombatGameCanvas__init_5(this, p_cmdListener, p_gameLayerManager, p_highScoresFactoryInterface, p_gameInitializationInterfaceFactoryInterface, p_buffered);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CombatGameCanvas__m_CombatGameCanvas_init_0(this: i64) i64 {
+    jm_init_1__hO(DestroyEventCircularStaticPool__s_getInstance_0(), this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_literal(?jls_92e5e65961b9, "Destroy Events\0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CombatGameCanvas__m_initApp_1__pO(this: i64, p_abeClientInformation: i64) i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    jm_CombatGameCanvas_init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryGameCanvas__m_initApp_1__hO(this, l_abeClientInformation);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CombatGameCanvas__m_initConfigurablePortion_1__pI(this: i64, p_portion: i64) i64 {
+    var l_portion: i64 = p_portion;
+    DestroyedLayerProcessor__s_init_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), l_portion, jr_literal(?jls_21abef580cd2, "Basic Processors\0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_features: i64 = Features__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_gameFeatureFactory: i64 = GameFeatureFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jt(jm_isFeature_1__hU(l_features, jgetf_DROPPED_ITEMS(l_gameFeatureFactory))) && jt(jm_isFeature_1__hU(l_features, jgetf_DROPPED_ITEMS_FROM_DEATH(l_gameFeatureFactory))))))) {
+        CombatGameCanvas__sset_basicLayerProcessor(jr_newArray(2));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jr_aset(CombatGameCanvas__sget_basicLayerProcessor(), 0, DestroyedLayerProcessor__s_getInstance_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jr_aset(CombatGameCanvas__sget_basicLayerProcessor(), 1, DropLayerProcessor__s_getInstance_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        CombatGameCanvas__sset_basicLayerProcessor(jr_newArray(1));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jr_aset(CombatGameCanvas__sget_basicLayerProcessor(), 0, DestroyedLayerProcessor__s_getInstance_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun CombatGameCanvas__m_processPlayingGame_0(this: i64) i64 {
+    AllBinaryGameCanvas__m_processPlayingGame_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
+        var jfirst_N84425: u1 = jtrue;
+        for {
+            jfirst_N84425 = jfalse;
+            if ((!jt(jb((jr_predec(?l_index) >= 0))))) {
+                brk;
+            }
+            jm_process_1__hU(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index), CombatGameCanvas__uget_gameLayerManager(this));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CombatGameCanvas__m_cleanupGame_0(this: i64) i64 {
+    AllBinaryGameCanvas__m_cleanupGame_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
+        var jfirst_N84620: u1 = jtrue;
+        for {
+            jfirst_N84620 = jfalse;
+            if ((!jt(jb((jr_predec(?l_index) >= 0))))) {
+                brk;
+            }
+            jm_clear_0(jm_getList_0(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_clear_0(GroupLayerManagerListener__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_log_0(GroupLayerManagerListener__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_removeAllListeners_0(DestroyedEventHandler__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_cleanupManager_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CombatGameCanvas__m_cleanupManager_0(this: i64) i64 {
+    jm_cleanup_0(CombatGameCanvas__uget_gameLayerManager(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_92e5e65961b9: i64 = 0;
+var jls_21abef580cd2: i64 = 0;
+

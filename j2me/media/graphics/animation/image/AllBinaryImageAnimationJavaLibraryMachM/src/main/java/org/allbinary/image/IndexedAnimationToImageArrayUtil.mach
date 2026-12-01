@@ -1,0 +1,91 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image
+# jclass IndexedAnimationToImageArrayUtil extends Object
+var IndexedAnimationToImageArrayUtil__sinit: i64 = 0;
+fun IndexedAnimationToImageArrayUtil__clinit() i64 {
+    if ((IndexedAnimationToImageArrayUtil__sinit != 0)) {
+        ret 0;
+    }
+    IndexedAnimationToImageArrayUtil__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun IndexedAnimationToImageArrayUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun IndexedAnimationToImageArrayUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret IndexedAnimationToImageArrayUtil__initFields(this);
+    ret 0;
+}
+fun IndexedAnimationToImageArrayUtil__new_0() i64 {
+    IndexedAnimationToImageArrayUtil__clinit();
+    var this: i64 = jnew(jcid_IndexedAnimationToImageArrayUtil, jsize_IndexedAnimationToImageArrayUtil);
+    IndexedAnimationToImageArrayUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width: i64, p_height: i64, p_sequentialAnimationInterface: i64) i64 {
+    IndexedAnimationToImageArrayUtil__clinit();
+    var l_width: i64 = p_width;
+    var l_height: i64 = p_height;
+    var l_sequentialAnimationInterface: i64 = p_sequentialAnimationInterface;
+    var l_size: i64 = jm_getAnimationSize_0(l_sequentialAnimationInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_imageArray: i64 = jr_newArray(l_size);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N71234: u1 = jtrue;
+        for {
+            if ((!jfirst_N71234)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N71234 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            jm_setFrame_1__hI(l_sequentialAnimationInterface, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_imageArray;
+    ret 0;
+    ret 0;
+}
+

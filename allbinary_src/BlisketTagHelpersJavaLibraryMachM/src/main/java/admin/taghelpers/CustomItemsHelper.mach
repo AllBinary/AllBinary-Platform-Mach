@@ -1,0 +1,205 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass CustomItemsHelper extends BasicTable
+# jfield CustomItemsHelper logUtil portion
+var CustomItemsHelper__sinit: i64 = 0;
+fun CustomItemsHelper__clinit() i64 {
+    if ((CustomItemsHelper__sinit != 0)) {
+        ret 0;
+    }
+    CustomItemsHelper__sinit = 1;
+    BasicTable__clinit();
+    ret 0;
+    ret 0;
+}
+fun CustomItemsHelper__initFields(this: i64) i64 {
+    CustomItemsHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CustomItemsHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    var l_pageContext: i64 = p_pageContext;
+    BasicTable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CustomItemsHelper__initFields(this);
+    CustomItemsHelper__uset_portion(this, Portion__new_1(l_hashMap));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CustomItemsHelper__new_2(p_hashMap: i64, p_pageContext: i64) i64 {
+    CustomItemsHelper__clinit();
+    var this: i64 = jnew(jcid_CustomItemsHelper, jsize_CustomItemsHelper);
+    CustomItemsHelper__init_2(this, p_hashMap, p_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CustomItemsHelper__m_create_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jm_createTable_0(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(CustomItemsHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_0dc55374ee69, "create()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_da8ae7a54164, "Failed to create table\0", 22);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(CustomItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomItemsHelper__uget_commonStrings(this)), this, jr_literal(?jls_0dc55374ee69, "create()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CustomItemsHelper__m_drop_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jm_dropTable_0(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(CustomItemsHelper__uget_logUtil(this), l_success, this, jgetf_DROP(CustomItemsHelper__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_f559c8ebf22a, "Failed to drop pricing tables\0", 29);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(CustomItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomItemsHelper__uget_commonStrings(this)), this, jgetf_DROP(CustomItemsHelper__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CustomItemsHelper__m_restore_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jr_literal(?jls_52ff9bc0cd09, "Restore Successful\0", 18);
+        var l_result: i64 = jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), CustomItemsHelper__uget_portion(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(CustomItemsHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_6c709c379977, "restore()\0", 9));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_f4642d4f086c, "Failed to restore backup\0", 24);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(CustomItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomItemsHelper__uget_commonStrings(this)), this, jr_literal(?jls_6c709c379977, "restore()\0", 9), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CustomItemsHelper__m_backup_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jr_literal(?jls_a2a5ad419c87, "Backup Successful\0", 17);
+        var l_result: i64 = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(CustomItemsHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_1f36fb5e01c6, "backup()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_3f20e0227fa3, "Failed to make backup\0", 21);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(CustomItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomItemsHelper__uget_commonStrings(this)), this, jr_literal(?jls_1f36fb5e01c6, "backup()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_0dc55374ee69: i64 = 0;
+var jls_da8ae7a54164: i64 = 0;
+var jls_f559c8ebf22a: i64 = 0;
+var jls_52ff9bc0cd09: i64 = 0;
+var jls_6c709c379977: i64 = 0;
+var jls_f4642d4f086c: i64 = 0;
+var jls_a2a5ad419c87: i64 = 0;
+var jls_1f36fb5e01c6: i64 = 0;
+var jls_3f20e0227fa3: i64 = 0;
+

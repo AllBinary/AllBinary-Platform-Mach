@@ -1,0 +1,94 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass BasicMenuInputProcessor extends PlayerGameInput implements BaseMotionGestureEventListener
+# jfield BasicMenuInputProcessor motionGestureEventList canvas
+var BasicMenuInputProcessor__sinit: i64 = 0;
+fun BasicMenuInputProcessor__clinit() i64 {
+    if ((BasicMenuInputProcessor__sinit != 0)) {
+        ret 0;
+    }
+    BasicMenuInputProcessor__sinit = 1;
+    PlayerGameInput__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicMenuInputProcessor__initFields(this: i64) i64 {
+    BasicMenuInputProcessor__uset_motionGestureEventList(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicMenuInputProcessor__uset_canvas(this, NullCanvas__sget_NULL_CANVAS());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicMenuInputProcessor__init_3(this: i64, p_gameKeyEventList: i64, p_playerInputId: i64, p_gameCanvas: i64) i64 {
+    var l_gameKeyEventList: i64 = p_gameKeyEventList;
+    var l_playerInputId: i64 = p_playerInputId;
+    var l_gameCanvas: i64 = p_gameCanvas;
+    PlayerGameInput__init_3(this, l_gameKeyEventList, BasicArrayListD__new_0(), l_playerInputId);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicMenuInputProcessor__initFields(this);
+    BasicMenuInputProcessor__uset_canvas(this, l_gameCanvas);
+    ret 0;
+    ret 0;
+}
+fun BasicMenuInputProcessor__new_3(p_gameKeyEventList: i64, p_playerInputId: i64, p_gameCanvas: i64) i64 {
+    BasicMenuInputProcessor__clinit();
+    var this: i64 = jnew(jcid_BasicMenuInputProcessor, jsize_BasicMenuInputProcessor);
+    BasicMenuInputProcessor__init_3(this, p_gameKeyEventList, p_playerInputId, p_gameCanvas);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(this: i64, p_motionGestureEvent: i64) i64 {
+    var l_motionGestureEvent: i64 = p_motionGestureEvent;
+    jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO(this: i64, p_motionGestureEvent: i64) i64 {
+    var l_motionGestureEvent: i64 = p_motionGestureEvent;
+    ret 0;
+    ret 0;
+}
+fun BasicMenuInputProcessor__m_setCanvas_1__pO(this: i64, p_canvas: i64) i64 {
+    var l_canvas: i64 = p_canvas;
+    BasicMenuInputProcessor__uset_canvas(this, l_canvas);
+    ret 0;
+    ret 0;
+}
+fun BasicMenuInputProcessor__m_getCanvas_0(this: i64) i64 {
+    ret BasicMenuInputProcessor__uget_canvas(this);
+    ret 0;
+    ret 0;
+}
+fun BasicMenuInputProcessor__m_processInputList_0(this: i64) i64 {
+    ret ((-1));
+    ret 0;
+    ret 0;
+}
+

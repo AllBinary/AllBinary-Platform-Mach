@@ -1,0 +1,188 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass RTSLayer2SelectedLogHelper extends RTSLayer2LogHelper
+# jfield RTSLayer2SelectedLogHelper logUtil TRACK_TO_FIRE_OR_MOVE BUILDING_CHASE
+var RTSLayer2SelectedLogHelper__sinit: i64 = 0;
+var RTSLayer2SelectedLogHelper__sv_instanceC: i64 = 0;
+fun RTSLayer2SelectedLogHelper__sget_instanceC() i64 {
+    RTSLayer2SelectedLogHelper__clinit();
+    ret RTSLayer2SelectedLogHelper__sv_instanceC;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__sset_instanceC(v: i64) i64 {
+    RTSLayer2SelectedLogHelper__clinit();
+    RTSLayer2SelectedLogHelper__sv_instanceC = v;
+    ret v;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__clinit() i64 {
+    if ((RTSLayer2SelectedLogHelper__sinit != 0)) {
+        ret 0;
+    }
+    RTSLayer2SelectedLogHelper__sinit = 1;
+    RTSLayer2LogHelper__clinit();
+    RTSLayer2SelectedLogHelper__sv_instanceC = RTSLayer2SelectedLogHelper__new_0();
+    ret 0;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__initFields(this: i64) i64 {
+    RTSLayer2SelectedLogHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSLayer2SelectedLogHelper__uset_TRACK_TO_FIRE_OR_MOVE(this, jr_literal(?jls_aa633de7e34d, "trackTo:fireOrMove\0", 18));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSLayer2SelectedLogHelper__uset_BUILDING_CHASE(this, jr_literal(?jls_5fae5324e07f, "buildingChase\0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__init_0(this: i64) i64 {
+    RTSLayer2LogHelper__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret RTSLayer2SelectedLogHelper__initFields(this);
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__new_0() i64 {
+    RTSLayer2SelectedLogHelper__clinit();
+    var this: i64 = jnew(jcid_RTSLayer2SelectedLogHelper, jsize_RTSLayer2SelectedLogHelper);
+    RTSLayer2SelectedLogHelper__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__s_getInstance_0() i64 {
+    RTSLayer2SelectedLogHelper__clinit();
+    ret RTSLayer2SelectedLogHelper__sget_instanceC();
+    ret 0;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__m_steeringUp_1__pO(this: i64, p_pathFindingLayerInterface: i64) i64 {
+    var l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_literal(?jls_fc0e1e217485, " steering - Up\0", 14))), this, RTSLayer2SelectedLogHelper__uget_TRACK_TO_FIRE_OR_MOVE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO(this: i64, p_pathFindingLayerInterface: i64) i64 {
+    var l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_literal(?jls_d5a78d5c31e8, " steering - Fire/All Stop\0", 25))), this, RTSLayer2SelectedLogHelper__uget_TRACK_TO_FIRE_OR_MOVE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO(this: i64, p_pathFindingLayerInterface: i64) i64 {
+    var l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_literal(?jls_47cda84ab626, " Building Above\0", 15))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI(this: i64, p_pathFindingLayerInterface: i64, p_angle: i64) i64 {
+    var l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    var l_angle: i64 = p_angle;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_literal(?jls_35275bcccb69, " steering - Going Left: \0", 24)), l_angle)), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI(this: i64, p_pathFindingLayerInterface: i64, p_angle: i64) i64 {
+    var l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    var l_angle: i64 = p_angle;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_literal(?jls_50c7cc6673c9, " steering - Going Right: \0", 25)), l_angle)), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__m_buildingDown_1__pO(this: i64, p_pathFindingLayerInterface: i64) i64 {
+    var l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_literal(?jls_3edcabfb18a5, " Building Below\0", 15))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI(this: i64, p_pathFindingLayerInterface: i64, p_angle: i64) i64 {
+    var l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    var l_angle: i64 = p_angle;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_literal(?jls_350215b55cf1, " steering - Going Down: \0", 24)), l_angle)), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI(this: i64, p_pathFindingLayerInterface: i64, p_angle: i64) i64 {
+    var l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    var l_angle: i64 = p_angle;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_literal(?jls_fa1bcd2dffdd, " steering - Going Up: \0", 22)), l_angle)), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO(this: i64, p_pathFindingLayerInterface: i64) i64 {
+    var l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_literal(?jls_239db765d73d, " Building Left\0", 14))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSLayer2SelectedLogHelper__m_buildingRight_1__pO(this: i64, p_pathFindingLayerInterface: i64) i64 {
+    var l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_literal(?jls_21b4ae4afbc4, " Building Right\0", 15))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_aa633de7e34d: i64 = 0;
+var jls_5fae5324e07f: i64 = 0;
+var jls_fc0e1e217485: i64 = 0;
+var jls_d5a78d5c31e8: i64 = 0;
+var jls_47cda84ab626: i64 = 0;
+var jls_35275bcccb69: i64 = 0;
+var jls_50c7cc6673c9: i64 = 0;
+var jls_3edcabfb18a5: i64 = 0;
+var jls_350215b55cf1: i64 = 0;
+var jls_fa1bcd2dffdd: i64 = 0;
+var jls_239db765d73d: i64 = 0;
+var jls_21b4ae4afbc4: i64 = 0;
+

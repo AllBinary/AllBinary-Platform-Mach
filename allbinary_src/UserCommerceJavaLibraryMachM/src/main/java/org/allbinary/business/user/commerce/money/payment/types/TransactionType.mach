@@ -1,0 +1,69 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.types
+# jclass TransactionType extends Object
+# jfield TransactionType name
+var TransactionType__sinit: i64 = 0;
+fun TransactionType__clinit() i64 {
+    if ((TransactionType__sinit != 0)) {
+        ret 0;
+    }
+    TransactionType__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun TransactionType__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TransactionType__init_1(this: i64, p_name: i64) i64 {
+    var l_name: i64 = p_name;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransactionType__initFields(this);
+    TransactionType__uset_name(this, l_name);
+    ret 0;
+    ret 0;
+}
+fun TransactionType__new_1(p_name: i64) i64 {
+    TransactionType__clinit();
+    var this: i64 = jnew(jcid_TransactionType, jsize_TransactionType);
+    TransactionType__init_1(this, p_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TransactionType__m_isEqual_1__pO(this: i64, p_transactionType: i64) i64 {
+    var l_transactionType: i64 = p_transactionType;
+    if (jt(jb((jm_compareTo_1__hS(jm_toString_0(this), jm_toString_0(l_transactionType)) == 0)))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransactionType__m_toString_0(this: i64) i64 {
+    ret TransactionType__uget_name(this);
+    ret 0;
+    ret 0;
+}
+

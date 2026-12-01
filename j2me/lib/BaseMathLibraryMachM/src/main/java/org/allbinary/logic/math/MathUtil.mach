@@ -1,0 +1,168 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.math
+# jclass MathUtil extends Object
+# jfield MathUtil ACCURACY
+var MathUtil__sinit: i64 = 0;
+var MathUtil__sv_instance: i64 = 0;
+fun MathUtil__sget_instance() i64 {
+    MathUtil__clinit();
+    ret MathUtil__sv_instance;
+    ret 0;
+}
+fun MathUtil__sset_instance(v: i64) i64 {
+    MathUtil__clinit();
+    MathUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun MathUtil__clinit() i64 {
+    if ((MathUtil__sinit != 0)) {
+        ret 0;
+    }
+    MathUtil__sinit = 1;
+    Object__clinit();
+    MathUtil__sv_instance = MathUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun MathUtil__initFields(this: i64) i64 {
+    MathUtil__uset_ACCURACY(this, 100);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MathUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret MathUtil__initFields(this);
+    ret 0;
+}
+fun MathUtil__new_0() i64 {
+    MathUtil__clinit();
+    var this: i64 = jnew(jcid_MathUtil, jsize_MathUtil);
+    MathUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MathUtil__s_getInstance_0() i64 {
+    MathUtil__clinit();
+    ret MathUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun MathUtil__m_getTotalDigits_1__pI(this: i64, p_digits: i64) i64 {
+    var l_digits: i64 = p_digits;
+    var l_total: i64 = 0;
+    for (jt(jb((l_digits > 0)))) {
+        l_digits = jidiv(l_digits, 10);
+        l_total = ji((l_total + 1));
+    }
+    ret l_total;
+    ret 0;
+    ret 0;
+}
+fun MathUtil__m_sqrt_1__pI(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    if (jt(jb((l_value <= 1)))) {
+        ret l_value;
+    }
+    var l_accumulated: i64 = jishr(l_value, 1);
+    var l_result: i64 = jishr((ji((l_accumulated + (jidiv(l_value, l_accumulated))))), 1);
+    var jfirst_N66096: u1 = jtrue;
+    for {
+        if (((!jfirst_N66096) && (!jt(jb((l_accumulated > l_result)))))) {
+            brk;
+        }
+        jfirst_N66096 = jfalse;
+        l_accumulated = l_result;
+        l_result = jishr((ji((l_accumulated + (jidiv(l_value, l_accumulated))))), 1);
+    }
+    ret l_accumulated;
+    ret 0;
+    ret 0;
+}
+fun MathUtil__m_sqrtd_1__pI(this: i64, p_x: i64) i64 {
+    var l_x: i64 = p_x;
+    if (jt(jb((l_x == 0)))) {
+        ret jd(0.0);
+    }
+    if (jt(jb((l_x < 0)))) {
+        ret jd((0.0 - jf(jd(1.0))));
+    }
+    var l_result: i64 = jl2d(l_x);
+    {
+        var l_index: i64 = 0;
+        var jfirst_N66452: u1 = jtrue;
+        for {
+            if ((!jfirst_N66452)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N66452 = jfalse;
+            if ((!jt(jb((l_index < MathUtil__uget_ACCURACY(this)))))) {
+                brk;
+            }
+            l_result = jd((jf((jd((jf(l_result) + jf((jd((jf(jl2d(l_x)) / jf(l_result))))))))) / jf(jd(2.0))));
+        }
+    }
+    ret l_result;
+    ret 0;
+    ret 0;
+}
+fun MathUtil__m_abs_1__pI(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    var jif1: i64 = 0;
+    if (jt((jb((l_value < 0))))) {
+        jif1 = ji((0 - l_value));
+    } or {
+        jif1 = l_value;
+    }
+    ret jif1;
+    ret 0;
+    ret 0;
+}
+fun MathUtil__m_abslong_1__pL(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    var jif1: i64 = 0;
+    if (jt((jb((l_value < 0))))) {
+        jif1 = jlneg(l_value);
+    } or {
+        jif1 = l_value;
+    }
+    ret jif1;
+    ret 0;
+    ret 0;
+}
+fun MathUtil__m_min_2__pII(this: i64, p_value: i64, p_value2: i64) i64 {
+    var l_value: i64 = p_value;
+    var l_value2: i64 = p_value2;
+    var jif1: i64 = 0;
+    if (jt((jb((l_value <= l_value2))))) {
+        jif1 = l_value;
+    } or {
+        jif1 = l_value2;
+    }
+    ret jif1;
+    ret 0;
+    ret 0;
+}
+fun MathUtil__m_max_2__pII(this: i64, p_value: i64, p_value2: i64) i64 {
+    var l_value: i64 = p_value;
+    var l_value2: i64 = p_value2;
+    var jif1: i64 = 0;
+    if (jt((jb((l_value >= l_value2))))) {
+        jif1 = l_value;
+    } or {
+        jif1 = l_value2;
+    }
+    ret jif1;
+    ret 0;
+    ret 0;
+}
+

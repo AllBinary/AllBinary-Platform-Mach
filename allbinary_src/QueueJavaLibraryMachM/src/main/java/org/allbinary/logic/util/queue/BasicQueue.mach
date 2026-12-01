@@ -1,0 +1,88 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.queue
+# jclass BasicQueue extends Object
+# jfield BasicQueue queueVector
+var BasicQueue__sinit: i64 = 0;
+fun BasicQueue__clinit() i64 {
+    if ((BasicQueue__sinit != 0)) {
+        ret 0;
+    }
+    BasicQueue__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicQueue__initFields(this: i64) i64 {
+    BasicQueue__uset_queueVector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicQueue__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicQueue__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun BasicQueue__new_0() i64 {
+    BasicQueue__clinit();
+    var this: i64 = jnew(jcid_BasicQueue, jsize_BasicQueue);
+    BasicQueue__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicQueue__m_offer_1__pO(this: i64, p_anyType: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    jm_add_1__hO(BasicQueue__uget_queueVector(this), l_anyType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 1;
+    ret 0;
+    ret 0;
+}
+fun BasicQueue__m_remove_1__pO(this: i64, p_anyType: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    jm_remove_1__hO(BasicQueue__uget_queueVector(this), l_anyType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicQueue__m_removeLast_0(this: i64) i64 {
+    var l_anyType: i64 = jm_get_1__hI(BasicQueue__uget_queueVector(this), ji((jm_size_0(BasicQueue__uget_queueVector(this)) - 1)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_remove_1__hO(BasicQueue__uget_queueVector(this), l_anyType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_anyType;
+    ret 0;
+    ret 0;
+}
+

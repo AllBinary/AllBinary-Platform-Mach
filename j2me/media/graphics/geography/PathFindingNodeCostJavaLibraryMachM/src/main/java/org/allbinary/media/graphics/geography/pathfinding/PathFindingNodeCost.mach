@@ -1,0 +1,149 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2006 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.pathfinding
+# jclass PathFindingNodeCost extends PathFindingNode implements Comparable
+# jfield PathFindingNodeCost commonSeps pathFindingNodeCostInfoP
+var PathFindingNodeCost__sinit: i64 = 0;
+var PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY: i64 = 0;
+fun PathFindingNodeCost__sget_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY() i64 {
+    PathFindingNodeCost__clinit();
+    ret PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY;
+    ret 0;
+}
+fun PathFindingNodeCost__sset_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY(v: i64) i64 {
+    PathFindingNodeCost__clinit();
+    PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY = v;
+    ret v;
+    ret 0;
+}
+fun PathFindingNodeCost__clinit() i64 {
+    if ((PathFindingNodeCost__sinit != 0)) {
+        ret 0;
+    }
+    PathFindingNodeCost__sinit = 1;
+    PathFindingNode__clinit();
+    PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY = jr_newArray2(0, 0);
+    ret 0;
+    ret 0;
+}
+fun PathFindingNodeCost__initFields(this: i64) i64 {
+    PathFindingNodeCost__uset_commonSeps(this, CommonSeps__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PathFindingNodeCost__init_3(this: i64, p_parent: i64, p_geographicMapCellPosition: i64, p_pathFindingNodeCostInfo: i64) i64 {
+    var l_parent: i64 = p_parent;
+    var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    var l_pathFindingNodeCostInfo: i64 = p_pathFindingNodeCostInfo;
+    PathFindingNode__init_2(this, l_parent, l_geographicMapCellPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PathFindingNodeCost__initFields(this);
+    PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this, l_pathFindingNodeCostInfo);
+    if (jt(jb((PathFindingNodeCost__uget_geographicMapCellPosition(this) == 0)))) {
+        jthrow(Exception__new_1(jr_literal(?jls_8d013f1b46e1, "No GeographicMapCellPosition\0", 28)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jb((jm_getPathFindingNodeCostInfo_0(this) == 0)))) {
+        jthrow(Exception__new_1(jr_literal(?jls_8380a350e1aa, "No PathFindingNodeCostInfo\0", 26)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun PathFindingNodeCost__new_3(p_parent: i64, p_geographicMapCellPosition: i64, p_pathFindingNodeCostInfo: i64) i64 {
+    PathFindingNodeCost__clinit();
+    var this: i64 = jnew(jcid_PathFindingNodeCost, jsize_PathFindingNodeCost);
+    PathFindingNodeCost__init_3(this, p_parent, p_geographicMapCellPosition, p_pathFindingNodeCostInfo);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PathFindingNodeCost__m_getPathFindingNodeCostInfo_0(this: i64) i64 {
+    ret PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this);
+    ret 0;
+    ret 0;
+}
+fun PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO(this: i64, p_pathFindingNodeCostInfo: i64) i64 {
+    var l_pathFindingNodeCostInfo: i64 = p_pathFindingNodeCostInfo;
+    PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this, l_pathFindingNodeCostInfo);
+    ret 0;
+    ret 0;
+}
+fun PathFindingNodeCost__m_compareTo_1__pO(this: i64, p_pathFindingNodeCost: i64) i64 {
+    var l_pathFindingNodeCost: i64 = p_pathFindingNodeCost;
+    ret jm_compareTo_1__hU(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost));
+    ret 0;
+    ret 0;
+}
+fun PathFindingNodeCost__m_toString_0(this: i64) i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_classNameOf(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getPathFindingNodeCostInfo_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_b328728f4531, " Path: \0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(PathFindingNodeCost__uget_geographicMapCellPosition(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_pathFindingNode: i64 = PathFindingNodeCost__uget_parent(this);
+    for (jt(jb((l_pathFindingNode != 0)))) {
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(jgetf_geographicMapCellPosition(l_pathFindingNode)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(PathFindingNodeCost__uget_commonSeps(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_pathFindingNode = jgetf_parent(l_pathFindingNode);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_8d013f1b46e1: i64 = 0;
+var jls_8380a350e1aa: i64 = 0;
+var jls_b328728f4531: i64 = 0;
+

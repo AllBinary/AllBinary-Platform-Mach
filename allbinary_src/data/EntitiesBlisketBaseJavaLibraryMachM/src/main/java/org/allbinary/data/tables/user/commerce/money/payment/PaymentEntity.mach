@@ -1,0 +1,444 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tables.user.commerce.money.payment
+# jclass PaymentEntity extends AbSqlBean implements PaymentEntityInterface
+# jfield PaymentEntity logUtil tableName
+var PaymentEntity__sinit: i64 = 0;
+fun PaymentEntity__clinit() i64 {
+    if ((PaymentEntity__sinit != 0)) {
+        ret 0;
+    }
+    PaymentEntity__sinit = 1;
+    AbSqlBean__clinit();
+    ret 0;
+    ret 0;
+}
+fun PaymentEntity__initFields(this: i64) i64 {
+    PaymentEntity__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PaymentEntity__uset_tableName(this, jr_literal(?jls_70b51a206e6c, "payment\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PaymentEntity__init_0(this: i64) i64 {
+    AbSqlBean__init_1(this, UserDbInitInfo__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PaymentEntity__initFields(this);
+    jm_setTableName_1__hS(this, PaymentEntity__uget_tableName(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PaymentEntity__new_0() i64 {
+    PaymentEntity__clinit();
+    var this: i64 = jnew(jcid_PaymentEntity, jsize_PaymentEntity);
+    PaymentEntity__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PaymentEntity__m_getLastId_1__pS(this: i64, p_userName: i64) i64 {
+    var l_userName: i64 = p_userName;
+    ret AbSqlBean__m_getLargestIntegerInColumnWhere_3__hSSS(this, PaymentData__sget_ID(), UserData__sget_USERNAME(), l_userName);
+    ret 0;
+    ret 0;
+}
+fun PaymentEntity__m_setDefault_2__pSO(this: i64, p_userName: i64, p_index: i64) i64 {
+    var l_userName: i64 = p_userName;
+    var l_index: i64 = p_index;
+    for {
+        var l_updateKeyAndValue: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_whereKeyAndValue: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_put_2__hSS(l_whereKeyAndValue, UserData__sget_USERNAME(), l_userName);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_paymentInterface: i64 = jm_getDefault_1__hS(this, l_userName);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((l_paymentInterface != 0)))) {
+            jm_put_2__hSS(l_updateKeyAndValue, jgetf_DEFAULT(EntryData__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_put_2__hSS(l_whereKeyAndValue, PaymentData__sget_ID(), jm_getId_0(l_paymentInterface));
+            if ((jexc != 0)) {
+                brk;
+            }
+            AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyAndValue, l_updateKeyAndValue);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        jm_put_2__hSS(l_updateKeyAndValue, jgetf_DEFAULT(EntryData__s_getInstance_0()), jgetf_DEFAULT(EntryData__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_put_2__hSS(l_whereKeyAndValue, PaymentData__sget_ID(), jm_toString_0(l_index));
+        if ((jexc != 0)) {
+            brk;
+        }
+        AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyAndValue, l_updateKeyAndValue);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(PaymentEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentEntity__uget_commonStrings(this)), this, jr_literal(?jls_a456081cb4e3, "setDefault\0", 10));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jr_literal(?jls_a456081cb4e3, "setDefault\0", 10), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PaymentEntity__m_get_1__pS(this: i64, p_userName: i64) i64 {
+    var l_userName: i64 = p_userName;
+    for {
+        var l_paymentVector: i64 = BasicArrayListD__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_keyAndValue: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_put_2__hSS(l_keyAndValue, UserData__sget_USERNAME(), l_userName);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_paymentList: i64 = AbSqlBean__m_getRows_1__hO(this, l_keyAndValue);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_size: i64 = jm_size_0(l_paymentList);
+        if ((jexc != 0)) {
+            brk;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N76910: u1 = jtrue;
+            for {
+                if ((!jfirst_N76910)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N76910 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_paymentHashMap: i64 = jm_get_1__hI(l_paymentList, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_payment: i64 = Payment__new_1(l_paymentHashMap);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((l_payment != 0)))) {
+                    jm_add_1__hO(l_paymentVector, l_payment);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_paymentVector;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jgetf_GET(PaymentEntity__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PaymentEntity__m_getDefault_1__pS(this: i64, p_userName: i64) i64 {
+    var l_userName: i64 = p_userName;
+    for {
+        var l_paymentHashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_updateKeyAndValue: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_put_2__hSS(l_updateKeyAndValue, jgetf_DEFAULT(EntryData__s_getInstance_0()), jgetf_DEFAULT(EntryData__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_put_2__hSS(l_updateKeyAndValue, UserData__sget_USERNAME(), l_userName);
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_paymentHashMap = AbSqlBean__m_getRow_1__hO(this, l_updateKeyAndValue);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((l_paymentHashMap != 0)))) {
+            var l_payment: i64 = Payment__new_1(l_paymentHashMap);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+                jm_putF_3__hSOS(PaymentEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentEntity__uget_commonStrings(this)), this, jr_literal(?jls_249e6cb493fd, "getDefault\0", 10));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            ret l_payment;
+        } or {
+            ret 0;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jr_literal(?jls_249e6cb493fd, "getDefault\0", 10), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PaymentEntity__m_remove_2__pSO(this: i64, p_userName: i64, p_index: i64) i64 {
+    var l_userName: i64 = p_userName;
+    var l_index: i64 = p_index;
+    for {
+        var l_whereHashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_put_2__hSS(l_whereHashMap, UserData__sget_USERNAME(), l_userName);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_put_2__hSO(l_whereHashMap, PaymentData__sget_ID(), jm_toString_0(l_index));
+        if ((jexc != 0)) {
+            brk;
+        }
+        AbSqlBean__m_deleteWhere_1__hO(this, l_whereHashMap);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(PaymentEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentEntity__uget_commonStrings(this)), this, jr_literal(?jls_85cb3ec72525, "remove\0", 6));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jr_literal(?jls_85cb3ec72525, "remove\0", 6), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PaymentEntity__m_add_2__pSO(this: i64, p_userName: i64, p_paymentInterface: i64) i64 {
+    var l_userName: i64 = p_userName;
+    var l_paymentInterface: i64 = p_paymentInterface;
+    for {
+        var l_vector: i64 = BasicArrayListD__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hS(l_vector, jm_getNext_0(PaymentIdGenerator__new_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hS(l_vector, l_userName);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hS(l_vector, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hS(l_vector, jm_getName_0(l_paymentInterface));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hS(l_vector, jm_getType_0(l_paymentInterface));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hU(l_vector, jm_getExpiration_0(l_paymentInterface));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_random: i64 = jm_nextInt_1__hI(Random__new_0(), SuperCrypt__sget_KEYMAX());
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hU(l_vector, jm_encrypt_1__hS(SuperCrypt__new_1(l_random), jm_getNumber_0(l_paymentInterface)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hS(l_vector, jm_toString_0(Integer__new_1(l_random)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_calendar: i64 = Calendar__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_time: i64 = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hS(l_vector, l_time);
+        if ((jexc != 0)) {
+            brk;
+        }
+        AbSqlBean__m_insert_1__hO(this, l_vector);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(PaymentEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentEntity__uget_commonStrings(this)), this, jr_literal(?jls_3bc509cd07e8, "add\0", 3));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jr_literal(?jls_3bc509cd07e8, "add\0", 3), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PaymentEntity__m_createTableStatement_0(this: i64) i64 {
+    var l_entryData: i64 = EntryData__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_CREATE_TABLE(PaymentEntity__uget_sqlStrings(this))), PaymentEntity__uget_tableName(this)), jgetf_START(PaymentEntity__uget_sqlStrings(this))), PaymentData__sget_ID()), jgetf_MAX_BIG_INT_UNSIGNED_AUTO_INCREMENT_NOT_NULL(PaymentEntity__uget_sqlTypeStrings(this))), UserData__sget_USERNAME()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentEntity__uget_sqlTypeStrings(this))), jgetf_DEFAULT(l_entryData)), jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentEntity__uget_sqlTypeStrings(this))), PaymentData__sget_NAME()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentEntity__uget_sqlTypeStrings(this))), PaymentData__sget_TYPE()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentEntity__uget_sqlTypeStrings(this))), PaymentData__sget_EXPIRATION()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentEntity__uget_sqlTypeStrings(this))), PaymentData__sget_NUMBER()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentEntity__uget_sqlTypeStrings(this))), jgetf_ENCRYPTION(l_entryData)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(PaymentEntity__uget_sqlTypeStrings(this))), jgetf_TIMECREATED(l_entryData)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(PaymentEntity__uget_sqlTypeStrings(this))), jgetf_PRIMARY_KEY(PaymentEntity__uget_sqlStrings(this))), PaymentData__sget_ID()), jgetf_END(PaymentEntity__uget_sqlStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+fun PaymentEntity__m_createTable_0(this: i64) i64 {
+    ret AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
+    ret 0;
+    ret 0;
+}
+fun PaymentEntity__m_drop_0(this: i64) i64 {
+    ret AbSqlBean__m_dropTable_0(this);
+    ret 0;
+    ret 0;
+}
+fun PaymentEntity__m_insert_1__pO(this: i64, p_values: i64) i64 {
+    var l_values: i64 = p_values;
+    AbSqlBean__m_insert_1__hO(this, l_values);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PaymentEntity__m_dropTable_0(this: i64) i64 {
+    ret AbSqlBean__m_dropTable_0(this);
+    ret 0;
+    ret 0;
+}
+var jls_70b51a206e6c: i64 = 0;
+var jls_a456081cb4e3: i64 = 0;
+var jls_249e6cb493fd: i64 = 0;
+var jls_85cb3ec72525: i64 = 0;
+var jls_3bc509cd07e8: i64 = 0;
+

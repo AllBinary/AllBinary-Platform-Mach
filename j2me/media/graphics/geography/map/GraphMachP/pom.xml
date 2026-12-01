@@ -1,0 +1,85 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.game</groupId>
+    <artifactId>GraphPMach</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GraphPMach</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+<!--        <module>../GeographicMapLibraryMachM</module>-->
+
+        <!--
+        ../../
+        -->
+
+<!--        <module>../../../../../../../workmach/j2me/media/graphics/geography/GeographicPathFinderJGraphTJavaLibraryMachM</module>
+        <module>../../../../../../../workmach/j2me/media/graphics/geography/GeographicPathFinderJGraphTJavaLibrary_1_4_2MachM</module>-->
+        
+        <module>../../PathFindingNodeCostJavaLibraryMachM</module>
+        
+<!--        <module>../../../../../../../workmach/j2me/media/graphics/geography/GeographicPathFinderHack1JavaLibraryMachM</module>
+        <module>../../../../../../../workmach/j2me/media/graphics/geography/GeographicPathFinderHack2JavaLibraryMachM</module>
+        <module>../../../../../../../workmach/j2me/media/graphics/geography/GeographicPathFinderHack3JavaLibraryMachM</module>-->
+        <module>../../GeographicPathFinderPriorityQueueJavaLibraryMachM</module>
+
+<!--        <module>../../GeographicPathFindingLibraryMachM</module>-->
+
+        <!--
+        ../../
+        -->
+
+        <module>../../PathFindingNodeCostPerformantJavaLibraryMachM</module><!--
+        <module>../../../../../../../workmach/j2me/media/graphics/geography/PathFindingNodeCostComplexJavaLibraryMachM</module>-->
+        
+<!--        <module>../../../../../../physics/FrictionJavaLibraryMachM</module>-->
+<!--    
+        <module>../StaticPathFindingRaceTrackJavaLibraryMachM</module>
+        <module>../DynamicPathFindingRaceTrackJavaLibraryMachM</module>
+-->
+
+<!--        <module>../RaceTrackGeographicMapLibraryMachM</module>-->
+        
+
+<!--        <module>../../../../../../../workmach/j2me/media/graphics/geography/map/DynamicPathFindingRaceTrackJavaLibrary_1_4_2MachM</module>-->
+        <!--
+        -->        
+        
+        <module>../BasicPlatformGeographicMapJavaLibraryMachM</module>
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+
+    </dependencies>
+
+</project>
+

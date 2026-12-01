@@ -1,0 +1,172 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass LineReader extends Object
+# jfield LineReader logUtil commonStrings fileName string index idFile idData
+var LineReader__sinit: i64 = 0;
+fun LineReader__clinit() i64 {
+    if ((LineReader__sinit != 0)) {
+        ret 0;
+    }
+    LineReader__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun LineReader__initFields(this: i64) i64 {
+    LineReader__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LineReader__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LineReader__uset_index(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LineReader__init_1(this: i64, p_fileName: i64) i64 {
+    var l_fileName: i64 = p_fileName;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LineReader__initFields(this);
+    for {
+        var l_bytes: i64 = jr_newArray(100000);
+        if ((jexc != 0)) {
+            brk;
+        }
+        LineReader__uset_fileName(this, l_fileName);
+        LineReader__uset_idFile(this, AbFileInputStream__new_1(l_fileName));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_read_1__hA(LineReader__uget_idFile(this), l_bytes);
+        if ((jexc != 0)) {
+            brk;
+        }
+        LineReader__uset_string(this, jr_newString1(l_bytes));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(LineReader__uget_logUtil(this), jr_concat(jr_literal(?jls_2eb4e75251da, "File: \0", 6), l_fileName), this, jr_literal(?jls_c573c0a734ed, "LineReader\0", 10), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LineReader__new_1(p_fileName: i64) i64 {
+    LineReader__clinit();
+    var this: i64 = jnew(jcid_LineReader, jsize_LineReader);
+    LineReader__init_1(this, p_fileName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LineReader__m_hasNext_0(this: i64) i64 {
+    for {
+        var l_nextIndex: i64 = jm_indexOf_2__hSI(LineReader__uget_string(this), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()), LineReader__uget_index(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((l_nextIndex == ((-1)))))) {
+            ret 0;
+        }
+        ret 1;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(LineReader__uget_logUtil(this), jgetf_EXCEPTION(LineReader__uget_commonStrings(this)), this, jr_literal(?jls_9aa995420d25, "hasNext\0", 7), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LineReader__m_next_0(this: i64) i64 {
+    for {
+        var l_nextIndex: i64 = jm_indexOf_2__hSI(LineReader__uget_string(this), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()), LineReader__uget_index(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((l_nextIndex == ((-1)))))) {
+            jthrow(Exception__new_1(jr_literal(?jls_93a84defb97b, "next() should have been called first\0", 36)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        var l_temp: i64 = jm_substring_2__hII(LineReader__uget_string(this), LineReader__uget_index(this), l_nextIndex);
+        if ((jexc != 0)) {
+            brk;
+        }
+        LineReader__uset_index(this, ji((l_nextIndex + 1)));
+        ret l_temp;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(LineReader__uget_logUtil(this), jgetf_EXCEPTION(LineReader__uget_commonStrings(this)), this, jr_literal(?jls_5dfc88df79e5, "next\0", 4), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_2eb4e75251da: i64 = 0;
+var jls_c573c0a734ed: i64 = 0;
+var jls_9aa995420d25: i64 = 0;
+var jls_93a84defb97b: i64 = 0;
+var jls_5dfc88df79e5: i64 = 0;
+

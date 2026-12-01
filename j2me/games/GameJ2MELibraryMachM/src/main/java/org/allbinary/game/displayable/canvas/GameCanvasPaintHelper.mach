@@ -1,0 +1,67 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass GameCanvasPaintHelper extends ProcessPaintable
+# jfield GameCanvasPaintHelper gameCanvas
+var GameCanvasPaintHelper__sinit: i64 = 0;
+fun GameCanvasPaintHelper__clinit() i64 {
+    if ((GameCanvasPaintHelper__sinit != 0)) {
+        ret 0;
+    }
+    GameCanvasPaintHelper__sinit = 1;
+    ProcessPaintable__clinit();
+    ret 0;
+    ret 0;
+}
+fun GameCanvasPaintHelper__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GameCanvasPaintHelper__init_1(this: i64, p_gameCanvas: i64) i64 {
+    var l_gameCanvas: i64 = p_gameCanvas;
+    ProcessPaintable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameCanvasPaintHelper__initFields(this);
+    GameCanvasPaintHelper__uset_gameCanvas(this, l_gameCanvas);
+    ret 0;
+    ret 0;
+}
+fun GameCanvasPaintHelper__new_1(p_gameCanvas: i64) i64 {
+    GameCanvasPaintHelper__clinit();
+    var this: i64 = jnew(jcid_GameCanvasPaintHelper, jsize_GameCanvasPaintHelper);
+    GameCanvasPaintHelper__init_1(this, p_gameCanvas);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GameCanvasPaintHelper__m_process_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GameCanvasPaintHelper__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    jm_draw_1__hO(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

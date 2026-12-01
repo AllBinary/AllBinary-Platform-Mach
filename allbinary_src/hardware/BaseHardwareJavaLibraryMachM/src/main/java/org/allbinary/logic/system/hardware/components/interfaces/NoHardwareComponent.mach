@@ -1,0 +1,83 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.hardware.components.interfaces
+# jclass NoHardwareComponent extends Object implements HardwareComponentInterface
+var NoHardwareComponent__sinit: i64 = 0;
+var NoHardwareComponent__sv_instance: i64 = 0;
+fun NoHardwareComponent__sget_instance() i64 {
+    NoHardwareComponent__clinit();
+    ret NoHardwareComponent__sv_instance;
+    ret 0;
+}
+fun NoHardwareComponent__sset_instance(v: i64) i64 {
+    NoHardwareComponent__clinit();
+    NoHardwareComponent__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun NoHardwareComponent__clinit() i64 {
+    if ((NoHardwareComponent__sinit != 0)) {
+        ret 0;
+    }
+    NoHardwareComponent__sinit = 1;
+    Object__clinit();
+    NoHardwareComponent__sv_instance = NoHardwareComponent__new_0();
+    ret 0;
+    ret 0;
+}
+fun NoHardwareComponent__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun NoHardwareComponent__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret NoHardwareComponent__initFields(this);
+    ret 0;
+}
+fun NoHardwareComponent__new_0() i64 {
+    NoHardwareComponent__clinit();
+    var this: i64 = jnew(jcid_NoHardwareComponent, jsize_NoHardwareComponent);
+    NoHardwareComponent__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun NoHardwareComponent__s_getInstance_0() i64 {
+    NoHardwareComponent__clinit();
+    ret NoHardwareComponent__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun NoHardwareComponent__m_compareTo_1__pO(this: i64, p_componentInterface: i64) i64 {
+    var l_componentInterface: i64 = p_componentInterface;
+    if (jt(jb((this == l_componentInterface)))) {
+        ret 1;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun NoHardwareComponent__m_toString_0(this: i64) i64 {
+    ret jgetf_NULL_STRING(StringUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+

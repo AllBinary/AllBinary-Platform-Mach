@@ -1,0 +1,271 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.style.css.property
+# jclass CssPropertyValues extends Object implements DomNodeInterface
+# jfield CssPropertyValues logUtil propertyValueVector
+var CssPropertyValues__sinit: i64 = 0;
+fun CssPropertyValues__clinit() i64 {
+    if ((CssPropertyValues__sinit != 0)) {
+        ret 0;
+    }
+    CssPropertyValues__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun CssPropertyValues__initFields(this: i64) i64 {
+    CssPropertyValues__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CssPropertyValues__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CssPropertyValues__initFields(this);
+    CssPropertyValues__uset_propertyValueVector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CssPropertyValues__new_0() i64 {
+    CssPropertyValues__clinit();
+    var this: i64 = jnew(jcid_CssPropertyValues, jsize_CssPropertyValues);
+    CssPropertyValues__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CssPropertyValues__init_1(this: i64, p_node: i64) i64 {
+    var l_node: i64 = p_node;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CssPropertyValues__initFields(this);
+    var l_indexPropertyValueHashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CssPropertyValues__uset_propertyValueVector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_cssPropertyNodeVector: i64 = DomSearchHelper__s_getAllNodes_2__hSU(jgetf_NAME(CssPropertyValueData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(CssPropertyValues__uget_logUtil(this), jr_concat(jr_literal(?jls_bd01eb1b8d3d, "Number Of Properties: \0", 22), jr_strOfLong(jm_size_0(l_cssPropertyNodeVector))), this, jr_literal(?jls_00eb4b11fc88, "CssProperties()\0", 15));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_size: i64 = jm_size_0(l_cssPropertyNodeVector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N70629: u1 = jtrue;
+        for {
+            if ((!jfirst_N70629)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N70629 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_cssPropertyValueNode: i64 = jm_get_1__hI(l_cssPropertyNodeVector, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_valueNode: i64 = DomSearchHelper__s_getNode_2__hSU(DomData__sget_VALUE(), jm_getChildNodes_0(l_cssPropertyValueNode));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_propertyValue: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0())))) {
+                jm_putF_3__hSOS(CssPropertyValues__uget_logUtil(this), jr_concat(jr_literal(?jls_244540686489, "Property Value: \0", 16), l_propertyValue), this, jr_literal(?jls_00eb4b11fc88, "CssProperties()\0", 15));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            var l_indexNode: i64 = DomSearchHelper__s_getNode_2__hSU(DomData__sget_INDEX(), jm_getChildNodes_0(l_cssPropertyValueNode));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_indexValue: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_indexNode);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_put_2__hSS(l_indexPropertyValueHashMap, l_indexValue, l_propertyValue);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size2: i64 = jm_size_0(jm_keySet_0(l_indexPropertyValueHashMap));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N71238: u1 = jtrue;
+        for {
+            if ((!jfirst_N71238)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N71238 = jfalse;
+            if ((!jt(jb((l_index < l_size2))))) {
+                brk;
+            }
+            var l_indexInt: i64 = Integer__new_1(l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_propertyValue: i64 = jm_get_1__hS(l_indexPropertyValueHashMap, jm_toString_0(l_indexInt));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_add_1__hS(CssPropertyValues__uget_propertyValueVector(this), l_propertyValue);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CssPropertyValues__new_1(p_node: i64) i64 {
+    CssPropertyValues__clinit();
+    var this: i64 = jnew(jcid_CssPropertyValues, jsize_CssPropertyValues);
+    CssPropertyValues__init_1(this, p_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CssPropertyValues__m_toHashMap_0(this: i64) i64 {
+    var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_cssPropertyValueData: i64 = CssPropertyValueData__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(CssPropertyValues__uget_propertyValueVector(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N71776: u1 = jtrue;
+        for {
+            if ((!jfirst_N71776)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N71776 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_value: i64 = jm_get_1__hI(CssPropertyValues__uget_propertyValueVector(this), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jgetf_NAME(l_cssPropertyValueData));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jgetf_BRACKET_OPEN(l_commonSeps));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_appendint_1__hI(l_stringBuffer, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jgetf_BRACKET_CLOSE(l_commonSeps));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_put_2__hSS(l_hashMap, jm_toString_0(l_stringBuffer), l_value);
+            if ((jexc != 0)) {
+                brk;
+            }
+            l_index = ji((l_index + 1));
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_hashMap;
+    ret 0;
+    ret 0;
+}
+fun CssPropertyValues__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        var l_hashMap: i64 = jm_toHashMap_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_putF_3__hSOS(CssPropertyValues__uget_logUtil(this), jr_concat(jr_literal(?jls_95054a29cfd5, "CssPropertyValues HashMap: \0", 27), jm_toString_0(l_hashMap)), this, jr_literal(?jls_b440facb88b8, "toXmlNode()\0", 11));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret ModDomHelper__s_createNameValueIndexNodes_4__hOUSO(l_document, jgetf_VALUES(CssPropertyData__s_getInstance_0()), jgetf_NAME(CssPropertyValueData__s_getInstance_0()), CssPropertyValues__uget_propertyValueVector(this));
+    ret 0;
+    ret 0;
+}
+var jls_bd01eb1b8d3d: i64 = 0;
+var jls_00eb4b11fc88: i64 = 0;
+var jls_244540686489: i64 = 0;
+var jls_95054a29cfd5: i64 = 0;
+var jls_b440facb88b8: i64 = 0;
+

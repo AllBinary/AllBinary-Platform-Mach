@@ -1,0 +1,271 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.text
+# jclass TextAnimation extends IndexedAnimation implements UpdateMyFontInterface
+# jfield TextAnimation updateMyFontProcessor myFontProcessor textArrayP anchor fontHeight offsetY textChangeListener
+var TextAnimation__sinit: i64 = 0;
+fun TextAnimation__clinit() i64 {
+    if ((TextAnimation__sinit != 0)) {
+        ret 0;
+    }
+    TextAnimation__sinit = 1;
+    IndexedAnimation__clinit();
+    ret 0;
+    ret 0;
+}
+fun TextAnimation__initFields(this: i64) i64 {
+    TextAnimation__uset_updateMyFontProcessor(this, UpdateMyFontProcessor__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TextAnimation__uset_myFontProcessor(this, TextAnimation__uget_updateMyFontProcessor(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TextAnimation__uset_textArrayP(this, jgetf_ONE_EMPTY_STRING_ARRAY(StringUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TextAnimation__uset_anchor(this, Anchor__sget_TOP_LEFT());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TextAnimation__uset_fontHeight(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TextAnimation__uset_offsetY(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TextAnimation__uset_textChangeListener(this, TextChangeListener__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TextAnimation__init_2(this: i64, p_text: i64, p_animationBehavior: i64) i64 {
+    var l_text: i64 = p_text;
+    var l_animationBehavior: i64 = p_animationBehavior;
+    IndexedAnimation__init_1(this, l_animationBehavior);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TextAnimation__initFields(this);
+    jm_setText_1__hS(this, l_text);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TextAnimation__new_2(p_text: i64, p_animationBehavior: i64) i64 {
+    TextAnimation__clinit();
+    var this: i64 = jnew(jcid_TextAnimation, jsize_TextAnimation);
+    TextAnimation__init_2(this, p_text, p_animationBehavior);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TextAnimation__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_font: i64 = jm_getFont_0(l_graphics);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TextAnimation__uset_fontHeight(this, jm_getHeight_0(l_font));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_adjustedFontHeight: i64 = jr_d2i(jd((0.0 - jf((jd((jf(jl2d(TextAnimation__uget_fontHeight(this))) * jf(jd(2.00)))))))));
+    val jtmp2: i64 = this;
+    var jif1: i64 = 0;
+    if (jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()))) {
+        jif1 = l_adjustedFontHeight;
+    } or {
+        jif1 = 0;
+    }
+    TextAnimation__uset_offsetY(jtmp2, jif1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_onMeasure_0(TextAnimation__uget_textChangeListener(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TextAnimation__uset_textChangeListener(this, TextChangeListener__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TextAnimation__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TextAnimation__m_nextFrame_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TextAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    jm_process_1__hO(TextAnimation__uget_myFontProcessor(this), l_graphics);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TextAnimation__m_paintXYNoUpdate_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jr_alen(TextAnimation__uget_textArrayP(this));
+    {
+        var l_index: i64 = 0;
+        var jfirst_N77363: u1 = jtrue;
+        for {
+            if ((!jfirst_N77363)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N77363 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            jm_drawString_4__hSIII(l_graphics, jr_aget(TextAnimation__uget_textArrayP(this), l_index), l_x, ji((ji((l_y + TextAnimation__uget_offsetY(this))) + (ji((l_index * TextAnimation__uget_fontHeight(this)))))), TextAnimation__uget_anchor(this));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TextAnimation__m_setTextWithOnMeasure_2__pSO(this: i64, p_text: i64, p_textChangeListener: i64) i64 {
+    var l_text: i64 = p_text;
+    var l_textChangeListener: i64 = p_textChangeListener;
+    jm_setText_1__hS(this, l_text);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TextAnimation__uset_textChangeListener(this, l_textChangeListener);
+    ret 0;
+    ret 0;
+}
+fun TextAnimation__m_setText_1__pS(this: i64, p_text: i64) i64 {
+    var l_text: i64 = p_text;
+    var l_list: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jm_length_0(l_text) > 0)))) {
+        var l_index: i64 = 0;
+        var l_startIndex: i64 = 0;
+        var l_endIndex: i64 = 0;
+        for (jt(jb((l_index >= 0)))) {
+            l_startIndex = l_index;
+            l_index = String__m_indexOfChar_2(l_text, 10, l_startIndex);
+            if ((jexc != 0)) {
+                brk;
+            }
+            l_endIndex = l_index;
+            if (jt(jb((l_index < 0)))) {
+                l_endIndex = jm_length_0(l_text);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            jm_add_1__hS(l_list, jm_substring_2__hII(l_text, l_startIndex, l_endIndex));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_index < 0)))) {
+                brk;
+            }
+            l_index = ji((l_index + 1));
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jb((jm_size_0(l_list) > 0)))) {
+        var l_textArray: i64 = jr_newArray(jm_size_0(l_list));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_size: i64 = jm_size_0(l_list);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N78436: u1 = jtrue;
+            for {
+                if ((!jfirst_N78436)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N78436 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                jr_aset(l_textArray, l_index, jm_get_1__hI(l_list, l_index));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        TextAnimation__uset_textArrayP(this, l_textArray);
+    } or {
+        TextAnimation__uset_textArrayP(this, jgetf_ONE_EMPTY_STRING_ARRAY(StringUtil__s_getInstance_0()));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    TextAnimation__uset_myFontProcessor(this, TextAnimation__uget_updateMyFontProcessor(this));
+    ret 0;
+    ret 0;
+}
+fun TextAnimation__m_getTextArray_0(this: i64) i64 {
+    ret TextAnimation__uget_textArrayP(this);
+    ret 0;
+    ret 0;
+}
+fun TextAnimation__m_getFontHeight_0(this: i64) i64 {
+    ret TextAnimation__uget_fontHeight(this);
+    ret 0;
+    ret 0;
+}
+

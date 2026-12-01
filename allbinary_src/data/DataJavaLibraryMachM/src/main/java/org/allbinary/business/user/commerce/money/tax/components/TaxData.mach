@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.tax.components
+# jclass TaxData extends Object
+var TaxData__sinit: i64 = 0;
+var TaxData__sv_NAME: i64 = 0;
+fun TaxData__sget_NAME() i64 {
+    TaxData__clinit();
+    ret TaxData__sv_NAME;
+    ret 0;
+}
+fun TaxData__sset_NAME(v: i64) i64 {
+    TaxData__clinit();
+    TaxData__sv_NAME = v;
+    ret v;
+    ret 0;
+}
+var TaxData__sv_RATE: i64 = 0;
+fun TaxData__sget_RATE() i64 {
+    TaxData__clinit();
+    ret TaxData__sv_RATE;
+    ret 0;
+}
+fun TaxData__sset_RATE(v: i64) i64 {
+    TaxData__clinit();
+    TaxData__sv_RATE = v;
+    ret v;
+    ret 0;
+}
+fun TaxData__clinit() i64 {
+    if ((TaxData__sinit != 0)) {
+        ret 0;
+    }
+    TaxData__sinit = 1;
+    Object__clinit();
+    TaxData__sv_NAME = jr_literal(?jls_8024d344135d, "TAX_NAME\0", 8);
+    TaxData__sv_RATE = jr_literal(?jls_0f07deade8f3, "TAX_RATE\0", 8);
+    ret 0;
+    ret 0;
+}
+fun TaxData__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TaxData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TaxData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TaxData__new_0() i64 {
+    TaxData__clinit();
+    var this: i64 = jnew(jcid_TaxData, jsize_TaxData);
+    TaxData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_8024d344135d: i64 = 0;
+var jls_0f07deade8f3: i64 = 0;
+

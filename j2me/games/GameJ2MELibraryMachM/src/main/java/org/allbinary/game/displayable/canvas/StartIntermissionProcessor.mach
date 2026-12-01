@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass StartIntermissionProcessor extends Processor
+# jfield StartIntermissionProcessor logUtil commonStrings gameCanvas WAIT
+var StartIntermissionProcessor__sinit: i64 = 0;
+fun StartIntermissionProcessor__clinit() i64 {
+    if ((StartIntermissionProcessor__sinit != 0)) {
+        ret 0;
+    }
+    StartIntermissionProcessor__sinit = 1;
+    Processor__clinit();
+    ret 0;
+    ret 0;
+}
+fun StartIntermissionProcessor__initFields(this: i64) i64 {
+    StartIntermissionProcessor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StartIntermissionProcessor__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StartIntermissionProcessor__uset_WAIT(this, 5000);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StartIntermissionProcessor__init_1(this: i64, p_gameCanvas: i64) i64 {
+    var l_gameCanvas: i64 = p_gameCanvas;
+    Processor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StartIntermissionProcessor__initFields(this);
+    StartIntermissionProcessor__uset_gameCanvas(this, l_gameCanvas);
+    ret 0;
+    ret 0;
+}
+fun StartIntermissionProcessor__new_1(p_gameCanvas: i64) i64 {
+    StartIntermissionProcessor__clinit();
+    var this: i64 = jnew(jcid_StartIntermissionProcessor, jsize_StartIntermissionProcessor);
+    StartIntermissionProcessor__init_1(this, p_gameCanvas);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun StartIntermissionProcessor__m_process_0(this: i64) i64 {
+    if (jt(jm_isElapsedTNT_1__hL(jm_getTimeDelayHelper_0(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this))), StartIntermissionProcessor__uget_WAIT(this)))) {
+        jm_putF_3__hSOS(StartIntermissionProcessor__uget_logUtil(this), jr_literal(?jls_ed200bf87e39, "Intermission End\0", 16), this, jgetf_PROCESS(StartIntermissionProcessor__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_setEnabled_1__hZ(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this)), 0);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_ed200bf87e39: i64 = 0;
+

@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info.template
+# jclass TransformInfoTemplateData extends Object
+# jfield TransformInfoTemplateData UNCRYPTED_EXTENSION ENCRYPTED_EXTENSION
+var TransformInfoTemplateData__sinit: i64 = 0;
+var TransformInfoTemplateData__sv_instance: i64 = 0;
+fun TransformInfoTemplateData__sget_instance() i64 {
+    TransformInfoTemplateData__clinit();
+    ret TransformInfoTemplateData__sv_instance;
+    ret 0;
+}
+fun TransformInfoTemplateData__sset_instance(v: i64) i64 {
+    TransformInfoTemplateData__clinit();
+    TransformInfoTemplateData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TransformInfoTemplateData__clinit() i64 {
+    if ((TransformInfoTemplateData__sinit != 0)) {
+        ret 0;
+    }
+    TransformInfoTemplateData__sinit = 1;
+    Object__clinit();
+    TransformInfoTemplateData__sv_instance = TransformInfoTemplateData__new_0();
+    ret 0;
+    ret 0;
+}
+fun TransformInfoTemplateData__initFields(this: i64) i64 {
+    TransformInfoTemplateData__uset_UNCRYPTED_EXTENSION(this, jr_literal(?jls_721a0766a88e, "xsl\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfoTemplateData__uset_ENCRYPTED_EXTENSION(this, jr_literal(?jls_c744aa12fd05, "abv\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformInfoTemplateData__s_getInstance_0() i64 {
+    TransformInfoTemplateData__clinit();
+    ret TransformInfoTemplateData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TransformInfoTemplateData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfoTemplateData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TransformInfoTemplateData__new_0() i64 {
+    TransformInfoTemplateData__clinit();
+    var this: i64 = jnew(jcid_TransformInfoTemplateData, jsize_TransformInfoTemplateData);
+    TransformInfoTemplateData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_721a0766a88e: i64 = 0;
+var jls_c744aa12fd05: i64 = 0;
+

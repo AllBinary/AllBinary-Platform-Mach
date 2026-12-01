@@ -1,0 +1,93 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage tags.workflow.processing.basic
+# jclass BasicWorkFlowTag extends StoreWorkFlowTag
+# jfield BasicWorkFlowTag logUtil
+var BasicWorkFlowTag__sinit: i64 = 0;
+fun BasicWorkFlowTag__clinit() i64 {
+    if ((BasicWorkFlowTag__sinit != 0)) {
+        ret 0;
+    }
+    BasicWorkFlowTag__sinit = 1;
+    StoreWorkFlowTag__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicWorkFlowTag__initFields(this: i64) i64 {
+    BasicWorkFlowTag__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicWorkFlowTag__init_0(this: i64) i64 {
+    StoreWorkFlowTag__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicWorkFlowTag__initFields(this);
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(BasicWorkFlowTag__uget_logUtil(this), jgetf_START(BasicWorkFlowTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicWorkFlowTag__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicWorkFlowTag__new_0() i64 {
+    BasicWorkFlowTag__clinit();
+    var this: i64 = jnew(jcid_BasicWorkFlowTag, jsize_BasicWorkFlowTag);
+    BasicWorkFlowTag__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicWorkFlowTag__m_doStartTag_0(this: i64) i64 {
+    for {
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(BasicWorkFlowTag__uget_logUtil(this), jgetf_START(BasicWorkFlowTag__uget_commonStrings(this)), this, jgetf_DO_START_TAG(BasicWorkFlowTag__uget_tagStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        jm_put_2__hSS(jm_getPropertiesHashMap_0(this), DynamicObjectData__sget_NAME(), jr_literal(?jls_c91e6728ea52, "workflows.template.data.BasicStoreWorkFlow\0", 42));
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret StoreWorkFlowTag__m_doStartTag_0(this);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(BasicWorkFlowTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret BasicWorkFlowTag__uget_SKIP_BODY(this);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_c91e6728ea52: i64 = 0;
+

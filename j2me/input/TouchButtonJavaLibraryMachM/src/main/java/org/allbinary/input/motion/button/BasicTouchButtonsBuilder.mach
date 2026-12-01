@@ -1,0 +1,127 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass BasicTouchButtonsBuilder extends BaseTouchInput
+# jfield BasicTouchButtonsBuilder logUtil
+var BasicTouchButtonsBuilder__sinit: i64 = 0;
+fun BasicTouchButtonsBuilder__clinit() i64 {
+    if ((BasicTouchButtonsBuilder__sinit != 0)) {
+        ret 0;
+    }
+    BasicTouchButtonsBuilder__sinit = 1;
+    BaseTouchInput__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicTouchButtonsBuilder__initFields(this: i64) i64 {
+    BasicTouchButtonsBuilder__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicTouchButtonsBuilder__init_0(this: i64) i64 {
+    BaseTouchInput__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret BasicTouchButtonsBuilder__initFields(this);
+    ret 0;
+}
+fun BasicTouchButtonsBuilder__new_0() i64 {
+    BasicTouchButtonsBuilder__clinit();
+    var this: i64 = jnew(jcid_BasicTouchButtonsBuilder, jsize_BasicTouchButtonsBuilder);
+    BasicTouchButtonsBuilder__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicTouchButtonsBuilder__m_getList_0(this: i64) i64 {
+    for {
+        jm_putF_3__hSOS(BasicTouchButtonsBuilder__uget_logUtil(this), jgetf_START(BasicTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicTouchButtonsBuilder__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_list: i64 = BasicArrayListD__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_commonButtons: i64 = CommonButtons__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_touchButtonLocationHelper: i64 = TouchButtonLocationHelper__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_basicTouchButtonCellPositionFactory: i64 = BasicTouchButtonCellPositionFactory__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_UP: i64 = TouchButton__s_createButton_6__hUUUUII(jgetf_UP(BasicTouchInputFactory__s_getInstance_0()), TouchButtonUpResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_SECOND_FROM_BOTTOM_LEFT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_DOWN: i64 = TouchButton__s_createButton_6__hUUUUII(jgetf_DOWN(BasicTouchInputFactory__s_getInstance_0()), TouchButtonDownResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_BOTTOM_LEFT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_LEFT: i64 = TouchButton__s_createButton_6__hUUUUII(jgetf_SPECIAL_BUTTON_FOUR(BasicTouchInputFactory__s_getInstance_0()), TouchButtonTurnLeftResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_BOTTOM_SECOND_FROM_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_RIGHT: i64 = TouchButton__s_createButton_6__hUUUUII(jgetf_SPECIAL_BUTTON_THREE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonTurnRightResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_BOTTOM_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hO(l_list, l_UP);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hO(l_list, l_LEFT);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hO(l_list, l_RIGHT);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hO(l_list, l_DOWN);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_list;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(BasicTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(BasicTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_GET_LIST(BasicTouchButtonsBuilder__uget_commonStrings(this)), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

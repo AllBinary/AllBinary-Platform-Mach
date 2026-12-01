@@ -1,0 +1,71 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2026 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.util
+# jclass ABHashtable extends Hashtable
+var ABHashtable__sinit: i64 = 0;
+fun ABHashtable__clinit() i64 {
+    if ((ABHashtable__sinit != 0)) {
+        ret 0;
+    }
+    ABHashtable__sinit = 1;
+    Hashtable__clinit();
+    ret 0;
+    ret 0;
+}
+fun ABHashtable__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ABHashtable__init_1(this: i64, p_initialCapacity: i64) i64 {
+    var l_initialCapacity: i64 = p_initialCapacity;
+    Hashtable__init_1(this, l_initialCapacity);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ABHashtable__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ABHashtable__new_1(p_initialCapacity: i64) i64 {
+    ABHashtable__clinit();
+    var this: i64 = jnew(jcid_ABHashtable, jsize_ABHashtable);
+    ABHashtable__init_1(this, p_initialCapacity);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ABHashtable__init_0(this: i64) i64 {
+    Hashtable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ABHashtable__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ABHashtable__new_0() i64 {
+    ABHashtable__clinit();
+    var this: i64 = jnew(jcid_ABHashtable, jsize_ABHashtable);
+    ABHashtable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+

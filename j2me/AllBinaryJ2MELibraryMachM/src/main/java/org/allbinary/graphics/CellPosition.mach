@@ -1,0 +1,122 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics
+# jclass CellPosition extends V
+# jfield CellPosition id column row
+var CellPosition__sinit: i64 = 0;
+fun CellPosition__clinit() i64 {
+    if ((CellPosition__sinit != 0)) {
+        ret 0;
+    }
+    CellPosition__sinit = 1;
+    V__clinit();
+    ret 0;
+    ret 0;
+}
+fun CellPosition__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun CellPosition__init_4(this: i64, p_column: i64, p_row: i64, p_columns: i64, p_rows: i64) i64 {
+    var l_column: i64 = p_column;
+    var l_row: i64 = p_row;
+    var l_columns: i64 = p_columns;
+    var l_rows: i64 = p_rows;
+    V__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CellPosition__initFields(this);
+    CellPosition__uset_column(this, l_column);
+    CellPosition__uset_row(this, l_row);
+    CellPosition__uset_id(this, ji(((ji((l_row * l_columns))) + l_column)));
+    ret 0;
+    ret 0;
+}
+fun CellPosition__new_4(p_column: i64, p_row: i64, p_columns: i64, p_rows: i64) i64 {
+    CellPosition__clinit();
+    var this: i64 = jnew(jcid_CellPosition, jsize_CellPosition);
+    CellPosition__init_4(this, p_column, p_row, p_columns, p_rows);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CellPosition__m_getColumn_0(this: i64) i64 {
+    ret CellPosition__uget_column(this);
+    ret 0;
+    ret 0;
+}
+fun CellPosition__m_getRow_0(this: i64) i64 {
+    ret CellPosition__uget_row(this);
+    ret 0;
+    ret 0;
+}
+fun CellPosition__m_toString_0(this: i64) i64 {
+    ret CellPosition__s_toStringColRow_2__hII(jm_getColumn_0(this), jm_getRow_0(this));
+    ret 0;
+    ret 0;
+}
+fun CellPosition__s_toStringCellPosition_1__pO(p_basicGeographicMapCellPosition: i64) i64 {
+    CellPosition__clinit();
+    var l_basicGeographicMapCellPosition: i64 = p_basicGeographicMapCellPosition;
+    ret CellPosition__s_toStringColRow_2__hII(jm_getColumn_0(l_basicGeographicMapCellPosition), jm_getRow_0(l_basicGeographicMapCellPosition));
+    ret 0;
+    ret 0;
+}
+fun CellPosition__s_toStringColRow_2__pII(p_i_column: i64, p_i_row: i64) i64 {
+    CellPosition__clinit();
+    var l_i_column: i64 = p_i_column;
+    var l_i_row: i64 = p_i_row;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_PARENTHESIS_OPEN(l_commonSeps));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_i_column);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_COMMA(l_commonSeps));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_i_row);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_PARENTHESIS_CLOSE(l_commonSeps));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+fun CellPosition__m_getId_0(this: i64) i64 {
+    ret CellPosition__uget_id(this);
+    ret 0;
+    ret 0;
+}
+

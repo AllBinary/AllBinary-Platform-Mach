@@ -1,0 +1,88 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass J2MEGameKey extends Input
+var J2MEGameKey__sinit: i64 = 0;
+fun J2MEGameKey__clinit() i64 {
+    if ((J2MEGameKey__sinit != 0)) {
+        ret 0;
+    }
+    J2MEGameKey__sinit = 1;
+    Input__clinit();
+    ret 0;
+    ret 0;
+}
+fun J2MEGameKey__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun J2MEGameKey__init_2(this: i64, p_key: i64, p_keyName: i64) i64 {
+    var l_key: i64 = p_key;
+    var l_keyName: i64 = p_keyName;
+    Input__init_2(this, l_key, l_keyName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    J2MEGameKey__initFields(this);
+    var l_id: i64 = jm_getId_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_id >= 0)))) {
+        var l_inputFactory: i64 = InputFactory__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_2__hIO(l_inputFactory, l_id, this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun J2MEGameKey__new_2(p_key: i64, p_keyName: i64) i64 {
+    J2MEGameKey__clinit();
+    var this: i64 = jnew(jcid_J2MEGameKey, jsize_J2MEGameKey);
+    J2MEGameKey__init_2(this, p_key, p_keyName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun J2MEGameKey__m_toString_0(this: i64) i64 {
+    ret jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_f329f73461ae, "J2MEGameKey: \0", 13)), Input__m_toString_0(this)));
+    ret 0;
+    ret 0;
+}
+fun J2MEGameKey__s_getString_1__pI(p_keyCode: i64) i64 {
+    J2MEGameKey__clinit();
+    var l_keyCode: i64 = p_keyCode;
+    var l_input: i64 = jm_getInstanceById_1__hI(InputFactory__s_getInstance_0(), l_keyCode);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_input != 0)))) {
+        ret jm_getName_0(l_input);
+    } or {
+        ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    }
+    ret 0;
+    ret 0;
+}
+var jls_f329f73461ae: i64 = 0;
+

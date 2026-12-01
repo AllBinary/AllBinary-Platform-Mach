@@ -1,0 +1,74 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass CanvasUtil extends Object
+var CanvasUtil__sinit: i64 = 0;
+fun CanvasUtil__clinit() i64 {
+    if ((CanvasUtil__sinit != 0)) {
+        ret 0;
+    }
+    CanvasUtil__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun CanvasUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun CanvasUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun CanvasUtil__new_0() i64 {
+    CanvasUtil__clinit();
+    var this: i64 = jnew(jcid_CanvasUtil, jsize_CanvasUtil);
+    CanvasUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CanvasUtil__s_getKeyName_1__pI(p_key: i64) i64 {
+    CanvasUtil__clinit();
+    var l_key: i64 = p_key;
+    var l_commonPhoneStrings: i64 = CommonPhoneStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_key == Canvas__sget_UP())))) {
+        ret jgetf_UP(l_commonPhoneStrings);
+    } or (jt(jb((l_key == Canvas__sget_DOWN())))) {
+        ret jgetf_DOWN(l_commonPhoneStrings);
+    } or (jt(jb((l_key == Canvas__sget_RIGHT())))) {
+        ret jgetf_RIGHT(l_commonPhoneStrings);
+    } or (jt(jb((l_key == Canvas__sget_LEFT())))) {
+        ret jgetf_LEFT(l_commonPhoneStrings);
+    } or (jt(jb((l_key == Canvas__sget_FIRE())))) {
+        ret jgetf_FIRE(l_commonPhoneStrings);
+    }
+    ret jr_literal(?jls_577e7ad484b4, "UNKNOWN KEY\0", 11);
+    ret 0;
+    ret 0;
+}
+var jls_577e7ad484b4: i64 = 0;
+

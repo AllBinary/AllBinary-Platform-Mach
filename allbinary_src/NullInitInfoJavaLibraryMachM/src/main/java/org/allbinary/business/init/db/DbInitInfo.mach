@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.init.db
+# jclass DbInitInfo extends DbConnectionInfo
+var DbInitInfo__sinit: i64 = 0;
+fun DbInitInfo__clinit() i64 {
+    if ((DbInitInfo__sinit != 0)) {
+        ret 0;
+    }
+    DbInitInfo__sinit = 1;
+    DbConnectionInfo__clinit();
+    ret 0;
+    ret 0;
+}
+fun DbInitInfo__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DbInitInfo__init_2(this: i64, p_initFileName: i64, p_read: i64) i64 {
+    var l_initFileName: i64 = p_initFileName;
+    var l_read: i64 = p_read;
+    DbConnectionInfo__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DbInitInfo__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun DbInitInfo__new_2(p_initFileName: i64, p_read: i64) i64 {
+    DbInitInfo__clinit();
+    var this: i64 = jnew(jcid_DbInitInfo, jsize_DbInitInfo);
+    DbInitInfo__init_2(this, p_initFileName, p_read);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DbInitInfo__m_getUrl_0(this: i64) i64 {
+    var l_url: i64 = DbConnectionInfo__m_getUrl_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PreLogUtil__s_put_3__hSOS(jr_concat(jr_literal(?jls_c67a4fb37edd, "Url: \0", 5), l_url), this, jr_literal(?jls_29abc4a41262, "getUrl\0", 6));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_url;
+    ret 0;
+    ret 0;
+}
+fun DbInitInfo__m_write_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DbInitInfo__m_load_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DbInitInfo__m_setHasRead_1__pZ(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    ret 0;
+    ret 0;
+}
+var jls_c67a4fb37edd: i64 = 0;
+var jls_29abc4a41262: i64 = 0;
+

@@ -1,0 +1,181 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score
+# jclass ScoreComparator extends Object implements RecordComparator
+# jfield ScoreComparator logUtil isHighestBest
+var ScoreComparator__sinit: i64 = 0;
+fun ScoreComparator__clinit() i64 {
+    if ((ScoreComparator__sinit != 0)) {
+        ret 0;
+    }
+    ScoreComparator__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ScoreComparator__initFields(this: i64) i64 {
+    ScoreComparator__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ScoreComparator__init_1(this: i64, p_isHighestBest: i64) i64 {
+    var l_isHighestBest: i64 = p_isHighestBest;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ScoreComparator__initFields(this);
+    ScoreComparator__uset_isHighestBest(this, l_isHighestBest);
+    ret 0;
+    ret 0;
+}
+fun ScoreComparator__new_1(p_isHighestBest: i64) i64 {
+    ScoreComparator__clinit();
+    var this: i64 = jnew(jcid_ScoreComparator, jsize_ScoreComparator);
+    ScoreComparator__init_1(this, p_isHighestBest);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ScoreComparator__m_getBestScore_0(this: i64) i64 {
+    var jif1: i64 = 0;
+    if (jt(ScoreComparator__uget_isHighestBest(this))) {
+        jif1 = Long__sget_MAX_VALUE();
+    } or {
+        jif1 = 0;
+    }
+    ret jif1;
+    ret 0;
+    ret 0;
+}
+fun ScoreComparator__m_compare_2__pAA(this: i64, p_recordOne: i64, p_recordTwo: i64) i64 {
+    var l_recordOne: i64 = p_recordOne;
+    var l_recordTwo: i64 = p_recordTwo;
+    var l_byteArrayInputStreamOne: i64 = ByteArrayInputStream__new_1(l_recordOne);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_inputStreamOne: i64 = DataInputStream__new_1(l_byteArrayInputStreamOne);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_byteArrayInputStreamTwo: i64 = ByteArrayInputStream__new_1(l_recordTwo);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_inputStreamTwo: i64 = DataInputStream__new_1(l_byteArrayInputStreamTwo);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_scoreOne: i64 = 0;
+    var l_scoreTwo: i64 = 0;
+    for {
+        jm_readUTF_0(l_inputStreamOne);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_readUTF_0(l_inputStreamTwo);
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_scoreOne = jm_readLong_0(l_inputStreamOne);
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_scoreTwo = jm_readLong_0(l_inputStreamTwo);
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_EOFException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(?jls_182773b331eb, "compare\0", 7), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (((jexc != 0) && (jr_catch(jcid_IOException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(?jls_182773b331eb, "compare\0", 7), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(?jls_182773b331eb, "compare\0", 7), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(ScoreComparator__uget_isHighestBest(this))) {
+        ret jm_getHighTooLow_2__hLL(this, l_scoreOne, l_scoreTwo);
+    } or {
+        ret jm_getLowTooHigh_2__hLL(this, l_scoreOne, l_scoreTwo);
+    }
+    ret 0;
+    ret 0;
+}
+fun ScoreComparator__m_getHighTooLow_2__pLL(this: i64, p_scoreOne: i64, p_scoreTwo: i64) i64 {
+    var l_scoreOne: i64 = p_scoreOne;
+    var l_scoreTwo: i64 = p_scoreTwo;
+    if (jt(jb((l_scoreOne > l_scoreTwo)))) {
+        ret RecordComparator__sget_PRECEDES();
+    } or (jt(jb((l_scoreOne < l_scoreTwo)))) {
+        ret RecordComparator__sget_FOLLOWS();
+    } or {
+        ret RecordComparator__sget_EQUIVALENT();
+    }
+    ret 0;
+    ret 0;
+}
+fun ScoreComparator__m_getLowTooHigh_2__pLL(this: i64, p_scoreOne: i64, p_scoreTwo: i64) i64 {
+    var l_scoreOne: i64 = p_scoreOne;
+    var l_scoreTwo: i64 = p_scoreTwo;
+    if (jt(jb((l_scoreOne < l_scoreTwo)))) {
+        ret RecordComparator__sget_PRECEDES();
+    } or (jt(jb((l_scoreOne > l_scoreTwo)))) {
+        ret RecordComparator__sget_FOLLOWS();
+    } or {
+        ret RecordComparator__sget_EQUIVALENT();
+    }
+    ret 0;
+    ret 0;
+}
+var jls_182773b331eb: i64 = 0;
+

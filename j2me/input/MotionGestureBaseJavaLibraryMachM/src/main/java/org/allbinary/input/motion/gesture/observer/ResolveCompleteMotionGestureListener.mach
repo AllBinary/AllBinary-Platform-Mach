@@ -1,0 +1,117 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.gesture.observer
+# jclass ResolveCompleteMotionGestureListener extends Object implements CompleteMotionGestureListenerInterface
+# jfield ResolveCompleteMotionGestureListener logUtil
+var ResolveCompleteMotionGestureListener__sinit: i64 = 0;
+fun ResolveCompleteMotionGestureListener__clinit() i64 {
+    if ((ResolveCompleteMotionGestureListener__sinit != 0)) {
+        ret 0;
+    }
+    ResolveCompleteMotionGestureListener__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ResolveCompleteMotionGestureListener__initFields(this: i64) i64 {
+    ResolveCompleteMotionGestureListener__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ResolveCompleteMotionGestureListener__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ResolveCompleteMotionGestureListener__initFields(this);
+    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(ResolveCompleteMotionGestureListener__uget_logUtil(this), jr_literal(?jls_fe170fc66860, "MotionGesture to CompleteMotionGesture Reciever\0", 47), this, jgetf_CONSTRUCTOR(l_commonStrings));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ResolveCompleteMotionGestureListener__new_0() i64 {
+    ResolveCompleteMotionGestureListener__clinit();
+    var this: i64 = jnew(jcid_ResolveCompleteMotionGestureListener, jsize_ResolveCompleteMotionGestureListener);
+    ResolveCompleteMotionGestureListener__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(this: i64, p_list: i64) i64 {
+    var l_list: i64 = p_list;
+    var l_configuration: i64 = MotionGestureConfigurationFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_commandActionsList: i64 = jm_getAssociateCommandActionsList_0(l_configuration);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_commandActionsList);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = ji((l_size - 1));
+        var jfirst_N69522: u1 = jtrue;
+        for {
+            if ((!jfirst_N69522)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N69522 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            var l_association: i64 = jr_aget(jgetf_objectArray(l_commandActionsList), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) == 1)))) {
+                var l_completeMotionGestureInputEvent: i64 = jm_getCommandAction_0(l_association);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_fe170fc66860: i64 = 0;
+

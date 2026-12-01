@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.cache
+# jclass BasicArrayListResetablePool extends AbstractArrayListPool
+var BasicArrayListResetablePool__sinit: i64 = 0;
+fun BasicArrayListResetablePool__clinit() i64 {
+    if ((BasicArrayListResetablePool__sinit != 0)) {
+        ret 0;
+    }
+    BasicArrayListResetablePool__sinit = 1;
+    AbstractArrayListPool__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicArrayListResetablePool__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun BasicArrayListResetablePool__init_1(this: i64, p_cacheableInterfaceFactoryInterface: i64) i64 {
+    var l_cacheableInterfaceFactoryInterface: i64 = p_cacheableInterfaceFactoryInterface;
+    AbstractArrayListPool__init_1(this, l_cacheableInterfaceFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicArrayListResetablePool__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun BasicArrayListResetablePool__new_1(p_cacheableInterfaceFactoryInterface: i64) i64 {
+    BasicArrayListResetablePool__clinit();
+    var this: i64 = jnew(jcid_BasicArrayListResetablePool, jsize_BasicArrayListResetablePool);
+    BasicArrayListResetablePool__init_1(this, p_cacheableInterfaceFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicArrayListResetablePool__m_clear_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun BasicArrayListResetablePool__m_remove_1__pO(this: i64, p_key: i64) i64 {
+    var l_key: i64 = p_key;
+    var l_size: i64 = jm_size_0(BasicArrayListResetablePool__uget_buffers(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_size > 0)))) {
+        ret jm_removeAt_1__hI(BasicArrayListResetablePool__uget_buffers(this), ji((l_size - 1)));
+    } or {
+        ret jm_getInstance_1__hO(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key);
+    }
+    ret 0;
+    ret 0;
+}
+

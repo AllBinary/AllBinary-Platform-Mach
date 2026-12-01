@@ -1,0 +1,359 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.displayable
+# jclass MyCanvas extends Canvas implements DisplayableInterface MyCommandInterface
+# jfield MyCanvas logUtil commonStrings canvasStrings stringUtil displayInfo name childNameList commandStack commandListener paused touchME
+var MyCanvas__sinit: i64 = 0;
+fun MyCanvas__clinit() i64 {
+    if ((MyCanvas__sinit != 0)) {
+        ret 0;
+    }
+    MyCanvas__sinit = 1;
+    Canvas__clinit();
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__initFields(this: i64) i64 {
+    MyCanvas__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MyCanvas__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MyCanvas__uset_canvasStrings(this, CanvasStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MyCanvas__uset_stringUtil(this, StringUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MyCanvas__uset_displayInfo(this, DisplayInfoSingleton__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MyCanvas__uset_commandListener(this, NullCommandListener__sget_NULL_COMMAND_LISTENER());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MyCanvas__uset_touchME(this, TouchJ2ME__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__init_2(this: i64, p_name: i64, p_childNameList: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_childNameList: i64 = p_childNameList;
+    Canvas__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MyCanvas__initFields(this);
+    jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jgetf_CONSTRUCTOR(MyCanvas__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(MyCanvas__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_update_2__hOS(MyCanvas__uget_displayInfo(this), this, jgetf_CONSTRUCTOR(MyCanvas__uget_canvasStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MyCanvas__uset_name(this, l_name);
+    MyCanvas__uset_childNameList(this, l_childNameList);
+    MyCanvas__uset_commandStack(this, jm_createStack_0(StdUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__new_2(p_name: i64, p_childNameList: i64) i64 {
+    MyCanvas__clinit();
+    var this: i64 = jnew(jcid_MyCanvas, jsize_MyCanvas);
+    MyCanvas__init_2(this, p_name, p_childNameList);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MyCanvas__m_getWidth_0(this: i64) i64 {
+    ret Canvas__m_getWidth_0(this);
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_getHeight_0(this: i64) i64 {
+    ret Canvas__m_getHeight_0(this);
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_setFullScreenMode_1__pZ(this: i64, p_mode: i64) i64 {
+    var l_mode: i64 = p_mode;
+    Canvas__m_setFullScreenMode_1__hZ(this, l_mode);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_update_2__hOS(MyCanvas__uget_displayInfo(this), this, jgetf_SET_FULL_SCREEN_MODE(MyCanvas__uget_canvasStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_sizeChanged_2__pII(this: i64, p_w: i64, p_h: i64) i64 {
+    var l_w: i64 = p_w;
+    var l_h: i64 = p_h;
+    jm_update_2__hOS(MyCanvas__uget_displayInfo(this), this, jgetf_SIZE_CHANGED(MyCanvas__uget_canvasStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_getCommandStack_0(this: i64) i64 {
+    ret MyCanvas__uget_commandStack(this);
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_isCommand_1__pO(this: i64, p_command: i64) i64 {
+    var l_command: i64 = p_command;
+    ret jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command);
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_addCommand_1__pO(this: i64, p_command: i64) i64 {
+    var l_command: i64 = p_command;
+    if (jt(jnot(jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command)))) {
+        jm_push_1__hO(MyCanvas__uget_commandStack(this), l_command);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        Canvas__m_addCommand_1__hO(this, l_command);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_removeCommand_1__pO(this: i64, p_command: i64) i64 {
+    var l_command: i64 = p_command;
+    jm_removeElement_1__hO(MyCanvas__uget_commandStack(this), l_command);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Canvas__m_removeCommand_1__hO(this, l_command);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_removeAllCommands_0(this: i64) i64 {
+    var l_size: i64 = jm_size_0(MyCanvas__uget_commandStack(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N80596: u1 = jtrue;
+        for {
+            if ((!jfirst_N80596)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N80596 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            Canvas__m_removeCommand_1__hO(this, jm_pop_0(MyCanvas__uget_commandStack(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_setCommandListener_1__pO(this: i64, p_l: i64) i64 {
+    var l_l: i64 = p_l;
+    Canvas__m_setCommandListener_1__hO(this, l_l);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MyCanvas__uset_commandListener(this, l_l);
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_getCustomCommandListener_0(this: i64) i64 {
+    ret MyCanvas__uget_commandListener(this);
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_isPaused_0(this: i64) i64 {
+    ret MyCanvas__uget_paused(this);
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_removePauseCommand_0(this: i64) i64 {
+    jm_removeCommand_1__hU(this, jgetf_PAUSE_COMMAND(MyCommandsFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_pause_0(this: i64) i64 {
+    jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_PAUSE(MyCanvas__uget_canvasStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_removePauseCommand_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_addCommand_1__hU(this, jgetf_RESUME_COMMAND(MyCommandsFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setPaused_1__hZ(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_unPause_0(this: i64) i64 {
+    jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_UN_PAUSE(MyCanvas__uget_canvasStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_removeCommand_1__hU(this, jgetf_RESUME_COMMAND(MyCommandsFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_addCommand_1__hU(this, jgetf_PAUSE_COMMAND(MyCommandsFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setPaused_1__hZ(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_process_0(this: i64) i64 {
+    jm_process_0(MyCanvas__uget_displayInfo(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_draw_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_hasChild_1__pO(this: i64, p_displayable: i64) i64 {
+    var l_displayable: i64 = p_displayable;
+    ret jm_contains_1__hS(MyCanvas__uget_childNameList(this), jgetf_name(l_displayable));
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_destroy_0(this: i64) i64 {
+    jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jr_literal(?jls_43094a1a080e, "Destroyed MyCanvas\0", 18), this, jr_literal(?jls_9ee3af2f989f, "destroy\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_setPaused_1__pZ(this: i64, p_isPaused: i64) i64 {
+    var l_isPaused: i64 = p_isPaused;
+    MyCanvas__uset_paused(this, l_isPaused);
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_keyPressedByDevice_2__pII(this: i64, p_keyCode: i64, p_deviceId: i64) i64 {
+    var l_keyCode: i64 = p_keyCode;
+    var l_deviceId: i64 = p_deviceId;
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_keyRepeatedByDevice_2__pII(this: i64, p_keyCode: i64, p_deviceId: i64) i64 {
+    var l_keyCode: i64 = p_keyCode;
+    var l_deviceId: i64 = p_deviceId;
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_keyReleasedByDevice_2__pII(this: i64, p_keyCode: i64, p_deviceId: i64) i64 {
+    var l_keyCode: i64 = p_keyCode;
+    var l_deviceId: i64 = p_deviceId;
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_pointerDragged_2__pII(this: i64, p_x: i64, p_y: i64) i64 {
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    jm_pointerDragged_2__hII(MyCanvas__uget_touchME(this), l_x, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_pointerPressed_2__pII(this: i64, p_x: i64, p_y: i64) i64 {
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    jm_pointerPressed_2__hII(MyCanvas__uget_touchME(this), l_x, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_pointerReleased_2__pII(this: i64, p_x: i64, p_y: i64) i64 {
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    jm_pointerReleased_2__hII(MyCanvas__uget_touchME(this), l_x, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvas__m_nextSong_3__pOII(this: i64, p_nextSongSound: i64, p_leftVolume: i64, p_rightVolume: i64) i64 {
+    var l_nextSongSound: i64 = p_nextSongSound;
+    var l_leftVolume: i64 = p_leftVolume;
+    var l_rightVolume: i64 = p_rightVolume;
+    ret 0;
+    ret 0;
+}
+var jls_43094a1a080e: i64 = 0;
+var jls_9ee3af2f989f: i64 = 0;
+

@@ -1,0 +1,62 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.form
+# jclass PlayersSingletonFactory extends Object
+var PlayersSingletonFactory__sinit: i64 = 0;
+var PlayersSingletonFactory__sv_total: i64 = 0;
+fun PlayersSingletonFactory__sget_total() i64 {
+    PlayersSingletonFactory__clinit();
+    ret PlayersSingletonFactory__sv_total;
+    ret 0;
+}
+fun PlayersSingletonFactory__sset_total(v: i64) i64 {
+    PlayersSingletonFactory__clinit();
+    PlayersSingletonFactory__sv_total = v;
+    ret v;
+    ret 0;
+}
+fun PlayersSingletonFactory__clinit() i64 {
+    if ((PlayersSingletonFactory__sinit != 0)) {
+        ret 0;
+    }
+    PlayersSingletonFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun PlayersSingletonFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun PlayersSingletonFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret PlayersSingletonFactory__initFields(this);
+    ret 0;
+}
+fun PlayersSingletonFactory__new_0() i64 {
+    PlayersSingletonFactory__clinit();
+    var this: i64 = jnew(jcid_PlayersSingletonFactory, jsize_PlayersSingletonFactory);
+    PlayersSingletonFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+

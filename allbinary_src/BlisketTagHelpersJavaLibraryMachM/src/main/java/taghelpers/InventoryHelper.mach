@@ -1,0 +1,202 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage taghelpers
+# jclass InventoryHelper extends TagHelper
+# jfield InventoryHelper logUtil basicItemData weblisketSession response request streetAddress id searchRequest
+var InventoryHelper__sinit: i64 = 0;
+fun InventoryHelper__clinit() i64 {
+    if ((InventoryHelper__sinit != 0)) {
+        ret 0;
+    }
+    InventoryHelper__sinit = 1;
+    TagHelper__clinit();
+    ret 0;
+    ret 0;
+}
+fun InventoryHelper__initFields(this: i64) i64 {
+    InventoryHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InventoryHelper__uset_basicItemData(this, BasicItemData__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InventoryHelper__init_2(this: i64, p_propertiesHashMap: i64, p_pageContext: i64) i64 {
+    var l_propertiesHashMap: i64 = p_propertiesHashMap;
+    var l_pageContext: i64 = p_pageContext;
+    TagHelper__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InventoryHelper__initFields(this);
+    InventoryHelper__uset_response(this, jm_getResponse_0(l_pageContext));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InventoryHelper__uset_request(this, jm_getRequest_0(l_pageContext));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_storeName: i64 = jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_xslFile: i64 = jm_get_1__hS(l_propertiesHashMap, jgetf_TEMPLATEFILENAME(TransformInfoData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_storeName != 0)))) {
+        var l_storeFrontInterface: i64 = StoreFrontFactory__s_getInstance_1__hS(l_storeName);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_contentType: i64 = jm_get_1__hO(AcceptableResponseGenerator__s_getInstance_0(), InventoryHelper__uget_request(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_searchParams: i64 = SearchParams__new_1(InventoryHelper__uget_request(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        InventoryHelper__uset_searchRequest(this, SearchRequest__new_6(l_storeFrontInterface, l_searchParams, l_xslFile, l_contentType, l_propertiesHashMap, l_pageContext));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    jm_getFormData_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InventoryHelper__new_2(p_propertiesHashMap: i64, p_pageContext: i64) i64 {
+    InventoryHelper__clinit();
+    var this: i64 = jnew(jcid_InventoryHelper, jsize_InventoryHelper);
+    InventoryHelper__init_2(this, p_propertiesHashMap, p_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InventoryHelper__m_getFormData_0(this: i64) i64 {
+    InventoryHelper__uset_id(this, jm_getParameter_1__hS(InventoryHelper__uget_request(this), jgetf_ID(InventoryHelper__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InventoryHelper__m_viewSummary_0(this: i64) i64 {
+    for {
+        var l_inventoryViewSearchInterface: i64 = InventoryViewFactory__s_getInstance_1__hO(InventoryHelper__uget_searchRequest(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_result: i64 = jm_getProduct_1__hS(l_inventoryViewSearchInterface, InventoryHelper__uget_id(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(InventoryHelper__uget_logUtil(this), jr_literal(?jls_0979ce6f0406, "Successfull Inventory View Summary\0", 34), this, jr_literal(?jls_253828a9a2ac, "viewSummary()\0", 13));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_e050777355fb, "Failed to View Summary\0", 22);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(InventoryHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryHelper__uget_commonStrings(this)), this, jr_literal(?jls_253828a9a2ac, "viewSummary()\0", 13), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret jr_concat(jr_concat(jr_concat(jr_concat(l_error, jr_literal(?jls_a76142dae164, "<br>\0", 4)), jr_literal(?jls_d34b7deecc8e, "Exception: \0", 11)), jr_strOf(l_e)), jr_literal(?jls_a76142dae164, "<br>\0", 4));
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InventoryHelper__m_search_0(this: i64) i64 {
+    for {
+        var l_stringUtil: i64 = StringUtil__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_keywords: i64 = jm_get_1__hS(jm_get_0(jm_getParams_0(InventoryHelper__uget_searchRequest(this))), jgetf_KEYWORDS(InventoryHelper__uget_basicItemData(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((jt(jb((l_keywords == 0))) || jt(jb((jm_compareTo_1__hS(l_keywords, jgetf_EMPTY_STRING(l_stringUtil)) == 0))))))) {
+            ret jr_literal(?jls_32d185be33dc, "Please enter a keyword in the search field above the Search button.\0", 67);
+        }
+        var l_inventoryViewSearchInterface: i64 = InventoryViewFactory__s_getInstance_1__hO(InventoryHelper__uget_searchRequest(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_result: i64 = jm_searchSingleDynamicPage_0(l_inventoryViewSearchInterface);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(InventoryHelper__uget_logUtil(this), jr_literal(?jls_4909fc880cab, "Successful Inventory Dynamic Search\0", 35), this, jr_literal(?jls_5973dd7f473b, "searchSingleDynamicPage()\0", 25));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_314483ffc260, "Failed to search Inventory by keyword\0", 37);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(InventoryHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryHelper__uget_commonStrings(this)), this, jr_literal(?jls_5973dd7f473b, "searchSingleDynamicPage()\0", 25), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret jr_concat(jr_concat(jr_concat(jr_concat(l_error, jr_literal(?jls_a76142dae164, "<br>\0", 4)), jr_literal(?jls_d34b7deecc8e, "Exception: \0", 11)), jr_strOf(l_e)), jr_literal(?jls_a76142dae164, "<br>\0", 4));
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_0979ce6f0406: i64 = 0;
+var jls_253828a9a2ac: i64 = 0;
+var jls_e050777355fb: i64 = 0;
+var jls_a76142dae164: i64 = 0;
+var jls_d34b7deecc8e: i64 = 0;
+var jls_32d185be33dc: i64 = 0;
+var jls_4909fc880cab: i64 = 0;
+var jls_5973dd7f473b: i64 = 0;
+var jls_314483ffc260: i64 = 0;
+

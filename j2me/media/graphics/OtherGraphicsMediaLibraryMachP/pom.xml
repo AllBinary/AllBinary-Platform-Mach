@@ -1,0 +1,87 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherGraphicsMediaLibraryPMach</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherGraphicsMediaLibraryPMach</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../graphics/animation/vector/VectorAnimationBaseJavaLibraryMachM</module>
+
+        <module>../../graphics/animation/vector/VectorAnimationJ2MEJavaLibraryMachM</module>
+        <module>../../graphics/animation/vector/VectorAnimationJavaLibraryMachM</module>
+
+        <module>../../graphics/VectorJavaLibraryMachM</module>
+
+        <module>../../graphics/BoundsJavaLibraryMachM</module>
+
+        <module>../../../../graphics/opengl/OpenGLESNullImageJavaLibraryMachM</module>
+        <module>../../../../graphics/opengl/OpenGLESNullImageJ2MEJavaLibraryMachM</module>
+
+        <module>../../graphics/animation/image/AllBinaryImageAnimationJavaLibraryMachM</module>
+        <module>../../graphics/animation/sprite/AllBinarySpriteAnimationJavaLibraryMachM</module>
+
+        <!--
+        ../../
+        <module>../../../../../workmach/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimationJavaLibraryMachM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../../workmach/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimation2JavaLibraryMachM</module>
+        -->
+
+        <module>../../graphics/animation/image/ImageJ2MEJavaLibraryMachM</module>
+        <!--
+        <module>../../graphics/animation/image/ImageHTMLJavaLibraryMachM</module>
+        -->
+        <!--<module>../../graphics/animation/image/ImageJ2SEJavaLibraryMachM</module>-->
+        <!--
+        <module>../../graphics/animation/image/ImageAndroidJavaLibraryMachM</module>
+        -->
+        <!--
+        <module>../../graphics/animation/image/ImageSwtJ2SEJavaLibraryMachM</module>
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../../workmach/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryMachM</module>
+        <module>../../graphics/layer/AllBinaryTiledLayerJavaLibraryMachM</module>
+        -->
+
+        <!-- Not used in Platform Libraries -->
+        <module>../../graphics/GraphicsBasicImageJavaLibraryMachM</module>
+        <!--
+        -->
+        <module>../../graphics/animation/image/AllBinaryImageAnimationRotationJavaLibraryMachM</module>
+
+    </modules>
+
+</project>
+

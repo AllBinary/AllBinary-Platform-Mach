@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.item
+# jclass ItemData extends Object
+var ItemData__sinit: i64 = 0;
+var ItemData__sv_ITEM: i64 = 0;
+fun ItemData__sget_ITEM() i64 {
+    ItemData__clinit();
+    ret ItemData__sv_ITEM;
+    ret 0;
+}
+fun ItemData__sset_ITEM(v: i64) i64 {
+    ItemData__clinit();
+    ItemData__sv_ITEM = v;
+    ret v;
+    ret 0;
+}
+fun ItemData__clinit() i64 {
+    if ((ItemData__sinit != 0)) {
+        ret 0;
+    }
+    ItemData__sinit = 1;
+    Object__clinit();
+    ItemData__sv_ITEM = jr_literal(?jls_22f88ef34990, "ITEM\0", 4);
+    ret 0;
+    ret 0;
+}
+fun ItemData__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ItemData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ItemData__initFields(this);
+    ret 0;
+}
+fun ItemData__new_0() i64 {
+    ItemData__clinit();
+    var this: i64 = jnew(jcid_ItemData, jsize_ItemData);
+    ItemData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_22f88ef34990: i64 = 0;
+

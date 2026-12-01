@@ -1,0 +1,175 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage taghelpers
+# jclass ViewHelper extends Object implements TransformInterface
+# jfield ViewHelper logUtil commonStrings abeClientInformation componentInterface NO_TYPE
+var ViewHelper__sinit: i64 = 0;
+fun ViewHelper__clinit() i64 {
+    if ((ViewHelper__sinit != 0)) {
+        ret 0;
+    }
+    ViewHelper__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ViewHelper__initFields(this: i64) i64 {
+    ViewHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ViewHelper__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ViewHelper__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ViewHelper__uset_NO_TYPE(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ViewHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    var l_pageContext: i64 = p_pageContext;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ViewHelper__initFields(this);
+    ViewHelper__uset_componentInterface(this, jm_getInstance_3__hOOO(TransformFactory__s_getInstance_0(), ViewHelper__uget_abeClientInformation(this), l_hashMap, l_pageContext));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ViewHelper__new_2(p_hashMap: i64, p_pageContext: i64) i64 {
+    ViewHelper__clinit();
+    var this: i64 = jnew(jcid_ViewHelper, jsize_ViewHelper);
+    ViewHelper__init_2(this, p_hashMap, p_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ViewHelper__m_getTypeId_0(this: i64) i64 {
+    ret ViewHelper__uget_NO_TYPE(this);
+    ret 0;
+    ret 0;
+}
+fun ViewHelper__m_view_0(this: i64) i64 {
+    for {
+        ret jm_view_0(ViewHelper__uget_componentInterface(this));
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_025cd6d5e715, "Failed to View: \0", 16);
+        if (jt(jb((ViewHelper__uget_componentInterface(this) != 0)))) {
+            l_error = jr_concat(l_error, jr_classNameOf(ViewHelper__uget_componentInterface(this)));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        } or {
+            l_error = jr_concat(l_error, jr_literal(?jls_e10304b0dc2b, "Unknown\0", 7));
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(ViewHelper__uget_logUtil(this), jgetf_EXCEPTION(ViewHelper__uget_commonStrings(this)), this, jr_literal(?jls_ec378f1e691a, "view()\0", 6), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ViewHelper__m_toXmlDoc_0(this: i64) i64 {
+    for {
+        jthrow(Exception__new_1(jr_concat(jr_literal(?jls_7fd80cf6c6c9, "Hmm: \0", 5), jr_strOf(jm_getDoc_0(jm_getTransformDocumentInterface_0(ViewHelper__uget_componentInterface(this)))))));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_025cd6d5e715, "Failed to View: \0", 16);
+        if (jt(jb((ViewHelper__uget_componentInterface(this) != 0)))) {
+            l_error = jr_concat(l_error, jr_classNameOf(ViewHelper__uget_componentInterface(this)));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        } or {
+            l_error = jr_concat(l_error, jr_literal(?jls_e10304b0dc2b, "Unknown\0", 7));
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(ViewHelper__uget_logUtil(this), jgetf_EXCEPTION(ViewHelper__uget_commonStrings(this)), this, jr_literal(?jls_ec378f1e691a, "view()\0", 6), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ViewHelper__m_getViewObject_0(this: i64) i64 {
+    ret ViewHelper__uget_componentInterface(this);
+    ret 0;
+    ret 0;
+}
+fun ViewHelper__m_getTransformInfoInterface_0(this: i64) i64 {
+    ret jm_getTransformInfoInterface_0(ViewHelper__uget_componentInterface(this));
+    ret 0;
+    ret 0;
+}
+fun ViewHelper__m_getTransformDocumentInterface_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun ViewHelper__m_setTransformDocumentInterface_1__pO(this: i64, p_viewDocumentInterface: i64) i64 {
+    var l_viewDocumentInterface: i64 = p_viewDocumentInterface;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+var jls_025cd6d5e715: i64 = 0;
+var jls_e10304b0dc2b: i64 = 0;
+var jls_ec378f1e691a: i64 = 0;
+var jls_7fd80cf6c6c9: i64 = 0;
+

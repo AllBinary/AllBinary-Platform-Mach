@@ -1,0 +1,148 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score
+# jclass HighScores extends Object implements HighScoresInterface
+# jfield HighScores orderedHighScoresList name heading columnOneHeading columnTwoHeading
+var HighScores__sinit: i64 = 0;
+fun HighScores__clinit() i64 {
+    if ((HighScores__sinit != 0)) {
+        ret 0;
+    }
+    HighScores__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun HighScores__initFields(this: i64) i64 {
+    HighScores__uset_orderedHighScoresList(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HighScores__uset_columnOneHeading(this, jr_literal(?jls_b7f7e23d9bf7, "Name\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HighScores__init_3(this: i64, p_name: i64, p_heading: i64, p_columnTwoHeading: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_heading: i64 = p_heading;
+    var l_columnTwoHeading: i64 = p_columnTwoHeading;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HighScores__initFields(this);
+    HighScores__uset_name(this, l_name);
+    HighScores__uset_heading(this, l_heading);
+    HighScores__uset_columnTwoHeading(this, l_columnTwoHeading);
+    ret 0;
+    ret 0;
+}
+fun HighScores__new_3(p_name: i64, p_heading: i64, p_columnTwoHeading: i64) i64 {
+    HighScores__clinit();
+    var this: i64 = jnew(jcid_HighScores, jsize_HighScores);
+    HighScores__init_3(this, p_name, p_heading, p_columnTwoHeading);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun HighScores__m_setList_1__pO(this: i64, p_orderedHighScoresList: i64) i64 {
+    var l_orderedHighScoresList: i64 = p_orderedHighScoresList;
+    HighScores__uset_orderedHighScoresList(this, l_orderedHighScoresList);
+    ret 0;
+    ret 0;
+}
+fun HighScores__m_getList_0(this: i64) i64 {
+    ret HighScores__uget_orderedHighScoresList(this);
+    ret 0;
+    ret 0;
+}
+fun HighScores__m_getName_0(this: i64) i64 {
+    ret HighScores__uget_name(this);
+    ret 0;
+    ret 0;
+}
+fun HighScores__m_getTotal_0(this: i64) i64 {
+    ret jm_size_0(jm_getList_0(this));
+    ret 0;
+    ret 0;
+}
+fun HighScores__m_addHighScore_1__pO(this: i64, p_newHighScore: i64) i64 {
+    var l_newHighScore: i64 = p_newHighScore;
+    jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HighScores__m_getHeading_0(this: i64) i64 {
+    ret HighScores__uget_heading(this);
+    ret 0;
+    ret 0;
+}
+fun HighScores__m_getColumnOneHeading_0(this: i64) i64 {
+    ret HighScores__uget_columnOneHeading(this);
+    ret 0;
+    ret 0;
+}
+fun HighScores__m_getColumnTwoHeading_0(this: i64) i64 {
+    ret HighScores__uget_columnTwoHeading(this);
+    ret 0;
+    ret 0;
+}
+fun HighScores__m_isBestScore_1__pO(this: i64, p_newHighScore: i64) i64 {
+    var l_newHighScore: i64 = p_newHighScore;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun HighScores__m_toString_0(this: i64) i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_6b76f3a159d1, "HighScores: \0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, HighScores__uget_heading(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_size_0(HighScores__uget_orderedHighScoresList(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_b7f7e23d9bf7: i64 = 0;
+var jls_6b76f3a159d1: i64 = 0;
+

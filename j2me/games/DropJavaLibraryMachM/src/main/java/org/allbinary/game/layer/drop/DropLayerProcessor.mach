@@ -1,0 +1,118 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.drop
+# jclass DropLayerProcessor extends BasicLayerProcessor
+var DropLayerProcessor__sinit: i64 = 0;
+var DropLayerProcessor__sv_LAYER_PROCESSOR: i64 = 0;
+fun DropLayerProcessor__sget_LAYER_PROCESSOR() i64 {
+    DropLayerProcessor__clinit();
+    ret DropLayerProcessor__sv_LAYER_PROCESSOR;
+    ret 0;
+}
+fun DropLayerProcessor__sset_LAYER_PROCESSOR(v: i64) i64 {
+    DropLayerProcessor__clinit();
+    DropLayerProcessor__sv_LAYER_PROCESSOR = v;
+    ret v;
+    ret 0;
+}
+fun DropLayerProcessor__clinit() i64 {
+    if ((DropLayerProcessor__sinit != 0)) {
+        ret 0;
+    }
+    DropLayerProcessor__sinit = 1;
+    BasicLayerProcessor__clinit();
+    DropLayerProcessor__sv_LAYER_PROCESSOR = DropLayerProcessor__new_0();
+    ret 0;
+    ret 0;
+}
+fun DropLayerProcessor__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DropLayerProcessor__init_0(this: i64) i64 {
+    BasicLayerProcessor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DropLayerProcessor__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun DropLayerProcessor__new_0() i64 {
+    DropLayerProcessor__clinit();
+    var this: i64 = jnew(jcid_DropLayerProcessor, jsize_DropLayerProcessor);
+    DropLayerProcessor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DropLayerProcessor__s_getInstance_0() i64 {
+    DropLayerProcessor__clinit();
+    ret DropLayerProcessor__sget_LAYER_PROCESSOR();
+    ret 0;
+    ret 0;
+}
+fun DropLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 {
+    var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    var l_list: i64 = jm_getList_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_layerInterface: i64 = 0;
+    var l_dropLayerInterface: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N70131: u1 = jtrue;
+        for {
+            if ((!jfirst_N70131)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N70131 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_layerInterface = jr_aget(jgetf_objectArray(l_list), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            l_dropLayerInterface = l_layerInterface;
+            l_layerInterface = jm_getDroppedLayer_0(l_dropLayerInterface);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_clear_0(l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

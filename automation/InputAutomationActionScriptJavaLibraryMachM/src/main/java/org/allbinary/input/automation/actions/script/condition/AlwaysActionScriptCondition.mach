@@ -1,0 +1,229 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition
+# jclass AlwaysActionScriptCondition extends BasicProfileActionScriptCondition implements AlwaysActionScriptConditionInterface
+# jfield AlwaysActionScriptCondition logUtil alwaysActionScriptConditionJPanel isOn
+var AlwaysActionScriptCondition__sinit: i64 = 0;
+var AlwaysActionScriptCondition__sv_NAME: i64 = 0;
+fun AlwaysActionScriptCondition__sget_NAME() i64 {
+    AlwaysActionScriptCondition__clinit();
+    ret AlwaysActionScriptCondition__sv_NAME;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__sset_NAME(v: i64) i64 {
+    AlwaysActionScriptCondition__clinit();
+    AlwaysActionScriptCondition__sv_NAME = v;
+    ret v;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__clinit() i64 {
+    if ((AlwaysActionScriptCondition__sinit != 0)) {
+        ret 0;
+    }
+    AlwaysActionScriptCondition__sinit = 1;
+    BasicProfileActionScriptCondition__clinit();
+    AlwaysActionScriptCondition__sv_NAME = jr_literal(?jls_200f81bf7f1b, "Always On/Off\0", 13);
+    ret 0;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__initFields(this: i64) i64 {
+    AlwaysActionScriptCondition__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__init_1(this: i64, p_node: i64) i64 {
+    var l_node: i64 = p_node;
+    BasicProfileActionScriptCondition__init_2(this, AlwaysActionScriptCondition__sget_NAME(), l_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AlwaysActionScriptCondition__initFields(this);
+    var l_actionNode: i64 = DomSearchHelper__s_getNode_2__hSU(AlwaysActionScriptConditionData__sget_NAME(), jm_getChildNodes_0(l_node));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_actionNode != 0)))) {
+        var l_nodeList: i64 = jm_getChildNodes_0(l_actionNode);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N70228: u1 = jtrue;
+            for {
+                if ((!jfirst_N70228)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N70228 = jfalse;
+                if ((!jt(jb((l_index < jm_getLength_0(l_nodeList)))))) {
+                    brk;
+                }
+                var l_childNode: i64 = jm_item_1__hI(l_nodeList, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), AlwaysActionScriptConditionData__sget_IS_ON()) == 0)))) {
+                    var l_booleanString: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_setIsOn_1__hZ(this, jm_booleanValue_0(Boolean__new_1(l_booleanString)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                } or {
+                    jthrow(Exception__new_1(jr_literal(?jls_99bb21c3d6de, "Action Script Condition Unknown Node\0", 36)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_20ceefd04be3, "Action Script Condition Node Null\0", 33)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    jm_init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__new_1(p_node: i64) i64 {
+    AlwaysActionScriptCondition__clinit();
+    var this: i64 = jnew(jcid_AlwaysActionScriptCondition, jsize_AlwaysActionScriptCondition);
+    AlwaysActionScriptCondition__init_1(this, p_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__init_0(this: i64) i64 {
+    BasicProfileActionScriptCondition__init_1(this, AlwaysActionScriptCondition__sget_NAME());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AlwaysActionScriptCondition__initFields(this);
+    jm_init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__new_0() i64 {
+    AlwaysActionScriptCondition__clinit();
+    var this: i64 = jnew(jcid_AlwaysActionScriptCondition, jsize_AlwaysActionScriptCondition);
+    AlwaysActionScriptCondition__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__m_init_0(this: i64) i64 {
+    AlwaysActionScriptCondition__uset_alwaysActionScriptConditionJPanel(this, AlwaysActionScriptConditionJPanel__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__m_isIsOn_0(this: i64) i64 {
+    ret AlwaysActionScriptCondition__uget_isOn(this);
+    ret 0;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__m_setIsOn_1__pZ(this: i64, p_isOn: i64) i64 {
+    var l_isOn: i64 = p_isOn;
+    AlwaysActionScriptCondition__uset_isOn(this, l_isOn);
+    ret 0;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__m_showDialog_0(this: i64) i64 {
+    jm_setVisible_1__hZ(jm_getAlwaysActionJDialog_0(AlwaysActionScriptCondition__uget_alwaysActionScriptConditionJPanel(this)), 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__m_toHashMap_0(this: i64) i64 {
+    var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, AlwaysActionScriptConditionData__sget_IS_ON(), jr_strOfBool(jm_isIsOn_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(AlwaysActionScriptCondition__uget_logUtil(this), jr_concat(jr_literal(?jls_dcccef5222f4, "HashMap: \0", 9), jm_toString_0(l_hashMap)), this, jr_literal(?jls_9728e68fdea2, "toHashMap()\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_hashMap;
+    ret 0;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    var l_node: i64 = BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this, l_document);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, AlwaysActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_node;
+    ret 0;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__m_shouldProcess_1__pO(this: i64, p_frame: i64) i64 {
+    var l_frame: i64 = p_frame;
+    if (jt(jm_isIsOn_0(this))) {
+        ret BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this, l_frame);
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun AlwaysActionScriptCondition__m_log_0(this: i64) i64 {
+    jm_putF_3__hSOS(AlwaysActionScriptCondition__uget_logUtil(this), jr_concat(jr_literal(?jls_54b015e4816f, "Is On: \0", 7), jr_strOfBool(jm_isIsOn_0(this))), this, jr_literal(?jls_ad18587a4d02, "log\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_200f81bf7f1b: i64 = 0;
+var jls_99bb21c3d6de: i64 = 0;
+var jls_20ceefd04be3: i64 = 0;
+var jls_dcccef5222f4: i64 = 0;
+var jls_9728e68fdea2: i64 = 0;
+var jls_54b015e4816f: i64 = 0;
+var jls_ad18587a4d02: i64 = 0;
+

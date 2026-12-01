@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonFireResource extends TouchButtonResource
+var TouchButtonFireResource__sinit: i64 = 0;
+var TouchButtonFireResource__sv_instance: i64 = 0;
+fun TouchButtonFireResource__sget_instance() i64 {
+    TouchButtonFireResource__clinit();
+    ret TouchButtonFireResource__sv_instance;
+    ret 0;
+}
+fun TouchButtonFireResource__sset_instance(v: i64) i64 {
+    TouchButtonFireResource__clinit();
+    TouchButtonFireResource__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TouchButtonFireResource__clinit() i64 {
+    if ((TouchButtonFireResource__sinit != 0)) {
+        ret 0;
+    }
+    TouchButtonFireResource__sinit = 1;
+    TouchButtonResource__clinit();
+    TouchButtonFireResource__sv_instance = TouchButtonFireResource__new_0();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonFireResource__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TouchButtonFireResource__s_getInstance_0() i64 {
+    TouchButtonFireResource__clinit();
+    ret TouchButtonFireResource__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonFireResource__init_0(this: i64) i64 {
+    TouchButtonResource__init_2(this, jr_literal(?jls_0adc8c2393b1, "/touch_button_fire_64_by_64.png\0", 31), jr_literal(?jls_d3d45561eb80, "/touch_button_fire_hint_64_by_64.png\0", 36));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonFireResource__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TouchButtonFireResource__new_0() i64 {
+    TouchButtonFireResource__clinit();
+    var this: i64 = jnew(jcid_TouchButtonFireResource, jsize_TouchButtonFireResource);
+    TouchButtonFireResource__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_0adc8c2393b1: i64 = 0;
+var jls_d3d45561eb80: i64 = 0;
+

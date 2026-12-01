@@ -1,0 +1,71 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.init.db
+# jclass UserDbInitInfo extends DbInitInfo
+var UserDbInitInfo__sinit: i64 = 0;
+fun UserDbInitInfo__clinit() i64 {
+    if ((UserDbInitInfo__sinit != 0)) {
+        ret 0;
+    }
+    UserDbInitInfo__sinit = 1;
+    DbInitInfo__clinit();
+    ret 0;
+    ret 0;
+}
+fun UserDbInitInfo__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun UserDbInitInfo__init_0(this: i64) i64 {
+    DbInitInfo__init_2(this, 0, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserDbInitInfo__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun UserDbInitInfo__new_0() i64 {
+    UserDbInitInfo__clinit();
+    var this: i64 = jnew(jcid_UserDbInitInfo, jsize_UserDbInitInfo);
+    UserDbInitInfo__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UserDbInitInfo__init_1(this: i64, p_read: i64) i64 {
+    var l_read: i64 = p_read;
+    DbInitInfo__init_2(this, 0, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserDbInitInfo__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun UserDbInitInfo__new_1(p_read: i64) i64 {
+    UserDbInitInfo__clinit();
+    var this: i64 = jnew(jcid_UserDbInitInfo, jsize_UserDbInitInfo);
+    UserDbInitInfo__init_1(this, p_read);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+

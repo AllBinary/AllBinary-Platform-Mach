@@ -1,0 +1,93 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.configuration.server
+# jclass EmailServerConfigurationMapping extends Object implements TableMappingInterface
+# jfield EmailServerConfigurationMapping emailServerConfigurationInterface
+var EmailServerConfigurationMapping__sinit: i64 = 0;
+fun EmailServerConfigurationMapping__clinit() i64 {
+    if ((EmailServerConfigurationMapping__sinit != 0)) {
+        ret 0;
+    }
+    EmailServerConfigurationMapping__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun EmailServerConfigurationMapping__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun EmailServerConfigurationMapping__init_1(this: i64, p_emailServerConfigurationInterface: i64) i64 {
+    var l_emailServerConfigurationInterface: i64 = p_emailServerConfigurationInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    EmailServerConfigurationMapping__initFields(this);
+    EmailServerConfigurationMapping__uset_emailServerConfigurationInterface(this, l_emailServerConfigurationInterface);
+    ret 0;
+    ret 0;
+}
+fun EmailServerConfigurationMapping__new_1(p_emailServerConfigurationInterface: i64) i64 {
+    EmailServerConfigurationMapping__clinit();
+    var this: i64 = jnew(jcid_EmailServerConfigurationMapping, jsize_EmailServerConfigurationMapping);
+    EmailServerConfigurationMapping__init_1(this, p_emailServerConfigurationInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun EmailServerConfigurationMapping__m_toHashMap_0(this: i64) i64 {
+    var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, EmailServerConfigurationData__sget_SERVER(), jm_getSmtpServer_0(EmailServerConfigurationMapping__uget_emailServerConfigurationInterface(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, EmailServerConfigurationData__sget_ACCOUNT(), jm_getAccountName_0(EmailServerConfigurationMapping__uget_emailServerConfigurationInterface(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, EmailServerConfigurationData__sget_PASSWORD(), jm_getPassword_0(EmailServerConfigurationMapping__uget_emailServerConfigurationInterface(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_hashMap;
+    ret 0;
+    ret 0;
+}
+fun EmailServerConfigurationMapping__m_getKey_0(this: i64) i64 {
+    ret EmailServerConfigurationData__sget_NAME();
+    ret 0;
+    ret 0;
+}
+fun EmailServerConfigurationMapping__m_toVector_0(this: i64) i64 {
+    var l_vector: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_vector, jm_getSmtpServer_0(EmailServerConfigurationMapping__uget_emailServerConfigurationInterface(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_vector;
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,123 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.java.anyType
+# jclass MethodUtil extends Object
+var MethodUtil__sinit: i64 = 0;
+fun MethodUtil__clinit() i64 {
+    if ((MethodUtil__sinit != 0)) {
+        ret 0;
+    }
+    MethodUtil__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun MethodUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MethodUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MethodUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun MethodUtil__new_0() i64 {
+    MethodUtil__clinit();
+    var this: i64 = jnew(jcid_MethodUtil, jsize_MethodUtil);
+    MethodUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MethodUtil__s_viewAll_2__pOS(p_myClass: i64, p_lineBreak: i64) i64 {
+    MethodUtil__clinit();
+    var l_myClass: i64 = p_myClass;
+    var l_lineBreak: i64 = p_lineBreak;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_method: i64 = jm_getMethods_0(l_myClass);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_e7ddf96fe88e, "Methods: \0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_lineBreak);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N67152: u1 = jtrue;
+        for {
+            if ((!jfirst_N67152)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N67152 = jfalse;
+            if ((!jt(jb((l_index < jr_alen(l_method)))))) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getReturnType_0(jr_aget(l_method, l_index))));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_2d2eb730d6df, " \0", 1));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_aget(l_method, l_index)));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_7b5dfd5679a8, "(\0", 1));
+            if ((jexc != 0)) {
+                brk;
+            }
+            ParamsUtil__s_viewParams_1__hU(jm_getParameterTypes_0(jr_aget(l_method, l_index)));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_b18d85892f7f, ")\0", 1));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, l_lineBreak);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_e7ddf96fe88e: i64 = 0;
+var jls_2d2eb730d6df: i64 = 0;
+var jls_7b5dfd5679a8: i64 = 0;
+var jls_b18d85892f7f: i64 = 0;
+

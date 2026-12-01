@@ -1,0 +1,83 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.resources
+# jclass KeyValueFactory extends Object
+# jfield KeyValueFactory MAP
+var KeyValueFactory__sinit: i64 = 0;
+var KeyValueFactory__sv_instance: i64 = 0;
+fun KeyValueFactory__sget_instance() i64 {
+    KeyValueFactory__clinit();
+    ret KeyValueFactory__sv_instance;
+    ret 0;
+}
+fun KeyValueFactory__sset_instance(v: i64) i64 {
+    KeyValueFactory__clinit();
+    KeyValueFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun KeyValueFactory__clinit() i64 {
+    if ((KeyValueFactory__sinit != 0)) {
+        ret 0;
+    }
+    KeyValueFactory__sinit = 1;
+    Object__clinit();
+    KeyValueFactory__sv_instance = KeyValueFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun KeyValueFactory__initFields(this: i64) i64 {
+    KeyValueFactory__uset_MAP(this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun KeyValueFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret KeyValueFactory__initFields(this);
+    ret 0;
+}
+fun KeyValueFactory__new_0() i64 {
+    KeyValueFactory__clinit();
+    var this: i64 = jnew(jcid_KeyValueFactory, jsize_KeyValueFactory);
+    KeyValueFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun KeyValueFactory__s_getInstance_0() i64 {
+    KeyValueFactory__clinit();
+    ret KeyValueFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun KeyValueFactory__m_get_1__pS(this: i64, p_key: i64) i64 {
+    var l_key: i64 = p_key;
+    if (jt(jnot(jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key)))) {
+        ret l_key;
+    }
+    ret jm_get_1__hO(KeyValueFactory__uget_MAP(this), l_key);
+    ret 0;
+    ret 0;
+}
+

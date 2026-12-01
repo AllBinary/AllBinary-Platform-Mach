@@ -1,0 +1,68 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form
+# jclass FormPaintable extends Paintable
+# jfield FormPaintable form
+var FormPaintable__sinit: i64 = 0;
+fun FormPaintable__clinit() i64 {
+    if ((FormPaintable__sinit != 0)) {
+        ret 0;
+    }
+    FormPaintable__sinit = 1;
+    Paintable__clinit();
+    ret 0;
+    ret 0;
+}
+fun FormPaintable__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun FormPaintable__init_1(this: i64, p_form: i64) i64 {
+    var l_form: i64 = p_form;
+    Paintable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FormPaintable__initFields(this);
+    FormPaintable__uset_form(this, l_form);
+    ret 0;
+    ret 0;
+}
+fun FormPaintable__new_1(p_form: i64) i64 {
+    FormPaintable__clinit();
+    var this: i64 = jnew(jcid_FormPaintable, jsize_FormPaintable);
+    FormPaintable__init_1(this, p_form);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun FormPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    jm_paint_1__hO(FormPaintable__uget_form(this), l_graphics);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun FormPaintable__m_getForm_0(this: i64) i64 {
+    ret FormPaintable__uget_form(this);
+    ret 0;
+    ret 0;
+}
+

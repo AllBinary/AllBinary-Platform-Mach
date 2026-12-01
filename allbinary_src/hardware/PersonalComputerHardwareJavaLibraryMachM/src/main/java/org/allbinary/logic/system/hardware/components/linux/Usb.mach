@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.hardware.components.linux
+# jclass Usb extends Object implements HardwareComponentInterface UsbInterface
+# jfield Usb data
+var Usb__sinit: i64 = 0;
+fun Usb__clinit() i64 {
+    if ((Usb__sinit != 0)) {
+        ret 0;
+    }
+    Usb__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun Usb__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun Usb__init_1(this: i64, p_data: i64) i64 {
+    var l_data: i64 = p_data;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Usb__initFields(this);
+    Usb__uset_data(this, l_data);
+    ret 0;
+    ret 0;
+}
+fun Usb__new_1(p_data: i64) i64 {
+    Usb__clinit();
+    var this: i64 = jnew(jcid_Usb, jsize_Usb);
+    Usb__init_1(this, p_data);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun Usb__m_compareTo_1__pO(this: i64, p_componentInterface: i64) i64 {
+    var l_componentInterface: i64 = p_componentInterface;
+    ret 1;
+    ret 0;
+    ret 0;
+}
+fun Usb__m_toString_0(this: i64) i64 {
+    ret Usb__uget_data(this);
+    ret 0;
+    ret 0;
+}
+

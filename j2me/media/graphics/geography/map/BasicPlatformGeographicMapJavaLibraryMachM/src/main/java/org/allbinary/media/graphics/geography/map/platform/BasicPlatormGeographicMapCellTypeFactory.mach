@@ -1,0 +1,155 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.platform
+# jclass BasicPlatormGeographicMapCellTypeFactory extends GeographicMapCellTypeFactory
+# jfield BasicPlatormGeographicMapCellTypeFactory enumerationUtil BLOCK_CELL_TYPE JUMP_THRU_CELL_TYPE LADDER_CELL_TYPE maxTileId
+var BasicPlatormGeographicMapCellTypeFactory__sinit: i64 = 0;
+fun BasicPlatormGeographicMapCellTypeFactory__clinit() i64 {
+    if ((BasicPlatormGeographicMapCellTypeFactory__sinit != 0)) {
+        ret 0;
+    }
+    BasicPlatormGeographicMapCellTypeFactory__sinit = 1;
+    GeographicMapCellTypeFactory__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicPlatormGeographicMapCellTypeFactory__initFields(this: i64) i64 {
+    BasicPlatormGeographicMapCellTypeFactory__uset_enumerationUtil(this, EnumerationUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicPlatormGeographicMapCellTypeFactory__init_2(this: i64, p_tileTypeToTileIdsMap: i64, p_maxTileId: i64) i64 {
+    var l_tileTypeToTileIdsMap: i64 = p_tileTypeToTileIdsMap;
+    var l_maxTileId: i64 = p_maxTileId;
+    GeographicMapCellTypeFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicPlatormGeographicMapCellTypeFactory__initFields(this);
+    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicPlatormGeographicMapCellTypeFactory__uset_maxTileId(this, l_maxTileId);
+    GeographicMapCellType__new_2(0, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_BLOCK_CELL_TYPE: i64 = BasicPlatormGeographicMapCellType__s_createType_1__hI(1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_JUMP_THRU_CELL_TYPE: i64 = l_BLOCK_CELL_TYPE;
+    var l_LADDER_CELL_TYPE: i64 = l_BLOCK_CELL_TYPE;
+    var l_PLATFORM: i64 = jr_literal(?jls_7ce456422bea, "Platform\0", 8);
+    var l_JUMP_TRHU: i64 = jr_literal(?jls_a0a14c07b6bf, "JumpThru\0", 8);
+    var l_LADDER: i64 = jr_literal(?jls_72f0b2c98b7f, "Ladder\0", 6);
+    var l_enumeration: i64 = jm_keys_0(l_tileTypeToTileIdsMap);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_idsWithTypeList: i64 = 0;
+    var l_key: i64 = 0;
+    var l_basicPlatormGeographicMapCellType: i64 = 0;
+    for (jt(jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration))) {
+        l_key = jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_putF_3__hSOS(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this), l_key, this, jgetf_INIT(l_commonStrings));
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_idsWithTypeList = jm_get_1__hS(l_tileTypeToTileIdsMap, l_key);
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_basicPlatormGeographicMapCellType = BasicPlatormGeographicMapCellType__new_1(l_idsWithTypeList);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_equals_1__hS(l_key, l_PLATFORM))) {
+            l_BLOCK_CELL_TYPE = l_basicPlatormGeographicMapCellType;
+        }
+        if (jt(jm_equals_1__hS(l_key, l_JUMP_TRHU))) {
+            l_JUMP_THRU_CELL_TYPE = l_basicPlatormGeographicMapCellType;
+        }
+        if (jt(jm_equals_1__hS(l_key, l_LADDER))) {
+            l_LADDER_CELL_TYPE = l_basicPlatormGeographicMapCellType;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicPlatormGeographicMapCellTypeFactory__uset_BLOCK_CELL_TYPE(this, l_BLOCK_CELL_TYPE);
+    BasicPlatormGeographicMapCellTypeFactory__uset_JUMP_THRU_CELL_TYPE(this, l_JUMP_THRU_CELL_TYPE);
+    BasicPlatormGeographicMapCellTypeFactory__uset_LADDER_CELL_TYPE(this, l_LADDER_CELL_TYPE);
+    GeographicMapCellType__new_2(ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 1)), 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GeographicMapCellType__new_2(ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 2)), 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicPlatormGeographicMapCellTypeFactory__new_2(p_tileTypeToTileIdsMap: i64, p_maxTileId: i64) i64 {
+    BasicPlatormGeographicMapCellTypeFactory__clinit();
+    var this: i64 = jnew(jcid_BasicPlatormGeographicMapCellTypeFactory, jsize_BasicPlatormGeographicMapCellTypeFactory);
+    BasicPlatormGeographicMapCellTypeFactory__init_2(this, p_tileTypeToTileIdsMap, p_maxTileId);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicPlatormGeographicMapCellTypeFactory__m_getStartType_0(this: i64) i64 {
+    ret ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 1));
+    ret 0;
+    ret 0;
+}
+fun BasicPlatormGeographicMapCellTypeFactory__m_getEndType_0(this: i64) i64 {
+    ret ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 2));
+    ret 0;
+    ret 0;
+}
+fun BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO(this: i64, p_cellType: i64) i64 {
+    var l_cellType: i64 = p_cellType;
+    if (jt(jb((jm_getType_0(l_cellType) == 0)))) {
+        ret 1;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+var jls_7ce456422bea: i64 = 0;
+var jls_a0a14c07b6bf: i64 = 0;
+var jls_72f0b2c98b7f: i64 = 0;
+

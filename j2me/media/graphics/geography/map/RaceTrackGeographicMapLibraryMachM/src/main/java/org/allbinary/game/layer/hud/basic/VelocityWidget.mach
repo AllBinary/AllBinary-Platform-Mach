@@ -1,0 +1,173 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.hud.basic
+# jclass VelocityWidget extends BasicHud
+# jfield VelocityWidget KILOMETERS_PER_HOUR_STR totalChars velocity maxVelocity string totalDigits powerOfTenVelocity primitiveLongUtil offset offset2
+var VelocityWidget__sinit: i64 = 0;
+fun VelocityWidget__clinit() i64 {
+    if ((VelocityWidget__sinit != 0)) {
+        ret 0;
+    }
+    VelocityWidget__sinit = 1;
+    BasicHud__clinit();
+    ret 0;
+    ret 0;
+}
+fun VelocityWidget__initFields(this: i64) i64 {
+    VelocityWidget__uset_KILOMETERS_PER_HOUR_STR(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(5), 0, 32), 1, 107), 2, 109), 3, 47), 4, 104));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VelocityWidget__uset_totalChars(this, jr_alen(VelocityWidget__uget_KILOMETERS_PER_HOUR_STR(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VelocityWidget__uset_string(this, jgetf_ZERO(PrimitiveLongSingleton__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VelocityWidget__uset_totalDigits(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VelocityWidget__uset_offset(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VelocityWidget__uset_offset2(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun VelocityWidget__init_4(this: i64, p_powerOfTenVelocity: i64, p_location: i64, p_direction: i64, p_basicColor: i64) i64 {
+    var l_powerOfTenVelocity: i64 = p_powerOfTenVelocity;
+    var l_location: i64 = p_location;
+    var l_direction: i64 = p_direction;
+    var l_basicColor: i64 = p_basicColor;
+    BasicHud__init_4(this, l_location, l_direction, 2, l_basicColor);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VelocityWidget__initFields(this);
+    VelocityWidget__uset_powerOfTenVelocity(this, l_powerOfTenVelocity);
+    VelocityWidget__uset_maxVelocity(this, l_powerOfTenVelocity);
+    VelocityWidget__uset_velocity(this, 0);
+    VelocityWidget__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(l_powerOfTenVelocity));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VelocityWidget__uset_updateMaxHeight(this, 14);
+    ret 0;
+    ret 0;
+}
+fun VelocityWidget__new_4(p_powerOfTenVelocity: i64, p_location: i64, p_direction: i64, p_basicColor: i64) i64 {
+    VelocityWidget__clinit();
+    var this: i64 = jnew(jcid_VelocityWidget, jsize_VelocityWidget);
+    VelocityWidget__init_4(this, p_powerOfTenVelocity, p_location, p_direction, p_basicColor);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun VelocityWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_font: i64 = jm_getFont_0(l_graphics);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VelocityWidget__uset_updateMaxWidth(this, ji((jm_getSize_0(l_font) * (ji((ji((5 + jm_getTotalDigits_1__hI(MathUtil__s_getInstance_0(), VelocityWidget__uget_powerOfTenVelocity(this)))) + 1))))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VelocityWidget__uset_offset(this, ji((MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this))) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VelocityWidget__uset_offset2(this, ji((ji((VelocityWidget__uget_offset(this) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, VelocityWidget__uget_totalDigits(this)))) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun VelocityWidget__m_get_0(this: i64) i64 {
+    ret VelocityWidget__uget_velocity(this);
+    ret 0;
+    ret 0;
+}
+fun VelocityWidget__m_add_1__pI(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    jm_set_1__hI(this, ji((VelocityWidget__uget_velocity(this) + l_value)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun VelocityWidget__m_set_1__pI(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    var l_lastVelocity: i64 = VelocityWidget__uget_velocity(this);
+    VelocityWidget__uset_velocity(this, l_value);
+    if (jt(jb((VelocityWidget__uget_velocity(this) > VelocityWidget__uget_maxVelocity(this))))) {
+        VelocityWidget__uset_velocity(this, 0);
+    }
+    if (jt(jb((l_lastVelocity != VelocityWidget__uget_velocity(this))))) {
+        VelocityWidget__uset_string(this, jm_getCharArray_1__hI(VelocityWidget__uget_primitiveLongUtil(this), ji((VelocityWidget__uget_velocity(this) * 18))));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0()))) {
+            VelocityWidget__uset_totalDigits(this, ji((jm_getCurrentTotalDigits_0(VelocityWidget__uget_primitiveLongUtil(this)) + 1)));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        } or {
+            VelocityWidget__uset_totalDigits(this, jm_getCurrentTotalDigits_0(VelocityWidget__uget_primitiveLongUtil(this)));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        VelocityWidget__uset_myFontProcessor(this, VelocityWidget__uget_updateMyFontProcessor(this));
+    }
+    ret 0;
+    ret 0;
+}
+fun VelocityWidget__m_reduce_1__pI(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    jm_set_1__hI(this, ji((VelocityWidget__uget_velocity(this) - l_value)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun VelocityWidget__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    BasicHud__m_paintDXY_9__hOAIIAIIII(this, l_graphics, VelocityWidget__uget_string(this), 0, VelocityWidget__uget_totalDigits(this), VelocityWidget__uget_KILOMETERS_PER_HOUR_STR(this), 0, VelocityWidget__uget_totalChars(this), VelocityWidget__uget_offset2(this), VelocityWidget__uget_offset(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

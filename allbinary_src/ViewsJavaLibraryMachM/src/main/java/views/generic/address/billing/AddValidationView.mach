@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.generic.address.billing
+# jclass AddValidationView extends BillingAddressView implements ValidationComponentInterface
+var AddValidationView__sinit: i64 = 0;
+fun AddValidationView__clinit() i64 {
+    if ((AddValidationView__sinit != 0)) {
+        ret 0;
+    }
+    AddValidationView__sinit = 1;
+    BillingAddressView__clinit();
+    ret 0;
+    ret 0;
+}
+fun AddValidationView__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AddValidationView__init_1(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    BillingAddressView__init_1(this, l_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AddValidationView__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun AddValidationView__new_1(p_transformInfoInterface: i64) i64 {
+    AddValidationView__clinit();
+    var this: i64 = jnew(jcid_AddValidationView, jsize_AddValidationView);
+    AddValidationView__init_1(this, p_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AddValidationView__m_isValid_0(this: i64) i64 {
+    AddValidationView__uset_streetAddress(this, StreetAddress__new_1(jm_getRequest_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jm_isValid_0(AddValidationView__uget_streetAddress(this)) == 0)))) {
+        ret 0;
+    }
+    ret 1;
+    ret 0;
+    ret 0;
+}
+fun AddValidationView__m_validationInfo_0(this: i64) i64 {
+    ret jm_validationInfo_0(AddValidationView__uget_streetAddress(this));
+    ret 0;
+    ret 0;
+}
+fun AddValidationView__m_toValidationInfoDoc_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun AddValidationView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun AddValidationView__m_getTransformInfoInterface_0(this: i64) i64 {
+    ret BillingAddressView__m_getTransformInfoInterface_0(this);
+    ret 0;
+    ret 0;
+}
+

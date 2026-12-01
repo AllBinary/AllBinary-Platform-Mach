@@ -1,0 +1,284 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.robot
+# jclass InputRobot extends Object implements InputRobotInterface
+# jfield InputRobot logUtil robot
+var InputRobot__sinit: i64 = 0;
+var InputRobot__sv_NAME: i64 = 0;
+fun InputRobot__sget_NAME() i64 {
+    InputRobot__clinit();
+    ret InputRobot__sv_NAME;
+    ret 0;
+}
+fun InputRobot__sset_NAME(v: i64) i64 {
+    InputRobot__clinit();
+    InputRobot__sv_NAME = v;
+    ret v;
+    ret 0;
+}
+fun InputRobot__clinit() i64 {
+    if ((InputRobot__sinit != 0)) {
+        ret 0;
+    }
+    InputRobot__sinit = 1;
+    Object__clinit();
+    InputRobot__sv_NAME = jr_literal(?jls_a2a57eb890b1, "Java Robot\0", 10);
+    ret 0;
+    ret 0;
+}
+fun InputRobot__initFields(this: i64) i64 {
+    InputRobot__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__init_1(this: i64, p_graphicsDevice: i64) i64 {
+    var l_graphicsDevice: i64 = p_graphicsDevice;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InputRobot__initFields(this);
+    InputRobot__uset_robot(this, Robot__new_1(l_graphicsDevice));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__new_1(p_graphicsDevice: i64) i64 {
+    InputRobot__clinit();
+    var this: i64 = jnew(jcid_InputRobot, jsize_InputRobot);
+    InputRobot__init_1(this, p_graphicsDevice);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InputRobot__m_getName_0(this: i64) i64 {
+    ret InputRobot__sget_NAME();
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_getHelpSet_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_getMousePoint_0(this: i64) i64 {
+    var l_point: i64 = jm_getLocation_0(MouseInfo__s_getPointerInfo_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_point;
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_mouseMoveToTarget_3__pOOO(this: i64, p_rectangle: i64, p_x: i64, p_y: i64) i64 {
+    var l_rectangle: i64 = p_rectangle;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    var l_point: i64 = PointHelper__s_getCenterPoint_1__hO(l_rectangle);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_mouseMove_2__hUU(InputRobot__uget_robot(this), jladd(jgetf_x(l_point), l_x), jladd(jgetf_y(l_point), l_y));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_message: i64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_46ea970a0a7b, "Moved Mouse To: x: \0", 19)), jgetf_x(l_point)), jr_literal(?jls_463cdb8fcaae, " y: \0", 4)), jgetf_y(l_point)), jr_literal(?jls_888bb4df4364, " in the middle of: \0", 19)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_rectangle)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(InputRobot__uget_logUtil(this), l_message, this, jr_literal(?jls_5193f7fee837, "moveMouseToTarget\0", 17));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_mouseMove_1__pO(this: i64, p_point: i64) i64 {
+    var l_point: i64 = p_point;
+    jm_mouseMove_2__hII(this, jgetf_x(l_point), jgetf_y(l_point));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_mouseMove_2__pII(this: i64, p_x: i64, p_y: i64) i64 {
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    jm_mouseMove_2__hII(InputRobot__uget_robot(this), l_x, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_message: i64 = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_46ea970a0a7b, "Moved Mouse To: x: \0", 19)), l_x), jr_literal(?jls_463cdb8fcaae, " y: \0", 4)), l_y));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(InputRobot__uget_logUtil(this), l_message, this, jr_literal(?jls_0cfc9319d393, "moveMouse\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_mouseMoveToTarget_1__pO(this: i64, p_rectangle: i64) i64 {
+    var l_rectangle: i64 = p_rectangle;
+    jm_mouseMoveToTarget_3__hOII(this, l_rectangle, 0, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_createScreenCapture_1__pO(this: i64, p_screenRect: i64) i64 {
+    var l_screenRect: i64 = p_screenRect;
+    ret jm_createScreenCapture_1__hO(InputRobot__uget_robot(this), l_screenRect);
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_delay_1__pO(this: i64, p_ms: i64) i64 {
+    var l_ms: i64 = p_ms;
+    jm_delay_1__hO(InputRobot__uget_robot(this), l_ms);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_getAutoDelay_0(this: i64) i64 {
+    ret jm_getAutoDelay_0(InputRobot__uget_robot(this));
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_getPixelColor_2__pOO(this: i64, p_x: i64, p_y: i64) i64 {
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    ret jm_getPixelColor_2__hOO(InputRobot__uget_robot(this), l_x, l_y);
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_isAutoWaitForIdle_0(this: i64) i64 {
+    ret jm_isAutoWaitForIdle_0(InputRobot__uget_robot(this));
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_keyPress_1__pO(this: i64, p_keycode: i64) i64 {
+    var l_keycode: i64 = p_keycode;
+    jm_keyPress_1__hO(InputRobot__uget_robot(this), l_keycode);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_keyRelease_1__pO(this: i64, p_keycode: i64) i64 {
+    var l_keycode: i64 = p_keycode;
+    jm_keyRelease_1__hO(InputRobot__uget_robot(this), l_keycode);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_mouseMove_2__pOO(this: i64, p_x: i64, p_y: i64) i64 {
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    jm_mouseMove_2__hOO(InputRobot__uget_robot(this), l_x, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_mousePress_1__pO(this: i64, p_buttons: i64) i64 {
+    var l_buttons: i64 = p_buttons;
+    jm_mousePress_1__hO(InputRobot__uget_robot(this), l_buttons);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_mouseRelease_1__pO(this: i64, p_buttons: i64) i64 {
+    var l_buttons: i64 = p_buttons;
+    jm_mouseRelease_1__hO(InputRobot__uget_robot(this), l_buttons);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_mouseWheel_1__pO(this: i64, p_wheelAmt: i64) i64 {
+    var l_wheelAmt: i64 = p_wheelAmt;
+    jm_mouseWheel_1__hO(InputRobot__uget_robot(this), l_wheelAmt);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_setAutoDelay_1__pO(this: i64, p_ms: i64) i64 {
+    var l_ms: i64 = p_ms;
+    jm_setAutoDelay_1__hO(InputRobot__uget_robot(this), l_ms);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_setAutoWaitForIdle_1__pZ(this: i64, p_isOn: i64) i64 {
+    var l_isOn: i64 = p_isOn;
+    jm_setAutoWaitForIdle_1__hZ(InputRobot__uget_robot(this), l_isOn);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_toString_0(this: i64) i64 {
+    ret jm_toString_0(InputRobot__uget_robot(this));
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_waitForIdle_0(this: i64) i64 {
+    jm_waitForIdle_0(InputRobot__uget_robot(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_on_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun InputRobot__m_off_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+var jls_a2a57eb890b1: i64 = 0;
+var jls_46ea970a0a7b: i64 = 0;
+var jls_463cdb8fcaae: i64 = 0;
+var jls_888bb4df4364: i64 = 0;
+var jls_5193f7fee837: i64 = 0;
+var jls_0cfc9319d393: i64 = 0;
+

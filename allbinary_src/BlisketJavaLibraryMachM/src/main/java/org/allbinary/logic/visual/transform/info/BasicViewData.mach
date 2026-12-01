@@ -1,0 +1,280 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info
+# jclass BasicViewData extends Object
+# jfield BasicViewData GENERICDIR USERDIR ADDRESSDIR BILLINGADDRESSDIR SHIPPINGADDRESSDIR COMMERCEDIR INVENTORYDIR BASKETDIR ITEMDIR MONEYDIR SHIPPINGDIR ORDERDIR ORDEREMAILDIR ORDERHISTORYDIR ORDERREVIEWDIR PAYMENTDIR GENERATIONDIR PRODUCTSDIR IGNOREXMLXSL REVIEWORDERVIEWXSL ORDERVIEWXSL INVENTORYXSL BASKETXSL CHECKOUTBASKETXSL MINIBASKETXSL BILLINGADDRESSCHANGEFORMXSL BILLINGADDRESSINPUTFORMXSL BILLINGADDRESSVIEWXSL SHIPPINGADDRESSCHANGEFORMXSL SHIPPINGADDRESSINPUTFORMXSL SHIPPINGADDRESSVIEWXSL NEWTAXADDRESSXSL EDITTAXADDRESSXSL SHIPPINGMETHODSXSL ORDERCUSTOMEREMAILVIEWXSL ORDERMANAGEREMAILVIEWXSL EDITCUSTOMERXSL ORDERHISTORYXSL PAYMENTVIEWXSL SUMMARYXSL PAYMENTGATEWAYOPTIONSXSL MAKEPAYMENTVIEWXSL
+var BasicViewData__sinit: i64 = 0;
+var BasicViewData__sv_instance: i64 = 0;
+fun BasicViewData__sget_instance() i64 {
+    BasicViewData__clinit();
+    ret BasicViewData__sv_instance;
+    ret 0;
+}
+fun BasicViewData__sset_instance(v: i64) i64 {
+    BasicViewData__clinit();
+    BasicViewData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun BasicViewData__clinit() i64 {
+    if ((BasicViewData__sinit != 0)) {
+        ret 0;
+    }
+    BasicViewData__sinit = 1;
+    Object__clinit();
+    BasicViewData__sv_instance = BasicViewData__new_0();
+    ret 0;
+    ret 0;
+}
+fun BasicViewData__initFields(this: i64) i64 {
+    BasicViewData__uset_GENERICDIR(this, jr_literal(?jls_cc920edec518, "generic/\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_USERDIR(this, jr_concat(BasicViewData__uget_GENERICDIR(this), jr_literal(?jls_b7913381dd91, "user/\0", 5)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_ADDRESSDIR(this, jr_concat(BasicViewData__uget_USERDIR(this), jr_literal(?jls_4932bf371a67, "address/\0", 8)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_BILLINGADDRESSDIR(this, jr_concat(BasicViewData__uget_ADDRESSDIR(this), jr_literal(?jls_8f8b1df3c3df, "billing/\0", 8)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_SHIPPINGADDRESSDIR(this, jr_concat(BasicViewData__uget_ADDRESSDIR(this), jr_literal(?jls_f75b7b163d55, "shipping/\0", 9)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_COMMERCEDIR(this, jr_concat(BasicViewData__uget_USERDIR(this), jr_literal(?jls_02876d541330, "commerce/\0", 9)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_INVENTORYDIR(this, jr_concat(BasicViewData__uget_COMMERCEDIR(this), jr_literal(?jls_90d004757ce0, "inventory/\0", 10)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_BASKETDIR(this, jr_concat(BasicViewData__uget_INVENTORYDIR(this), jr_literal(?jls_2d4cbf722396, "basket/\0", 7)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_ITEMDIR(this, jr_concat(BasicViewData__uget_INVENTORYDIR(this), jr_literal(?jls_98f95fe15273, "item/\0", 5)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_MONEYDIR(this, jr_concat(BasicViewData__uget_COMMERCEDIR(this), jr_literal(?jls_42c647601568, "money/\0", 6)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_SHIPPINGDIR(this, jr_concat(BasicViewData__uget_COMMERCEDIR(this), jr_literal(?jls_f75b7b163d55, "shipping/\0", 9)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_ORDERDIR(this, jr_concat(BasicViewData__uget_INVENTORYDIR(this), jr_literal(?jls_d3e1d6ec27d7, "order/\0", 6)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_ORDEREMAILDIR(this, jr_concat(BasicViewData__uget_ORDERDIR(this), jr_literal(?jls_fc7c70ed2124, "email/\0", 6)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_ORDERHISTORYDIR(this, jr_concat(BasicViewData__uget_ORDERDIR(this), jr_literal(?jls_a2a767fdc3c3, "history/\0", 8)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_ORDERREVIEWDIR(this, jr_concat(BasicViewData__uget_ORDERDIR(this), jr_literal(?jls_7391646e5895, "review/\0", 7)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_PAYMENTDIR(this, jr_concat(BasicViewData__uget_MONEYDIR(this), jr_literal(?jls_b96e70099bb3, "payment/\0", 8)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_GENERATIONDIR(this, jr_concat(BasicViewData__uget_GENERICDIR(this), jr_literal(?jls_ab45f208d6c5, "generation/\0", 11)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_PRODUCTSDIR(this, jr_concat(BasicViewData__uget_GENERICDIR(this), jr_literal(?jls_fb438d5b54fc, "products/\0", 9)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_IGNOREXMLXSL(this, jr_concat(BasicViewData__uget_GENERICDIR(this), jr_literal(?jls_6e469a431545, "ignoreXmlView.xsl\0", 17)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_REVIEWORDERVIEWXSL(this, jr_concat(BasicViewData__uget_ORDERREVIEWDIR(this), jr_literal(?jls_9779230a08a6, "reviewOrderView.xsl\0", 19)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_ORDERVIEWXSL(this, BasicViewData__uget_REVIEWORDERVIEWXSL(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_INVENTORYXSL(this, jr_concat(BasicViewData__uget_INVENTORYDIR(this), jr_literal(?jls_4aa17a958737, "inventory.xsl\0", 13)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_BASKETXSL(this, jr_concat(BasicViewData__uget_BASKETDIR(this), jr_literal(?jls_7e64e8d1f792, "basket.xsl\0", 10)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_CHECKOUTBASKETXSL(this, jr_concat(BasicViewData__uget_BASKETDIR(this), jr_literal(?jls_96e611949e04, "staticBasket.xsl\0", 16)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_MINIBASKETXSL(this, jr_concat(BasicViewData__uget_BASKETDIR(this), jr_literal(?jls_7543e79f3e02, "miniBasket.xsl\0", 14)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_BILLINGADDRESSCHANGEFORMXSL(this, jr_concat(BasicViewData__uget_BILLINGADDRESSDIR(this), jr_literal(?jls_3d41f115e9e9, "billingAddressChangeForm.xsl\0", 28)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_BILLINGADDRESSINPUTFORMXSL(this, jr_concat(BasicViewData__uget_BILLINGADDRESSDIR(this), jr_literal(?jls_1566878dbaea, "billingAddressInputForm.xsl\0", 27)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_BILLINGADDRESSVIEWXSL(this, jr_concat(BasicViewData__uget_BILLINGADDRESSDIR(this), jr_literal(?jls_5758dc080210, "billingAddressView.xsl\0", 22)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_SHIPPINGADDRESSCHANGEFORMXSL(this, jr_concat(BasicViewData__uget_SHIPPINGADDRESSDIR(this), jr_literal(?jls_6e7a834aea67, "shippingAddressChangeForm.xsl\0", 29)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_SHIPPINGADDRESSINPUTFORMXSL(this, jr_concat(BasicViewData__uget_SHIPPINGADDRESSDIR(this), jr_literal(?jls_67bbaa894a7a, "shippingAddressInputForm.xsl\0", 28)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_SHIPPINGADDRESSVIEWXSL(this, jr_concat(BasicViewData__uget_SHIPPINGADDRESSDIR(this), jr_literal(?jls_b80b01f4b55a, "shippingAddressView.xsl\0", 23)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_NEWTAXADDRESSXSL(this, jr_concat(BasicViewData__uget_SHIPPINGADDRESSDIR(this), jr_literal(?jls_78adc58ec26b, "newTaxAddressView.xsl\0", 21)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_EDITTAXADDRESSXSL(this, jr_concat(BasicViewData__uget_SHIPPINGADDRESSDIR(this), jr_literal(?jls_95d9c220f40b, "editTaxAddressView.xsl\0", 22)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_SHIPPINGMETHODSXSL(this, jr_concat(BasicViewData__uget_SHIPPINGDIR(this), jr_literal(?jls_90da4b46b0dc, "shippingMethods.xsl\0", 19)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_ORDERCUSTOMEREMAILVIEWXSL(this, jr_concat(BasicViewData__uget_ORDEREMAILDIR(this), jr_literal(?jls_d1a31bff4885, "orderCustomerEmailView.xsl\0", 26)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_ORDERMANAGEREMAILVIEWXSL(this, jr_concat(BasicViewData__uget_ORDEREMAILDIR(this), jr_literal(?jls_fbdaab5ff81a, "orderManagerEmailView.xsl\0", 25)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_EDITCUSTOMERXSL(this, jr_concat(BasicViewData__uget_USERDIR(this), jr_literal(?jls_e094a0ab5564, "editCustomerInputForm.xsl\0", 25)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_ORDERHISTORYXSL(this, jr_concat(BasicViewData__uget_ORDERHISTORYDIR(this), jr_literal(?jls_1f1bdc2605a8, "orderHistory.xsl\0", 16)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_PAYMENTVIEWXSL(this, jr_concat(BasicViewData__uget_PAYMENTDIR(this), jr_literal(?jls_b378a8a8209a, "paymentView.xsl\0", 15)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_SUMMARYXSL(this, jr_concat(BasicViewData__uget_ITEMDIR(this), jr_literal(?jls_61495979f529, "summary/summary.xsl\0", 19)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_PAYMENTGATEWAYOPTIONSXSL(this, jr_concat(BasicViewData__uget_PAYMENTDIR(this), jr_literal(?jls_92efc6da22d8, "paymentGatewayOptions.xsl\0", 25)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__uset_MAKEPAYMENTVIEWXSL(this, jr_concat(jr_concat(BasicViewData__uget_PAYMENTDIR(this), jr_literal(?jls_bd710dea359e, "invoice/\0", 8)), jr_literal(?jls_9ec5ade87ddf, "makePayment.xsl\0", 15)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicViewData__s_getInstance_0() i64 {
+    BasicViewData__clinit();
+    ret BasicViewData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun BasicViewData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicViewData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun BasicViewData__new_0() i64 {
+    BasicViewData__clinit();
+    var this: i64 = jnew(jcid_BasicViewData, jsize_BasicViewData);
+    BasicViewData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_cc920edec518: i64 = 0;
+var jls_b7913381dd91: i64 = 0;
+var jls_4932bf371a67: i64 = 0;
+var jls_8f8b1df3c3df: i64 = 0;
+var jls_f75b7b163d55: i64 = 0;
+var jls_02876d541330: i64 = 0;
+var jls_90d004757ce0: i64 = 0;
+var jls_2d4cbf722396: i64 = 0;
+var jls_98f95fe15273: i64 = 0;
+var jls_42c647601568: i64 = 0;
+var jls_d3e1d6ec27d7: i64 = 0;
+var jls_fc7c70ed2124: i64 = 0;
+var jls_a2a767fdc3c3: i64 = 0;
+var jls_7391646e5895: i64 = 0;
+var jls_b96e70099bb3: i64 = 0;
+var jls_ab45f208d6c5: i64 = 0;
+var jls_fb438d5b54fc: i64 = 0;
+var jls_6e469a431545: i64 = 0;
+var jls_9779230a08a6: i64 = 0;
+var jls_4aa17a958737: i64 = 0;
+var jls_7e64e8d1f792: i64 = 0;
+var jls_96e611949e04: i64 = 0;
+var jls_7543e79f3e02: i64 = 0;
+var jls_3d41f115e9e9: i64 = 0;
+var jls_1566878dbaea: i64 = 0;
+var jls_5758dc080210: i64 = 0;
+var jls_6e7a834aea67: i64 = 0;
+var jls_67bbaa894a7a: i64 = 0;
+var jls_b80b01f4b55a: i64 = 0;
+var jls_78adc58ec26b: i64 = 0;
+var jls_95d9c220f40b: i64 = 0;
+var jls_90da4b46b0dc: i64 = 0;
+var jls_d1a31bff4885: i64 = 0;
+var jls_fbdaab5ff81a: i64 = 0;
+var jls_e094a0ab5564: i64 = 0;
+var jls_1f1bdc2605a8: i64 = 0;
+var jls_b378a8a8209a: i64 = 0;
+var jls_61495979f529: i64 = 0;
+var jls_92efc6da22d8: i64 = 0;
+var jls_bd710dea359e: i64 = 0;
+var jls_9ec5ade87ddf: i64 = 0;
+

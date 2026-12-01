@@ -1,0 +1,179 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.html.table
+# jclass HtmlRow extends HtmlTag
+# jfield HtmlRow END START ENDTAG numberOfColumns before after htmlCellsVector
+var HtmlRow__sinit: i64 = 0;
+fun HtmlRow__clinit() i64 {
+    if ((HtmlRow__sinit != 0)) {
+        ret 0;
+    }
+    HtmlRow__sinit = 1;
+    HtmlTag__clinit();
+    ret 0;
+    ret 0;
+}
+fun HtmlRow__initFields(this: i64) i64 {
+    HtmlRow__uset_END(this, jr_literal(?jls_2943b8a7f6d0, ">\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlRow__uset_START(this, jr_literal(?jls_efc6127be010, "<tr \0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlRow__uset_ENDTAG(this, jr_literal(?jls_9a3036703035, "</tr>\0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlRow__uset_numberOfColumns(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HtmlRow__init_2(this: i64, p_before: i64, p_after: i64) i64 {
+    var l_before: i64 = p_before;
+    var l_after: i64 = p_after;
+    HtmlTag__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlRow__initFields(this);
+    HtmlRow__uset_before(this, jr_newString1(l_before));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlRow__uset_after(this, jr_newString1(l_after));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlRow__uset_htmlCellsVector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HtmlRow__new_2(p_before: i64, p_after: i64) i64 {
+    HtmlRow__clinit();
+    var this: i64 = jnew(jcid_HtmlRow, jsize_HtmlRow);
+    HtmlRow__init_2(this, p_before, p_after);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun HtmlRow__m_addCell_1__pO(this: i64, p_htmlCell: i64) i64 {
+    var l_htmlCell: i64 = p_htmlCell;
+    jm_add_1__hO(HtmlRow__uget_htmlCellsVector(this), l_htmlCell);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlRow__uset_numberOfColumns(this, ji((HtmlRow__uget_numberOfColumns(this) + 1)));
+    ret 0;
+    ret 0;
+}
+fun HtmlRow__m_getNumberOfColumns_0(this: i64) i64 {
+    ret HtmlRow__uget_numberOfColumns(this);
+    ret 0;
+    ret 0;
+}
+fun HtmlRow__m_toString_0(this: i64) i64 {
+    var l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_result: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+    var l_attributeKeys: i64 = jm_toArray_0(jm_keySet_0(HtmlRow__uget_otherAttributes(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_attributeSize: i64 = jr_alen(l_attributeKeys);
+    var l_cellSize: i64 = jm_size_0(HtmlRow__uget_htmlCellsVector(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    l_result = HtmlRow__uget_before(this);
+    l_result = jr_concat(l_result, HtmlRow__uget_START(this));
+    l_result = jr_concat(l_result, jr_literal(?jls_2d2eb730d6df, " \0", 1));
+    {
+        var l_i: i64 = 0;
+        var jfirst_N68501: u1 = jtrue;
+        for {
+            if ((!jfirst_N68501)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N68501 = jfalse;
+            if ((!jt(jb((l_i < l_attributeSize))))) {
+                brk;
+            }
+            var l_key: i64 = jr_aget(l_attributeKeys, l_i);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_value: i64 = jm_get_1__hS(HtmlRow__uget_otherAttributes(this), l_key);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0))))))) {
+                l_result = jr_concat(l_result, l_key);
+                l_result = jr_concat(l_result, jr_literal(?jls_8e6a8ddf7255, "=\"\0", 2));
+                l_result = jr_concat(l_result, l_value);
+                l_result = jr_concat(l_result, jr_literal(?jls_ece83cd66cd8, "\" \0", 2));
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    l_result = jr_concat(l_result, HtmlRow__uget_END(this));
+    {
+        var l_i: i64 = 0;
+        var jfirst_N68896: u1 = jtrue;
+        for {
+            if ((!jfirst_N68896)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N68896 = jfalse;
+            if ((!jt(jb((l_i < l_cellSize))))) {
+                brk;
+            }
+            l_result = jr_concat(l_result, jm_toString_0(jm_get_1__hI(HtmlRow__uget_htmlCellsVector(this), l_i)));
+            if ((jexc != 0)) {
+                brk;
+            }
+            l_result = jr_concat(l_result, jr_literal(?jls_2d2eb730d6df, " \0", 1));
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    l_result = jr_concat(l_result, HtmlRow__uget_ENDTAG(this));
+    l_result = jr_concat(l_result, HtmlRow__uget_after(this));
+    ret l_result;
+    ret 0;
+    ret 0;
+}
+var jls_2943b8a7f6d0: i64 = 0;
+var jls_efc6127be010: i64 = 0;
+var jls_9a3036703035: i64 = 0;
+var jls_2d2eb730d6df: i64 = 0;
+var jls_8e6a8ddf7255: i64 = 0;
+var jls_ece83cd66cd8: i64 = 0;
+

@@ -1,0 +1,148 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.opengles
+# jclass OpenGLESImage extends Object implements OpenGLSurfaceChangedInterface
+# jfield OpenGLESImage commonStrings textureFactory openGLBitmap openGLESImageProperties
+var OpenGLESImage__sinit: i64 = 0;
+var OpenGLESImage__sv_NULL_OPENGL_IMAGE: i64 = 0;
+fun OpenGLESImage__sget_NULL_OPENGL_IMAGE() i64 {
+    OpenGLESImage__clinit();
+    ret OpenGLESImage__sv_NULL_OPENGL_IMAGE;
+    ret 0;
+}
+fun OpenGLESImage__sset_NULL_OPENGL_IMAGE(v: i64) i64 {
+    OpenGLESImage__clinit();
+    OpenGLESImage__sv_NULL_OPENGL_IMAGE = v;
+    ret v;
+    ret 0;
+}
+var OpenGLESImage__sv_texture2dList: i64 = 0;
+fun OpenGLESImage__sget_texture2dList() i64 {
+    OpenGLESImage__clinit();
+    ret OpenGLESImage__sv_texture2dList;
+    ret 0;
+}
+fun OpenGLESImage__sset_texture2dList(v: i64) i64 {
+    OpenGLESImage__clinit();
+    OpenGLESImage__sv_texture2dList = v;
+    ret v;
+    ret 0;
+}
+var OpenGLESImage__sv_TYPE: i64 = 0;
+fun OpenGLESImage__sget_TYPE() i64 {
+    OpenGLESImage__clinit();
+    ret OpenGLESImage__sv_TYPE;
+    ret 0;
+}
+fun OpenGLESImage__sset_TYPE(v: i64) i64 {
+    OpenGLESImage__clinit();
+    OpenGLESImage__sv_TYPE = v;
+    ret v;
+    ret 0;
+}
+fun OpenGLESImage__clinit() i64 {
+    if ((OpenGLESImage__sinit != 0)) {
+        ret 0;
+    }
+    OpenGLESImage__sinit = 1;
+    Object__clinit();
+    OpenGLESImage__sv_NULL_OPENGL_IMAGE = OpenGLESImage__new_3(NullImage__sget_NULL_IMAGE(), PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY(), PlatformTextureBaseFactory__sget_NULL_PLATFORM_TEXTURE_BASE_FACTORY());
+    OpenGLESImage__sv_texture2dList = BasicArrayListD__new_0();
+    OpenGLESImage__sv_TYPE = 4;
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImage__initFields(this: i64) i64 {
+    OpenGLESImage__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OpenGLESImage__uset_openGLESImageProperties(this, OpenGLESImageProperties__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImage__init_3(this: i64, p_image: i64, p_bitmapFactory: i64, p_textureFactory: i64) i64 {
+    var l_image: i64 = p_image;
+    var l_bitmapFactory: i64 = p_bitmapFactory;
+    var l_textureFactory: i64 = p_textureFactory;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OpenGLESImage__initFields(this);
+    OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO(l_bitmapFactory, l_image));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OpenGLESImage__uset_textureFactory(this, l_textureFactory);
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImage__new_3(p_image: i64, p_bitmapFactory: i64, p_textureFactory: i64) i64 {
+    OpenGLESImage__clinit();
+    var this: i64 = jnew(jcid_OpenGLESImage, jsize_OpenGLESImage);
+    OpenGLESImage__init_3(this, p_image, p_bitmapFactory, p_textureFactory);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OpenGLESImage__m_set_1__pO(this: i64, p_gl: i64) i64 {
+    var l_gl: i64 = p_gl;
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImage__m_initTexture_1__pO(this: i64, p_gl: i64) i64 {
+    var l_gl: i64 = p_gl;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImage__m_drawRegion_9__pOIDDDDIII(this: i64, p_gl: i64, p_viewHeight: i64, p_x_src: i64, p_y_src: i64, p_width: i64, p_height: i64, p_x: i64, p_y: i64, p_z: i64) i64 {
+    var l_gl: i64 = p_gl;
+    var l_viewHeight: i64 = p_viewHeight;
+    var l_x_src: i64 = p_x_src;
+    var l_y_src: i64 = p_y_src;
+    var l_width: i64 = p_width;
+    var l_height: i64 = p_height;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    var l_z: i64 = p_z;
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImage__m_draw_4__pOIII(this: i64, p_gl: i64, p_x: i64, p_y: i64, p_z: i64) i64 {
+    var l_gl: i64 = p_gl;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    var l_z: i64 = p_z;
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImage__m_getType_0(this: i64) i64 {
+    ret OpenGLESImage__sget_TYPE();
+    ret 0;
+    ret 0;
+}
+

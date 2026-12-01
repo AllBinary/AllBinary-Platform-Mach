@@ -1,0 +1,95 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass DemoCanvasProgressUtil extends Object
+var DemoCanvasProgressUtil__sinit: i64 = 0;
+fun DemoCanvasProgressUtil__clinit() i64 {
+    if ((DemoCanvasProgressUtil__sinit != 0)) {
+        ret 0;
+    }
+    DemoCanvasProgressUtil__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun DemoCanvasProgressUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DemoCanvasProgressUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret DemoCanvasProgressUtil__initFields(this);
+    ret 0;
+}
+fun DemoCanvasProgressUtil__new_0() i64 {
+    DemoCanvasProgressUtil__clinit();
+    var this: i64 = jnew(jcid_DemoCanvasProgressUtil, jsize_DemoCanvasProgressUtil);
+    DemoCanvasProgressUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DemoCanvasProgressUtil__s_showProgress_1__pO(p_demoCanvas: i64) i64 {
+    DemoCanvasProgressUtil__clinit();
+    var l_demoCanvas: i64 = p_demoCanvas;
+    DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(l_demoCanvas, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ(p_demoCanvas: i64, p_background: i64) i64 {
+    DemoCanvasProgressUtil__clinit();
+    var l_demoCanvas: i64 = p_demoCanvas;
+    var l_background: i64 = p_background;
+    var l_progressCanvas: i64 = ProgressCanvasFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_startBackground_1__hZ(l_progressCanvas, l_background);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_paintableArray: i64 = jr_newArray(2);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_paintableArray, 0, l_progressCanvas);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_paintableArray, 1, jm_getDefaultPaintableInterface_0(l_demoCanvas));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setDefaultPaintableInterface_1__hO(l_demoCanvas, PaintableComposite__new_1(l_paintableArray));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setPaintableInterface_1__hU(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,87 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.control.crypt.jcehelper
+# jclass KeySpecFactory extends Object
+var KeySpecFactory__sinit: i64 = 0;
+var KeySpecFactory__sv_DES: i64 = 0;
+fun KeySpecFactory__sget_DES() i64 {
+    KeySpecFactory__clinit();
+    ret KeySpecFactory__sv_DES;
+    ret 0;
+}
+fun KeySpecFactory__sset_DES(v: i64) i64 {
+    KeySpecFactory__clinit();
+    KeySpecFactory__sv_DES = v;
+    ret v;
+    ret 0;
+}
+var KeySpecFactory__sv_DESEDE: i64 = 0;
+fun KeySpecFactory__sget_DESEDE() i64 {
+    KeySpecFactory__clinit();
+    ret KeySpecFactory__sv_DESEDE;
+    ret 0;
+}
+fun KeySpecFactory__sset_DESEDE(v: i64) i64 {
+    KeySpecFactory__clinit();
+    KeySpecFactory__sv_DESEDE = v;
+    ret v;
+    ret 0;
+}
+fun KeySpecFactory__clinit() i64 {
+    if ((KeySpecFactory__sinit != 0)) {
+        ret 0;
+    }
+    KeySpecFactory__sinit = 1;
+    Object__clinit();
+    KeySpecFactory__sv_DES = jr_literal(?jls_43daa55a0e43, "DES\0", 3);
+    KeySpecFactory__sv_DESEDE = jr_literal(?jls_0526cc003aac, "DESede\0", 6);
+    ret 0;
+    ret 0;
+}
+fun KeySpecFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun KeySpecFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    KeySpecFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun KeySpecFactory__new_0() i64 {
+    KeySpecFactory__clinit();
+    var this: i64 = jnew(jcid_KeySpecFactory, jsize_KeySpecFactory);
+    KeySpecFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun KeySpecFactory__s_getInstance_2__pSA(p_algorithm: i64, p_keyData: i64) i64 {
+    KeySpecFactory__clinit();
+    var l_algorithm: i64 = p_algorithm;
+    var l_keyData: i64 = p_keyData;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+var jls_43daa55a0e43: i64 = 0;
+var jls_0526cc003aac: i64 = 0;
+

@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.midlet
+# jclass LicenseLoadingTypeFactory extends Object
+# jfield LicenseLoadingTypeFactory INITIAL_LOADING GAME_START LOGIN OTHER
+var LicenseLoadingTypeFactory__sinit: i64 = 0;
+var LicenseLoadingTypeFactory__sv_instance: i64 = 0;
+fun LicenseLoadingTypeFactory__sget_instance() i64 {
+    LicenseLoadingTypeFactory__clinit();
+    ret LicenseLoadingTypeFactory__sv_instance;
+    ret 0;
+}
+fun LicenseLoadingTypeFactory__sset_instance(v: i64) i64 {
+    LicenseLoadingTypeFactory__clinit();
+    LicenseLoadingTypeFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun LicenseLoadingTypeFactory__clinit() i64 {
+    if ((LicenseLoadingTypeFactory__sinit != 0)) {
+        ret 0;
+    }
+    LicenseLoadingTypeFactory__sinit = 1;
+    Object__clinit();
+    LicenseLoadingTypeFactory__sv_instance = LicenseLoadingTypeFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun LicenseLoadingTypeFactory__initFields(this: i64) i64 {
+    LicenseLoadingTypeFactory__uset_INITIAL_LOADING(this, LicenseLoadingType__new_1(jr_literal(?jls_4b4ccf125125, "Initial Loading\0", 15)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LicenseLoadingTypeFactory__uset_GAME_START(this, LicenseLoadingType__new_1(jr_literal(?jls_27b342d068e2, "Game Start\0", 10)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LicenseLoadingTypeFactory__uset_LOGIN(this, LicenseLoadingType__new_1(jr_literal(?jls_2471ae74ac65, "Login\0", 5)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LicenseLoadingTypeFactory__uset_OTHER(this, LicenseLoadingType__new_1(jr_literal(?jls_137cdc8d5e37, "Other/Usually The First Non Demo Level\0", 38)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LicenseLoadingTypeFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret LicenseLoadingTypeFactory__initFields(this);
+    ret 0;
+}
+fun LicenseLoadingTypeFactory__new_0() i64 {
+    LicenseLoadingTypeFactory__clinit();
+    var this: i64 = jnew(jcid_LicenseLoadingTypeFactory, jsize_LicenseLoadingTypeFactory);
+    LicenseLoadingTypeFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LicenseLoadingTypeFactory__s_getIntance_0() i64 {
+    LicenseLoadingTypeFactory__clinit();
+    ret LicenseLoadingTypeFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_4b4ccf125125: i64 = 0;
+var jls_27b342d068e2: i64 = 0;
+var jls_2471ae74ac65: i64 = 0;
+var jls_137cdc8d5e37: i64 = 0;
+

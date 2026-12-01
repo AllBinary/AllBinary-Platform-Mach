@@ -1,0 +1,82 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.persistance
+# jclass PlatformRecordIdUtil extends Object
+# jfield PlatformRecordIdUtil PLATFORM_SHORT_NAME
+var PlatformRecordIdUtil__sinit: i64 = 0;
+var PlatformRecordIdUtil__sv_instance: i64 = 0;
+fun PlatformRecordIdUtil__sget_instance() i64 {
+    PlatformRecordIdUtil__clinit();
+    ret PlatformRecordIdUtil__sv_instance;
+    ret 0;
+}
+fun PlatformRecordIdUtil__sset_instance(v: i64) i64 {
+    PlatformRecordIdUtil__clinit();
+    PlatformRecordIdUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun PlatformRecordIdUtil__clinit() i64 {
+    if ((PlatformRecordIdUtil__sinit != 0)) {
+        ret 0;
+    }
+    PlatformRecordIdUtil__sinit = 1;
+    Object__clinit();
+    PlatformRecordIdUtil__sv_instance = PlatformRecordIdUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun PlatformRecordIdUtil__initFields(this: i64) i64 {
+    PlatformRecordIdUtil__uset_PLATFORM_SHORT_NAME(this, jr_literal(?jls_f2d532844617, "JSE\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PlatformRecordIdUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret PlatformRecordIdUtil__initFields(this);
+    ret 0;
+}
+fun PlatformRecordIdUtil__new_0() i64 {
+    PlatformRecordIdUtil__clinit();
+    var this: i64 = jnew(jcid_PlatformRecordIdUtil, jsize_PlatformRecordIdUtil);
+    PlatformRecordIdUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PlatformRecordIdUtil__s_getInstance_0() i64 {
+    PlatformRecordIdUtil__clinit();
+    ret PlatformRecordIdUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun PlatformRecordIdUtil__m_getRecordId_2__pOS(this: i64, p_abeClientInformation: i64, p_baseRecordId: i64) i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_baseRecordId: i64 = p_baseRecordId;
+    ret jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toShortString_0(l_abeClientInformation)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), PlatformRecordIdUtil__uget_PLATFORM_SHORT_NAME(this)), l_baseRecordId));
+    ret 0;
+    ret 0;
+}
+var jls_f2d532844617: i64 = 0;
+

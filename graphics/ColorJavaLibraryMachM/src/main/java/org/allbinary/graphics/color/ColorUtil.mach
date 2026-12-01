@@ -1,0 +1,87 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.color
+# jclass ColorUtil extends Object
+var ColorUtil__sinit: i64 = 0;
+var ColorUtil__sv_instance: i64 = 0;
+fun ColorUtil__sget_instance() i64 {
+    ColorUtil__clinit();
+    ret ColorUtil__sv_instance;
+    ret 0;
+}
+fun ColorUtil__sset_instance(v: i64) i64 {
+    ColorUtil__clinit();
+    ColorUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ColorUtil__clinit() i64 {
+    if ((ColorUtil__sinit != 0)) {
+        ret 0;
+    }
+    ColorUtil__sinit = 1;
+    Object__clinit();
+    ColorUtil__sv_instance = ColorUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun ColorUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ColorUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ColorUtil__initFields(this);
+    ret 0;
+}
+fun ColorUtil__new_0() i64 {
+    ColorUtil__clinit();
+    var this: i64 = jnew(jcid_ColorUtil, jsize_ColorUtil);
+    ColorUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ColorUtil__s_getInstance_0() i64 {
+    ColorUtil__clinit();
+    ret ColorUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ColorUtil__m_isGreyishOrWhiteLike_1__pO(this: i64, p_color: i64) i64 {
+    var l_color: i64 = p_color;
+    if (jt(jb((jt(jb((jt(jb((jr_iabs(ji((jm_getRed_0(l_color) - jm_getGreen_0(l_color)))) > 20))) || jt(jb((jr_iabs(ji((jm_getRed_0(l_color) - jm_getBlue_0(l_color)))) > 20)))))) || jt(jb((jr_iabs(ji((jm_getGreen_0(l_color) - jm_getBlue_0(l_color)))) > 20))))))) {
+        ret 0;
+    }
+    ret 1;
+    ret 0;
+    ret 0;
+}
+fun ColorUtil__m_isDark_1__pO(this: i64, p_color: i64) i64 {
+    var l_color: i64 = p_color;
+    if (jt(jb((jt(jb((jt(jb((jm_getRed_0(l_color) < 119))) && jt(jb((jm_getRed_0(l_color) < 119)))))) && jt(jb((jm_getRed_0(l_color) < 119))))))) {
+        ret 1;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+

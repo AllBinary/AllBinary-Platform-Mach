@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.types
+# jclass TenderTypeFactory extends Object
+# jfield TenderTypeFactory CREDITCARD CHECK ACH
+var TenderTypeFactory__sinit: i64 = 0;
+var TenderTypeFactory__sv_instance: i64 = 0;
+fun TenderTypeFactory__sget_instance() i64 {
+    TenderTypeFactory__clinit();
+    ret TenderTypeFactory__sv_instance;
+    ret 0;
+}
+fun TenderTypeFactory__sset_instance(v: i64) i64 {
+    TenderTypeFactory__clinit();
+    TenderTypeFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TenderTypeFactory__clinit() i64 {
+    if ((TenderTypeFactory__sinit != 0)) {
+        ret 0;
+    }
+    TenderTypeFactory__sinit = 1;
+    Object__clinit();
+    TenderTypeFactory__sv_instance = TenderTypeFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun TenderTypeFactory__initFields(this: i64) i64 {
+    TenderTypeFactory__uset_CREDITCARD(this, TenderType__new_1(jr_literal(?jls_dd369af0968a, "Credit Card\0", 11)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TenderTypeFactory__uset_CHECK(this, TenderType__new_1(jr_literal(?jls_da4d560bdbf8, "Check\0", 5)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TenderTypeFactory__uset_ACH(this, TenderType__new_1(jr_literal(?jls_2ee809b75ae3, "Ach\0", 3)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TenderTypeFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret TenderTypeFactory__initFields(this);
+    ret 0;
+}
+fun TenderTypeFactory__new_0() i64 {
+    TenderTypeFactory__clinit();
+    var this: i64 = jnew(jcid_TenderTypeFactory, jsize_TenderTypeFactory);
+    TenderTypeFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TenderTypeFactory__s_getInstance_0() i64 {
+    TenderTypeFactory__clinit();
+    ret TenderTypeFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_dd369af0968a: i64 = 0;
+var jls_da4d560bdbf8: i64 = 0;
+var jls_2ee809b75ae3: i64 = 0;
+

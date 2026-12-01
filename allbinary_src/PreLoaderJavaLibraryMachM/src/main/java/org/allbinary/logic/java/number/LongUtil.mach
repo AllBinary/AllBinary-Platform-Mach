@@ -1,0 +1,96 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.java.number
+# jclass LongUtil extends Object
+var LongUtil__sinit: i64 = 0;
+fun LongUtil__clinit() i64 {
+    if ((LongUtil__sinit != 0)) {
+        ret 0;
+    }
+    LongUtil__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun LongUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun LongUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LongUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun LongUtil__new_0() i64 {
+    LongUtil__clinit();
+    var this: i64 = jnew(jcid_LongUtil, jsize_LongUtil);
+    LongUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LongUtil__s_fillIn_1__pS(p_end: i64) i64 {
+    LongUtil__clinit();
+    var l_end: i64 = p_end;
+    var l_frameStringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jm_length_0(l_frameStringBuffer) < LongData__sget_MAX_LONG_LENGTH())))) {
+        var l_commonPhoneStrings: i64 = CommonPhoneStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_size: i64 = ji((LongData__sget_MAX_LONG_LENGTH() - jm_length_0(l_frameStringBuffer)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N66401: u1 = jtrue;
+            for {
+                if ((!jfirst_N66401)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N66401 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                jm_append_1__hS(l_frameStringBuffer, jgetf_ZERO(l_commonPhoneStrings));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    jm_append_1__hS(l_frameStringBuffer, l_end);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_frameStringBuffer);
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,128 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation
+# jclass AbstractInputRobot extends Object
+# jfield AbstractInputRobot logUtil helpSet
+var AbstractInputRobot__sinit: i64 = 0;
+fun AbstractInputRobot__clinit() i64 {
+    if ((AbstractInputRobot__sinit != 0)) {
+        ret 0;
+    }
+    AbstractInputRobot__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun AbstractInputRobot__initFields(this: i64) i64 {
+    AbstractInputRobot__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbstractInputRobot__init_1(this: i64, p_helpSet: i64) i64 {
+    var l_helpSet: i64 = p_helpSet;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbstractInputRobot__initFields(this);
+    jm_setHelpSet_1__hO(this, l_helpSet);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbstractInputRobot__new_1(p_helpSet: i64) i64 {
+    AbstractInputRobot__clinit();
+    var this: i64 = jnew(jcid_AbstractInputRobot, jsize_AbstractInputRobot);
+    AbstractInputRobot__init_1(this, p_helpSet);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AbstractInputRobot__m_getHelpSet_0(this: i64) i64 {
+    ret AbstractInputRobot__uget_helpSet(this);
+    ret 0;
+    ret 0;
+}
+fun AbstractInputRobot__m_mouseMove_1__pO(this: i64, p_point: i64) i64 {
+    var l_point: i64 = p_point;
+    jm_mouseMove_2__hII(this, jgetf_x(l_point), jgetf_y(l_point));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(AbstractInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_literal(?jls_46ea970a0a7b, "Moved Mouse To: x: \0", 19), jr_strOfLong(jgetf_x(l_point))), jr_literal(?jls_463cdb8fcaae, " y: \0", 4)), jr_strOfLong(jgetf_y(l_point))), this, jr_literal(?jls_0cfc9319d393, "moveMouse\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbstractInputRobot__m_mouseMoveToTarget_3__pOOO(this: i64, p_rectangle: i64, p_x: i64, p_y: i64) i64 {
+    var l_rectangle: i64 = p_rectangle;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    var l_point: i64 = PointHelper__s_getCenterPoint_1__hO(l_rectangle);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_mouseMove_2__hUU(this, jladd(jgetf_x(l_point), l_x), jladd(jgetf_y(l_point), l_y));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(AbstractInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_literal(?jls_46ea970a0a7b, "Moved Mouse To: x: \0", 19), jr_strOfLong(jgetf_x(l_point))), jr_literal(?jls_463cdb8fcaae, " y: \0", 4)), jr_strOfLong(jgetf_y(l_point))), jr_literal(?jls_888bb4df4364, " in the middle of: \0", 19)), jr_strOf(l_rectangle)), this, jr_literal(?jls_5193f7fee837, "moveMouseToTarget\0", 17));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbstractInputRobot__m_mouseMoveToTarget_1__pO(this: i64, p_rectangle: i64) i64 {
+    var l_rectangle: i64 = p_rectangle;
+    jm_mouseMoveToTarget_3__hOII(this, l_rectangle, 0, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbstractInputRobot__m_mouseMove_2__pOO(this: i64, p_x: i64, p_y: i64) i64 {
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbstractInputRobot__m_setHelpSet_1__pO(this: i64, p_helpSet: i64) i64 {
+    var l_helpSet: i64 = p_helpSet;
+    AbstractInputRobot__uset_helpSet(this, l_helpSet);
+    ret 0;
+    ret 0;
+}
+var jls_46ea970a0a7b: i64 = 0;
+var jls_463cdb8fcaae: i64 = 0;
+var jls_0cfc9319d393: i64 = 0;
+var jls_888bb4df4364: i64 = 0;
+var jls_5193f7fee837: i64 = 0;
+

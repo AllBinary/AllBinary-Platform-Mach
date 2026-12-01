@@ -1,0 +1,119 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonInput extends Input implements GameKeyEventSourceInterface
+# jfield TouchButtonInput logUtil gameKeyEventFactory TOUCH_BUTTON_SOURCE_ID gameKeyEvent
+var TouchButtonInput__sinit: i64 = 0;
+fun TouchButtonInput__clinit() i64 {
+    if ((TouchButtonInput__sinit != 0)) {
+        ret 0;
+    }
+    TouchButtonInput__sinit = 1;
+    Input__clinit();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonInput__initFields(this: i64) i64 {
+    TouchButtonInput__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonInput__uset_gameKeyEventFactory(this, GameKeyEventFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonInput__uset_TOUCH_BUTTON_SOURCE_ID(this, jgetf_TOUCH_BUTTON_SOURCE_ID(TouchButtonInput__uget_gameKeyEventFactory(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonInput__uset_gameKeyEvent(this, GameKeyEvent__sget_NONE());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TouchButtonInput__init_2(this: i64, p_id: i64, p_name: i64) i64 {
+    var l_id: i64 = p_id;
+    var l_name: i64 = p_name;
+    Input__init_2(this, l_id, l_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonInput__initFields(this);
+    var l_inputFactory: i64 = InputFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_2__hIO(l_inputFactory, jm_getId_0(this), this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TouchButtonInput__new_2(p_id: i64, p_name: i64) i64 {
+    TouchButtonInput__clinit();
+    var this: i64 = jnew(jcid_TouchButtonInput, jsize_TouchButtonInput);
+    TouchButtonInput__init_2(this, p_id, p_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TouchButtonInput__m_update_1__pO(this: i64, p_inputToGameKeyMapping: i64) i64 {
+    var l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
+    for {
+        var l_gameKey: i64 = jm_getInstance_1__hI(l_inputToGameKeyMapping, jm_getId_0(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        TouchButtonInput__uset_gameKeyEvent(this, jm_getInstanceForInput_2__hOO(TouchButtonInput__uget_gameKeyEventFactory(this), this, l_gameKey));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(TouchButtonInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TouchButtonInput__m_getSourceId_0(this: i64) i64 {
+    ret TouchButtonInput__uget_TOUCH_BUTTON_SOURCE_ID(this);
+    ret 0;
+    ret 0;
+}
+fun TouchButtonInput__m_getGameKeyEvent_0(this: i64) i64 {
+    ret TouchButtonInput__uget_gameKeyEvent(this);
+    ret 0;
+    ret 0;
+}
+

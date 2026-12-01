@@ -1,0 +1,217 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.analysis
+# jclass ColorRange extends Object implements ColorRangeInterface
+# jfield ColorRange minRed maxRed minGreen maxGreen minBlue maxBlue
+var ColorRange__sinit: i64 = 0;
+fun ColorRange__clinit() i64 {
+    if ((ColorRange__sinit != 0)) {
+        ret 0;
+    }
+    ColorRange__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ColorRange__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ColorRange__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ColorRange__initFields(this);
+    ColorRange__uset_minRed(this, 0);
+    ColorRange__uset_maxRed(this, 0);
+    ColorRange__uset_minGreen(this, 0);
+    ColorRange__uset_maxGreen(this, 0);
+    ColorRange__uset_minBlue(this, 0);
+    ColorRange__uset_maxBlue(this, 0);
+    ret 0;
+    ret 0;
+}
+fun ColorRange__new_0() i64 {
+    ColorRange__clinit();
+    var this: i64 = jnew(jcid_ColorRange, jsize_ColorRange);
+    ColorRange__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ColorRange__m_getMinRed_0(this: i64) i64 {
+    ret ColorRange__uget_minRed(this);
+    ret 0;
+    ret 0;
+}
+fun ColorRange__m_setMinRed_1__pI(this: i64, p_minRed: i64) i64 {
+    var l_minRed: i64 = p_minRed;
+    ColorRange__uset_minRed(this, l_minRed);
+    ret 0;
+    ret 0;
+}
+fun ColorRange__m_getMaxRed_0(this: i64) i64 {
+    ret ColorRange__uget_maxRed(this);
+    ret 0;
+    ret 0;
+}
+fun ColorRange__m_setMaxRed_1__pI(this: i64, p_maxRed: i64) i64 {
+    var l_maxRed: i64 = p_maxRed;
+    ColorRange__uset_maxRed(this, l_maxRed);
+    ret 0;
+    ret 0;
+}
+fun ColorRange__m_getMinGreen_0(this: i64) i64 {
+    ret ColorRange__uget_minGreen(this);
+    ret 0;
+    ret 0;
+}
+fun ColorRange__m_setMinGreen_1__pI(this: i64, p_minGreen: i64) i64 {
+    var l_minGreen: i64 = p_minGreen;
+    ColorRange__uset_minGreen(this, l_minGreen);
+    ret 0;
+    ret 0;
+}
+fun ColorRange__m_getMaxGreen_0(this: i64) i64 {
+    ret ColorRange__uget_maxGreen(this);
+    ret 0;
+    ret 0;
+}
+fun ColorRange__m_setMaxGreen_1__pI(this: i64, p_maxGreen: i64) i64 {
+    var l_maxGreen: i64 = p_maxGreen;
+    ColorRange__uset_maxGreen(this, l_maxGreen);
+    ret 0;
+    ret 0;
+}
+fun ColorRange__m_getMinBlue_0(this: i64) i64 {
+    ret ColorRange__uget_minBlue(this);
+    ret 0;
+    ret 0;
+}
+fun ColorRange__m_setMinBlue_1__pI(this: i64, p_minBlue: i64) i64 {
+    var l_minBlue: i64 = p_minBlue;
+    ColorRange__uset_minBlue(this, l_minBlue);
+    ret 0;
+    ret 0;
+}
+fun ColorRange__m_getMaxBlue_0(this: i64) i64 {
+    ret ColorRange__uget_maxBlue(this);
+    ret 0;
+    ret 0;
+}
+fun ColorRange__m_setMaxBlue_1__pI(this: i64, p_maxBlue: i64) i64 {
+    var l_maxBlue: i64 = p_maxBlue;
+    ColorRange__uset_maxBlue(this, l_maxBlue);
+    ret 0;
+    ret 0;
+}
+fun ColorRange__m_isInRange_1__pO(this: i64, p_color: i64) i64 {
+    var l_color: i64 = p_color;
+    if (jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jm_getRed_0(l_color) >= jm_getMinRed_0(this)))) && jt(jb((jm_getRed_0(l_color) <= jm_getMaxRed_0(this))))))) && jt(jb((jm_getGreen_0(l_color) >= jm_getMinGreen_0(this))))))) && jt(jb((jm_getGreen_0(l_color) <= jm_getMaxGreen_0(this))))))) && jt(jb((jm_getBlue_0(l_color) >= jm_getMinBlue_0(this))))))) && jt(jb((jm_getBlue_0(l_color) <= jm_getMaxBlue_0(this)))))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ColorRange__m_toString_0(this: i64) i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_80931b14687f, "getMinRed(): \0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMinRed_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_ce2263ad0803, "getMaxRed(): \0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMaxRed_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_2cb29ff65d1a, "getMinGreen(): \0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMinGreen_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_075e2ef6225e, "getMaxGreen(): \0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMaxGreen_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_52f8f76adf9e, "getMinBlue(): \0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMinGreen_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_332e2c86f4e2, "getMaxBlue(): \0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMaxBlue_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_80931b14687f: i64 = 0;
+var jls_ce2263ad0803: i64 = 0;
+var jls_2cb29ff65d1a: i64 = 0;
+var jls_075e2ef6225e: i64 = 0;
+var jls_52f8f76adf9e: i64 = 0;
+var jls_332e2c86f4e2: i64 = 0;
+

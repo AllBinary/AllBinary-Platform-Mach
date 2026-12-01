@@ -1,0 +1,184 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.gesture.configuration
+# jclass MotionGestureConfiguration extends Object
+# jfield MotionGestureConfiguration diagonalMotionGestureAllowed diagonalTolerance minimumMotionGesture button color executingActions mouseButtonMask activeCommands
+var MotionGestureConfiguration__sinit: i64 = 0;
+fun MotionGestureConfiguration__clinit() i64 {
+    if ((MotionGestureConfiguration__sinit != 0)) {
+        ret 0;
+    }
+    MotionGestureConfiguration__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__initFields(this: i64) i64 {
+    MotionGestureConfiguration__uset_diagonalMotionGestureAllowed(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MotionGestureConfiguration__uset_diagonalTolerance(this, 7);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MotionGestureConfiguration__uset_minimumMotionGesture(this, 9);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MotionGestureConfiguration__uset_button(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MotionGestureConfiguration__uset_color(this, jgetf_BLUE(BasicColorFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MotionGestureConfiguration__uset_executingActions(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MotionGestureConfiguration__uset_mouseButtonMask(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MotionGestureConfiguration__uset_activeCommands(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MotionGestureConfiguration__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__new_0() i64 {
+    MotionGestureConfiguration__clinit();
+    var this: i64 = jnew(jcid_MotionGestureConfiguration, jsize_MotionGestureConfiguration);
+    MotionGestureConfiguration__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(this: i64, p_list: i64, p_commandAction: i64) i64 {
+    var l_list: i64 = p_list;
+    var l_commandAction: i64 = p_commandAction;
+    jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_clearMotionGestureAction_0(this: i64) i64 {
+    jm_clear_0(MotionGestureConfiguration__uget_activeCommands(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_getAssociateCommandActionsList_0(this: i64) i64 {
+    ret MotionGestureConfiguration__uget_activeCommands(this);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_isDiagonalMotionGestureAllowed_0(this: i64) i64 {
+    ret MotionGestureConfiguration__uget_diagonalMotionGestureAllowed(this);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_isExecutingActionsAllowed_0(this: i64) i64 {
+    ret MotionGestureConfiguration__uget_executingActions(this);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_setExecutingActionsAllowed_1__pZ(this: i64, p_executingActionAllowed: i64) i64 {
+    var l_executingActionAllowed: i64 = p_executingActionAllowed;
+    MotionGestureConfiguration__uset_executingActions(this, l_executingActionAllowed);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_setDiagonalMotionGestureAllowed_1__pZ(this: i64, p_diagonalMotionGestureAllowed: i64) i64 {
+    var l_diagonalMotionGestureAllowed: i64 = p_diagonalMotionGestureAllowed;
+    MotionGestureConfiguration__uset_diagonalMotionGestureAllowed(this, l_diagonalMotionGestureAllowed);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_getDiagonalTolerance_0(this: i64) i64 {
+    ret MotionGestureConfiguration__uget_diagonalTolerance(this);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_setDiagonalTolerance_1__pI(this: i64, p_diagonalTolerance: i64) i64 {
+    var l_diagonalTolerance: i64 = p_diagonalTolerance;
+    MotionGestureConfiguration__uset_diagonalTolerance(this, l_diagonalTolerance);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_getMinimumMotionGesture_0(this: i64) i64 {
+    ret MotionGestureConfiguration__uget_minimumMotionGesture(this);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_setMinimumMotionGesture_1__pI(this: i64, p_minimumMotionGesture: i64) i64 {
+    var l_minimumMotionGesture: i64 = p_minimumMotionGesture;
+    MotionGestureConfiguration__uset_minimumMotionGesture(this, l_minimumMotionGesture);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_getButton_0(this: i64) i64 {
+    ret MotionGestureConfiguration__uget_button(this);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_setButton_1__pS(this: i64, p_button: i64) i64 {
+    var l_button: i64 = p_button;
+    MotionGestureConfiguration__uset_button(this, l_button);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_getColor_0(this: i64) i64 {
+    ret MotionGestureConfiguration__uget_color(this);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_setColor_1__pO(this: i64, p_color: i64) i64 {
+    var l_color: i64 = p_color;
+    MotionGestureConfiguration__uset_color(this, l_color);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_getMouseButtonMask_0(this: i64) i64 {
+    ret MotionGestureConfiguration__uget_mouseButtonMask(this);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureConfiguration__m_setMouseButtonMask_1__pI(this: i64, p_mouseButtonMask: i64) i64 {
+    var l_mouseButtonMask: i64 = p_mouseButtonMask;
+    MotionGestureConfiguration__uset_mouseButtonMask(this, l_mouseButtonMask);
+    ret 0;
+    ret 0;
+}
+

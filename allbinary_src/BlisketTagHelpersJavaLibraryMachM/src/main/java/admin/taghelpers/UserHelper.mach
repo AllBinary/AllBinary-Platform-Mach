@@ -1,0 +1,387 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass UserHelper extends Table
+# jfield UserHelper logUtil hashMap pageContext request path portion
+var UserHelper__sinit: i64 = 0;
+fun UserHelper__clinit() i64 {
+    if ((UserHelper__sinit != 0)) {
+        ret 0;
+    }
+    UserHelper__sinit = 1;
+    Table__clinit();
+    ret 0;
+    ret 0;
+}
+fun UserHelper__initFields(this: i64) i64 {
+    UserHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    var l_pageContext: i64 = p_pageContext;
+    Table__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserHelper__initFields(this);
+    UserHelper__uset_hashMap(this, l_hashMap);
+    UserHelper__uset_pageContext(this, l_pageContext);
+    UserHelper__uset_request(this, jm_getRequest_0(l_pageContext));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserHelper__uset_path(this, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserHelper__uset_portion(this, Portion__new_1(l_hashMap));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserHelper__new_2(p_hashMap: i64, p_pageContext: i64) i64 {
+    UserHelper__clinit();
+    var this: i64 = jnew(jcid_UserHelper, jsize_UserHelper);
+    UserHelper__init_2(this, p_hashMap, p_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UserHelper__m_delete_0(this: i64) i64 {
+    for {
+        var l_requestHashMap: i64 = jm_toHashMap_0(RequestParams__new_1(UserHelper__uget_request(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_userName: i64 = UserName__new_1(l_requestHashMap);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_deleteWhere_2__hSS(UserEntityFactory__s_getInstance_0(), UserData__sget_USERNAME(), jm_get_0(l_userName));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_b367e695eb32, "Successfully Removed the user with \0", 35));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_append_1__hS(l_stringBuffer, UserData__sget_USERNAME());
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_678bbb38af96, "=\0", 1));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_get_0(l_userName));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_98461b66b27b, " from to the user table\0", 23));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_success: i64 = jm_toString_0(l_stringBuffer);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(UserHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_3b9fd71c209e, "delete()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_concat(jr_concat(jr_literal(?jls_cd00b94be20d, "Failed to remove user with \0", 27), UserData__sget_USERNAME()), jr_literal(?jls_d42a4f5394e0, " from User table\0", 16));
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UserHelper__uget_logUtil(this), jgetf_EXCEPTION(UserHelper__uget_commonStrings(this)), this, jr_literal(?jls_3b9fd71c209e, "delete()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserHelper__m_insert_0(this: i64) i64 {
+    for {
+        var l_userInterface: i64 = NewUserFactory__s_getInstance_2__hOO(UserHelper__uget_request(this), UserHelper__uget_hashMap(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_enable: i64 = jm_get_1__hS(UserHelper__uget_hashMap(this), jgetf_ENABLE(EntryData__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_enable)))) {
+            jm_setEnable_1__hS(l_userInterface, l_enable);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        var l_values: i64 = jm_toVector_0(l_userInterface);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_insert_1__hO(UserEntityFactory__s_getInstance_0(), l_values);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_success: i64 = jr_literal(?jls_88f282a1c975, "New User Successfully added to the Users Table\0", 46);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(UserHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_b38c1c91a1a5, "add()\0", 5));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_d34fc1af8b73, "Failed to add User\0", 18);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UserHelper__uget_logUtil(this), jgetf_EXCEPTION(UserHelper__uget_commonStrings(this)), this, jr_literal(?jls_b38c1c91a1a5, "add()\0", 5), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserHelper__m_update_0(this: i64) i64 {
+    for {
+        var l_user: i64 = NewUserFactory__s_getInstance_2__hOO(UserHelper__uget_request(this), UserHelper__uget_hashMap(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_values: i64 = jm_toHashMap_0(l_user);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_update_2__hSO(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(l_user), l_values);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_success: i64 = jr_literal(?jls_88f282a1c975, "New User Successfully added to the Users Table\0", 46);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(UserHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_9d7e32d7d148, "update()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_d34fc1af8b73, "Failed to add User\0", 18);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UserHelper__uget_logUtil(this), jgetf_EXCEPTION(UserHelper__uget_commonStrings(this)), this, jr_literal(?jls_9d7e32d7d148, "update()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserHelper__m_drop_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jm_dropTable_0(UserEntityFactory__s_getInstance_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(UserHelper__uget_logUtil(this), l_success, this, jgetf_DROP(UserHelper__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_33fb929edf9f, "Failed to drop user table\0", 25);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UserHelper__uget_logUtil(this), jgetf_EXCEPTION(UserHelper__uget_commonStrings(this)), this, jgetf_DROP(UserHelper__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserHelper__m_create_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jm_createTable_0(UserEntityFactory__s_getInstance_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(UserHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_0dc55374ee69, "create()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_3fdf4c586cfa, "Failed to create user table\0", 27);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UserHelper__uget_logUtil(this), jgetf_EXCEPTION(UserHelper__uget_commonStrings(this)), this, jr_literal(?jls_0dc55374ee69, "create()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserHelper__m_restore_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jr_literal(?jls_52ff9bc0cd09, "Restore Successful\0", 18);
+        var l_result: i64 = jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), UserEntityFactory__s_getInstance_0(), UserHelper__uget_portion(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(UserHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_6c709c379977, "restore()\0", 9));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_f4642d4f086c, "Failed to restore backup\0", 24);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UserHelper__uget_logUtil(this), jgetf_EXCEPTION(UserHelper__uget_commonStrings(this)), this, jr_literal(?jls_6c709c379977, "restore()\0", 9), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserHelper__m_backup_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jr_literal(?jls_52ff9bc0cd09, "Restore Successful\0", 18);
+        var l_result: i64 = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), UserEntityFactory__s_getInstance_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(UserHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_1f36fb5e01c6, "backup()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_3f20e0227fa3, "Failed to make backup\0", 21);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UserHelper__uget_logUtil(this), jgetf_EXCEPTION(UserHelper__uget_commonStrings(this)), this, jr_literal(?jls_1f36fb5e01c6, "backup()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_b367e695eb32: i64 = 0;
+var jls_678bbb38af96: i64 = 0;
+var jls_98461b66b27b: i64 = 0;
+var jls_3b9fd71c209e: i64 = 0;
+var jls_cd00b94be20d: i64 = 0;
+var jls_d42a4f5394e0: i64 = 0;
+var jls_88f282a1c975: i64 = 0;
+var jls_b38c1c91a1a5: i64 = 0;
+var jls_d34fc1af8b73: i64 = 0;
+var jls_9d7e32d7d148: i64 = 0;
+var jls_33fb929edf9f: i64 = 0;
+var jls_0dc55374ee69: i64 = 0;
+var jls_3fdf4c586cfa: i64 = 0;
+var jls_52ff9bc0cd09: i64 = 0;
+var jls_6c709c379977: i64 = 0;
+var jls_f4642d4f086c: i64 = 0;
+var jls_1f36fb5e01c6: i64 = 0;
+var jls_3f20e0227fa3: i64 = 0;
+

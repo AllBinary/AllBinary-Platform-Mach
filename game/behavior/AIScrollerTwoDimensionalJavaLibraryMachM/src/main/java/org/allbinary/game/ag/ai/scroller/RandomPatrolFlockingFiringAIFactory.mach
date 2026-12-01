@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai.scroller
+# jclass RandomPatrolFlockingFiringAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+var RandomPatrolFlockingFiringAIFactory__sinit: i64 = 0;
+fun RandomPatrolFlockingFiringAIFactory__clinit() i64 {
+    if ((RandomPatrolFlockingFiringAIFactory__sinit != 0)) {
+        ret 0;
+    }
+    RandomPatrolFlockingFiringAIFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun RandomPatrolFlockingFiringAIFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun RandomPatrolFlockingFiringAIFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret RandomPatrolFlockingFiringAIFactory__initFields(this);
+    ret 0;
+}
+fun RandomPatrolFlockingFiringAIFactory__new_0() i64 {
+    RandomPatrolFlockingFiringAIFactory__clinit();
+    var this: i64 = jnew(jcid_RandomPatrolFlockingFiringAIFactory, jsize_RandomPatrolFlockingFiringAIFactory);
+    RandomPatrolFlockingFiringAIFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun RandomPatrolFlockingFiringAIFactory__m_getInstance_3__pOOO(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) i64 {
+    var l_hashtable: i64 = p_hashtable;
+    var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
+    var l_gameInput: i64 = p_gameInput;
+    var l_artificialIntelligenceInterface: i64 = jr_newArray(2);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_artificialIntelligenceInterface, 0, RandomPatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_artificialIntelligenceInterface, 1, TimedFireAI__new_3(1800, l_ownerLayerInterface, l_gameInput));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ArrayAI__new_3(l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput);
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,434 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass BillingAddressHelper extends Table
+# jfield BillingAddressHelper logUtil stringUtil weblisketSession request userName streetAddress portion
+var BillingAddressHelper__sinit: i64 = 0;
+fun BillingAddressHelper__clinit() i64 {
+    if ((BillingAddressHelper__sinit != 0)) {
+        ret 0;
+    }
+    BillingAddressHelper__sinit = 1;
+    Table__clinit();
+    ret 0;
+    ret 0;
+}
+fun BillingAddressHelper__initFields(this: i64) i64 {
+    BillingAddressHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BillingAddressHelper__uset_stringUtil(this, StringUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BillingAddressHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    var l_pageContext: i64 = p_pageContext;
+    Table__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BillingAddressHelper__initFields(this);
+    BillingAddressHelper__uset_request(this, jm_getRequest_0(l_pageContext));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BillingAddressHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BillingAddressHelper__uset_portion(this, Portion__new_1(l_hashMap));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_getAddressForm_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BillingAddressHelper__new_2(p_hashMap: i64, p_pageContext: i64) i64 {
+    BillingAddressHelper__clinit();
+    var this: i64 = jnew(jcid_BillingAddressHelper, jsize_BillingAddressHelper);
+    BillingAddressHelper__init_2(this, p_hashMap, p_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BillingAddressHelper__m_getAddressForm_0(this: i64) i64 {
+    BillingAddressHelper__uset_userName(this, jm_getParameter_1__hS(BillingAddressHelper__uget_request(this), UserData__sget_USERNAME()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((BillingAddressHelper__uget_userName(this) == 0)))) {
+        BillingAddressHelper__uset_userName(this, jm_getParameter_1__hS(BillingAddressHelper__uget_request(this), WeblisketSessionData__sget_REMOVABLEUSERNAME()));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    BillingAddressHelper__uset_streetAddress(this, StreetAddress__new_1(BillingAddressHelper__uget_request(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BillingAddressHelper__m_drop_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jm_drop_0(BillingAddressesEntity__new_1(jgetf_EMPTY_STRING(BillingAddressHelper__uget_stringUtil(this))));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), l_success, this, jgetf_DROP(BillingAddressHelper__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_38175500037c, "Failed to drop Admin table\0", 26);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BillingAddressHelper__uget_logUtil(this), jgetf_EXCEPTION(BillingAddressHelper__uget_commonStrings(this)), this, jgetf_DROP(BillingAddressHelper__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BillingAddressHelper__m_create_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jm_createTable_0(BillingAddressesEntity__new_1(jgetf_EMPTY_STRING(BillingAddressHelper__uget_stringUtil(this))));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_0dc55374ee69, "create()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_3fdf4c586cfa, "Failed to create user table\0", 27);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BillingAddressHelper__uget_logUtil(this), jgetf_EXCEPTION(BillingAddressHelper__uget_commonStrings(this)), this, jr_literal(?jls_0dc55374ee69, "create()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BillingAddressHelper__m_restore_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jr_literal(?jls_52ff9bc0cd09, "Restore Successful\0", 18);
+        var l_billingAddressesEntity: i64 = BillingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_result: i64 = jm_restoreTable_2__hOO(AbSqlTableUtil__s_getInstance_0(), l_billingAddressesEntity, BillingAddressHelper__uget_portion(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_6c709c379977, "restore()\0", 9));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_f4642d4f086c, "Failed to restore backup\0", 24);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BillingAddressHelper__uget_logUtil(this), jgetf_EXCEPTION(BillingAddressHelper__uget_commonStrings(this)), this, jr_literal(?jls_6c709c379977, "restore()\0", 9), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BillingAddressHelper__m_backup_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jr_literal(?jls_a2a5ad419c87, "Backup Successful\0", 17);
+        var l_result: i64 = jm_backupTable_1__hO(AbSqlTableUtil__s_getInstance_0(), BillingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_1f36fb5e01c6, "backup()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_3f20e0227fa3, "Failed to make backup\0", 21);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BillingAddressHelper__uget_logUtil(this), jgetf_EXCEPTION(BillingAddressHelper__uget_commonStrings(this)), this, jr_literal(?jls_1f36fb5e01c6, "backup()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BillingAddressHelper__m_insert_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jr_literal(?jls_6399f3712b1e, "Successfully Added Billing Address\0", 34);
+        jm_add_1__hO(jm_getInstance_1__hS(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), BillingAddressHelper__uget_streetAddress(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_b38c1c91a1a5, "add()\0", 5));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_bff1b34b937f, "Failed to add Billing Address\0", 29);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BillingAddressHelper__uget_logUtil(this), jgetf_EXCEPTION(BillingAddressHelper__uget_commonStrings(this)), this, jr_literal(?jls_b38c1c91a1a5, "add()\0", 5), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BillingAddressHelper__m_update_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jr_literal(?jls_de87dab0b065, "Successfully Updated Billing Address\0", 36);
+        jm_update_1__hO(jm_getInstance_1__hS(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), BillingAddressHelper__uget_streetAddress(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), jr_literal(?jls_2c34b313148d, "Successfull update of a user Billing Address table\0", 50), this, jr_literal(?jls_9d7e32d7d148, "update()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_bc1fb44b2f97, "Failed update of a User Billing Address Table\0", 45);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BillingAddressHelper__uget_logUtil(this), jgetf_EXCEPTION(BillingAddressHelper__uget_commonStrings(this)), this, jr_literal(?jls_9d7e32d7d148, "update()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BillingAddressHelper__m_setToShippingAddress_0(this: i64) i64 {
+    for {
+        var l_shippingAddressesEntityFactory: i64 = ShippingAddressesEntityFactory__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_streetAddress: i64 = jm_getDefault_0(jm_getInstance_1__hS(l_shippingAddressesEntityFactory, jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((l_streetAddress != 0)))) {
+            jm_add_1__hO(jm_getInstance_1__hS(l_shippingAddressesEntityFactory, jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), l_streetAddress);
+            if ((jexc != 0)) {
+                brk;
+            }
+        } or {
+            ret jr_literal(?jls_c654ab2a22e3, "No Shipping Address\0", 19);
+        }
+        ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_a4f55dee3198, "Failed to Set Billing address to Shipping Address\0", 49);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BillingAddressHelper__uget_logUtil(this), jgetf_EXCEPTION(BillingAddressHelper__uget_commonStrings(this)), this, jr_literal(?jls_c5ef420b979a, "setToShippingAddress()\0", 22), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BillingAddressHelper__m_delete_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jr_literal(?jls_34d67d4d2286, "Successfully Removed Billing Address\0", 36);
+        jm_remove_1__hO(jm_getInstance_1__hS(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), Integer__new_1(jm_getId_0(BillingAddressHelper__uget_streetAddress(this))));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_3b9fd71c209e, "delete()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_a429bcaaa8b2, "Failed to remove Billing Address\0", 32);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BillingAddressHelper__uget_logUtil(this), jgetf_EXCEPTION(BillingAddressHelper__uget_commonStrings(this)), this, jr_literal(?jls_3b9fd71c209e, "delete()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BillingAddressHelper__m_set_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jr_literal(?jls_5c927028ed0b, "Successfully Set Billing Address\0", 32);
+        jm_setDefault_1__hS(jm_getInstance_1__hS(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), jm_getId_0(BillingAddressHelper__uget_streetAddress(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_4a5b0c0a1695, "set()\0", 5));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_7670cc246da5, "Failed to set billing Address\0", 29);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BillingAddressHelper__uget_logUtil(this), jgetf_EXCEPTION(BillingAddressHelper__uget_commonStrings(this)), this, jr_literal(?jls_4a5b0c0a1695, "set()\0", 5), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_38175500037c: i64 = 0;
+var jls_0dc55374ee69: i64 = 0;
+var jls_3fdf4c586cfa: i64 = 0;
+var jls_52ff9bc0cd09: i64 = 0;
+var jls_6c709c379977: i64 = 0;
+var jls_f4642d4f086c: i64 = 0;
+var jls_a2a5ad419c87: i64 = 0;
+var jls_1f36fb5e01c6: i64 = 0;
+var jls_3f20e0227fa3: i64 = 0;
+var jls_6399f3712b1e: i64 = 0;
+var jls_b38c1c91a1a5: i64 = 0;
+var jls_bff1b34b937f: i64 = 0;
+var jls_de87dab0b065: i64 = 0;
+var jls_2c34b313148d: i64 = 0;
+var jls_9d7e32d7d148: i64 = 0;
+var jls_bc1fb44b2f97: i64 = 0;
+var jls_c654ab2a22e3: i64 = 0;
+var jls_a4f55dee3198: i64 = 0;
+var jls_c5ef420b979a: i64 = 0;
+var jls_34d67d4d2286: i64 = 0;
+var jls_3b9fd71c209e: i64 = 0;
+var jls_a429bcaaa8b2: i64 = 0;
+var jls_5c927028ed0b: i64 = 0;
+var jls_4a5b0c0a1695: i64 = 0;
+var jls_7670cc246da5: i64 = 0;
+

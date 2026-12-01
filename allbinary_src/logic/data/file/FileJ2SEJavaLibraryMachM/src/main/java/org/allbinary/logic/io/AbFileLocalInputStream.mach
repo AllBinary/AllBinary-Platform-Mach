@@ -1,0 +1,52 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass AbFileLocalInputStream extends AbFileInputStream
+var AbFileLocalInputStream__sinit: i64 = 0;
+fun AbFileLocalInputStream__clinit() i64 {
+    if ((AbFileLocalInputStream__sinit != 0)) {
+        ret 0;
+    }
+    AbFileLocalInputStream__sinit = 1;
+    AbFileInputStream__clinit();
+    ret 0;
+    ret 0;
+}
+fun AbFileLocalInputStream__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AbFileLocalInputStream__init_1(this: i64, p_file: i64) i64 {
+    var l_file: i64 = p_file;
+    AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbFileLocalInputStream__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun AbFileLocalInputStream__new_1(p_file: i64) i64 {
+    AbFileLocalInputStream__clinit();
+    var this: i64 = jnew(jcid_AbFileLocalInputStream, jsize_AbFileLocalInputStream);
+    AbFileLocalInputStream__init_1(this, p_file);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+

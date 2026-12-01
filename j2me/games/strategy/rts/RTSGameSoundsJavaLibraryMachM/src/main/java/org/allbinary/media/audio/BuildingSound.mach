@@ -1,0 +1,70 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass BuildingSound extends CompositeSound
+var BuildingSound__sinit: i64 = 0;
+var BuildingSound__sv_soundInterface: i64 = 0;
+fun BuildingSound__sget_soundInterface() i64 {
+    BuildingSound__clinit();
+    ret BuildingSound__sv_soundInterface;
+    ret 0;
+}
+fun BuildingSound__sset_soundInterface(v: i64) i64 {
+    BuildingSound__clinit();
+    BuildingSound__sv_soundInterface = v;
+    ret v;
+    ret 0;
+}
+fun BuildingSound__clinit() i64 {
+    if ((BuildingSound__sinit != 0)) {
+        ret 0;
+    }
+    BuildingSound__sinit = 1;
+    CompositeSound__clinit();
+    BuildingSound__sv_soundInterface = BuildingSound__new_0();
+    ret 0;
+    ret 0;
+}
+fun BuildingSound__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun BuildingSound__init_0(this: i64) i64 {
+    CompositeSound__init_1(this, jr_literal(?jls_2c8b6565fda1, "resource:/wav/building.wav\0", 26));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BuildingSound__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun BuildingSound__new_0() i64 {
+    BuildingSound__clinit();
+    var this: i64 = jnew(jcid_BuildingSound, jsize_BuildingSound);
+    BuildingSound__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BuildingSound__s_getInstance_0() i64 {
+    BuildingSound__clinit();
+    ret BuildingSound__sget_soundInterface();
+    ret 0;
+    ret 0;
+}
+var jls_2c8b6565fda1: i64 = 0;
+

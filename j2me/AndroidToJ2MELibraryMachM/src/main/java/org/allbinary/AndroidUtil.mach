@@ -1,0 +1,91 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary
+# jclass AndroidUtil extends Object
+var AndroidUtil__sinit: i64 = 0;
+var AndroidUtil__sv_NULL_ACTIVITY: i64 = 0;
+fun AndroidUtil__sget_NULL_ACTIVITY() i64 {
+    AndroidUtil__clinit();
+    ret AndroidUtil__sv_NULL_ACTIVITY;
+    ret 0;
+}
+fun AndroidUtil__sset_NULL_ACTIVITY(v: i64) i64 {
+    AndroidUtil__clinit();
+    AndroidUtil__sv_NULL_ACTIVITY = v;
+    ret v;
+    ret 0;
+}
+var AndroidUtil__sv_version: i64 = 0;
+fun AndroidUtil__sget_version() i64 {
+    AndroidUtil__clinit();
+    ret AndroidUtil__sv_version;
+    ret 0;
+}
+fun AndroidUtil__sset_version(v: i64) i64 {
+    AndroidUtil__clinit();
+    AndroidUtil__sv_version = v;
+    ret v;
+    ret 0;
+}
+fun AndroidUtil__clinit() i64 {
+    if ((AndroidUtil__sinit != 0)) {
+        ret 0;
+    }
+    AndroidUtil__sinit = 1;
+    Object__clinit();
+    AndroidUtil__sv_NULL_ACTIVITY = Activity__new_0();
+    AndroidUtil__sv_version = Integer__s_parseInt_1__hU(jgetf_SDK(Build__sget_VERSION()));
+    ret 0;
+    ret 0;
+}
+fun AndroidUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AndroidUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AndroidUtil__initFields(this);
+    ret 0;
+}
+fun AndroidUtil__new_0() i64 {
+    AndroidUtil__clinit();
+    var this: i64 = jnew(jcid_AndroidUtil, jsize_AndroidUtil);
+    AndroidUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AndroidUtil__s_isMemoryRestrictive_0() i64 {
+    AndroidUtil__clinit();
+    if (jt(jb((AndroidUtil__sget_version() < 30)))) {
+        ret 1;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun AndroidUtil__s_isAndroid_0() i64 {
+    AndroidUtil__clinit();
+    ret 1;
+    ret 0;
+    ret 0;
+}
+

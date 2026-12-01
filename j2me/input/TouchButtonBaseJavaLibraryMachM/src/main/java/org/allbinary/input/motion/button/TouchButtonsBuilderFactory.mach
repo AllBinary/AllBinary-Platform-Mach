@@ -1,0 +1,68 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonsBuilderFactory extends Object
+var TouchButtonsBuilderFactory__sinit: i64 = 0;
+var TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY: i64 = 0;
+fun TouchButtonsBuilderFactory__sget_NO_TOUCH_BUTTON_BUILDER_FACTORY() i64 {
+    TouchButtonsBuilderFactory__clinit();
+    ret TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY;
+    ret 0;
+}
+fun TouchButtonsBuilderFactory__sset_NO_TOUCH_BUTTON_BUILDER_FACTORY(v: i64) i64 {
+    TouchButtonsBuilderFactory__clinit();
+    TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY = v;
+    ret v;
+    ret 0;
+}
+fun TouchButtonsBuilderFactory__clinit() i64 {
+    if ((TouchButtonsBuilderFactory__sinit != 0)) {
+        ret 0;
+    }
+    TouchButtonsBuilderFactory__sinit = 1;
+    Object__clinit();
+    TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY = TouchButtonsBuilderFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonsBuilderFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TouchButtonsBuilderFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret TouchButtonsBuilderFactory__initFields(this);
+    ret 0;
+}
+fun TouchButtonsBuilderFactory__new_0() i64 {
+    TouchButtonsBuilderFactory__clinit();
+    var this: i64 = jnew(jcid_TouchButtonsBuilderFactory, jsize_TouchButtonsBuilderFactory);
+    TouchButtonsBuilderFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TouchButtonsBuilderFactory__m_getInstance_0(this: i64) i64 {
+    ret NoButtonsTouchInputFactory__s_getInstance_0();
+    ret 0;
+    ret 0;
+}
+

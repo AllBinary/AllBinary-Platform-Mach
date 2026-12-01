@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.advertisement
+# jclass AdvertisementData extends Object
+# jfield AdvertisementData NAME DESCRIPTION
+var AdvertisementData__sinit: i64 = 0;
+var AdvertisementData__sv_instance: i64 = 0;
+fun AdvertisementData__sget_instance() i64 {
+    AdvertisementData__clinit();
+    ret AdvertisementData__sv_instance;
+    ret 0;
+}
+fun AdvertisementData__sset_instance(v: i64) i64 {
+    AdvertisementData__clinit();
+    AdvertisementData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AdvertisementData__clinit() i64 {
+    if ((AdvertisementData__sinit != 0)) {
+        ret 0;
+    }
+    AdvertisementData__sinit = 1;
+    Object__clinit();
+    AdvertisementData__sv_instance = AdvertisementData__new_0();
+    ret 0;
+    ret 0;
+}
+fun AdvertisementData__initFields(this: i64) i64 {
+    AdvertisementData__uset_NAME(this, jr_literal(?jls_46b70b646517, "ADVERTISEMENT_NAME\0", 18));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AdvertisementData__uset_DESCRIPTION(this, jr_literal(?jls_375aa6808e76, "ADVERTISEMENT_DESCRIPTION\0", 25));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AdvertisementData__s_getInstance_0() i64 {
+    AdvertisementData__clinit();
+    ret AdvertisementData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun AdvertisementData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AdvertisementData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun AdvertisementData__new_0() i64 {
+    AdvertisementData__clinit();
+    var this: i64 = jnew(jcid_AdvertisementData, jsize_AdvertisementData);
+    AdvertisementData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_46b70b646517: i64 = 0;
+var jls_375aa6808e76: i64 = 0;
+

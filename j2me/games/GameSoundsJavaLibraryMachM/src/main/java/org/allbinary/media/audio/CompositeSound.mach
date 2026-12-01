@@ -1,0 +1,60 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass CompositeSound extends Sound
+var CompositeSound__sinit: i64 = 0;
+fun CompositeSound__clinit() i64 {
+    if ((CompositeSound__sinit != 0)) {
+        ret 0;
+    }
+    CompositeSound__sinit = 1;
+    Sound__clinit();
+    ret 0;
+    ret 0;
+}
+fun CompositeSound__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun CompositeSound__init_1(this: i64, p_resource: i64) i64 {
+    var l_resource: i64 = p_resource;
+    Sound__init_1(this, l_resource);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CompositeSound__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun CompositeSound__new_1(p_resource: i64) i64 {
+    CompositeSound__clinit();
+    var this: i64 = jnew(jcid_CompositeSound, jsize_CompositeSound);
+    CompositeSound__init_1(this, p_resource);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CompositeSound__m_init_0(this: i64) i64 {
+    jm_setPlayerP_1__hO(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this)), 570));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,87 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.event
+# jclass GameInitializedEvent extends AllBinaryEventObject
+# jfield GameInitializedEvent resourceLoadingLevel level
+var GameInitializedEvent__sinit: i64 = 0;
+fun GameInitializedEvent__clinit() i64 {
+    if ((GameInitializedEvent__sinit != 0)) {
+        ret 0;
+    }
+    GameInitializedEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    ret 0;
+    ret 0;
+}
+fun GameInitializedEvent__initFields(this: i64) i64 {
+    GameInitializedEvent__uset_resourceLoadingLevel(this, jgetf_LEVEL(ResourceLoadingLevelFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GameInitializedEvent__init_1(this: i64, p_anyType: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameInitializedEvent__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GameInitializedEvent__new_1(p_anyType: i64) i64 {
+    GameInitializedEvent__clinit();
+    var this: i64 = jnew(jcid_GameInitializedEvent, jsize_GameInitializedEvent);
+    GameInitializedEvent__init_1(this, p_anyType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GameInitializedEvent__m_setLevel_1__pI(this: i64, p_level: i64) i64 {
+    var l_level: i64 = p_level;
+    GameInitializedEvent__uset_level(this, l_level);
+    GameInitializedEvent__uset_resourceLoadingLevel(this, jgetf_LEVEL(ResourceLoadingLevelFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GameInitializedEvent__m_getLevel_0(this: i64) i64 {
+    ret GameInitializedEvent__uget_level(this);
+    ret 0;
+    ret 0;
+}
+fun GameInitializedEvent__m_setResourceLoadingLevel_1__pO(this: i64, p_resourceLoadingLevel: i64) i64 {
+    var l_resourceLoadingLevel: i64 = p_resourceLoadingLevel;
+    GameInitializedEvent__uset_resourceLoadingLevel(this, l_resourceLoadingLevel);
+    GameInitializedEvent__uset_level(this, jm_getLevel_0(GameInitializedEvent__uget_resourceLoadingLevel(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GameInitializedEvent__m_getResourceLoadingLevel_0(this: i64) i64 {
+    ret GameInitializedEvent__uget_resourceLoadingLevel(this);
+    ret 0;
+    ret 0;
+}
+

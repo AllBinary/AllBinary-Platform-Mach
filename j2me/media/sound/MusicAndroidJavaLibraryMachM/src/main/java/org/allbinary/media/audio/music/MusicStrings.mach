@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio.music
+# jclass MusicStrings extends Object
+# jfield MusicStrings SONG_EXTRA LEFT_VOLUME RIGHT_VOLUME
+var MusicStrings__sinit: i64 = 0;
+var MusicStrings__sv_instance: i64 = 0;
+fun MusicStrings__sget_instance() i64 {
+    MusicStrings__clinit();
+    ret MusicStrings__sv_instance;
+    ret 0;
+}
+fun MusicStrings__sset_instance(v: i64) i64 {
+    MusicStrings__clinit();
+    MusicStrings__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun MusicStrings__clinit() i64 {
+    if ((MusicStrings__sinit != 0)) {
+        ret 0;
+    }
+    MusicStrings__sinit = 1;
+    Object__clinit();
+    MusicStrings__sv_instance = MusicStrings__new_0();
+    ret 0;
+    ret 0;
+}
+fun MusicStrings__initFields(this: i64) i64 {
+    MusicStrings__uset_SONG_EXTRA(this, jr_literal(?jls_4cb42761467a, "SONG\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicStrings__uset_LEFT_VOLUME(this, jr_literal(?jls_4141ac12a005, "LEFT_VOLUME\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MusicStrings__uset_RIGHT_VOLUME(this, jr_literal(?jls_4137069de29e, "RIGHT_VOLUME\0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MusicStrings__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret MusicStrings__initFields(this);
+    ret 0;
+}
+fun MusicStrings__new_0() i64 {
+    MusicStrings__clinit();
+    var this: i64 = jnew(jcid_MusicStrings, jsize_MusicStrings);
+    MusicStrings__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MusicStrings__s_getInstance_0() i64 {
+    MusicStrings__clinit();
+    ret MusicStrings__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_4cb42761467a: i64 = 0;
+var jls_4141ac12a005: i64 = 0;
+var jls_4137069de29e: i64 = 0;
+

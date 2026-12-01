@@ -1,0 +1,99 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.http.file.upload
+# jclass HttpFilePermissions extends Object
+# jfield HttpFilePermissions logUtil commonStrings file userRoles
+var HttpFilePermissions__sinit: i64 = 0;
+fun HttpFilePermissions__clinit() i64 {
+    if ((HttpFilePermissions__sinit != 0)) {
+        ret 0;
+    }
+    HttpFilePermissions__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun HttpFilePermissions__initFields(this: i64) i64 {
+    HttpFilePermissions__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HttpFilePermissions__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HttpFilePermissions__uset_userRoles(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HttpFilePermissions__init_1(this: i64, p_fullPath: i64) i64 {
+    var l_fullPath: i64 = p_fullPath;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HttpFilePermissions__initFields(this);
+    HttpFilePermissions__uset_file(this, AbFile__s_createAbFileFromAbPath_1__hO(AbPath__new_2(jm_toFileSystemString_0(l_fullPath), jgetf_FILE(FileUploadData__s_getInstance_0()))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(HttpFilePermissions__uget_logUtil(this), jr_concat(jr_literal(?jls_e9eadf0debb0, "Loading Privileges: \0", 20), jm_toFileSystemString_0(l_fullPath)), this, jgetf_CONSTRUCTOR(HttpFilePermissions__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jm_isFile_0(this))) {
+        jm_add_1__hU(HttpFilePermissions__uget_userRoles(this), jgetf_ADMINISTRATOR(BasicUserRoleFactory__s_getInstance_0()));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(HttpFilePermissions__uget_logUtil(this), jr_concat(jr_literal(?jls_ba272398ad66, "User Roles: \0", 12), jr_strOf(HttpFilePermissions__uget_userRoles(this))), this, jgetf_CONSTRUCTOR(HttpFilePermissions__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun HttpFilePermissions__new_1(p_fullPath: i64) i64 {
+    HttpFilePermissions__clinit();
+    var this: i64 = jnew(jcid_HttpFilePermissions, jsize_HttpFilePermissions);
+    HttpFilePermissions__init_1(this, p_fullPath);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun HttpFilePermissions__m_isFile_0(this: i64) i64 {
+    ret jm_isFile_0(HttpFilePermissions__uget_file(this));
+    ret 0;
+    ret 0;
+}
+fun HttpFilePermissions__m_getUserRoles_0(this: i64) i64 {
+    ret HttpFilePermissions__uget_userRoles(this);
+    ret 0;
+    ret 0;
+}
+var jls_e9eadf0debb0: i64 = 0;
+var jls_ba272398ad66: i64 = 0;
+

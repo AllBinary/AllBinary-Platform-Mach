@@ -1,0 +1,66 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageProcessorInput extends Object
+# jfield ImageProcessorInput bufferedImageArray files
+var ImageProcessorInput__sinit: i64 = 0;
+fun ImageProcessorInput__clinit() i64 {
+    if ((ImageProcessorInput__sinit != 0)) {
+        ret 0;
+    }
+    ImageProcessorInput__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ImageProcessorInput__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ImageProcessorInput__init_2(this: i64, p_files: i64, p_bufferedImageArray: i64) i64 {
+    var l_files: i64 = p_files;
+    var l_bufferedImageArray: i64 = p_bufferedImageArray;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageProcessorInput__initFields(this);
+    ImageProcessorInput__uset_bufferedImageArray(this, l_bufferedImageArray);
+    ImageProcessorInput__uset_files(this, l_files);
+    ret 0;
+    ret 0;
+}
+fun ImageProcessorInput__new_2(p_files: i64, p_bufferedImageArray: i64) i64 {
+    ImageProcessorInput__clinit();
+    var this: i64 = jnew(jcid_ImageProcessorInput, jsize_ImageProcessorInput);
+    ImageProcessorInput__init_2(this, p_files, p_bufferedImageArray);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ImageProcessorInput__m_getBufferedImageArray_0(this: i64) i64 {
+    ret ImageProcessorInput__uget_bufferedImageArray(this);
+    ret 0;
+    ret 0;
+}
+fun ImageProcessorInput__m_getFiles_0(this: i64) i64 {
+    ret ImageProcessorInput__uget_files(this);
+    ret 0;
+    ret 0;
+}
+

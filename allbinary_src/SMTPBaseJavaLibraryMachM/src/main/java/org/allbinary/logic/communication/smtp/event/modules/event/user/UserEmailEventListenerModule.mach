@@ -1,0 +1,100 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.event.modules.event.user
+# jclass UserEmailEventListenerModule extends Object implements UserEmailEventListenerInterface
+# jfield UserEmailEventListenerModule logUtil userInterface
+var UserEmailEventListenerModule__sinit: i64 = 0;
+fun UserEmailEventListenerModule__clinit() i64 {
+    if ((UserEmailEventListenerModule__sinit != 0)) {
+        ret 0;
+    }
+    UserEmailEventListenerModule__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun UserEmailEventListenerModule__initFields(this: i64) i64 {
+    UserEmailEventListenerModule__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserEmailEventListenerModule__init_1(this: i64, p_userInterface: i64) i64 {
+    var l_userInterface: i64 = p_userInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserEmailEventListenerModule__initFields(this);
+    UserEmailEventListenerModule__uset_userInterface(this, l_userInterface);
+    ret 0;
+    ret 0;
+}
+fun UserEmailEventListenerModule__new_1(p_userInterface: i64) i64 {
+    UserEmailEventListenerModule__clinit();
+    var this: i64 = jnew(jcid_UserEmailEventListenerModule, jsize_UserEmailEventListenerModule);
+    UserEmailEventListenerModule__init_1(this, p_userInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UserEmailEventListenerModule__m_onEmailSendFailure_1__pO(this: i64, p_emailEvent: i64) i64 {
+    var l_emailEvent: i64 = p_emailEvent;
+    var l_to: i64 = jm_getSecondaryEmail_0(UserEmailEventListenerModule__uget_userInterface(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_email: i64 = BasicEmail__new_2(jm_getEmailInfo_0(l_emailEvent), l_to);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_offer_1__hO(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserEmailEventListenerModule__m_onEmailSendRequest_1__pO(this: i64, p_emailEvent: i64) i64 {
+    var l_emailEvent: i64 = p_emailEvent;
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(UserEmailEventListenerModule__uget_logUtil(this), jr_concat(jr_literal(?jls_4223600684c3, "Add Email To Que For Sending: \0", 30), jm_toString_0(l_emailEvent)), this, jr_literal(?jls_0217c7cd20d9, "onEmailSendRequest\0", 18));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_to: i64 = jm_getMainEmail_0(UserEmailEventListenerModule__uget_userInterface(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_email: i64 = BasicEmail__new_2(jm_getEmailInfo_0(l_emailEvent), l_to);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_offer_1__hO(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_4223600684c3: i64 = 0;
+var jls_0217c7cd20d9: i64 = 0;
+

@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.style.color
+# jclass ColorData extends Object
+# jfield ColorData NAME
+var ColorData__sinit: i64 = 0;
+var ColorData__sv_instance: i64 = 0;
+fun ColorData__sget_instance() i64 {
+    ColorData__clinit();
+    ret ColorData__sv_instance;
+    ret 0;
+}
+fun ColorData__sset_instance(v: i64) i64 {
+    ColorData__clinit();
+    ColorData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ColorData__clinit() i64 {
+    if ((ColorData__sinit != 0)) {
+        ret 0;
+    }
+    ColorData__sinit = 1;
+    Object__clinit();
+    ColorData__sv_instance = ColorData__new_0();
+    ret 0;
+    ret 0;
+}
+fun ColorData__initFields(this: i64) i64 {
+    ColorData__uset_NAME(this, jr_literal(?jls_1b940800d388, "COLOR_NAME\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ColorData__s_getInstance_0() i64 {
+    ColorData__clinit();
+    ret ColorData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ColorData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ColorData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ColorData__new_0() i64 {
+    ColorData__clinit();
+    var this: i64 = jnew(jcid_ColorData, jsize_ColorData);
+    ColorData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_1b940800d388: i64 = 0;
+

@@ -1,0 +1,91 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.advertisement.search
+# jclass AdvertisementSearchData extends Object
+# jfield AdvertisementSearchData TITLE PRICE RELEVANCY POPULARITY
+var AdvertisementSearchData__sinit: i64 = 0;
+var AdvertisementSearchData__sv_instance: i64 = 0;
+fun AdvertisementSearchData__sget_instance() i64 {
+    AdvertisementSearchData__clinit();
+    ret AdvertisementSearchData__sv_instance;
+    ret 0;
+}
+fun AdvertisementSearchData__sset_instance(v: i64) i64 {
+    AdvertisementSearchData__clinit();
+    AdvertisementSearchData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AdvertisementSearchData__clinit() i64 {
+    if ((AdvertisementSearchData__sinit != 0)) {
+        ret 0;
+    }
+    AdvertisementSearchData__sinit = 1;
+    Object__clinit();
+    AdvertisementSearchData__sv_instance = AdvertisementSearchData__new_0();
+    ret 0;
+    ret 0;
+}
+fun AdvertisementSearchData__initFields(this: i64) i64 {
+    AdvertisementSearchData__uset_TITLE(this, jr_literal(?jls_9c13d63a43e0, "AFFILIATE_TITLE\0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AdvertisementSearchData__uset_PRICE(this, jr_literal(?jls_e8e2453197ab, "AFFILIATE_PRICE\0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AdvertisementSearchData__uset_RELEVANCY(this, jr_literal(?jls_a3a595908cbd, "AFFILIATE_RELEVANCY\0", 19));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AdvertisementSearchData__uset_POPULARITY(this, jr_literal(?jls_cf7ca97c8bc5, "AFFILIATE_POPULARITY\0", 20));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AdvertisementSearchData__s_getInstance_0() i64 {
+    AdvertisementSearchData__clinit();
+    ret AdvertisementSearchData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun AdvertisementSearchData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AdvertisementSearchData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun AdvertisementSearchData__new_0() i64 {
+    AdvertisementSearchData__clinit();
+    var this: i64 = jnew(jcid_AdvertisementSearchData, jsize_AdvertisementSearchData);
+    AdvertisementSearchData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_9c13d63a43e0: i64 = 0;
+var jls_e8e2453197ab: i64 = 0;
+var jls_a3a595908cbd: i64 = 0;
+var jls_cf7ca97c8bc5: i64 = 0;
+

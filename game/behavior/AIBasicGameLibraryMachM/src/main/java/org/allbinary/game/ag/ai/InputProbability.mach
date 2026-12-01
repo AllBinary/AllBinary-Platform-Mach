@@ -1,0 +1,106 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai
+# jclass InputProbability extends Object
+# jfield InputProbability likelyhoodIntegerArray repeatLikelyhoodIntegerArray max timeDelayHelper
+var InputProbability__sinit: i64 = 0;
+var InputProbability__sv_INPUT_PROBABILITY: i64 = 0;
+fun InputProbability__sget_INPUT_PROBABILITY() i64 {
+    InputProbability__clinit();
+    ret InputProbability__sv_INPUT_PROBABILITY;
+    ret 0;
+}
+fun InputProbability__sset_INPUT_PROBABILITY(v: i64) i64 {
+    InputProbability__clinit();
+    InputProbability__sv_INPUT_PROBABILITY = v;
+    ret v;
+    ret 0;
+}
+fun InputProbability__clinit() i64 {
+    if ((InputProbability__sinit != 0)) {
+        ret 0;
+    }
+    InputProbability__sinit = 1;
+    Object__clinit();
+    InputProbability__sv_INPUT_PROBABILITY = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0);
+    ret 0;
+    ret 0;
+}
+fun InputProbability__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun InputProbability__init_4(this: i64, p_likelyhoodIntegerArray: i64, p_repeatLikelyhoodIntegerArray: i64, p_max: i64, p_timeDelayHelper: i64) i64 {
+    var l_likelyhoodIntegerArray: i64 = p_likelyhoodIntegerArray;
+    var l_repeatLikelyhoodIntegerArray: i64 = p_repeatLikelyhoodIntegerArray;
+    var l_max: i64 = p_max;
+    var l_timeDelayHelper: i64 = p_timeDelayHelper;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InputProbability__initFields(this);
+    InputProbability__uset_likelyhoodIntegerArray(this, l_likelyhoodIntegerArray);
+    InputProbability__uset_repeatLikelyhoodIntegerArray(this, l_repeatLikelyhoodIntegerArray);
+    InputProbability__uset_max(this, l_max);
+    InputProbability__uset_timeDelayHelper(this, l_timeDelayHelper);
+    ret 0;
+    ret 0;
+}
+fun InputProbability__new_4(p_likelyhoodIntegerArray: i64, p_repeatLikelyhoodIntegerArray: i64, p_max: i64, p_timeDelayHelper: i64) i64 {
+    InputProbability__clinit();
+    var this: i64 = jnew(jcid_InputProbability, jsize_InputProbability);
+    InputProbability__init_4(this, p_likelyhoodIntegerArray, p_repeatLikelyhoodIntegerArray, p_max, p_timeDelayHelper);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InputProbability__m_getLikelyhoodIntegerArray_0(this: i64) i64 {
+    ret InputProbability__uget_likelyhoodIntegerArray(this);
+    ret 0;
+    ret 0;
+}
+fun InputProbability__m_getRepeatLikelyhoodIntegerArray_0(this: i64) i64 {
+    ret InputProbability__uget_repeatLikelyhoodIntegerArray(this);
+    ret 0;
+    ret 0;
+}
+fun InputProbability__m_getMax_0(this: i64) i64 {
+    ret InputProbability__uget_max(this);
+    ret 0;
+    ret 0;
+}
+fun InputProbability__m_getTimeDelayHelper_0(this: i64) i64 {
+    ret InputProbability__uget_timeDelayHelper(this);
+    ret 0;
+    ret 0;
+}
+fun InputProbability__m_toHashtable_0(this: i64) i64 {
+    var l_hashtable: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hOO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY(), this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_hashtable;
+    ret 0;
+    ret 0;
+}
+

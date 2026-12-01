@@ -1,0 +1,317 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 leIIgal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.template.customizer.bodies.title
+# jclass TitleBodyValidation extends Validation implements DomNodeInterface
+# jfield TitleBodyValidation logUtil body titleValidation
+var TitleBodyValidation__sinit: i64 = 0;
+fun TitleBodyValidation__clinit() i64 {
+    if ((TitleBodyValidation__sinit != 0)) {
+        ret 0;
+    }
+    TitleBodyValidation__sinit = 1;
+    Validation__clinit();
+    ret 0;
+    ret 0;
+}
+fun TitleBodyValidation__initFields(this: i64) i64 {
+    TitleBodyValidation__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TitleBodyValidation__init_0(this: i64) i64 {
+    Validation__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TitleBodyValidation__initFields(this);
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jgetf_START(TitleBodyValidation__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TitleBodyValidation__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TitleBodyValidation__uset_body(this, jgetf_EMPTY_STRING(l_stringUtil));
+    TitleBodyValidation__uset_titleValidation(this, TitleNotRequiredValidation__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TitleBodyValidation__new_0() i64 {
+    TitleBodyValidation__clinit();
+    var this: i64 = jnew(jcid_TitleBodyValidation, jsize_TitleBodyValidation);
+    TitleBodyValidation__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TitleBodyValidation__init_1(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    Validation__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TitleBodyValidation__initFields(this);
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jgetf_CONSTRUCTOR(TitleBodyValidation__uget_commonStrings(this)), this, jr_literal(?jls_572aefa13691, "Constructor(document)\0", 21));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_nodeList: i64 = jm_getElementsByTagName_1__hS(l_document, jgetf_NAME(BodyData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N70790: u1 = jtrue;
+        for {
+            if ((!jfirst_N70790)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N70790 = jfalse;
+            if ((!jt(jb((l_index < jm_getLength_0(l_nodeList)))))) {
+                brk;
+            }
+            var l_aBodyNode: i64 = jm_item_1__hI(l_nodeList, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_aBodyValueNode: i64 = DomSearchHelper__s_getNode_2__hSU(DomData__sget_VALUE(), jm_getChildNodes_0(l_aBodyNode));
+            if ((jexc != 0)) {
+                brk;
+            }
+            TitleBodyValidation__uset_body(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_aBodyValueNode));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_titleNode: i64 = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(TitleData__s_getInstance_0()), jm_getChildNodes_0(l_aBodyNode));
+            if ((jexc != 0)) {
+                brk;
+            }
+            TitleBodyValidation__uset_titleValidation(this, TitleNotRequiredValidation__new_1(l_titleNode));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_index > 1)))) {
+                if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+                    jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jr_literal(?jls_d9385a9fccd5, "To Many Body Nodes\0", 18), this, jgetf_CONSTRUCTOR(TitleBodyValidation__uget_commonStrings(this)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TitleBodyValidation__new_1(p_document: i64) i64 {
+    TitleBodyValidation__clinit();
+    var this: i64 = jnew(jcid_TitleBodyValidation, jsize_TitleBodyValidation);
+    TitleBodyValidation__init_1(this, p_document);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TitleBodyValidation__init_b_1(this: i64, p_hashMap: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    Validation__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TitleBodyValidation__initFields(this);
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jgetf_START(TitleBodyValidation__uget_commonStrings(this)), this, jr_literal(?jls_fcb64f9feb7b, "Constructor(hashmap)\0", 20));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    jm_getFormData_1__hO(this, l_hashMap);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TitleBodyValidation__new_b_1(p_hashMap: i64) i64 {
+    TitleBodyValidation__clinit();
+    var this: i64 = jnew(jcid_TitleBodyValidation, jsize_TitleBodyValidation);
+    TitleBodyValidation__init_b_1(this, p_hashMap);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TitleBodyValidation__m_getFormData_1__pO(this: i64, p_hashMap: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    TitleBodyValidation__uset_body(this, jm_get_1__hS(l_hashMap, jgetf_NAME(BodyData__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TitleBodyValidation__uset_titleValidation(this, TitleNotRequiredValidation__new_1(l_hashMap));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TitleBodyValidation__m_isValid_0(this: i64) i64 {
+    for {
+        var l_isValid: i64 = 1;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jr_literal(?jls_ac5e12380871, "TitleBodyValidation\0", 19), this, jgetf_IS_VALID(TitleBodyValidation__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        if (jt(jnot(jm_isValidNotRequired_3__hSII(StringValidationUtil__s_getInstance_0(), TitleBodyValidation__uget_body(this), jgetf_MIN(BodyData__s_getInstance_0()), AbSqlData__sget_MAXBLOB())))) {
+            l_isValid = 0;
+        }
+        if (jt(jnot(jm_booleanValue_0(jm_isValid_0(TitleBodyValidation__uget_titleValidation(this)))))) {
+            l_isValid = 0;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jr_concat(jr_literal(?jls_9a9c00d7c29d, "TitleBodyValidation: \0", 21), jr_strOf(l_isValid)), this, jgetf_IS_VALID(TitleBodyValidation__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_isValid;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(TitleBodyValidation__uget_logUtil(this), jr_literal(?jls_2162a029ef52, "Failed to validate form\0", 23), this, jgetf_IS_VALID(TitleBodyValidation__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TitleBodyValidation__m_validationInfo_0(this: i64) i64 {
+    for {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        {
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_518aea1aa0ba, "Error: Data submitted is < \0", 27));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_appendint_1__hI(l_stringBuffer, jgetf_MIN(BodyData__s_getInstance_0()));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_e209c057ddde, " or > \0", 6));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXBLOB());
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret jm_toString_0(l_stringBuffer);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(TitleBodyValidation__uget_logUtil(this), jr_literal(?jls_294a13797aa9, "Failed to generate validation error info\0", 40), this, jr_literal(?jls_8f49f401fdce, "validationInfo()\0", 16), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret jr_literal(?jls_da95caae2a0d, "Error Validating Form\0", 21);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TitleBodyValidation__m_toValidationInfoDoc_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun TitleBodyValidation__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun TitleBodyValidation__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jr_concat(jr_literal(?jls_8d87b9030e16, "Title Body: \0", 12), TitleBodyValidation__uget_body(this)), this, jr_literal(?jls_f5ec2a4c941a, "toXmlNode(document)\0", 19));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(BodyData__s_getInstance_0()), TitleBodyValidation__uget_body(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(TitleBodyValidation__uget_titleValidation(this), l_document));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_node;
+    ret 0;
+    ret 0;
+}
+var jls_572aefa13691: i64 = 0;
+var jls_d9385a9fccd5: i64 = 0;
+var jls_fcb64f9feb7b: i64 = 0;
+var jls_ac5e12380871: i64 = 0;
+var jls_9a9c00d7c29d: i64 = 0;
+var jls_2162a029ef52: i64 = 0;
+var jls_518aea1aa0ba: i64 = 0;
+var jls_e209c057ddde: i64 = 0;
+var jls_294a13797aa9: i64 = 0;
+var jls_8f49f401fdce: i64 = 0;
+var jls_da95caae2a0d: i64 = 0;
+var jls_8d87b9030e16: i64 = 0;
+var jls_f5ec2a4c941a: i64 = 0;
+

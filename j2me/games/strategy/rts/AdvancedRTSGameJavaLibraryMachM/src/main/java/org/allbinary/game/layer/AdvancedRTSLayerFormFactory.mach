@@ -1,0 +1,95 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass AdvancedRTSLayerFormFactory extends RTSLayerFormFactory
+# jfield AdvancedRTSLayerFormFactory logUtil scrollSelectionForm
+var AdvancedRTSLayerFormFactory__sinit: i64 = 0;
+fun AdvancedRTSLayerFormFactory__clinit() i64 {
+    if ((AdvancedRTSLayerFormFactory__sinit != 0)) {
+        ret 0;
+    }
+    AdvancedRTSLayerFormFactory__sinit = 1;
+    RTSLayerFormFactory__clinit();
+    ret 0;
+    ret 0;
+}
+fun AdvancedRTSLayerFormFactory__initFields(this: i64) i64 {
+    AdvancedRTSLayerFormFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AdvancedRTSLayerFormFactory__init_2(this: i64, p_label: i64, p_itemArrayFactoryInterface: i64) i64 {
+    var l_label: i64 = p_label;
+    var l_itemArrayFactoryInterface: i64 = p_itemArrayFactoryInterface;
+    RTSLayerFormFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AdvancedRTSLayerFormFactory__initFields(this);
+    var l_scrollSelectionForm: i64 = ScrollSelectionForm__s_getNullScrollSelectionForm_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    for {
+        var l_items: i64 = jm_getItems_0(l_itemArrayFactoryInterface);
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items);
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(AdvancedRTSLayerFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AdvancedRTSLayerFormFactory__uset_scrollSelectionForm(this, l_scrollSelectionForm);
+    ret 0;
+    ret 0;
+}
+fun AdvancedRTSLayerFormFactory__new_2(p_label: i64, p_itemArrayFactoryInterface: i64) i64 {
+    AdvancedRTSLayerFormFactory__clinit();
+    var this: i64 = jnew(jcid_AdvancedRTSLayerFormFactory, jsize_AdvancedRTSLayerFormFactory);
+    AdvancedRTSLayerFormFactory__init_2(this, p_label, p_itemArrayFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AdvancedRTSLayerFormFactory__m_getInstance_1__pO(this: i64, p_rtsLayer: i64) i64 {
+    var l_rtsLayer: i64 = p_rtsLayer;
+    ret AdvancedRTSLayerFormFactory__uget_scrollSelectionForm(this);
+    ret 0;
+    ret 0;
+}
+

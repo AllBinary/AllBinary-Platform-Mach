@@ -1,0 +1,119 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module
+# jclass DefaultListModelHelper extends Object
+# jfield DefaultListModelHelper defaultListModel vector
+var DefaultListModelHelper__sinit: i64 = 0;
+fun DefaultListModelHelper__clinit() i64 {
+    if ((DefaultListModelHelper__sinit != 0)) {
+        ret 0;
+    }
+    DefaultListModelHelper__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun DefaultListModelHelper__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DefaultListModelHelper__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DefaultListModelHelper__initFields(this);
+    DefaultListModelHelper__uset_vector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DefaultListModelHelper__uset_defaultListModel(this, DefaultListModel__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DefaultListModelHelper__new_0() i64 {
+    DefaultListModelHelper__clinit();
+    var this: i64 = jnew(jcid_DefaultListModelHelper, jsize_DefaultListModelHelper);
+    DefaultListModelHelper__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DefaultListModelHelper__m_initDefaultModelList_0(this: i64) i64 {
+    DefaultListModelHelper__uset_defaultListModel(this, DefaultListModel__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(DefaultListModelHelper__uget_vector(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N67593: u1 = jtrue;
+        for {
+            if ((!jfirst_N67593)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N67593 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_moduleName: i64 = jm_get_1__hI(DefaultListModelHelper__uget_vector(this), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_addElement_1__hS(DefaultListModelHelper__uget_defaultListModel(this), l_moduleName);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DefaultListModelHelper__m_getListModel_0(this: i64) i64 {
+    ret DefaultListModelHelper__uget_defaultListModel(this);
+    ret 0;
+    ret 0;
+}
+fun DefaultListModelHelper__m_add_1__pS(this: i64, p_string: i64) i64 {
+    var l_string: i64 = p_string;
+    jm_add_1__hS(DefaultListModelHelper__uget_vector(this), l_string);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DefaultListModelHelper__m_remove_1__pS(this: i64, p_string: i64) i64 {
+    var l_string: i64 = p_string;
+    jm_remove_1__hS(DefaultListModelHelper__uget_vector(this), l_string);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

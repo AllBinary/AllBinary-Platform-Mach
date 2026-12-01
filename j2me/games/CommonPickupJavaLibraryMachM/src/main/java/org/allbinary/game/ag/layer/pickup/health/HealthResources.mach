@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.layer.pickup.health
+# jclass HealthResources extends Object
+# jfield HealthResources RESOURCE
+var HealthResources__sinit: i64 = 0;
+var HealthResources__sv_SINGLETON: i64 = 0;
+fun HealthResources__sget_SINGLETON() i64 {
+    HealthResources__clinit();
+    ret HealthResources__sv_SINGLETON;
+    ret 0;
+}
+fun HealthResources__sset_SINGLETON(v: i64) i64 {
+    HealthResources__clinit();
+    HealthResources__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun HealthResources__clinit() i64 {
+    if ((HealthResources__sinit != 0)) {
+        ret 0;
+    }
+    HealthResources__sinit = 1;
+    Object__clinit();
+    HealthResources__sv_SINGLETON = HealthResources__new_0();
+    ret 0;
+    ret 0;
+}
+fun HealthResources__initFields(this: i64) i64 {
+    HealthResources__uset_RESOURCE(this, jr_literal(?jls_650eb6b7806f, "health_drop_20_by_20.png\0", 24));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HealthResources__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HealthResources__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun HealthResources__new_0() i64 {
+    HealthResources__clinit();
+    var this: i64 = jnew(jcid_HealthResources, jsize_HealthResources);
+    HealthResources__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun HealthResources__s_getInstance_0() i64 {
+    HealthResources__clinit();
+    ret HealthResources__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+var jls_650eb6b7806f: i64 = 0;
+

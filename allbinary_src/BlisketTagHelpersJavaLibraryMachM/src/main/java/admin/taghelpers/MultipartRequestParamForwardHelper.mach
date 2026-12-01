@@ -1,0 +1,203 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass MultipartRequestParamForwardHelper extends Object
+# jfield MultipartRequestParamForwardHelper logUtil pageContext requestMapInterface page command paramVector
+var MultipartRequestParamForwardHelper__sinit: i64 = 0;
+fun MultipartRequestParamForwardHelper__clinit() i64 {
+    if ((MultipartRequestParamForwardHelper__sinit != 0)) {
+        ret 0;
+    }
+    MultipartRequestParamForwardHelper__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun MultipartRequestParamForwardHelper__initFields(this: i64) i64 {
+    MultipartRequestParamForwardHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MultipartRequestParamForwardHelper__init_5(this: i64, p_parentHelperTag: i64, p_page: i64, p_command: i64, p_paramVector: i64, p_pageContext: i64) i64 {
+    var l_parentHelperTag: i64 = p_parentHelperTag;
+    var l_page: i64 = p_page;
+    var l_command: i64 = p_command;
+    var l_paramVector: i64 = p_paramVector;
+    var l_pageContext: i64 = p_pageContext;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipartRequestParamForwardHelper__initFields(this);
+    MultipartRequestParamForwardHelper__uset_pageContext(this, l_pageContext);
+    MultipartRequestParamForwardHelper__uset_page(this, l_page);
+    MultipartRequestParamForwardHelper__uset_command(this, l_command);
+    MultipartRequestParamForwardHelper__uset_paramVector(this, l_paramVector);
+    MultipartRequestParamForwardHelper__uset_requestMapInterface(this, jm_getRequestMapInterface_1__hO(InventoryItemViewParentTagHelper__s_getInstance_0(), l_parentHelperTag));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MultipartRequestParamForwardHelper__new_5(p_parentHelperTag: i64, p_page: i64, p_command: i64, p_paramVector: i64, p_pageContext: i64) i64 {
+    MultipartRequestParamForwardHelper__clinit();
+    var this: i64 = jnew(jcid_MultipartRequestParamForwardHelper, jsize_MultipartRequestParamForwardHelper);
+    MultipartRequestParamForwardHelper__init_5(this, p_parentHelperTag, p_page, p_command, p_paramVector, p_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MultipartRequestParamForwardHelper__m_forward_0(this: i64) i64 {
+    for {
+        if (jt(jm_shouldForward_0(this))) {
+            var l_params: i64 = jm_getParams_0(this);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_stringBuffer: i64 = StringMaker__new_0();
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, MultipartRequestParamForwardHelper__uget_page(this));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, l_params);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_forward_1__hS(MultipartRequestParamForwardHelper__uget_pageContext(this), jm_toString_0(l_stringBuffer));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(MultipartRequestParamForwardHelper__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(?jls_5dbdc3e6f000, "forward()\0", 9), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MultipartRequestParamForwardHelper__m_getParams_0(this: i64) i64 {
+    var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_AMP: i64 = jgetf_AMPERSAND(l_commonSeps);
+    var l_QUESTION: i64 = jgetf_QUESTION(l_commonSeps);
+    var l_EQUALS: i64 = jgetf_EQUALS(l_commonSeps);
+    var l_hashMap: i64 = jm_getRequestHashMap_0(MultipartRequestParamForwardHelper__uget_requestMapInterface(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(MultipartRequestParamForwardHelper__uget_paramVector(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N71143: u1 = jtrue;
+        for {
+            if ((!jfirst_N71143)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N71143 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_key: i64 = jm_get_1__hI(MultipartRequestParamForwardHelper__uget_paramVector(this), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_value: i64 = jm_get_1__hS(l_hashMap, l_key);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_index != 0)))) {
+                jm_append_1__hS(l_stringBuffer, l_AMP);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or {
+                jm_append_1__hS(l_stringBuffer, l_QUESTION);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            jm_append_1__hS(l_stringBuffer, l_key);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, l_EQUALS);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, l_value);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+fun MultipartRequestParamForwardHelper__m_shouldForward_0(this: i64) i64 {
+    var l_hashMap: i64 = jm_getRequestHashMap_0(MultipartRequestParamForwardHelper__uget_requestMapInterface(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_requestCommand: i64 = jm_get_1__hS(l_hashMap, GLOBALS2__sget_ADMINCOMMAND());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), MultipartRequestParamForwardHelper__uget_command(this))) || jt((jb((jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_requestCommand))) && jt(jb((jm_compareTo_1__hS(MultipartRequestParamForwardHelper__uget_command(this), l_requestCommand) == 0))))))))))) {
+        ret 1;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+var jls_5dbdc3e6f000: i64 = 0;
+

@@ -1,0 +1,129 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.pathfinding
+# jclass BasicGeographicMapExtractedPathsCacheFactory extends BaseBasicArrayListCache
+# jfield BasicGeographicMapExtractedPathsCacheFactory maxConcurrentPaths maxPaths
+var BasicGeographicMapExtractedPathsCacheFactory__sinit: i64 = 0;
+var BasicGeographicMapExtractedPathsCacheFactory__sv_instance: i64 = 0;
+fun BasicGeographicMapExtractedPathsCacheFactory__sget_instance() i64 {
+    BasicGeographicMapExtractedPathsCacheFactory__clinit();
+    ret BasicGeographicMapExtractedPathsCacheFactory__sv_instance;
+    ret 0;
+}
+fun BasicGeographicMapExtractedPathsCacheFactory__sset_instance(v: i64) i64 {
+    BasicGeographicMapExtractedPathsCacheFactory__clinit();
+    BasicGeographicMapExtractedPathsCacheFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun BasicGeographicMapExtractedPathsCacheFactory__clinit() i64 {
+    if ((BasicGeographicMapExtractedPathsCacheFactory__sinit != 0)) {
+        ret 0;
+    }
+    BasicGeographicMapExtractedPathsCacheFactory__sinit = 1;
+    BaseBasicArrayListCache__clinit();
+    BasicGeographicMapExtractedPathsCacheFactory__sv_instance = BasicGeographicMapExtractedPathsCacheFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun BasicGeographicMapExtractedPathsCacheFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0() i64 {
+    BasicGeographicMapExtractedPathsCacheFactory__clinit();
+    ret BasicGeographicMapExtractedPathsCacheFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun BasicGeographicMapExtractedPathsCacheFactory__init_0(this: i64) i64 {
+    BaseBasicArrayListCache__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicGeographicMapExtractedPathsCacheFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun BasicGeographicMapExtractedPathsCacheFactory__new_0() i64 {
+    BasicGeographicMapExtractedPathsCacheFactory__clinit();
+    var this: i64 = jnew(jcid_BasicGeographicMapExtractedPathsCacheFactory, jsize_BasicGeographicMapExtractedPathsCacheFactory);
+    BasicGeographicMapExtractedPathsCacheFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII(this: i64, p_maxConcurrentPaths: i64, p_maxPaths: i64) i64 {
+    var l_maxConcurrentPaths: i64 = p_maxConcurrentPaths;
+    var l_maxPaths: i64 = p_maxPaths;
+    if (jt(jb((l_maxConcurrentPaths != BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths(this))))) {
+        {
+            var l_index: i64 = l_maxConcurrentPaths;
+            var jfirst_N66640: u1 = jtrue;
+            for {
+                if ((!jfirst_N66640)) {
+                    l_index = ji((l_index - 1));
+                }
+                jfirst_N66640 = jfalse;
+                if ((!jt(jb((l_index >= BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths(this)))))) {
+                    brk;
+                }
+                jm_add_1__hO(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        BasicGeographicMapExtractedPathsCacheFactory__uset_maxConcurrentPaths(this, l_maxConcurrentPaths);
+    }
+    BasicGeographicMapExtractedPathsCacheFactory__uset_maxPaths(this, l_maxPaths);
+    ret 0;
+    ret 0;
+}
+fun BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0(this: i64) i64 {
+    if (jt(jb((jm_size_0(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this)) > 0)))) {
+        ret jm_removeAt_1__hI(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), 0);
+    } or {
+        ret BasicArrayListS__new_1(BasicGeographicMapExtractedPathsCacheFactory__uget_maxPaths(this));
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO(this: i64, p_list: i64) i64 {
+    var l_list: i64 = p_list;
+    {
+        var l_index: i64 = ji((jm_size_0(l_list) - 1));
+        var jfirst_N67035: u1 = jtrue;
+        for {
+            if ((!jfirst_N67035)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N67035 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            jm_release_1__hO(BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(l_list, l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_clear_0(l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hO(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass DemoLimitedCommandTextItemArrayFactory extends Object
+# jfield DemoLimitedCommandTextItemArrayFactory commandTextItemArrayFactory
+var DemoLimitedCommandTextItemArrayFactory__sinit: i64 = 0;
+var DemoLimitedCommandTextItemArrayFactory__sv_instance: i64 = 0;
+fun DemoLimitedCommandTextItemArrayFactory__sget_instance() i64 {
+    DemoLimitedCommandTextItemArrayFactory__clinit();
+    ret DemoLimitedCommandTextItemArrayFactory__sv_instance;
+    ret 0;
+}
+fun DemoLimitedCommandTextItemArrayFactory__sset_instance(v: i64) i64 {
+    DemoLimitedCommandTextItemArrayFactory__clinit();
+    DemoLimitedCommandTextItemArrayFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun DemoLimitedCommandTextItemArrayFactory__clinit() i64 {
+    if ((DemoLimitedCommandTextItemArrayFactory__sinit != 0)) {
+        ret 0;
+    }
+    DemoLimitedCommandTextItemArrayFactory__sinit = 1;
+    Object__clinit();
+    DemoLimitedCommandTextItemArrayFactory__sv_instance = DemoLimitedCommandTextItemArrayFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun DemoLimitedCommandTextItemArrayFactory__initFields(this: i64) i64 {
+    DemoLimitedCommandTextItemArrayFactory__uset_commandTextItemArrayFactory(this, CommandTextItemArrayFactory__new_1(LimitCommandsVisitor__new_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DemoLimitedCommandTextItemArrayFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret DemoLimitedCommandTextItemArrayFactory__initFields(this);
+    ret 0;
+}
+fun DemoLimitedCommandTextItemArrayFactory__new_0() i64 {
+    DemoLimitedCommandTextItemArrayFactory__clinit();
+    var this: i64 = jnew(jcid_DemoLimitedCommandTextItemArrayFactory, jsize_DemoLimitedCommandTextItemArrayFactory);
+    DemoLimitedCommandTextItemArrayFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DemoLimitedCommandTextItemArrayFactory__s_getInstance_0() i64 {
+    DemoLimitedCommandTextItemArrayFactory__clinit();
+    ret DemoLimitedCommandTextItemArrayFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun DemoLimitedCommandTextItemArrayFactory__m_getCommandTextItemArrayFactory_0(this: i64) i64 {
+    ret DemoLimitedCommandTextItemArrayFactory__uget_commandTextItemArrayFactory(this);
+    ret 0;
+    ret 0;
+}
+

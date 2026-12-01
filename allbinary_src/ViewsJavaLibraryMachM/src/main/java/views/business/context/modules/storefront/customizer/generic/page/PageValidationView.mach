@@ -1,0 +1,410 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.business.context.modules.storefront.customizer.generic.page
+# jclass PageValidationView extends PageView implements ValidationComponentInterface
+# jfield PageValidationView logUtil
+var PageValidationView__sinit: i64 = 0;
+fun PageValidationView__clinit() i64 {
+    if ((PageValidationView__sinit != 0)) {
+        ret 0;
+    }
+    PageValidationView__sinit = 1;
+    PageView__clinit();
+    ret 0;
+    ret 0;
+}
+fun PageValidationView__initFields(this: i64) i64 {
+    PageValidationView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PageValidationView__init_1(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    PageView__init_1(this, l_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PageValidationView__initFields(this);
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(PageValidationView__uget_logUtil(this), jr_concat(jr_literal(?jls_e79cc91b7373, "View Name: \0", 11), jm_getName_0(l_transformInfoInterface)), this, jr_literal(?jls_aa71e773122d, "PageViewValidation()\0", 20));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun PageValidationView__new_1(p_transformInfoInterface: i64) i64 {
+    PageValidationView__clinit();
+    var this: i64 = jnew(jcid_PageValidationView, jsize_PageValidationView);
+    PageValidationView__init_1(this, p_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PageValidationView__m_isValid_0(this: i64) i64 {
+    for {
+        var l_isValid: i64 = 1;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(PageValidationView__uget_logUtil(this), jgetf_START(PageValidationView__uget_commonStrings(this)), this, jgetf_IS_VALID(PageValidationView__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        var l_transformInfoEntityInterface: i64 = TransformInfoEntityBuilder__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_pageObjectConfigInterface: i64 = jm_getObjectConfigInterface_0(jm_getTransformInfoInterface_0(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_allViewsToBeModifiedVector: i64 = jm_getGroupTransforms_0(l_pageObjectConfigInterface);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(PageValidationView__uget_logUtil(this), jr_concat(jr_literal(?jls_182080fd69ed, "Views To Be Modified: \0", 22), jr_strOfLong(jm_size_0(l_allViewsToBeModifiedVector))), this, jr_literal(?jls_46616d59abe1, "get(transformInfoInterface)\0", 27));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        var l_size: i64 = jm_size_0(l_allViewsToBeModifiedVector);
+        if ((jexc != 0)) {
+            brk;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N75764: u1 = jtrue;
+            for {
+                if ((!jfirst_N75764)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N75764 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_transformInfoInterface: i64 = jm_get_1__hI(l_allViewsToBeModifiedVector, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_viewNameOfViewToBeModified: i64 = jm_getName_0(l_transformInfoInterface);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+                    var l_stringBuffer: i64 = StringMaker__new_0();
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getTransformInfoInterface_0(this)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_a2913ada3a8d, " is modifying view: \0", 20));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, l_viewNameOfViewToBeModified);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_putF_3__hSOS(PageValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(?jls_65b9d3e78670, "insert()\0", 8));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+                var l_httpTransformInfoInterface: i64 = jm_getTransformInfoInterface_0(this);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_specifiedTransformInfoInterface: i64 = jm_get_3__hSUU(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+                    var l_stringBuffer: i64 = StringMaker__new_0();
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getTransformInfoInterface_0(this)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_a1104212748d, " is adding data to view: \0", 25));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, l_viewNameOfViewToBeModified);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_putF_3__hSOS(PageValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(?jls_65b9d3e78670, "insert()\0", 8));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+                var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_title: i64 = jm_substring_1__hI(jm_getName_0(l_specifiedTransformInfoInterface), jm_length_0(jm_getStoreName_0(jm_getTransformInfoInterface_0(this))));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((jm_compareTo_1__hS(l_title, jr_literal(?jls_a794e80d1ff4, "index\0", 5)) == 0)))) {
+                    jm_put_2__hSS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0()), jr_concat(jm_getStoreName_0(jm_getTransformInfoInterface_0(this)), jr_literal(?jls_4a1e1dfc23f4, " - Home Page\0", 12)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                } or {
+                    jm_put_2__hSS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0()), jr_concat(jr_concat(jm_getStoreName_0(jm_getTransformInfoInterface_0(this)), jr_literal(?jls_a7bb0600c24c, " -\0", 2)), l_title));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+                var l_pageValidation: i64 = PageValidation__new_1(l_hashMap);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((jm_isValid_0(l_pageValidation) == 0)))) {
+                    l_isValid = 0;
+                }
+                if (jt(jb((l_isValid == 1)))) {
+                    var l_document: i64 = DomDocumentHelper__s_create_0();
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(l_pageValidation, l_document));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    var l_documentString: i64 = XmlDocumentHelper__s_toString_1__hO(l_document);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+                        var l_stringBuffer: i64 = StringMaker__new_0();
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        jm_append_1__hS(l_stringBuffer, l_viewNameOfViewToBeModified);
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_ee1a88248163, " is changing data in \0", 21));
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getDataFilePath_0(l_specifiedTransformInfoInterface)));
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_b52bbacc0c7e, " to the following data:\x0a\0", 24));
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        jm_append_1__hS(l_stringBuffer, l_documentString);
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        jm_putF_3__hSOS(PageValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(PageValidationView__uget_commonStrings(this)));
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                    }
+                    jm_write_2__hOS(CustomizerUtil__s_getInstance_0(), l_specifiedTransformInfoInterface, l_documentString);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_isValid;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(PageValidationView__uget_logUtil(this), jr_literal(?jls_117174a4cbfa, "Failed to validate\0", 18), this, jgetf_IS_VALID(PageValidationView__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PageValidationView__m_validationInfo_0(this: i64) i64 {
+    for {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_transformInfoEntityInterface: i64 = TransformInfoEntityBuilder__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_objectConfig: i64 = jm_getObjectConfigInterface_0(jm_getTransformInfoInterface_0(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_httpTransformInfoInterface: i64 = jm_getTransformInfoInterface_0(this);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_allViewsToBeModifiedVector: i64 = jm_getGroupTransforms_0(l_objectConfig);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_size: i64 = jm_size_0(l_allViewsToBeModifiedVector);
+        if ((jexc != 0)) {
+            brk;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N78122: u1 = jtrue;
+            for {
+                if ((!jfirst_N78122)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N78122 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_transformInfoInterface: i64 = jm_get_1__hI(l_allViewsToBeModifiedVector, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_viewNameOfViewToBeModified: i64 = jm_getName_0(l_transformInfoInterface);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_specifiedTransformInfoInterface: i64 = jm_get_3__hSUU(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_title: i64 = jm_substring_1__hI(jm_getName_0(l_specifiedTransformInfoInterface), jm_length_0(jm_getStoreName_0(jm_getTransformInfoInterface_0(this))));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((jm_compareTo_1__hS(l_title, jr_literal(?jls_a794e80d1ff4, "index\0", 5)) == 0)))) {
+                    jm_put_2__hSS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0()), jr_concat(jm_getStoreName_0(jm_getTransformInfoInterface_0(this)), jr_literal(?jls_4a1e1dfc23f4, " - Home Page\0", 12)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                } or {
+                    jm_put_2__hSS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0()), jr_concat(jr_concat(jm_getStoreName_0(jm_getTransformInfoInterface_0(this)), jr_literal(?jls_a7bb0600c24c, " -\0", 2)), l_title));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+                var l_pageValidation: i64 = PageValidation__new_1(l_hashMap);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((jm_isValid_0(l_pageValidation) == 0)))) {
+                    jm_append_1__hS(l_stringBuffer, jr_concat(jr_literal(?jls_0377529eb834, "TransformInfo Name for PageValidation:\0", 38), jm_getName_0(l_specifiedTransformInfoInterface)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_concat(jr_literal(?jls_6e6f0b36a2e3, "PageValidation:\0", 15), jr_strOf(l_hashMap)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_concat(jr_literal(?jls_2d9a67583bf7, "PageValidation Info:\0", 20), jr_strOf(jm_validationInfo_0(l_pageValidation))));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret jm_toString_0(l_stringBuffer);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(PageValidationView__uget_logUtil(this), jr_literal(?jls_294a13797aa9, "Failed to generate validation error info\0", 40), this, jr_literal(?jls_8f49f401fdce, "validationInfo()\0", 16), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret jr_literal(?jls_7dd1ac42cda4, "An auto generated page name was invalid.\0", 40);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PageValidationView__m_toValidationInfoDoc_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun PageValidationView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun PageValidationView__m_getTransformInfoInterface_0(this: i64) i64 {
+    ret PageView__m_getTransformInfoInterface_0(this);
+    ret 0;
+    ret 0;
+}
+var jls_e79cc91b7373: i64 = 0;
+var jls_aa71e773122d: i64 = 0;
+var jls_182080fd69ed: i64 = 0;
+var jls_46616d59abe1: i64 = 0;
+var jls_a2913ada3a8d: i64 = 0;
+var jls_65b9d3e78670: i64 = 0;
+var jls_a1104212748d: i64 = 0;
+var jls_a794e80d1ff4: i64 = 0;
+var jls_4a1e1dfc23f4: i64 = 0;
+var jls_a7bb0600c24c: i64 = 0;
+var jls_ee1a88248163: i64 = 0;
+var jls_b52bbacc0c7e: i64 = 0;
+var jls_117174a4cbfa: i64 = 0;
+var jls_0377529eb834: i64 = 0;
+var jls_6e6f0b36a2e3: i64 = 0;
+var jls_2d9a67583bf7: i64 = 0;
+var jls_294a13797aa9: i64 = 0;
+var jls_8f49f401fdce: i64 = 0;
+var jls_7dd1ac42cda4: i64 = 0;
+

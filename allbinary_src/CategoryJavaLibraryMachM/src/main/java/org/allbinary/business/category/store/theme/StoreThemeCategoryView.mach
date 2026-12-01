@@ -1,0 +1,99 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.category.store.theme
+# jclass StoreThemeCategoryView extends CategoryView implements DomNodeInterface
+var StoreThemeCategoryView__sinit: i64 = 0;
+fun StoreThemeCategoryView__clinit() i64 {
+    if ((StoreThemeCategoryView__sinit != 0)) {
+        ret 0;
+    }
+    StoreThemeCategoryView__sinit = 1;
+    CategoryView__clinit();
+    ret 0;
+    ret 0;
+}
+fun StoreThemeCategoryView__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun StoreThemeCategoryView__init_1(this: i64, p_categoryInterface: i64) i64 {
+    var l_categoryInterface: i64 = p_categoryInterface;
+    CategoryView__init_1(this, l_categoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreThemeCategoryView__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun StoreThemeCategoryView__new_1(p_categoryInterface: i64) i64 {
+    StoreThemeCategoryView__clinit();
+    var this: i64 = jnew(jcid_StoreThemeCategoryView, jsize_StoreThemeCategoryView);
+    StoreThemeCategoryView__init_1(this, p_categoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun StoreThemeCategoryView__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    var l_node: i64 = CategoryView__m_toXmlNode_1__hO(this, l_document);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_storeThemeCategoryInterface: i64 = jm_getCategoryInterface_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_themeValidationArray: i64 = jm_toArray_0(jm_getThemes_0(l_storeThemeCategoryInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Arrays__s_sort_2__hAO(l_themeValidationArray, ThemeComparator__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jr_alen(l_themeValidationArray);
+    {
+        var l_index: i64 = 0;
+        var jfirst_N68743: u1 = jtrue;
+        for {
+            if ((!jfirst_N68743)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N68743 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_themeValidation: i64 = jr_aget(l_themeValidationArray, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_themeValidation, l_document));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_node;
+    ret 0;
+    ret 0;
+}
+

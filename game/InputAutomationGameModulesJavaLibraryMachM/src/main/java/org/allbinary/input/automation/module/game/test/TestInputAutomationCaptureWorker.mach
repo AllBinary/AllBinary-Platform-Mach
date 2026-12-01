@@ -1,0 +1,187 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.game.test
+# jclass TestInputAutomationCaptureWorker extends AbstractInputAutomationWorker
+# jfield TestInputAutomationCaptureWorker logUtil genericProfileActions MESSAGE PROCESS_DATA_WORKER_RESULTS IMAGE_AVAILABLE_SO_PROCESSING IMAGE_NOT_AVAILABLE
+var TestInputAutomationCaptureWorker__sinit: i64 = 0;
+fun TestInputAutomationCaptureWorker__clinit() i64 {
+    if ((TestInputAutomationCaptureWorker__sinit != 0)) {
+        ret 0;
+    }
+    TestInputAutomationCaptureWorker__sinit = 1;
+    AbstractInputAutomationWorker__clinit();
+    ret 0;
+    ret 0;
+}
+fun TestInputAutomationCaptureWorker__initFields(this: i64) i64 {
+    TestInputAutomationCaptureWorker__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TestInputAutomationCaptureWorker__uset_MESSAGE(this, jr_literal(?jls_54be77c2802a, "GenericInputAutomationCaptureWorker\0", 35));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TestInputAutomationCaptureWorker__uset_PROCESS_DATA_WORKER_RESULTS(this, jr_literal(?jls_61b82e5c7572, "processDataWorkerResults\0", 24));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TestInputAutomationCaptureWorker__uset_IMAGE_AVAILABLE_SO_PROCESSING(this, jr_literal(?jls_05d7c44982e6, "Image Available so processing\0", 29));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TestInputAutomationCaptureWorker__uset_IMAGE_NOT_AVAILABLE(this, jr_literal(?jls_22d5bcdf2df6, "Image Not Available\0", 19));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TestInputAutomationCaptureWorker__init_4(this: i64, p_inputAutomationActionInterface: i64, p_genericProfileActions: i64, p_imageComparatorConstraintsInterface: i64, p_motionRectangleConstraintsInterface: i64) i64 {
+    var l_inputAutomationActionInterface: i64 = p_inputAutomationActionInterface;
+    var l_genericProfileActions: i64 = p_genericProfileActions;
+    var l_imageComparatorConstraintsInterface: i64 = p_imageComparatorConstraintsInterface;
+    var l_motionRectangleConstraintsInterface: i64 = p_motionRectangleConstraintsInterface;
+    AbstractInputAutomationWorker__init_1(this, l_inputAutomationActionInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TestInputAutomationCaptureWorker__initFields(this);
+    jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_MESSAGE(this), this, jgetf_CONSTRUCTOR(TestInputAutomationCaptureWorker__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setGenericProfileActions_1__hO(this, l_genericProfileActions);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TestInputAutomationCaptureWorker__new_4(p_inputAutomationActionInterface: i64, p_genericProfileActions: i64, p_imageComparatorConstraintsInterface: i64, p_motionRectangleConstraintsInterface: i64) i64 {
+    TestInputAutomationCaptureWorker__clinit();
+    var this: i64 = jnew(jcid_TestInputAutomationCaptureWorker, jsize_TestInputAutomationCaptureWorker);
+    TestInputAutomationCaptureWorker__init_4(this, p_inputAutomationActionInterface, p_genericProfileActions, p_imageComparatorConstraintsInterface, p_motionRectangleConstraintsInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TestInputAutomationCaptureWorker__m_processDataWorkerResults_0(this: i64) i64 {
+    var l_cacheInterface: i64 = CapturedBufferedImagesCacheSingleton__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jm_size_0(jm_keySet_0(l_cacheInterface)) > 0)))) {
+        jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_AVAILABLE_SO_PROCESSING(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_anyType: i64 = jr_aget(jm_toArray_0(jm_keySet_0(l_cacheInterface)), 0);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_hashMap: i64 = jm_getHashMap_0(jm_getGenericProfileActions_0(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_set: i64 = jm_keySet_0(l_hashMap);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_actionNameArray: i64 = jm_toArray_0(l_set);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_size: i64 = jr_alen(l_actionNameArray);
+        {
+            var l_index: i64 = 0;
+            var jfirst_N71987: u1 = jtrue;
+            for {
+                if ((!jfirst_N71987)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N71987 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_actionNameString: i64 = jr_aget(l_actionNameArray, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_genericProfileAction: i64 = jm_get_1__hS(l_hashMap, l_actionNameString);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_genericProfileActionScript: i64 = jm_getGenericProfileActionScript_0(l_genericProfileAction);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_vector: i64 = jm_getProfileActionConditionInterfaceVector_0(l_genericProfileActionScript);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_get_1__hO(l_cacheInterface, l_anyType);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_NOT_AVAILABLE(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun TestInputAutomationCaptureWorker__m_process_0(this: i64) i64 {
+    jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), jgetf_START(TestInputAutomationCaptureWorker__uget_commonStrings(this)), this, jgetf_PROCESS(TestInputAutomationCaptureWorker__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_startDataWorkers_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_processDataWorkerResults_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TestInputAutomationCaptureWorker__m_getGenericProfileActions_0(this: i64) i64 {
+    ret TestInputAutomationCaptureWorker__uget_genericProfileActions(this);
+    ret 0;
+    ret 0;
+}
+fun TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO(this: i64, p_genericProfileActions: i64) i64 {
+    var l_genericProfileActions: i64 = p_genericProfileActions;
+    TestInputAutomationCaptureWorker__uset_genericProfileActions(this, l_genericProfileActions);
+    ret 0;
+    ret 0;
+}
+var jls_54be77c2802a: i64 = 0;
+var jls_61b82e5c7572: i64 = 0;
+var jls_05d7c44982e6: i64 = 0;
+var jls_22d5bcdf2df6: i64 = 0;
+

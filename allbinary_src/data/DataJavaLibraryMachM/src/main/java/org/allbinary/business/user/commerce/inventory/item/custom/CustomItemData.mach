@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.item.custom
+# jclass CustomItemData extends Object
+var CustomItemData__sinit: i64 = 0;
+var CustomItemData__sv_PACKAGE: i64 = 0;
+fun CustomItemData__sget_PACKAGE() i64 {
+    CustomItemData__clinit();
+    ret CustomItemData__sv_PACKAGE;
+    ret 0;
+}
+fun CustomItemData__sset_PACKAGE(v: i64) i64 {
+    CustomItemData__clinit();
+    CustomItemData__sv_PACKAGE = v;
+    ret v;
+    ret 0;
+}
+fun CustomItemData__clinit() i64 {
+    if ((CustomItemData__sinit != 0)) {
+        ret 0;
+    }
+    CustomItemData__sinit = 1;
+    Object__clinit();
+    CustomItemData__sv_PACKAGE = jr_literal(?jls_018c5412009c, "CUSTOMITEM_PACKAGE\0", 18);
+    ret 0;
+    ret 0;
+}
+fun CustomItemData__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun CustomItemData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret CustomItemData__initFields(this);
+    ret 0;
+}
+fun CustomItemData__new_0() i64 {
+    CustomItemData__clinit();
+    var this: i64 = jnew(jcid_CustomItemData, jsize_CustomItemData);
+    CustomItemData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_018c5412009c: i64 = 0;
+

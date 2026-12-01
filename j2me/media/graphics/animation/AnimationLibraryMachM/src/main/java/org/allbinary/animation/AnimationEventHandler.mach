@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation
+# jclass AnimationEventHandler extends BasicEventHandler
+var AnimationEventHandler__sinit: i64 = 0;
+var AnimationEventHandler__sv_eventHandler: i64 = 0;
+fun AnimationEventHandler__sget_eventHandler() i64 {
+    AnimationEventHandler__clinit();
+    ret AnimationEventHandler__sv_eventHandler;
+    ret 0;
+}
+fun AnimationEventHandler__sset_eventHandler(v: i64) i64 {
+    AnimationEventHandler__clinit();
+    AnimationEventHandler__sv_eventHandler = v;
+    ret v;
+    ret 0;
+}
+fun AnimationEventHandler__clinit() i64 {
+    if ((AnimationEventHandler__sinit != 0)) {
+        ret 0;
+    }
+    AnimationEventHandler__sinit = 1;
+    BasicEventHandler__clinit();
+    AnimationEventHandler__sv_eventHandler = AnimationEventHandler__new_0();
+    ret 0;
+    ret 0;
+}
+fun AnimationEventHandler__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AnimationEventHandler__init_0(this: i64) i64 {
+    BasicEventHandler__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AnimationEventHandler__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun AnimationEventHandler__new_0() i64 {
+    AnimationEventHandler__clinit();
+    var this: i64 = jnew(jcid_AnimationEventHandler, jsize_AnimationEventHandler);
+    AnimationEventHandler__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AnimationEventHandler__s_getInstance_0() i64 {
+    AnimationEventHandler__clinit();
+    ret AnimationEventHandler__sget_eventHandler();
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,159 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.displayable
+# jclass CanvasStrings extends Object
+# jfield CanvasStrings CONSTRUCTOR PAUSE UN_PAUSE SET_FULL_SCREEN_MODE SIZE_CHANGED SCALED_IMAGES PAINT ON_DISPLAY_CHANGE_EVENT UPDATE_MEASUREMENT FD_WIDTH FD_HEIGHT EMPTY_CHILD_NAME_LIST ABOUT OPTIONS FONT_ATLAS OBJ_MODEL MD2_MODEL _PNG
+var CanvasStrings__sinit: i64 = 0;
+var CanvasStrings__sv_instance: i64 = 0;
+fun CanvasStrings__sget_instance() i64 {
+    CanvasStrings__clinit();
+    ret CanvasStrings__sv_instance;
+    ret 0;
+}
+fun CanvasStrings__sset_instance(v: i64) i64 {
+    CanvasStrings__clinit();
+    CanvasStrings__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun CanvasStrings__clinit() i64 {
+    if ((CanvasStrings__sinit != 0)) {
+        ret 0;
+    }
+    CanvasStrings__sinit = 1;
+    Object__clinit();
+    CanvasStrings__sv_instance = CanvasStrings__new_0();
+    ret 0;
+    ret 0;
+}
+fun CanvasStrings__initFields(this: i64) i64 {
+    CanvasStrings__uset_CONSTRUCTOR(this, jr_literal(?jls_5103bab9bfdf, "MyCanvas::MyCanvas\0", 18));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_PAUSE(this, jr_literal(?jls_fd79c3953df1, "MyCanvas::pause\0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_UN_PAUSE(this, jr_literal(?jls_731df96252be, "MyCanvas::unPause\0", 17));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_SET_FULL_SCREEN_MODE(this, jr_literal(?jls_a95270406c4b, "setFullScreenMode\0", 17));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_SIZE_CHANGED(this, jr_literal(?jls_4cd06841fc2b, "sizeChanged\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_SCALED_IMAGES(this, jr_literal(?jls_4a3d669e6a10, "scaledImages\0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_PAINT(this, jr_literal(?jls_289c5bac2010, "paint\0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_ON_DISPLAY_CHANGE_EVENT(this, jr_literal(?jls_6db473088c08, "onDisplayChangeEvent\0", 20));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_UPDATE_MEASUREMENT(this, jr_literal(?jls_de93be1ca87c, "updateMeasurement\0", 17));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_FD_WIDTH(this, jr_literal(?jls_e134f6f34060, " font/display width: \0", 21));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_FD_HEIGHT(this, jr_literal(?jls_7596e8e64eb2, " font/display height: \0", 22));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_EMPTY_CHILD_NAME_LIST(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_ABOUT(this, jr_literal(?jls_a751c0729816, "About\0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_OPTIONS(this, jr_literal(?jls_25b20d4c5b39, "Options\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_FONT_ATLAS(this, jr_literal(?jls_48af77525211, "/font.png\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_OBJ_MODEL(this, jr_literal(?jls_a17f12a76b10, "_obj\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset_MD2_MODEL(this, jr_literal(?jls_111fab065d5a, "_md2\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CanvasStrings__uset__PNG(this, jr_literal(?jls_7422d92e0f2c, ".png\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CanvasStrings__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret CanvasStrings__initFields(this);
+    ret 0;
+}
+fun CanvasStrings__new_0() i64 {
+    CanvasStrings__clinit();
+    var this: i64 = jnew(jcid_CanvasStrings, jsize_CanvasStrings);
+    CanvasStrings__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CanvasStrings__s_getInstance_0() i64 {
+    CanvasStrings__clinit();
+    ret CanvasStrings__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_5103bab9bfdf: i64 = 0;
+var jls_fd79c3953df1: i64 = 0;
+var jls_731df96252be: i64 = 0;
+var jls_a95270406c4b: i64 = 0;
+var jls_4cd06841fc2b: i64 = 0;
+var jls_4a3d669e6a10: i64 = 0;
+var jls_289c5bac2010: i64 = 0;
+var jls_6db473088c08: i64 = 0;
+var jls_de93be1ca87c: i64 = 0;
+var jls_e134f6f34060: i64 = 0;
+var jls_7596e8e64eb2: i64 = 0;
+var jls_a751c0729816: i64 = 0;
+var jls_25b20d4c5b39: i64 = 0;
+var jls_48af77525211: i64 = 0;
+var jls_a17f12a76b10: i64 = 0;
+var jls_111fab065d5a: i64 = 0;
+var jls_7422d92e0f2c: i64 = 0;
+

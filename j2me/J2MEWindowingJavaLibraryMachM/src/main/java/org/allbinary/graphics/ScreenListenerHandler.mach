@@ -1,0 +1,97 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics
+# jclass ScreenListenerHandler extends Object
+# jfield ScreenListenerHandler screenListenerInterface
+var ScreenListenerHandler__sinit: i64 = 0;
+var ScreenListenerHandler__sv_instance: i64 = 0;
+fun ScreenListenerHandler__sget_instance() i64 {
+    ScreenListenerHandler__clinit();
+    ret ScreenListenerHandler__sv_instance;
+    ret 0;
+}
+fun ScreenListenerHandler__sset_instance(v: i64) i64 {
+    ScreenListenerHandler__clinit();
+    ScreenListenerHandler__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ScreenListenerHandler__clinit() i64 {
+    if ((ScreenListenerHandler__sinit != 0)) {
+        ret 0;
+    }
+    ScreenListenerHandler__sinit = 1;
+    Object__clinit();
+    ScreenListenerHandler__sv_instance = ScreenListenerHandler__new_0();
+    ret 0;
+    ret 0;
+}
+fun ScreenListenerHandler__initFields(this: i64) i64 {
+    ScreenListenerHandler__uset_screenListenerInterface(this, ScreenEmptyListener__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ScreenListenerHandler__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ScreenListenerHandler__initFields(this);
+    ret 0;
+}
+fun ScreenListenerHandler__new_0() i64 {
+    ScreenListenerHandler__clinit();
+    var this: i64 = jnew(jcid_ScreenListenerHandler, jsize_ScreenListenerHandler);
+    ScreenListenerHandler__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ScreenListenerHandler__s_getInstance_0() i64 {
+    ScreenListenerHandler__clinit();
+    ret ScreenListenerHandler__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ScreenListenerHandler__m_setListener_1__pO(this: i64, p_screenListenerInterface: i64) i64 {
+    var l_screenListenerInterface: i64 = p_screenListenerInterface;
+    ScreenListenerHandler__uset_screenListenerInterface(this, l_screenListenerInterface);
+    ret 0;
+    ret 0;
+}
+fun ScreenListenerHandler__m_fireWithState_1__pZ(this: i64, p_isFullScreen: i64) i64 {
+    var l_isFullScreen: i64 = p_isFullScreen;
+    jm_onFullScreen_1__hZ(ScreenListenerHandler__uget_screenListenerInterface(this), l_isFullScreen);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ScreenListenerHandler__m_fire_0(this: i64) i64 {
+    jm_onFullScreenDisplay_0(ScreenListenerHandler__uget_screenListenerInterface(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

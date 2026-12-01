@@ -1,0 +1,83 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.bundle.logic.system.loader
+# jclass CryptServiceFactory extends Object implements ServiceFactory
+# jfield CryptServiceFactory logUtil commonStrings cryptService
+var CryptServiceFactory__sinit: i64 = 0;
+fun CryptServiceFactory__clinit() i64 {
+    if ((CryptServiceFactory__sinit != 0)) {
+        ret 0;
+    }
+    CryptServiceFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun CryptServiceFactory__initFields(this: i64) i64 {
+    CryptServiceFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CryptServiceFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CryptServiceFactory__uset_cryptService(this, CryptService__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CryptServiceFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CryptServiceFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun CryptServiceFactory__new_0() i64 {
+    CryptServiceFactory__clinit();
+    var this: i64 = jnew(jcid_CryptServiceFactory, jsize_CryptServiceFactory);
+    CryptServiceFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CryptServiceFactory__m_getService_2__pOO(this: i64, p_bundle: i64, p_registration: i64) i64 {
+    var l_bundle: i64 = p_bundle;
+    var l_registration: i64 = p_registration;
+    jm_putF_3__hSOS(CryptServiceFactory__uget_logUtil(this), jgetf_START(CryptServiceFactory__uget_commonStrings(this)), this, jr_literal(?jls_60500f72b5e8, "getService\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret CryptServiceFactory__uget_cryptService(this);
+    ret 0;
+    ret 0;
+}
+fun CryptServiceFactory__m_ungetService_3__pOOO(this: i64, p_bundle: i64, p_registration: i64, p_service: i64) i64 {
+    var l_bundle: i64 = p_bundle;
+    var l_registration: i64 = p_registration;
+    var l_service: i64 = p_service;
+    ret 0;
+    ret 0;
+}
+var jls_60500f72b5e8: i64 = 0;
+

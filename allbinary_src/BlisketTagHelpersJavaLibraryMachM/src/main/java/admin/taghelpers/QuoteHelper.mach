@@ -1,0 +1,455 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass QuoteHelper extends BasicTable
+# jfield QuoteHelper logUtil abeClientInformation weblisketSession storeFrontInterface portion
+var QuoteHelper__sinit: i64 = 0;
+fun QuoteHelper__clinit() i64 {
+    if ((QuoteHelper__sinit != 0)) {
+        ret 0;
+    }
+    QuoteHelper__sinit = 1;
+    BasicTable__clinit();
+    ret 0;
+    ret 0;
+}
+fun QuoteHelper__initFields(this: i64) i64 {
+    QuoteHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    QuoteHelper__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun QuoteHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    var l_pageContext: i64 = p_pageContext;
+    BasicTable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    QuoteHelper__initFields(this);
+    var l_storeName: i64 = jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_storeName != 0)))) {
+        QuoteHelper__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(l_storeName));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        QuoteHelper__uset_storeFrontInterface(this, StoreFront__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    QuoteHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    QuoteHelper__uset_portion(this, Portion__new_1(l_hashMap));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun QuoteHelper__new_2(p_hashMap: i64, p_pageContext: i64) i64 {
+    QuoteHelper__clinit();
+    var this: i64 = jnew(jcid_QuoteHelper, jsize_QuoteHelper);
+    QuoteHelper__init_2(this, p_hashMap, p_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun QuoteHelper__m_emailUser_1__pO(this: i64, p_quoteRequest: i64) i64 {
+    var l_quoteRequest: i64 = p_quoteRequest;
+    var l_user: i64 = jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(l_quoteRequest));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_userEmailSubject: i64 = jr_literal(?jls_2b9f265d9219, "Quote Request Receipt\0", 21);
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_0c2026ff9b1c, "This is just a verification email. \0", 35));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_9dd07d4a298c, "We usually respond to quote request within 24 hours.\0", 52));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_fb73d721a1cf, "\x0a\x0aThank You For Your Business.\0", 30));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_userEmailTextBody: i64 = jm_toString_0(l_stringBuffer);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_basicEmailInfo: i64 = StoreEmailInfo__new_3(QuoteHelper__uget_storeFrontInterface(this), l_userEmailSubject, l_userEmailTextBody);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_emailInfo: i64 = EmailInfo__new_1(l_basicEmailInfo);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_userEmailEventHandler: i64 = jm_getInstance_3__hOUO(UserEmailEventHandlerSingletons__s_getInstance_0(), QuoteHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_QUOTEREQUEST(), l_user);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_receiveEmailInfo_2__hUO(l_userEmailEventHandler, UserEmailEventNameData__sget_QUOTEREQUEST(), l_emailInfo);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun QuoteHelper__m_emailAdmins_1__pO(this: i64, p_quoteRequest: i64) i64 {
+    var l_quoteRequest: i64 = p_quoteRequest;
+    var l_adminEmailSubject: i64 = jr_literal(?jls_47f337d8c62d, "Quote Request\0", 13);
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_3d7433eecab5, "\x0aUserName: \0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getUserName_0(l_quoteRequest));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_e92797a41639, "\x0aProject Info: \x0a\0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getProjectInfo_0(l_quoteRequest));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_d3599ecb3911, "\x0aUser Comments: \x0a\0", 17));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getUserComments_0(l_quoteRequest));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_d85f41b14aaa, "\x0aBudget: \x0a\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getBudget_0(l_quoteRequest));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_04e8dc61ddde, "\x0aTime Frame: \x0a\0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getTimeFrame_0(l_quoteRequest));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_435874f54c80, "\x0aComments: \x0a\0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getComments_0(l_quoteRequest));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_adminEmailTextBody: i64 = jm_toString_0(l_stringBuffer);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_basicEmailInfo: i64 = StoreEmailInfo__new_3(QuoteHelper__uget_storeFrontInterface(this), l_adminEmailSubject, l_adminEmailTextBody);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_emailInfo: i64 = EmailInfo__new_1(l_basicEmailInfo);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_storeAdminUserEmailEventHandler: i64 = jm_getInstance_2__hOU(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), QuoteHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_QUOTEREQUEST());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_adminUserEmailEventHandler: i64 = jm_getInstance_3__hUOO(StoreAdminUserEmailEventHandlerSingletons__s_getInstance_0(), UserEmailEventNameData__sget_QUOTEREQUEST(), QuoteHelper__uget_abeClientInformation(this), QuoteHelper__uget_storeFrontInterface(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_receiveEmailInfo_2__hUO(l_storeAdminUserEmailEventHandler, UserEmailEventNameData__sget_QUOTEREQUEST(), l_emailInfo);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_QUOTEREQUEST(), l_emailInfo);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun QuoteHelper__m_email_0(this: i64) i64 {
+    for {
+        var l_quoteRequestEntity: i64 = jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_userName: i64 = jm_getUserName_0(QuoteHelper__uget_weblisketSession(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_vector: i64 = jm_getIds_1__hS(l_quoteRequestEntity, l_userName);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_id: i64 = 0;
+        var l_size: i64 = jm_size_0(l_vector);
+        if ((jexc != 0)) {
+            brk;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N79497: u1 = jtrue;
+            for {
+                if ((!jfirst_N79497)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N79497 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_nextId: i64 = jm_intValue_0((jm_get_1__hI(l_vector, l_index)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((l_id < l_nextId)))) {
+                    l_id = l_nextId;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_quoteRequest: i64 = jm_get_2__hSI(l_quoteRequestEntity, l_userName, l_id);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((l_quoteRequest != 0)))) {
+            jm_emailUser_1__hO(this, l_quoteRequest);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_emailAdmins_1__hO(this, l_quoteRequest);
+            if ((jexc != 0)) {
+                brk;
+            }
+            ret jr_literal(?jls_0327da614eee, "Thank You For Your Business.<p/>\0", 32);
+        } or {
+            jthrow(Exception__new_1(jr_literal(?jls_7380109dc866, "No Quote Request\0", 16)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(QuoteHelper__uget_logUtil(this), jgetf_FAILURE(QuoteHelper__uget_commonStrings(this)), this, jr_literal(?jls_4309b455f6f6, "email\0", 5), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret jr_literal(?jls_958b8cf8377d, "Thank You For Your Business.<p>\0", 31);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun QuoteHelper__m_drop_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jm_dropTable_0(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jgetf_DROP(QuoteHelper__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_f11391838d54, "Failed to drop QuoteRequest table\0", 33);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hUOSU(QuoteHelper__uget_logUtil(this), jgetf_EXCEPTION(QuoteHelper__uget_commonStrings(this)), this, jgetf_DROP(QuoteHelper__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun QuoteHelper__m_create_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jm_createTable_0(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_0dc55374ee69, "create()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_3db9c697b7e6, "Failed to create new QuoteRequest table\0", 39);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hUOSU(QuoteHelper__uget_logUtil(this), jgetf_EXCEPTION(QuoteHelper__uget_commonStrings(this)), this, jr_literal(?jls_0dc55374ee69, "create()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun QuoteHelper__m_restore_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jr_literal(?jls_52ff9bc0cd09, "Restore Successful\0", 18);
+        var l_result: i64 = jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), QuoteHelper__uget_portion(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_6c709c379977, "restore()\0", 9));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_f4642d4f086c, "Failed to restore backup\0", 24);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hUOSU(QuoteHelper__uget_logUtil(this), jgetf_EXCEPTION(QuoteHelper__uget_commonStrings(this)), this, jr_literal(?jls_6c709c379977, "restore()\0", 9), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun QuoteHelper__m_backup_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jr_literal(?jls_52ff9bc0cd09, "Restore Successful\0", 18);
+        var l_result: i64 = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_1f36fb5e01c6, "backup()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_3f20e0227fa3, "Failed to make backup\0", 21);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hUOSU(QuoteHelper__uget_logUtil(this), jgetf_EXCEPTION(QuoteHelper__uget_commonStrings(this)), this, jr_literal(?jls_1f36fb5e01c6, "backup()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_2b9f265d9219: i64 = 0;
+var jls_0c2026ff9b1c: i64 = 0;
+var jls_9dd07d4a298c: i64 = 0;
+var jls_fb73d721a1cf: i64 = 0;
+var jls_47f337d8c62d: i64 = 0;
+var jls_3d7433eecab5: i64 = 0;
+var jls_e92797a41639: i64 = 0;
+var jls_d3599ecb3911: i64 = 0;
+var jls_d85f41b14aaa: i64 = 0;
+var jls_04e8dc61ddde: i64 = 0;
+var jls_435874f54c80: i64 = 0;
+var jls_0327da614eee: i64 = 0;
+var jls_7380109dc866: i64 = 0;
+var jls_4309b455f6f6: i64 = 0;
+var jls_958b8cf8377d: i64 = 0;
+var jls_f11391838d54: i64 = 0;
+var jls_0dc55374ee69: i64 = 0;
+var jls_3db9c697b7e6: i64 = 0;
+var jls_52ff9bc0cd09: i64 = 0;
+var jls_6c709c379977: i64 = 0;
+var jls_f4642d4f086c: i64 = 0;
+var jls_1f36fb5e01c6: i64 = 0;
+var jls_3f20e0227fa3: i64 = 0;
+

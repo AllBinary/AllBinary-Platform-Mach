@@ -1,0 +1,78 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass PreGameLockablePaintable extends LockablePaintable
+# jfield PreGameLockablePaintable halfWidth paintableForm
+var PreGameLockablePaintable__sinit: i64 = 0;
+fun PreGameLockablePaintable__clinit() i64 {
+    if ((PreGameLockablePaintable__sinit != 0)) {
+        ret 0;
+    }
+    PreGameLockablePaintable__sinit = 1;
+    LockablePaintable__clinit();
+    ret 0;
+    ret 0;
+}
+fun PreGameLockablePaintable__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun PreGameLockablePaintable__init_2(this: i64, p_paintableForm: i64, p_lockedIndex: i64) i64 {
+    var l_paintableForm: i64 = p_paintableForm;
+    var l_lockedIndex: i64 = p_lockedIndex;
+    LockablePaintable__init_1(this, l_lockedIndex);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PreGameLockablePaintable__initFields(this);
+    PreGameLockablePaintable__uset_paintableForm(this, l_paintableForm);
+    PreGameLockablePaintable__uset_halfWidth(this, jidiv(jm_getWidth_0(jm_getWithKey_1__hS(GameFeatureImageCacheFactory__s_getInstance_0(), jgetf_LOCKED_DEMO_GAME_FEATURE_RESOURCE(LockedResources__s_getInstance_0()))), 2));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PreGameLockablePaintable__new_2(p_paintableForm: i64, p_lockedIndex: i64) i64 {
+    PreGameLockablePaintable__clinit();
+    var this: i64 = jnew(jcid_PreGameLockablePaintable, jsize_PreGameLockablePaintable);
+    PreGameLockablePaintable__init_2(this, p_paintableForm, p_lockedIndex);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PreGameLockablePaintable__m_paint_4__pOIII(this: i64, p_graphics: i64, p_currentIndex: i64, p_x: i64, p_y: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_currentIndex: i64 = p_currentIndex;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    if (jt(jb((jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && jt(jb((jm_getSelectedIndex_0(jm_getPaintableForm_0(this)) >= jm_getLockedIndex_0(this)))))))) {
+        jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, ji((jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this))), ji((jm_getDy_0(jm_getPaintableForm_0(this)) + 34)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun PreGameLockablePaintable__m_getPaintableForm_0(this: i64) i64 {
+    ret PreGameLockablePaintable__uget_paintableForm(this);
+    ret 0;
+    ret 0;
+}
+

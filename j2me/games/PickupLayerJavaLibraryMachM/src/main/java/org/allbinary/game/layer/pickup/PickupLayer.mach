@@ -1,0 +1,200 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.pickup
+# jclass PickupLayer extends MultiPlayerGameLayer implements PickedUpLayerInterface PickupableInterface
+# jfield PickupLayer pickedUpLayerInterfaceFactoryInterface destroyed animationInterface
+var PickupLayer__sinit: i64 = 0;
+fun PickupLayer__clinit() i64 {
+    if ((PickupLayer__sinit != 0)) {
+        ret 0;
+    }
+    PickupLayer__sinit = 1;
+    MultiPlayerGameLayer__clinit();
+    ret 0;
+    ret 0;
+}
+fun PickupLayer__initFields(this: i64) i64 {
+    PickupLayer__uset_pickedUpLayerInterfaceFactoryInterface(this, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PickupLayer__uset_animationInterface(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PickupLayer__init_7(this: i64, p_name: i64, p_remoteInfo: i64, p_total: i64, p_pickedUpLayerInterfaceFactoryInterface: i64, p_animationInterface: i64, p_rectangle: i64, p_viewPosition: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_remoteInfo: i64 = p_remoteInfo;
+    var l_total: i64 = p_total;
+    var l_pickedUpLayerInterfaceFactoryInterface: i64 = p_pickedUpLayerInterfaceFactoryInterface;
+    var l_animationInterface: i64 = p_animationInterface;
+    var l_rectangle: i64 = p_rectangle;
+    var l_viewPosition: i64 = p_viewPosition;
+    MultiPlayerGameLayer__init_5(this, l_remoteInfo, jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()), l_name, l_rectangle, l_viewPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PickupLayer__initFields(this);
+    jm_setCollidableInferface_1__hU(this, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setLayerWidth_1__hI(this, 10);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setLayerHeight_1__hI(this, 10);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_init_2__hOO(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PickupLayer__new_7(p_name: i64, p_remoteInfo: i64, p_total: i64, p_pickedUpLayerInterfaceFactoryInterface: i64, p_animationInterface: i64, p_rectangle: i64, p_viewPosition: i64) i64 {
+    PickupLayer__clinit();
+    var this: i64 = jnew(jcid_PickupLayer, jsize_PickupLayer);
+    PickupLayer__init_7(this, p_name, p_remoteInfo, p_total, p_pickedUpLayerInterfaceFactoryInterface, p_animationInterface, p_rectangle, p_viewPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PickupLayer__m_init_2__pOO(this: i64, p_pickedUpLayerInterfaceFactoryInterface: i64, p_animationInterface: i64) i64 {
+    var l_pickedUpLayerInterfaceFactoryInterface: i64 = p_pickedUpLayerInterfaceFactoryInterface;
+    var l_animationInterface: i64 = p_animationInterface;
+    PickupLayer__uset_pickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface);
+    PickupLayer__uset_animationInterface(this, l_animationInterface);
+    jm_setDestroyed_1__hZ(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PickupLayer__m_initXYZ_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i64) i64 {
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    var l_z: i64 = p_z;
+    jm_setPosition_3__hIII(this, l_x, l_y, l_z);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PickupLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_viewPosition: i64 = jm_getViewPosition_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_viewX: i64 = jm_getX_0(l_viewPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_viewY: i64 = jm_getY_0(l_viewPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_paintXY_3__hOII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PickupLayer__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_viewPosition: i64 = jm_getViewPosition_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_viewX: i64 = jm_getX_0(l_viewPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_viewY: i64 = jm_getY_0(l_viewPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_paintThreedXYZ_4__hOIII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PickupLayer__m_getPickedUpLayerInterfaceFactoryInterface_0(this: i64) i64 {
+    ret PickupLayer__uget_pickedUpLayerInterfaceFactoryInterface(this);
+    ret 0;
+    ret 0;
+}
+fun PickupLayer__m_setPickedUp_0(this: i64) i64 {
+    jm_setDestroyed_1__hZ(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PickupLayer__m_isDestroyed_0(this: i64) i64 {
+    ret PickupLayer__uget_destroyed(this);
+    ret 0;
+    ret 0;
+}
+fun PickupLayer__m_setDestroyed_1__pZ(this: i64, p_destroyed: i64) i64 {
+    var l_destroyed: i64 = p_destroyed;
+    PickupLayer__uset_destroyed(this, l_destroyed);
+    if (jt(jm_isDestroyed_0(this))) {
+        jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun PickupLayer__m_damage_2__pII(this: i64, p_damage: i64, p_damageType: i64) i64 {
+    var l_damage: i64 = p_damage;
+    var l_damageType: i64 = p_damageType;
+    ret 0;
+    ret 0;
+}
+fun PickupLayer__m_getDamage_1__pI(this: i64, p_damageType: i64) i64 {
+    var l_damageType: i64 = p_damageType;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun PickupLayer__m_set_1__pO(this: i64, p_gl: i64) i64 {
+    var l_gl: i64 = p_gl;
+    var l_openGLSurfaceChangedInterface: i64 = PickupLayer__uget_animationInterface(this);
+    jm_set_1__hO(l_openGLSurfaceChangedInterface, l_gl);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

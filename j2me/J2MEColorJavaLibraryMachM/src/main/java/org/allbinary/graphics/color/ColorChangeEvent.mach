@@ -1,0 +1,68 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.color
+# jclass ColorChangeEvent extends AllBinaryEventObject
+# jfield ColorChangeEvent basicColor
+var ColorChangeEvent__sinit: i64 = 0;
+fun ColorChangeEvent__clinit() i64 {
+    if ((ColorChangeEvent__sinit != 0)) {
+        ret 0;
+    }
+    ColorChangeEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    ret 0;
+    ret 0;
+}
+fun ColorChangeEvent__initFields(this: i64) i64 {
+    ColorChangeEvent__uset_basicColor(this, jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ColorChangeEvent__init_1(this: i64, p_anyType: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ColorChangeEvent__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ColorChangeEvent__new_1(p_anyType: i64) i64 {
+    ColorChangeEvent__clinit();
+    var this: i64 = jnew(jcid_ColorChangeEvent, jsize_ColorChangeEvent);
+    ColorChangeEvent__init_1(this, p_anyType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ColorChangeEvent__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 {
+    var l_basicColor: i64 = p_basicColor;
+    ColorChangeEvent__uset_basicColor(this, l_basicColor);
+    ret 0;
+    ret 0;
+}
+fun ColorChangeEvent__m_getBasicColorP_0(this: i64) i64 {
+    ret ColorChangeEvent__uget_basicColor(this);
+    ret 0;
+    ret 0;
+}
+

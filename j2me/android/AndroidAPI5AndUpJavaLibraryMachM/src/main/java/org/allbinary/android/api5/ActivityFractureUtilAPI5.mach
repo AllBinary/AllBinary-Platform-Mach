@@ -1,0 +1,147 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android.api5
+# jclass ActivityFractureUtilAPI5 extends ActivityFractureUtilAPI1
+# jfield ActivityFractureUtilAPI5 FEATURE_TOUCHSCREEN_MULTITOUCH FEATURE_TOUCHSCREEN FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT
+var ActivityFractureUtilAPI5__sinit: i64 = 0;
+var ActivityFractureUtilAPI5__sv_instance5: i64 = 0;
+fun ActivityFractureUtilAPI5__sget_instance5() i64 {
+    ActivityFractureUtilAPI5__clinit();
+    ret ActivityFractureUtilAPI5__sv_instance5;
+    ret 0;
+}
+fun ActivityFractureUtilAPI5__sset_instance5(v: i64) i64 {
+    ActivityFractureUtilAPI5__clinit();
+    ActivityFractureUtilAPI5__sv_instance5 = v;
+    ret v;
+    ret 0;
+}
+fun ActivityFractureUtilAPI5__clinit() i64 {
+    if ((ActivityFractureUtilAPI5__sinit != 0)) {
+        ret 0;
+    }
+    ActivityFractureUtilAPI5__sinit = 1;
+    ActivityFractureUtilAPI1__clinit();
+    ActivityFractureUtilAPI5__sv_instance5 = ActivityFractureUtilAPI5__new_0();
+    ret 0;
+    ret 0;
+}
+fun ActivityFractureUtilAPI5__initFields(this: i64) i64 {
+    ActivityFractureUtilAPI5__uset_FEATURE_TOUCHSCREEN_MULTITOUCH(this, jr_literal(?jls_4ec0da4966bf, "android.hardware.touchscreen.multitouch\0", 39));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ActivityFractureUtilAPI5__uset_FEATURE_TOUCHSCREEN(this, jr_literal(?jls_f38d3a404fe2, "android.hardware.touchscreen\0", 28));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ActivityFractureUtilAPI5__uset_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT(this, jr_literal(?jls_72d283df1fd6, "android.hardware.touchscreen.multitouch.distinct\0", 48));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ActivityFractureUtilAPI5__init_0(this: i64) i64 {
+    ActivityFractureUtilAPI1__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ActivityFractureUtilAPI5__initFields(this);
+    ret 0;
+}
+fun ActivityFractureUtilAPI5__new_0() i64 {
+    ActivityFractureUtilAPI5__clinit();
+    var this: i64 = jnew(jcid_ActivityFractureUtilAPI5, jsize_ActivityFractureUtilAPI5);
+    ActivityFractureUtilAPI5__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ActivityFractureUtilAPI5__s_getInstance_0() i64 {
+    ActivityFractureUtilAPI5__clinit();
+    ret ActivityFractureUtilAPI5__sget_instance5();
+    ret 0;
+    ret 0;
+}
+fun ActivityFractureUtilAPI5__m_process_1__pO(this: i64, p_activity: i64) i64 {
+    var l_activity: i64 = p_activity;
+    var l_touchScreenFactory: i64 = TouchScreenFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_touchScreenTypeFactory: i64 = TouchScreenTypeFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setTouch_1__hZ(l_touchScreenFactory, jm_isTouch_1__hO(this, l_activity));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setMultiTouch_1__hZ(l_touchScreenFactory, jm_isMultiTouch_1__hO(this, l_activity));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setMultiTouchDistinct_1__hZ(l_touchScreenFactory, jm_isMultiTouchDistinct_1__hO(this, l_activity));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_update_1__hO(l_touchScreenTypeFactory, l_activity);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(l_touchScreenFactory), this, jgetf_PROCESS(l_commonStrings));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ActivityFractureUtilAPI5__m_isTouch_1__pO(this: i64, p_activity: i64) i64 {
+    var l_activity: i64 = p_activity;
+    ret jm_isFeature_2__hOS(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN(this));
+    ret 0;
+    ret 0;
+}
+fun ActivityFractureUtilAPI5__m_isMultiTouch_1__pO(this: i64, p_activity: i64) i64 {
+    var l_activity: i64 = p_activity;
+    ret jm_isFeature_2__hOS(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH(this));
+    ret 0;
+    ret 0;
+}
+fun ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO(this: i64, p_activity: i64) i64 {
+    var l_activity: i64 = p_activity;
+    ret jm_isFeature_2__hOS(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT(this));
+    ret 0;
+    ret 0;
+}
+fun ActivityFractureUtilAPI5__m_isFeature_2__pOS(this: i64, p_activity: i64, p_property: i64) i64 {
+    var l_activity: i64 = p_activity;
+    var l_property: i64 = p_property;
+    ret jm_hasSystemFeature_1__hS(jm_getPackageManager_0(l_activity), l_property);
+    ret 0;
+    ret 0;
+}
+var jls_4ec0da4966bf: i64 = 0;
+var jls_f38d3a404fe2: i64 = 0;
+var jls_72d283df1fd6: i64 = 0;
+

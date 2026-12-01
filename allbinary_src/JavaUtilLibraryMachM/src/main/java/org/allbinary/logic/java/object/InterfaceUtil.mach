@@ -1,0 +1,258 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.java.anyType
+# jclass InterfaceUtil extends Object
+var InterfaceUtil__sinit: i64 = 0;
+fun InterfaceUtil__clinit() i64 {
+    if ((InterfaceUtil__sinit != 0)) {
+        ret 0;
+    }
+    InterfaceUtil__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun InterfaceUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun InterfaceUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InterfaceUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun InterfaceUtil__new_0() i64 {
+    InterfaceUtil__clinit();
+    var this: i64 = jnew(jcid_InterfaceUtil, jsize_InterfaceUtil);
+    InterfaceUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InterfaceUtil__s_viewAll_2__pOS(p_myClass: i64, p_lineBreak: i64) i64 {
+    InterfaceUtil__clinit();
+    var l_myClass: i64 = p_myClass;
+    var l_lineBreak: i64 = p_lineBreak;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_interfaces: i64 = jm_getInterfaces_0(l_myClass);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_lineBreak);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_e98d9af8016a, "Interfaces: \0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_lineBreak);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N66867: u1 = jtrue;
+        for {
+            if ((!jfirst_N66867)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N66867 = jfalse;
+            if ((!jt(jb((l_index < jr_alen(l_interfaces)))))) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_2828083bd356, "Interface: \0", 11));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_aget(l_interfaces, l_index)));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, l_lineBreak);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+fun InterfaceUtil__s_getClass_2__pSA(p_interfaceName: i64, p_interfaces: i64) i64 {
+    InterfaceUtil__clinit();
+    var l_interfaceName: i64 = p_interfaceName;
+    var l_interfaces: i64 = p_interfaces;
+    if (jt(jb((jt(jb((jt(jb((l_interfaceName != 0))) && jt(jb((l_interfaces != 0)))))) && jt(jb((jr_alen(l_interfaces) > 0))))))) {
+        {
+            var l_index: i64 = 0;
+            var jfirst_N67238: u1 = jtrue;
+            for {
+                if ((!jfirst_N67238)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N67238 = jfalse;
+                if ((!jt(jb((l_index < jr_alen(l_interfaces)))))) {
+                    brk;
+                }
+                if (jt(jb((jm_indexOf_1__hS(jm_getName_0(jr_aget(l_interfaces, l_index)), l_interfaceName) >= 0)))) {
+                    ret jr_aget(l_interfaces, l_index);
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun InterfaceUtil__s_isImplemented_2__pOO(p_clazz: i64, p_anyType: i64) i64 {
+    InterfaceUtil__clinit();
+    var l_clazz: i64 = p_clazz;
+    var l_anyType: i64 = p_anyType;
+    var l_classes: i64 = jm_getInterfaces_0(jr_classNameOf(l_anyType));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N67567: u1 = jtrue;
+        for {
+            if ((!jfirst_N67567)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N67567 = jfalse;
+            if ((!jt(jb((l_index < jr_alen(l_classes)))))) {
+                brk;
+            }
+            if (jt(jb((jm_compareTo_1__hS(jm_getName_0(l_clazz), jm_getName_0(jr_aget(l_classes, l_index))) == 0)))) {
+                ret 1;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun InterfaceUtil__s_isImplemented_2__pSO(p_className: i64, p_anyType: i64) i64 {
+    InterfaceUtil__clinit();
+    var l_className: i64 = p_className;
+    var l_anyType: i64 = p_anyType;
+    var l_classes: i64 = jm_getInterfaces_0(jr_classNameOf(l_anyType));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N67856: u1 = jtrue;
+        for {
+            if ((!jfirst_N67856)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N67856 = jfalse;
+            if ((!jt(jb((l_index < jr_alen(l_classes)))))) {
+                brk;
+            }
+            if (jt(jb((jm_indexOf_1__hS(jm_getName_0(jr_aget(l_classes, l_index)), l_className) == 0)))) {
+                ret 1;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun InterfaceUtil__s_isImplementedView_2__pOO(p_clazz: i64, p_anyType: i64) i64 {
+    InterfaceUtil__clinit();
+    var l_clazz: i64 = p_clazz;
+    var l_anyType: i64 = p_anyType;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_classes: i64 = jm_getInterfaces_0(jr_classNameOf(l_anyType));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_e615bb94c690, "isImplementedView: \x0a\0", 20));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N68210: u1 = jtrue;
+        for {
+            if ((!jfirst_N68210)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N68210 = jfalse;
+            if ((!jt(jb((l_index < jr_alen(l_classes)))))) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(l_clazz));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_970e639904d3, " should be = \0", 13));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_aget(l_classes, l_index)));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_aget(l_classes, l_index)));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_e98d9af8016a: i64 = 0;
+var jls_2828083bd356: i64 = 0;
+var jls_e615bb94c690: i64 = 0;
+var jls_970e639904d3: i64 = 0;
+

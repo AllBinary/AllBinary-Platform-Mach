@@ -1,0 +1,105 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log.config.type
+# jclass LogConfigTypeFactory extends Object
+# jfield LogConfigTypeFactory NO_DESCRIPTION INIT_SERVER LOBBY_SERVER GAME_SERVER GAME_SIMULATOR CUSTOM_TYPES
+var LogConfigTypeFactory__sinit: i64 = 0;
+var LogConfigTypeFactory__sv_instance: i64 = 0;
+fun LogConfigTypeFactory__sget_instance() i64 {
+    LogConfigTypeFactory__clinit();
+    ret LogConfigTypeFactory__sv_instance;
+    ret 0;
+}
+fun LogConfigTypeFactory__sset_instance(v: i64) i64 {
+    LogConfigTypeFactory__clinit();
+    LogConfigTypeFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun LogConfigTypeFactory__clinit() i64 {
+    if ((LogConfigTypeFactory__sinit != 0)) {
+        ret 0;
+    }
+    LogConfigTypeFactory__sinit = 1;
+    Object__clinit();
+    LogConfigTypeFactory__sv_instance = LogConfigTypeFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun LogConfigTypeFactory__initFields(this: i64) i64 {
+    LogConfigTypeFactory__uset_NO_DESCRIPTION(this, jr_literal(?jls_43d5f0f4eddd, "No Description\0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogConfigTypeFactory__uset_INIT_SERVER(this, LogConfigType__new_2(jr_literal(?jls_476f253be129, "Init Server\0", 11), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogConfigTypeFactory__uset_LOBBY_SERVER(this, LogConfigType__new_2(jr_literal(?jls_1627d14f626f, "Lobby Server\0", 12), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogConfigTypeFactory__uset_GAME_SERVER(this, LogConfigType__new_2(jr_literal(?jls_b726eacaa75a, "Game Server\0", 11), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogConfigTypeFactory__uset_GAME_SIMULATOR(this, LogConfigType__new_2(jr_literal(?jls_403504768fe9, "Game Simulator\0", 14), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogConfigTypeFactory__uset_CUSTOM_TYPES(this, LogConfigType__new_2(jr_literal(?jls_311a47facf0e, "Custom Types\0", 12), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LogConfigTypeFactory__s_getInstance_0() i64 {
+    LogConfigTypeFactory__clinit();
+    ret LogConfigTypeFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun LogConfigTypeFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogConfigTypeFactory__initFields(this);
+    jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_INIT_SERVER(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LogConfigTypeFactory__new_0() i64 {
+    LogConfigTypeFactory__clinit();
+    var this: i64 = jnew(jcid_LogConfigTypeFactory, jsize_LogConfigTypeFactory);
+    LogConfigTypeFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_43d5f0f4eddd: i64 = 0;
+var jls_476f253be129: i64 = 0;
+var jls_1627d14f626f: i64 = 0;
+var jls_b726eacaa75a: i64 = 0;
+var jls_403504768fe9: i64 = 0;
+var jls_311a47facf0e: i64 = 0;
+

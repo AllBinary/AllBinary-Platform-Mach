@@ -1,0 +1,120 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.racetrack
+# jclass RaceTracksPathPrinter extends Object
+var RaceTracksPathPrinter__sinit: i64 = 0;
+fun RaceTracksPathPrinter__clinit() i64 {
+    if ((RaceTracksPathPrinter__sinit != 0)) {
+        ret 0;
+    }
+    RaceTracksPathPrinter__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun RaceTracksPathPrinter__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun RaceTracksPathPrinter__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret RaceTracksPathPrinter__initFields(this);
+    ret 0;
+}
+fun RaceTracksPathPrinter__new_0() i64 {
+    RaceTracksPathPrinter__clinit();
+    var this: i64 = jnew(jcid_RaceTracksPathPrinter, jsize_RaceTracksPathPrinter);
+    RaceTracksPathPrinter__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun RaceTracksPathPrinter__m_printPath_1__pO(this: i64, p_list: i64) i64 {
+    var l_list: i64 = p_list;
+    var l_size: i64 = jm_size_0(l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N67053: u1 = jtrue;
+        for {
+            if ((!jfirst_N67053)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N67053 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_anyType: i64 = jm_get_1__hI(l_list, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_3d1f7db736ee, "pathList.add(cellPositionFactory.getInstance\0", 44)), jm_toString_0(l_anyType)), jr_literal(?jls_c68f1ba37eea, ");\0", 2))), this, jr_literal(?jls_bd9f1b6d95f9, "printPath\0", 9));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RaceTracksPathPrinter__m_printPaths_1__pO(this: i64, p_list: i64) i64 {
+    var l_list: i64 = p_list;
+    var l_size: i64 = jm_size_0(l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N67383: u1 = jtrue;
+        for {
+            if ((!jfirst_N67383)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N67383 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            jr_println(jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_416f4bf6be89, " Path \0", 6)), l_index), jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_3d1f7db736ee: i64 = 0;
+var jls_c68f1ba37eea: i64 = 0;
+var jls_bd9f1b6d95f9: i64 = 0;
+var jls_416f4bf6be89: i64 = 0;
+

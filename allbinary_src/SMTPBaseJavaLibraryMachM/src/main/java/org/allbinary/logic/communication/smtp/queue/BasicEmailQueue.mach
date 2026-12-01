@@ -1,0 +1,217 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.queue
+# jclass BasicEmailQueue extends BasicQueue implements EmailQueueInterface
+# jfield BasicEmailQueue logUtil
+var BasicEmailQueue__sinit: i64 = 0;
+var BasicEmailQueue__sv_instance: i64 = 0;
+fun BasicEmailQueue__sget_instance() i64 {
+    BasicEmailQueue__clinit();
+    ret BasicEmailQueue__sv_instance;
+    ret 0;
+}
+fun BasicEmailQueue__sset_instance(v: i64) i64 {
+    BasicEmailQueue__clinit();
+    BasicEmailQueue__sv_instance = v;
+    ret v;
+    ret 0;
+}
+var BasicEmailQueue__sv_basicEmailQueue: i64 = 0;
+fun BasicEmailQueue__sget_basicEmailQueue() i64 {
+    BasicEmailQueue__clinit();
+    ret BasicEmailQueue__sv_basicEmailQueue;
+    ret 0;
+}
+fun BasicEmailQueue__sset_basicEmailQueue(v: i64) i64 {
+    BasicEmailQueue__clinit();
+    BasicEmailQueue__sv_basicEmailQueue = v;
+    ret v;
+    ret 0;
+}
+fun BasicEmailQueue__clinit() i64 {
+    if ((BasicEmailQueue__sinit != 0)) {
+        ret 0;
+    }
+    BasicEmailQueue__sinit = 1;
+    BasicQueue__clinit();
+    BasicEmailQueue__sv_instance = BasicEmailQueue__new_0();
+    ret 0;
+    ret 0;
+}
+fun BasicEmailQueue__initFields(this: i64) i64 {
+    BasicEmailQueue__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicEmailQueue__init_0(this: i64) i64 {
+    BasicQueue__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicEmailQueue__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun BasicEmailQueue__new_0() i64 {
+    BasicEmailQueue__clinit();
+    var this: i64 = jnew(jcid_BasicEmailQueue, jsize_BasicEmailQueue);
+    BasicEmailQueue__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicEmailQueue__s_getInstance_0() i64 {
+    BasicEmailQueue__clinit();
+    if (jt(jb((BasicEmailQueue__sget_basicEmailQueue() == 0)))) {
+        BasicEmailQueue__sset_basicEmailQueue(BasicEmailQueue__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret BasicEmailQueue__sget_basicEmailQueue();
+    ret 0;
+    ret 0;
+}
+fun BasicEmailQueue__m_offer_1__pO(this: i64, p_emailInterface: i64) i64 {
+    var l_emailInterface: i64 = p_emailInterface;
+    jm_offer_1__hO(this, l_emailInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_post_1__hO(this, l_emailInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 1;
+    ret 0;
+    ret 0;
+}
+fun BasicEmailQueue__m_remove_1__pO(this: i64, p_emailInterface: i64) i64 {
+    var l_emailInterface: i64 = p_emailInterface;
+    jm_remove_1__hO(this, l_emailInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicEmailQueue__m_remove_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun BasicEmailQueue__m_post_1__pO(this: i64, p_emailInterface: i64) i64 {
+    var l_emailInterface: i64 = p_emailInterface;
+    if (jt(jm_send_1__hO(this, l_emailInterface))) {
+        jm_remove_1__hO(this, l_emailInterface);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_processAllUnsent_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicEmailQueue__m_processAllUnsent_0(this: i64) i64 {
+    var l_size: i64 = jm_size_0(BasicEmailQueue__uget_queueVector(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N69105: u1 = jtrue;
+        for {
+            if ((!jfirst_N69105)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N69105 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_emailInterface: i64 = jm_get_1__hI(BasicEmailQueue__uget_queueVector(this), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_send_1__hO(this, l_emailInterface))) {
+                jm_remove_1__hO(this, l_emailInterface);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_processAllUnsent_0(this);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicEmailQueue__m_send_1__pO(this: i64, p_emailInterface: i64) i64 {
+    var l_emailInterface: i64 = p_emailInterface;
+    for {
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(BasicEmailQueue__uget_logUtil(this), jr_concat(jr_literal(?jls_2487711531bb, "Sending: \0", 9), jm_log_0(l_emailInterface)), this, jr_literal(?jls_ef41df703be3, "send\0", 4));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        Transport__s_send_1__hU(jm_getMimeMessage_0(l_emailInterface));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(BasicEmailQueue__uget_logUtil(this), jr_concat(jr_literal(?jls_d8e7c2223ecb, "Email Send Debug: \0", 18), jm_getDebugInfo_0(l_emailInterface)), this, jr_literal(?jls_ef41df703be3, "send\0", 4));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret 1;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BasicEmailQueue__uget_logUtil(this), jr_concat(jr_literal(?jls_3ef22857f0fd, "Failed Email Send Debug: \0", 25), jm_getDebugInfo_0(l_emailInterface)), this, jr_literal(?jls_ef41df703be3, "send\0", 4), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_2487711531bb: i64 = 0;
+var jls_ef41df703be3: i64 = 0;
+var jls_d8e7c2223ecb: i64 = 0;
+var jls_3ef22857f0fd: i64 = 0;
+

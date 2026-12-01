@@ -1,0 +1,116 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass PlayerStateUtil extends Object
+# jfield PlayerStateUtil commonStrings UNREALIZED REALIZED PREFETCHED STARTED CLOSED
+var PlayerStateUtil__sinit: i64 = 0;
+var PlayerStateUtil__sv_instance: i64 = 0;
+fun PlayerStateUtil__sget_instance() i64 {
+    PlayerStateUtil__clinit();
+    ret PlayerStateUtil__sv_instance;
+    ret 0;
+}
+fun PlayerStateUtil__sset_instance(v: i64) i64 {
+    PlayerStateUtil__clinit();
+    PlayerStateUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun PlayerStateUtil__clinit() i64 {
+    if ((PlayerStateUtil__sinit != 0)) {
+        ret 0;
+    }
+    PlayerStateUtil__sinit = 1;
+    Object__clinit();
+    PlayerStateUtil__sv_instance = PlayerStateUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun PlayerStateUtil__initFields(this: i64) i64 {
+    PlayerStateUtil__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PlayerStateUtil__uset_UNREALIZED(this, jr_literal(?jls_027c1066bd36, "UNREALIZED\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PlayerStateUtil__uset_REALIZED(this, jr_literal(?jls_9dcf0e12092e, "REALIZED\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PlayerStateUtil__uset_PREFETCHED(this, jr_literal(?jls_b9cf9cef216d, "PREFETCHED\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PlayerStateUtil__uset_STARTED(this, jr_literal(?jls_81f9e4635851, "STARTED\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PlayerStateUtil__uset_CLOSED(this, jr_literal(?jls_3f332254092c, "CLOSED\0", 6));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PlayerStateUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret PlayerStateUtil__initFields(this);
+    ret 0;
+}
+fun PlayerStateUtil__new_0() i64 {
+    PlayerStateUtil__clinit();
+    var this: i64 = jnew(jcid_PlayerStateUtil, jsize_PlayerStateUtil);
+    PlayerStateUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PlayerStateUtil__s_getInstance_0() i64 {
+    PlayerStateUtil__clinit();
+    ret PlayerStateUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun PlayerStateUtil__m_convert_1__pI(this: i64, p_state: i64) i64 {
+    var l_state: i64 = p_state;
+    if (jt(jb((l_state == Player__sget_UNREALIZED())))) {
+        ret PlayerStateUtil__uget_UNREALIZED(this);
+    } or (jt(jb((l_state == Player__sget_REALIZED())))) {
+        ret PlayerStateUtil__uget_REALIZED(this);
+    } or (jt(jb((l_state == Player__sget_PREFETCHED())))) {
+        ret PlayerStateUtil__uget_PREFETCHED(this);
+    } or (jt(jb((l_state == Player__sget_STARTED())))) {
+        ret PlayerStateUtil__uget_STARTED(this);
+    } or (jt(jb((l_state == Player__sget_CLOSED())))) {
+        ret PlayerStateUtil__uget_CLOSED(this);
+    }
+    ret jgetf_UNKNOWN(PlayerStateUtil__uget_commonStrings(this));
+    ret 0;
+    ret 0;
+}
+var jls_027c1066bd36: i64 = 0;
+var jls_9dcf0e12092e: i64 = 0;
+var jls_b9cf9cef216d: i64 = 0;
+var jls_81f9e4635851: i64 = 0;
+var jls_3f332254092c: i64 = 0;
+

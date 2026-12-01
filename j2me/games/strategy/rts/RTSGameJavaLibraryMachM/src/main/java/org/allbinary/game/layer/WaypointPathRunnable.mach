@@ -1,0 +1,118 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2003 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass WaypointPathRunnable extends WaypointPathRunnableBase
+# jfield WaypointPathRunnable logUtil
+var WaypointPathRunnable__sinit: i64 = 0;
+fun WaypointPathRunnable__clinit() i64 {
+    if ((WaypointPathRunnable__sinit != 0)) {
+        ret 0;
+    }
+    WaypointPathRunnable__sinit = 1;
+    WaypointPathRunnableBase__clinit();
+    ret 0;
+    ret 0;
+}
+fun WaypointPathRunnable__initFields(this: i64) i64 {
+    WaypointPathRunnable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun WaypointPathRunnable__init_0(this: i64) i64 {
+    WaypointPathRunnableBase__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    WaypointPathRunnable__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun WaypointPathRunnable__new_0() i64 {
+    WaypointPathRunnable__clinit();
+    var this: i64 = jnew(jcid_WaypointPathRunnable, jsize_WaypointPathRunnable);
+    WaypointPathRunnable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun WaypointPathRunnable__m_run_0(this: i64) i64 {
+    for {
+        jm_start_1__hU(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(this)), WaypointPathRunnable__uget_pathFindingLayer(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_waypointBehavior: i64 = jm_getWaypointBehavior_0(WaypointPathRunnable__uget_pathFindingLayer(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_geographicMapCellPosition: i64 = jm_getCurrentGeographicMapCellPosition_0(WaypointPathRunnable__uget_pathFindingLayer(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((l_geographicMapCellPosition == 0)))) {
+            jthrow(Exception__new_1(jr_literal(?jls_f4dd44e947da, "Should never be running here\0", 28)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        jm_setWaypointPathsList_1__hU(l_waypointBehavior, jm_getPathsListRunnable_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_end_1__hU(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(this)), WaypointPathRunnable__uget_pathFindingLayer(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        Thread__s_sleep_1__hU(jladd(15, (ji((WaypointPathRunnable__uget_priorityP(this) * 2)))));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(WaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_setRunning_1__hZ(this, 0);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun WaypointPathRunnable__m_isDone_0(this: i64) i64 {
+    ret 1;
+    ret 0;
+    ret 0;
+}
+var jls_f4dd44e947da: i64 = 0;
+

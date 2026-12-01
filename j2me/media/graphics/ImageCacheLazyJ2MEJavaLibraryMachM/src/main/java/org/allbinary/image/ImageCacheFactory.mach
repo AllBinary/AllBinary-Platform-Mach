@@ -1,0 +1,74 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image
+# jclass ImageCacheFactory extends Object
+var ImageCacheFactory__sinit: i64 = 0;
+var ImageCacheFactory__sv_IMAGE_CACHE: i64 = 0;
+fun ImageCacheFactory__sget_IMAGE_CACHE() i64 {
+    ImageCacheFactory__clinit();
+    ret ImageCacheFactory__sv_IMAGE_CACHE;
+    ret 0;
+}
+fun ImageCacheFactory__sset_IMAGE_CACHE(v: i64) i64 {
+    ImageCacheFactory__clinit();
+    ImageCacheFactory__sv_IMAGE_CACHE = v;
+    ret v;
+    ret 0;
+}
+fun ImageCacheFactory__clinit() i64 {
+    if ((ImageCacheFactory__sinit != 0)) {
+        ret 0;
+    }
+    ImageCacheFactory__sinit = 1;
+    Object__clinit();
+    ImageCacheFactory__sv_IMAGE_CACHE = ImageCache__new_0();
+    ret 0;
+    ret 0;
+}
+fun ImageCacheFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ImageCacheFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ImageCacheFactory__initFields(this);
+    ret 0;
+}
+fun ImageCacheFactory__new_0() i64 {
+    ImageCacheFactory__clinit();
+    var this: i64 = jnew(jcid_ImageCacheFactory, jsize_ImageCacheFactory);
+    ImageCacheFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ImageCacheFactory__s_getInstance_0() i64 {
+    ImageCacheFactory__clinit();
+    ret ImageCacheFactory__sget_IMAGE_CACHE();
+    ret 0;
+    ret 0;
+}
+fun ImageCacheFactory__s_init_0() i64 {
+    ImageCacheFactory__clinit();
+    ret 0;
+    ret 0;
+}
+

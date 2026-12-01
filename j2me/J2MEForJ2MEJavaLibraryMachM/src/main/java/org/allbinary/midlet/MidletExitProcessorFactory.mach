@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.midlet
+# jclass MidletExitProcessorFactory extends Object
+var MidletExitProcessorFactory__sinit: i64 = 0;
+var MidletExitProcessorFactory__sv_instance: i64 = 0;
+fun MidletExitProcessorFactory__sget_instance() i64 {
+    MidletExitProcessorFactory__clinit();
+    ret MidletExitProcessorFactory__sv_instance;
+    ret 0;
+}
+fun MidletExitProcessorFactory__sset_instance(v: i64) i64 {
+    MidletExitProcessorFactory__clinit();
+    MidletExitProcessorFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun MidletExitProcessorFactory__clinit() i64 {
+    if ((MidletExitProcessorFactory__sinit != 0)) {
+        ret 0;
+    }
+    MidletExitProcessorFactory__sinit = 1;
+    Object__clinit();
+    MidletExitProcessorFactory__sv_instance = MidletExitProcessorFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun MidletExitProcessorFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MidletExitProcessorFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret MidletExitProcessorFactory__initFields(this);
+    ret 0;
+}
+fun MidletExitProcessorFactory__new_0() i64 {
+    MidletExitProcessorFactory__clinit();
+    var this: i64 = jnew(jcid_MidletExitProcessorFactory, jsize_MidletExitProcessorFactory);
+    MidletExitProcessorFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MidletExitProcessorFactory__s_getInstance_0() i64 {
+    MidletExitProcessorFactory__clinit();
+    ret MidletExitProcessorFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun MidletExitProcessorFactory__m_getExitInstance_1__pO(this: i64, p_midlet: i64) i64 {
+    var l_midlet: i64 = p_midlet;
+    if (jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO(l_midlet)) || jt(J2MEUtil__s_isJ2ME_0()))))) {
+        ret Processor__s_getInstance_0();
+    } or {
+        ret MidletExitProcessor__new_1(l_midlet);
+    }
+    ret 0;
+    ret 0;
+}
+

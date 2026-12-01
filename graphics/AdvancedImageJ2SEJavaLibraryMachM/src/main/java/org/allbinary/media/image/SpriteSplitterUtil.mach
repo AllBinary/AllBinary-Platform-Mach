@@ -1,0 +1,479 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass SpriteSplitterUtil extends Object
+# jfield SpriteSplitterUtil logUtil commonSeps commonStrings ANIMATIONS_LABELS DIRECTIONAL_ANIMATIONS HORIZONTAL_ANIMATIONS HORIZONTAL_SPRITE ROW_NAME _ROW
+var SpriteSplitterUtil__sinit: i64 = 0;
+var SpriteSplitterUtil__sv_instance: i64 = 0;
+fun SpriteSplitterUtil__sget_instance() i64 {
+    SpriteSplitterUtil__clinit();
+    ret SpriteSplitterUtil__sv_instance;
+    ret 0;
+}
+fun SpriteSplitterUtil__sset_instance(v: i64) i64 {
+    SpriteSplitterUtil__clinit();
+    SpriteSplitterUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun SpriteSplitterUtil__clinit() i64 {
+    if ((SpriteSplitterUtil__sinit != 0)) {
+        ret 0;
+    }
+    SpriteSplitterUtil__sinit = 1;
+    Object__clinit();
+    SpriteSplitterUtil__sv_instance = SpriteSplitterUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterUtil__initFields(this: i64) i64 {
+    SpriteSplitterUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterUtil__uset_commonSeps(this, CommonSeps__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterUtil__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterUtil__uset_ANIMATIONS_LABELS(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(6), 0, jr_literal(?jls_dfc8646ee7ba, "Row Total:\0", 10)), 1, jr_literal(?jls_2e4ba55552bd, "Column Total:\0", 13)), 2, jr_literal(?jls_2e4ba55552bd, "Column Total:\0", 13)), 3, jr_literal(?jls_dfc8646ee7ba, "Row Total:\0", 10)), 4, jr_literal(?jls_2e4ba55552bd, "Column Total:\0", 13)), 5, jr_literal(?jls_dfc8646ee7ba, "Row Total:\0", 10)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterUtil__uset_DIRECTIONAL_ANIMATIONS(this, jr_literal(?jls_adafafe988f4, "Directional DLRU\0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterUtil__uset_HORIZONTAL_ANIMATIONS(this, jr_literal(?jls_b1dbb6b5f5f1, "Horizontal Animations\0", 21));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterUtil__uset_HORIZONTAL_SPRITE(this, jr_literal(?jls_7dc099305719, "Horizontal A=R=Y F=C=X\0", 22));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterUtil__uset_ROW_NAME(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(4), 0, jr_literal(?jls_20355abd772a, "idle\0", 4)), 1, jr_literal(?jls_2b110defffac, "walk\0", 4)), 2, jr_literal(?jls_7ccef605b700, "attack\0", 6)), 3, jr_literal(?jls_7458ea63e951, "defeat\0", 6)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterUtil__uset__ROW(this, jr_literal(?jls_2f93c3c27ec2, "_row\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret SpriteSplitterUtil__initFields(this);
+    ret 0;
+}
+fun SpriteSplitterUtil__new_0() i64 {
+    SpriteSplitterUtil__clinit();
+    var this: i64 = jnew(jcid_SpriteSplitterUtil, jsize_SpriteSplitterUtil);
+    SpriteSplitterUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SpriteSplitterUtil__s_getInstance_0() i64 {
+    SpriteSplitterUtil__clinit();
+    ret SpriteSplitterUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterUtil__m_process_9__pOIIIIIISO(this: i64, p_imageProcessorInput: i64, p_totalFrames: i64, p_totalAnimations: i64, p_widthReduction: i64, p_heightReduction: i64, p_increaseWidth: i64, p_increaseHeight: i64, p_spriteType: i64, p_visitor: i64) i64 {
+    var l_imageProcessorInput: i64 = p_imageProcessorInput;
+    var l_totalFrames: i64 = p_totalFrames;
+    var l_totalAnimations: i64 = p_totalAnimations;
+    var l_widthReduction: i64 = p_widthReduction;
+    var l_heightReduction: i64 = p_heightReduction;
+    var l_increaseWidth: i64 = p_increaseWidth;
+    var l_increaseHeight: i64 = p_increaseHeight;
+    var l_spriteType: i64 = p_spriteType;
+    var l_visitor: i64 = p_visitor;
+    var l_bufferedImage: i64 = 0;
+    var l_generatedBufferedImageArray: i64 = 0;
+    var l_bufferedImageArray: i64 = jm_getBufferedImageArray_0(l_imageProcessorInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N70170: u1 = jtrue;
+        for {
+            if ((!jfirst_N70170)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N70170 = jfalse;
+            if ((!jt(jb((l_index < jr_alen(l_bufferedImageArray)))))) {
+                brk;
+            }
+            l_bufferedImage = jr_aget(l_bufferedImageArray, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), l_spriteType, this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_spriteType == SpriteSplitterUtil__uget_HORIZONTAL_SPRITE(this))))) {
+                var l_cellHeight: i64 = jidiv(jm_getHeight_0(l_bufferedImage), l_totalAnimations);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_cellWidth: i64 = jidiv(jm_getWidth_0(l_bufferedImage), l_totalFrames);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_columns: i64 = l_totalFrames;
+                var l_rows: i64 = l_totalAnimations;
+                l_generatedBufferedImageArray = jr_newArray2(l_rows, l_columns);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_literal(?jls_0a553e72cf9a, "Processing Individual Cells columns: \0", 37), jr_strOfLong(l_columns)), jr_literal(?jls_2af3ad7fba33, " rows: \0", 7)), jr_strOfLong(l_rows)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_literal(?jls_121deb4e97d9, "Processing Individual Cells cellHeight: \0", 40), jr_strOfLong(l_cellHeight)), jr_literal(?jls_d203373830bd, " cellWidth: \0", 12)), jr_strOfLong(l_cellWidth)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_imageUtil: i64 = ImageUtil__s_getInstance_0();
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_nameEnding: i64 = 0;
+                var l_x: i64 = 0;
+                var l_y: i64 = 0;
+                {
+                    var l_index2: i64 = 0;
+                    var jfirst_N73134: u1 = jtrue;
+                    for {
+                        if ((!jfirst_N73134)) {
+                            l_index2 = ji((l_index2 + 1));
+                        }
+                        jfirst_N73134 = jfalse;
+                        if ((!jt(jb((l_index2 < l_rows))))) {
+                            brk;
+                        }
+                        l_y = ji((l_cellHeight * l_index2));
+                        {
+                            var l_index3: i64 = 0;
+                            var jfirst_N73180: u1 = jtrue;
+                            for {
+                                if ((!jfirst_N73180)) {
+                                    l_index3 = ji((l_index3 + 1));
+                                }
+                                jfirst_N73180 = jfalse;
+                                if ((!jt(jb((l_index3 < l_columns))))) {
+                                    brk;
+                                }
+                                l_x = ji((l_cellWidth * l_index3));
+                                jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_getSubimage_4__hIIII(l_bufferedImage, ji((l_x + l_widthReduction)), ji((l_y + l_heightReduction)), ji((l_cellWidth - (ji((l_widthReduction * 2))))), ji((l_cellHeight - (ji((l_heightReduction * 2)))))));
+                                if ((jexc != 0)) {
+                                    brk;
+                                }
+                                if (jt(jb((jt(jb((l_increaseWidth != 0))) || jt(jb((l_increaseHeight != 0))))))) {
+                                    jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_createBufferedImageAllowTranslate_5__hUIIZZ(l_imageUtil, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), ji((l_cellWidth + l_increaseWidth)), ji((l_cellHeight + l_increaseHeight)), 0, 1));
+                                    if ((jexc != 0)) {
+                                        brk;
+                                    }
+                                }
+                                l_nameEnding = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), l_index2), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), l_index3));
+                                if ((jexc != 0)) {
+                                    brk;
+                                }
+                                jm_visit_3__hUSI(l_visitor, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), l_nameEnding, l_index);
+                                if ((jexc != 0)) {
+                                    brk;
+                                }
+                            }
+                        }
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                    }
+                }
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_literal(?jls_ed61f9be4fce, "Processing Rows from Cells\0", 26), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_imageUnifierProperties: i64 = ImageUnifierProperties__new_0();
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_setRows_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_setColumns_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_imageUnifierCell: i64 = ImageUnifierCell__new_2(Integer__s_valueOf_1__hI(ji((l_cellWidth - (ji((2 * l_widthReduction)))))), Integer__s_valueOf_1__hI(ji((l_cellHeight - (ji((2 * l_heightReduction)))))));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_setImageUnifierCell_1__hO(l_imageUnifierProperties, l_imageUnifierCell);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                {
+                    var l_index2: i64 = 0;
+                    var jfirst_N74276: u1 = jtrue;
+                    for {
+                        if ((!jfirst_N74276)) {
+                            l_index2 = ji((l_index2 + 1));
+                        }
+                        jfirst_N74276 = jfalse;
+                        if ((!jt(jb((l_index2 < l_rows))))) {
+                            brk;
+                        }
+                        l_y = ji((l_cellHeight * l_index2));
+                        var l_tempBufferedImageArray: i64 = jr_newArray(l_columns);
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        {
+                            var l_index3: i64 = 0;
+                            var jfirst_N74388: u1 = jtrue;
+                            for {
+                                if ((!jfirst_N74388)) {
+                                    l_index3 = ji((l_index3 + 1));
+                                }
+                                jfirst_N74388 = jfalse;
+                                if ((!jt(jb((l_index3 < l_columns))))) {
+                                    brk;
+                                }
+                                jr_aset(l_tempBufferedImageArray, l_index3, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3));
+                                if ((jexc != 0)) {
+                                    brk;
+                                }
+                                l_nameEnding = jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), l_index2), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), 1), SpriteSplitterUtil__uget__ROW(this)));
+                                if ((jexc != 0)) {
+                                    brk;
+                                }
+                            }
+                        }
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        var l_generatedBufferedImage: i64 = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties);
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index);
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                    }
+                }
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or (jt(jb((l_spriteType == SpriteSplitterUtil__uget_HORIZONTAL_ANIMATIONS(this))))) {
+            } or (jt(jb((l_spriteType == SpriteSplitterUtil__uget_DIRECTIONAL_ANIMATIONS(this))))) {
+                var l_totalFrames2: i64 = 4;
+                var l_cellHeight: i64 = jidiv(jm_getHeight_0(l_bufferedImage), l_totalFrames2);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_cellWidth: i64 = jidiv(jm_getWidth_0(l_bufferedImage), l_totalAnimations);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_columns: i64 = l_totalAnimations;
+                var l_rows: i64 = l_totalFrames2;
+                l_generatedBufferedImageArray = jr_newArray2(l_rows, l_columns);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_literal(?jls_b77ebb7c267f, "Processing Individual Cells for each Direction\0", 46), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_nameEnding: i64 = 0;
+                var l_x: i64 = 0;
+                var l_y: i64 = 0;
+                {
+                    var l_index2: i64 = 0;
+                    var jfirst_N70774: u1 = jtrue;
+                    for {
+                        if ((!jfirst_N70774)) {
+                            l_index2 = ji((l_index2 + 1));
+                        }
+                        jfirst_N70774 = jfalse;
+                        if ((!jt(jb((l_index2 < l_rows))))) {
+                            brk;
+                        }
+                        l_y = ji((l_cellHeight * l_index2));
+                        {
+                            var l_index3: i64 = 0;
+                            var jfirst_N70820: u1 = jtrue;
+                            for {
+                                if ((!jfirst_N70820)) {
+                                    l_index3 = ji((l_index3 + 1));
+                                }
+                                jfirst_N70820 = jfalse;
+                                if ((!jt(jb((l_index3 < l_columns))))) {
+                                    brk;
+                                }
+                                l_x = ji((l_cellWidth * l_index3));
+                                jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_getSubimage_4__hIIII(l_bufferedImage, ji((l_x + l_widthReduction)), ji((l_y + l_heightReduction)), ji((l_cellWidth - (ji((l_widthReduction * 2))))), ji((l_cellHeight - (ji((l_heightReduction * 2)))))));
+                                if ((jexc != 0)) {
+                                    brk;
+                                }
+                                if (jt(jb((jt(jb((l_increaseWidth != 0))) || jt(jb((l_increaseHeight != 0))))))) {
+                                    jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_createBufferedImageAllowTranslate_5__hUIIZZ(ImageUtil__s_getInstance_0(), jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), ji((l_cellWidth + l_increaseWidth)), ji((l_cellHeight + l_increaseHeight)), 0, 1));
+                                    if ((jexc != 0)) {
+                                        brk;
+                                    }
+                                }
+                                l_nameEnding = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jr_aget(jgetf_DIRECTION_NAME(SpriteSplitterUtil__uget_commonStrings(this)), l_index2)), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), l_index3));
+                                if ((jexc != 0)) {
+                                    brk;
+                                }
+                                jm_visit_3__hUSI(l_visitor, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), l_nameEnding, l_index);
+                                if ((jexc != 0)) {
+                                    brk;
+                                }
+                            }
+                        }
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                    }
+                }
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_imageUnifierProperties: i64 = ImageUnifierProperties__new_0();
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_setRows_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_setColumns_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_imageUnifierCell: i64 = ImageUnifierCell__new_2(ji((Integer__s_valueOf_1__hI(ji((l_cellWidth - (ji((2 * l_widthReduction)))))) + l_increaseWidth)), Integer__s_valueOf_1__hI(ji((ji((l_cellHeight - (ji((2 * l_heightReduction))))) + l_increaseHeight))));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_setImageUnifierCell_1__hO(l_imageUnifierProperties, l_imageUnifierCell);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_literal(?jls_34f3f9578cb9, "Processing Rows from Cells for each Direction\0", 45), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                {
+                    var l_index2: i64 = 0;
+                    var jfirst_N71973: u1 = jtrue;
+                    for {
+                        if ((!jfirst_N71973)) {
+                            l_index2 = ji((l_index2 + 1));
+                        }
+                        jfirst_N71973 = jfalse;
+                        if ((!jt(jb((l_index2 < l_rows))))) {
+                            brk;
+                        }
+                        l_y = ji((l_cellHeight * l_index2));
+                        var l_tempBufferedImageArray: i64 = jr_newArray(l_columns);
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        {
+                            var l_index3: i64 = 0;
+                            var jfirst_N72085: u1 = jtrue;
+                            for {
+                                if ((!jfirst_N72085)) {
+                                    l_index3 = ji((l_index3 + 1));
+                                }
+                                jfirst_N72085 = jfalse;
+                                if ((!jt(jb((l_index3 < l_columns))))) {
+                                    brk;
+                                }
+                                jr_aset(l_tempBufferedImageArray, l_index3, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3));
+                                if ((jexc != 0)) {
+                                    brk;
+                                }
+                                l_nameEnding = jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jr_aget(jgetf_DIRECTION_NAME(SpriteSplitterUtil__uget_commonStrings(this)), l_index2)), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), 1), SpriteSplitterUtil__uget__ROW(this)));
+                                if ((jexc != 0)) {
+                                    brk;
+                                }
+                            }
+                        }
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        var l_generatedBufferedImage: i64 = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties);
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index);
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                    }
+                }
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_dfc8646ee7ba: i64 = 0;
+var jls_2e4ba55552bd: i64 = 0;
+var jls_adafafe988f4: i64 = 0;
+var jls_b1dbb6b5f5f1: i64 = 0;
+var jls_7dc099305719: i64 = 0;
+var jls_20355abd772a: i64 = 0;
+var jls_2b110defffac: i64 = 0;
+var jls_7ccef605b700: i64 = 0;
+var jls_7458ea63e951: i64 = 0;
+var jls_2f93c3c27ec2: i64 = 0;
+var jls_0a553e72cf9a: i64 = 0;
+var jls_2af3ad7fba33: i64 = 0;
+var jls_121deb4e97d9: i64 = 0;
+var jls_d203373830bd: i64 = 0;
+var jls_ed61f9be4fce: i64 = 0;
+var jls_b77ebb7c267f: i64 = 0;
+var jls_34f3f9578cb9: i64 = 0;
+

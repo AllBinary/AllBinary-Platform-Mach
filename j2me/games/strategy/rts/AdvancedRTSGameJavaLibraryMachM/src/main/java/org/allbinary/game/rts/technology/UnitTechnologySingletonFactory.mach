@@ -1,0 +1,150 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.rts.technology
+# jclass UnitTechnologySingletonFactory extends Object
+# jfield UnitTechnologySingletonFactory damage health reload repair speed
+var UnitTechnologySingletonFactory__sinit: i64 = 0;
+var UnitTechnologySingletonFactory__sv_instance: i64 = 0;
+fun UnitTechnologySingletonFactory__sget_instance() i64 {
+    UnitTechnologySingletonFactory__clinit();
+    ret UnitTechnologySingletonFactory__sv_instance;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__sset_instance(v: i64) i64 {
+    UnitTechnologySingletonFactory__clinit();
+    UnitTechnologySingletonFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__clinit() i64 {
+    if ((UnitTechnologySingletonFactory__sinit != 0)) {
+        ret 0;
+    }
+    UnitTechnologySingletonFactory__sinit = 1;
+    Object__clinit();
+    UnitTechnologySingletonFactory__sv_instance = UnitTechnologySingletonFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__s_getInstance_0() i64 {
+    UnitTechnologySingletonFactory__clinit();
+    ret UnitTechnologySingletonFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UnitTechnologySingletonFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__new_0() i64 {
+    UnitTechnologySingletonFactory__clinit();
+    var this: i64 = jnew(jcid_UnitTechnologySingletonFactory, jsize_UnitTechnologySingletonFactory);
+    UnitTechnologySingletonFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__m_init_0(this: i64) i64 {
+    jm_setDamage_1__hI(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setHealth_1__hI(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setReload_1__hI(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setRepair_1__hI(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setSpeed_1__hI(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__m_getDamage_0(this: i64) i64 {
+    ret UnitTechnologySingletonFactory__uget_damage(this);
+    ret 0;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__m_setDamage_1__pI(this: i64, p_damage: i64) i64 {
+    var l_damage: i64 = p_damage;
+    UnitTechnologySingletonFactory__uset_damage(this, l_damage);
+    ret 0;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__m_getHealth_0(this: i64) i64 {
+    ret UnitTechnologySingletonFactory__uget_health(this);
+    ret 0;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__m_setHealth_1__pI(this: i64, p_health: i64) i64 {
+    var l_health: i64 = p_health;
+    UnitTechnologySingletonFactory__uset_health(this, l_health);
+    ret 0;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__m_getReload_0(this: i64) i64 {
+    ret UnitTechnologySingletonFactory__uget_reload(this);
+    ret 0;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__m_setReload_1__pI(this: i64, p_reload: i64) i64 {
+    var l_reload: i64 = p_reload;
+    UnitTechnologySingletonFactory__uset_reload(this, l_reload);
+    ret 0;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__m_getRepair_0(this: i64) i64 {
+    ret UnitTechnologySingletonFactory__uget_repair(this);
+    ret 0;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__m_setRepair_1__pI(this: i64, p_repair: i64) i64 {
+    var l_repair: i64 = p_repair;
+    UnitTechnologySingletonFactory__uset_repair(this, l_repair);
+    ret 0;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__m_getSpeed_0(this: i64) i64 {
+    ret UnitTechnologySingletonFactory__uget_speed(this);
+    ret 0;
+    ret 0;
+}
+fun UnitTechnologySingletonFactory__m_setSpeed_1__pI(this: i64, p_speed: i64) i64 {
+    var l_speed: i64 = p_speed;
+    UnitTechnologySingletonFactory__uset_speed(this, l_speed);
+    ret 0;
+    ret 0;
+}
+

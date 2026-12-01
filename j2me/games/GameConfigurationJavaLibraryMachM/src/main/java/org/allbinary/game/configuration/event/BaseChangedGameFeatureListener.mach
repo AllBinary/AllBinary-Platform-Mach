@@ -1,0 +1,174 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.event
+# jclass BaseChangedGameFeatureListener extends Object implements GameFeatureListenerInterface
+# jfield BaseChangedGameFeatureListener logUtil gameFeatureUtil list changed
+var BaseChangedGameFeatureListener__sinit: i64 = 0;
+fun BaseChangedGameFeatureListener__clinit() i64 {
+    if ((BaseChangedGameFeatureListener__sinit != 0)) {
+        ret 0;
+    }
+    BaseChangedGameFeatureListener__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun BaseChangedGameFeatureListener__initFields(this: i64) i64 {
+    BaseChangedGameFeatureListener__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BaseChangedGameFeatureListener__uset_gameFeatureUtil(this, GameFeatureUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BaseChangedGameFeatureListener__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BaseChangedGameFeatureListener__uset_changed(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BaseChangedGameFeatureListener__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret BaseChangedGameFeatureListener__initFields(this);
+    ret 0;
+}
+fun BaseChangedGameFeatureListener__new_0() i64 {
+    BaseChangedGameFeatureListener__clinit();
+    var this: i64 = jnew(jcid_BaseChangedGameFeatureListener, jsize_BaseChangedGameFeatureListener);
+    BaseChangedGameFeatureListener__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BaseChangedGameFeatureListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 {
+    var l_eventObject: i64 = p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(this: i64, p_gameFeatureEvent: i64) i64 {
+    var l_gameFeatureEvent: i64 = p_gameFeatureEvent;
+    jm_putF_3__hSOS(BaseChangedGameFeatureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_FEATURE_CHANGED(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this))), jm_getWhatChanged_0(l_gameFeatureEvent))), this, jgetf_ON_GAME_FEATURE_CHANGE(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(BaseChangedGameFeatureListener__uget_list(this), jm_getGameOption_0(l_gameFeatureEvent));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setChanged_1__hZ(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BaseChangedGameFeatureListener__m_add_1__pO(this: i64, p_gameFeature: i64) i64 {
+    var l_gameFeature: i64 = p_gameFeature;
+    jm_add_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BaseChangedGameFeatureListener__m_remove_1__pO(this: i64, p_gameFeature: i64) i64 {
+    var l_gameFeature: i64 = p_gameFeature;
+    jm_remove_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BaseChangedGameFeatureListener__m_setChanged_1__pZ(this: i64, p_initialized: i64) i64 {
+    var l_initialized: i64 = p_initialized;
+    BaseChangedGameFeatureListener__uset_changed(this, l_initialized);
+    if (jt(jnot(jm_isChanged_0(this)))) {
+        jm_clear_0(BaseChangedGameFeatureListener__uget_list(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(this: i64, p_gameFeature: i64) i64 {
+    var l_gameFeature: i64 = p_gameFeature;
+    var l_isChanged: i64 = jm_contains_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_74c4dd274967, "GameFeature: \0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameFeature));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_054b81602b9a, " isFeature: \0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO(Features__s_getInstance_0(), l_gameFeature));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_76a21a212df4, " isChanged: \0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, l_isChanged);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(BaseChangedGameFeatureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(?jls_c95188cbc36f, "isChanged\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_isChanged;
+    ret 0;
+    ret 0;
+}
+fun BaseChangedGameFeatureListener__m_isChanged_0(this: i64) i64 {
+    ret BaseChangedGameFeatureListener__uget_changed(this);
+    ret 0;
+    ret 0;
+}
+var jls_74c4dd274967: i64 = 0;
+var jls_054b81602b9a: i64 = 0;
+var jls_76a21a212df4: i64 = 0;
+var jls_c95188cbc36f: i64 = 0;
+

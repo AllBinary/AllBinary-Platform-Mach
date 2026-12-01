@@ -1,0 +1,272 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass BasicTouchInputFactory extends Object
+# jfield BasicTouchInputFactory logUtil SPECIAL_BUTTON_SEVEN_TESTING_ONLY SPECIAL_BUTTON_EIGHT_TESTING_ONLY SPECIAL_BUTTON_SIX SPECIAL_BUTTON_FIVE SPECIAL_BUTTON_FOUR SPECIAL_BUTTON_THREE SPECIAL_BUTTON_TWO SPECIAL_BUTTON_ONE UP LEFT RIGHT DOWN NONE initialized list
+var BasicTouchInputFactory__sinit: i64 = 0;
+var BasicTouchInputFactory__sv_instance: i64 = 0;
+fun BasicTouchInputFactory__sget_instance() i64 {
+    BasicTouchInputFactory__clinit();
+    ret BasicTouchInputFactory__sv_instance;
+    ret 0;
+}
+fun BasicTouchInputFactory__sset_instance(v: i64) i64 {
+    BasicTouchInputFactory__clinit();
+    BasicTouchInputFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun BasicTouchInputFactory__clinit() i64 {
+    if ((BasicTouchInputFactory__sinit != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__sinit = 1;
+    Object__clinit();
+    BasicTouchInputFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun BasicTouchInputFactory__initFields(this: i64) i64 {
+    BasicTouchInputFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_initialized(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicTouchInputFactory__s_getInstance_0() i64 {
+    BasicTouchInputFactory__clinit();
+    if (jt(jb((BasicTouchInputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
+        BasicTouchInputFactory__sset_instance(BasicTouchInputFactory__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret BasicTouchInputFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun BasicTouchInputFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__initFields(this);
+    var l_MAX: i64 = jgetf_MAX(InputFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_SPECIAL_BUTTON_SEVEN_TESTING_ONLY(this, TouchButtonInput__new_2(ji((l_MAX - 41)), jr_literal(?jls_f4585a746b29, "Button 7 - Testing Only May Cross Over Key Values\0", 49)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_SPECIAL_BUTTON_EIGHT_TESTING_ONLY(this, TouchButtonInput__new_2(ji((l_MAX - 42)), jr_literal(?jls_aad2c7588b6f, "Button 8 - Testing Only May Cross Over Key Values\0", 49)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_SPECIAL_BUTTON_SIX(this, TouchButtonInput__new_2(ji((l_MAX - 30)), jr_literal(?jls_4a422006ec38, "Button 6\0", 8)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_SPECIAL_BUTTON_FIVE(this, TouchButtonInput__new_2(ji((l_MAX - 31)), jr_literal(?jls_3fb236c51bd9, "Button 5\0", 8)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_SPECIAL_BUTTON_FOUR(this, TouchButtonInput__new_2(ji((l_MAX - 32)), jr_literal(?jls_113d9f0f6994, "Button 4\0", 8)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_SPECIAL_BUTTON_THREE(this, TouchButtonInput__new_2(ji((l_MAX - 33)), jr_literal(?jls_368a11387583, "Button 3\0", 8)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_SPECIAL_BUTTON_TWO(this, TouchButtonInput__new_2(ji((l_MAX - 34)), jr_literal(?jls_b48a1a9f0ac4, "Button 2\0", 8)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_SPECIAL_BUTTON_ONE(this, TouchButtonInput__new_2(ji((l_MAX - 35)), jr_literal(?jls_a6fb28160795, "Button 1\0", 8)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_UP(this, TouchButtonInput__new_2(ji((l_MAX - 36)), jr_literal(?jls_6b3254acacd8, "Up Button\0", 9)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_LEFT(this, TouchButtonInput__new_2(ji((l_MAX - 37)), jr_literal(?jls_aaf06e35a9e7, "Left Button\0", 11)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_RIGHT(this, TouchButtonInput__new_2(ji((l_MAX - 38)), jr_literal(?jls_575466716f0a, "Right Button\0", 12)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_DOWN(this, TouchButtonInput__new_2(ji((l_MAX - 39)), jr_literal(?jls_9d13337dafe1, "Down Button\0", 11)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTouchInputFactory__uset_NONE(this, TouchButtonInput__new_2(ji((l_MAX - 40)), jr_literal(?jls_3a24247d0ea3, "No Button\0", 9)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicTouchInputFactory__new_0() i64 {
+    BasicTouchInputFactory__clinit();
+    var this: i64 = jnew(jcid_BasicTouchInputFactory, jsize_BasicTouchInputFactory);
+    BasicTouchInputFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicTouchInputFactory__m_init_1__pO(this: i64, p_inputToGameKeyMapping: i64) i64 {
+    var l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
+    if (jt(jnot(BasicTouchInputFactory__uget_initialized(this)))) {
+        BasicTouchInputFactory__uset_initialized(this, 1);
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_UP(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_LEFT(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_RIGHT(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_DOWN(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SEVEN_TESTING_ONLY(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_EIGHT_TESTING_ONLY(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_updateAllFromList_2__hOO(this, BasicTouchInputFactory__uget_list(this), l_inputToGameKeyMapping);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicTouchInputFactory__m_updateAll_1__pO(this: i64, p_inputToGameKeyMapping: i64) i64 {
+    var l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
+    jm_updateAllFromList_2__hOO(this, BasicTouchInputFactory__uget_list(this), l_inputToGameKeyMapping);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicTouchInputFactory__m_updateAllFromList_2__pOO(this: i64, p_list: i64, p_inputToGameKeyMapping: i64) i64 {
+    var l_list: i64 = p_list;
+    var l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
+    jm_putF_3__hSOS(BasicTouchInputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_size_0(l_list))), this, jr_literal(?jls_5b7676dacc3a, "updateAll\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_touchButtonInput: i64 = 0;
+    {
+        var l_index: i64 = ji((jm_size_0(l_list) - 1));
+        var jfirst_N71622: u1 = jtrue;
+        for {
+            if ((!jfirst_N71622)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N71622 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            l_touchButtonInput = jr_aget(jgetf_objectArray(l_list), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_update_1__hO(l_touchButtonInput, l_inputToGameKeyMapping);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicTouchInputFactory__m_getList_0(this: i64) i64 {
+    ret BasicTouchInputFactory__uget_list(this);
+    ret 0;
+    ret 0;
+}
+var jls_f4585a746b29: i64 = 0;
+var jls_aad2c7588b6f: i64 = 0;
+var jls_4a422006ec38: i64 = 0;
+var jls_3fb236c51bd9: i64 = 0;
+var jls_113d9f0f6994: i64 = 0;
+var jls_368a11387583: i64 = 0;
+var jls_b48a1a9f0ac4: i64 = 0;
+var jls_a6fb28160795: i64 = 0;
+var jls_6b3254acacd8: i64 = 0;
+var jls_aaf06e35a9e7: i64 = 0;
+var jls_575466716f0a: i64 = 0;
+var jls_9d13337dafe1: i64 = 0;
+var jls_3a24247d0ea3: i64 = 0;
+var jls_5b7676dacc3a: i64 = 0;
+

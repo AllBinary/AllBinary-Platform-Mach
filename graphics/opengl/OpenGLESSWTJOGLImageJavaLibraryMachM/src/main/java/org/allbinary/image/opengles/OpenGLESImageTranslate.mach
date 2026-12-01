@@ -1,0 +1,87 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.opengles
+# jclass OpenGLESImageTranslate extends Object
+var OpenGLESImageTranslate__sinit: i64 = 0;
+var OpenGLESImageTranslate__sv_instance: i64 = 0;
+fun OpenGLESImageTranslate__sget_instance() i64 {
+    OpenGLESImageTranslate__clinit();
+    ret OpenGLESImageTranslate__sv_instance;
+    ret 0;
+}
+fun OpenGLESImageTranslate__sset_instance(v: i64) i64 {
+    OpenGLESImageTranslate__clinit();
+    OpenGLESImageTranslate__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun OpenGLESImageTranslate__clinit() i64 {
+    if ((OpenGLESImageTranslate__sinit != 0)) {
+        ret 0;
+    }
+    OpenGLESImageTranslate__sinit = 1;
+    Object__clinit();
+    OpenGLESImageTranslate__sv_instance = OpenGLESImageTranslate__new_0();
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImageTranslate__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImageTranslate__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret OpenGLESImageTranslate__initFields(this);
+    ret 0;
+}
+fun OpenGLESImageTranslate__new_0() i64 {
+    OpenGLESImageTranslate__clinit();
+    var this: i64 = jnew(jcid_OpenGLESImageTranslate, jsize_OpenGLESImageTranslate);
+    OpenGLESImageTranslate__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OpenGLESImageTranslate__s_getInstance_0() i64 {
+    OpenGLESImageTranslate__clinit();
+    ret OpenGLESImageTranslate__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImageTranslate__m_translate_4__pOODD(this: i64, p_gl: i64, p_openGLESImage: i64, p_x: i64, p_y: i64) i64 {
+    var l_gl: i64 = p_gl;
+    var l_openGLESImage: i64 = p_openGLESImage;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImageTranslate__m_translate2_2__pOO(this: i64, p_gl: i64, p_openGLESImage: i64) i64 {
+    var l_gl: i64 = p_gl;
+    var l_openGLESImage: i64 = p_openGLESImage;
+    ret 0;
+    ret 0;
+}
+

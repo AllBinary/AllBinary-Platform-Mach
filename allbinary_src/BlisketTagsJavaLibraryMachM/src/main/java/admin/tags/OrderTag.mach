@@ -1,0 +1,212 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.tags
+# jclass OrderTag extends CustomTagSupport
+# jfield OrderTag logUtil command storeName propertiesHashMap
+var OrderTag__sinit: i64 = 0;
+fun OrderTag__clinit() i64 {
+    if ((OrderTag__sinit != 0)) {
+        ret 0;
+    }
+    OrderTag__sinit = 1;
+    CustomTagSupport__clinit();
+    ret 0;
+    ret 0;
+}
+fun OrderTag__initFields(this: i64) i64 {
+    OrderTag__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OrderTag__init_0(this: i64) i64 {
+    CustomTagSupport__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OrderTag__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun OrderTag__new_0() i64 {
+    OrderTag__clinit();
+    var this: i64 = jnew(jcid_OrderTag, jsize_OrderTag);
+    OrderTag__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OrderTag__m_setCommand_1__pS(this: i64, p_command: i64) i64 {
+    var l_command: i64 = p_command;
+    OrderTag__uset_command(this, l_command);
+    ret 0;
+    ret 0;
+}
+fun OrderTag__m_setStoreName_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    OrderTag__uset_storeName(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun OrderTag__m_process_0(this: i64) i64 {
+    for {
+        var l_anyType: i64 = jm_getInstance_2__hOU(OrderHelperFactory__new_0(), OrderTag__uget_propertiesHashMap(this), OrderTag__uget_pageContext(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_helperClass: i64 = jr_classNameOf(l_anyType);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jgetf_PROCESS(OrderTag__uget_commonStrings(this)), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_result: i64 = jm_invoke_2__hON(l_method, l_anyType, 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_b007151bd556, "Failed to Process Order: \0", 25);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(OrderTag__uget_logUtil(this), jgetf_EXCEPTION(OrderTag__uget_commonStrings(this)), this, jgetf_PROCESS(OrderTag__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OrderTag__m_setPaymentGateway_0(this: i64) i64 {
+    for {
+        var l_anyType: i64 = jm_getInstance_2__hOU(OrderHelperFactory__new_0(), OrderTag__uget_propertiesHashMap(this), OrderTag__uget_pageContext(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_addressHelperClass: i64 = jr_classNameOf(l_anyType);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_method: i64 = jm_getMethod_2__hSN(l_addressHelperClass, jr_literal(?jls_a3ea46a48e24, "setPaymentGateway\0", 17), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_result: i64 = jm_invoke_2__hON(l_method, l_anyType, 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_99fee580dcfa, "Failed to setPaymentGateway for Order\0", 37);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(OrderTag__uget_logUtil(this), jgetf_EXCEPTION(OrderTag__uget_commonStrings(this)), this, jr_literal(?jls_cd9444ff8bf8, "setPaymentGateway()\0", 19), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OrderTag__m_doStartTag_0(this: i64) i64 {
+    for {
+        if (jt(jb((OrderTag__uget_command(this) != 0)))) {
+            OrderTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_put_2__hUS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jm_compareTo_1__hS(OrderTag__uget_command(this), GLOBALS2__sget_PROCESS()) == 0)))) {
+                jm_process_0(this);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or (jt(jb((jm_compareTo_1__hS(OrderTag__uget_command(this), jm_toString_0(PaymentGatewayData__sget_NAME())) == 0)))) {
+                if (jt(jb((jm_setPaymentGateway_0(this) == 1)))) {
+                    ret TagSupport__sget_EVAL_BODY_INCLUDE();
+                }
+            }
+        }
+        ret TagSupport__sget_SKIP_BODY();
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(OrderTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret OrderTag__uget_SKIP_BODY(this);
+    } or (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(OrderTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret OrderTag__uget_SKIP_BODY(this);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_b007151bd556: i64 = 0;
+var jls_a3ea46a48e24: i64 = 0;
+var jls_99fee580dcfa: i64 = 0;
+var jls_cd9444ff8bf8: i64 = 0;
+

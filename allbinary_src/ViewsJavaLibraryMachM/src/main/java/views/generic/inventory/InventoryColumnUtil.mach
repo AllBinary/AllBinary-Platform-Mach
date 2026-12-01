@@ -1,0 +1,134 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.generic.inventory
+# jclass InventoryColumnUtil extends Object
+# jfield InventoryColumnUtil logUtil basicItemData
+var InventoryColumnUtil__sinit: i64 = 0;
+var InventoryColumnUtil__sv_instance: i64 = 0;
+fun InventoryColumnUtil__sget_instance() i64 {
+    InventoryColumnUtil__clinit();
+    ret InventoryColumnUtil__sv_instance;
+    ret 0;
+}
+fun InventoryColumnUtil__sset_instance(v: i64) i64 {
+    InventoryColumnUtil__clinit();
+    InventoryColumnUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun InventoryColumnUtil__clinit() i64 {
+    if ((InventoryColumnUtil__sinit != 0)) {
+        ret 0;
+    }
+    InventoryColumnUtil__sinit = 1;
+    Object__clinit();
+    InventoryColumnUtil__sv_instance = InventoryColumnUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun InventoryColumnUtil__initFields(this: i64) i64 {
+    InventoryColumnUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InventoryColumnUtil__uset_basicItemData(this, BasicItemData__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InventoryColumnUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret InventoryColumnUtil__initFields(this);
+    ret 0;
+}
+fun InventoryColumnUtil__new_0() i64 {
+    InventoryColumnUtil__clinit();
+    var this: i64 = jnew(jcid_InventoryColumnUtil, jsize_InventoryColumnUtil);
+    InventoryColumnUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InventoryColumnUtil__s_getInstance_0() i64 {
+    InventoryColumnUtil__clinit();
+    ret InventoryColumnUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun InventoryColumnUtil__m_getColumnWhereLike_3__pOSS(this: i64, p_inventoryEntity: i64, p_category: i64, p_column: i64) i64 {
+    var l_inventoryEntity: i64 = p_inventoryEntity;
+    var l_category: i64 = p_category;
+    var l_column: i64 = p_column;
+    jm_putF_3__hSOS(InventoryColumnUtil__uget_logUtil(this), jr_concat(jr_literal(?jls_70a2927f53ce, "Start Category: \0", 16), l_category), this, jr_literal(?jls_4a09a6764a56, "getKeywords\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_keywords: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_vectorOfHashMaps: i64 = jm_getAllRows_0(l_inventoryEntity);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_vectorOfHashMaps);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N71716: u1 = jtrue;
+        for {
+            if ((!jfirst_N71716)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N71716 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_hashMap: i64 = jm_get_1__hI(l_vectorOfHashMaps, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_categoryName: i64 = jm_get_1__hS(l_hashMap, jgetf_CATEGORY(InventoryColumnUtil__uget_basicItemData(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_categoryName))) && jt(jm_startsWith_1__hS(l_categoryName, l_category)))))) {
+                jm_add_1__hU(l_keywords, jm_get_1__hS(l_hashMap, l_column));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_keywords;
+    ret 0;
+    ret 0;
+}
+var jls_70a2927f53ce: i64 = 0;
+var jls_4a09a6764a56: i64 = 0;
+

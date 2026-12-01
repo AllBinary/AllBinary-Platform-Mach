@@ -1,0 +1,104 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.analysis
+# jclass ImageColorRangeResults extends Object
+# jfield ImageColorRangeResults colorRangeInterface matchingPixelsChecked totalPixelsChecked
+var ImageColorRangeResults__sinit: i64 = 0;
+fun ImageColorRangeResults__clinit() i64 {
+    if ((ImageColorRangeResults__sinit != 0)) {
+        ret 0;
+    }
+    ImageColorRangeResults__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ImageColorRangeResults__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ImageColorRangeResults__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageColorRangeResults__initFields(this);
+    jm_setColorRangeInterface_1__hO(this, ColorRange__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ImageColorRangeResults__new_0() i64 {
+    ImageColorRangeResults__clinit();
+    var this: i64 = jnew(jcid_ImageColorRangeResults, jsize_ImageColorRangeResults);
+    ImageColorRangeResults__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ImageColorRangeResults__m_getColorRangeInterface_0(this: i64) i64 {
+    ret ImageColorRangeResults__uget_colorRangeInterface(this);
+    ret 0;
+    ret 0;
+}
+fun ImageColorRangeResults__m_setColorRangeInterface_1__pO(this: i64, p_colorRangeInterface: i64) i64 {
+    var l_colorRangeInterface: i64 = p_colorRangeInterface;
+    ImageColorRangeResults__uset_colorRangeInterface(this, l_colorRangeInterface);
+    ret 0;
+    ret 0;
+}
+fun ImageColorRangeResults__m_getMatchingPixelsChecked_0(this: i64) i64 {
+    ret ImageColorRangeResults__uget_matchingPixelsChecked(this);
+    ret 0;
+    ret 0;
+}
+fun ImageColorRangeResults__m_setMatchingPixelsChecked_1__pL(this: i64, p_matchingPixelsChecked: i64) i64 {
+    var l_matchingPixelsChecked: i64 = p_matchingPixelsChecked;
+    ImageColorRangeResults__uset_matchingPixelsChecked(this, l_matchingPixelsChecked);
+    ret 0;
+    ret 0;
+}
+fun ImageColorRangeResults__m_addMatchingPixelsChecked_0(this: i64) i64 {
+    ImageColorRangeResults__uset_matchingPixelsChecked(this, jladd(ImageColorRangeResults__uget_matchingPixelsChecked(this), 1));
+    ret 0;
+    ret 0;
+}
+fun ImageColorRangeResults__m_getTotalPixelsChecked_0(this: i64) i64 {
+    ret ImageColorRangeResults__uget_totalPixelsChecked(this);
+    ret 0;
+    ret 0;
+}
+fun ImageColorRangeResults__m_addTotalPixelsChecked_0(this: i64) i64 {
+    ImageColorRangeResults__uset_totalPixelsChecked(this, jladd(ImageColorRangeResults__uget_totalPixelsChecked(this), 1));
+    ret 0;
+    ret 0;
+}
+fun ImageColorRangeResults__m_setTotalPixelsChecked_1__pL(this: i64, p_totalPixelsChecked: i64) i64 {
+    var l_totalPixelsChecked: i64 = p_totalPixelsChecked;
+    ImageColorRangeResults__uset_totalPixelsChecked(this, l_totalPixelsChecked);
+    ret 0;
+    ret 0;
+}
+fun ImageColorRangeResults__m_getPercent_0(this: i64) i64 {
+    ret (jd2f(jd((jf(jd2f(jl2d(jm_getMatchingPixelsChecked_0(this)))) / jf(jd2f(jl2d(jm_getTotalPixelsChecked_0(this))))))));
+    ret 0;
+    ret 0;
+}
+

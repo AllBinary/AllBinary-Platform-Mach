@@ -1,0 +1,86 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.form
+# jclass AdvancedRTSGameLayerPositionFinder extends Object implements LayerPositionFinderInterface
+var AdvancedRTSGameLayerPositionFinder__sinit: i64 = 0;
+var AdvancedRTSGameLayerPositionFinder__sv_instance: i64 = 0;
+fun AdvancedRTSGameLayerPositionFinder__sget_instance() i64 {
+    AdvancedRTSGameLayerPositionFinder__clinit();
+    ret AdvancedRTSGameLayerPositionFinder__sv_instance;
+    ret 0;
+}
+fun AdvancedRTSGameLayerPositionFinder__sset_instance(v: i64) i64 {
+    AdvancedRTSGameLayerPositionFinder__clinit();
+    AdvancedRTSGameLayerPositionFinder__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AdvancedRTSGameLayerPositionFinder__clinit() i64 {
+    if ((AdvancedRTSGameLayerPositionFinder__sinit != 0)) {
+        ret 0;
+    }
+    AdvancedRTSGameLayerPositionFinder__sinit = 1;
+    Object__clinit();
+    AdvancedRTSGameLayerPositionFinder__sv_instance = AdvancedRTSGameLayerPositionFinder__new_0();
+    ret 0;
+    ret 0;
+}
+fun AdvancedRTSGameLayerPositionFinder__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AdvancedRTSGameLayerPositionFinder__s_getInstance_0() i64 {
+    AdvancedRTSGameLayerPositionFinder__clinit();
+    ret AdvancedRTSGameLayerPositionFinder__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun AdvancedRTSGameLayerPositionFinder__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AdvancedRTSGameLayerPositionFinder__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun AdvancedRTSGameLayerPositionFinder__new_0() i64 {
+    AdvancedRTSGameLayerPositionFinder__clinit();
+    var this: i64 = jnew(jcid_AdvancedRTSGameLayerPositionFinder, jsize_AdvancedRTSGameLayerPositionFinder);
+    AdvancedRTSGameLayerPositionFinder__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this: i64, p_geographicMapCellPosition: i64) i64 {
+    var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    var l_layerInterface: i64 = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_layerInterface == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())))) {
+        l_layerInterface = jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret l_layerInterface;
+    ret 0;
+    ret 0;
+}
+

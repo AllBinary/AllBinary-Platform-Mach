@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMMach</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMMach</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryMachM</module>
+        <module>../TempBaseJavaLibraryMachM</module>
+        
+        <module>../../allbinary_src/LogMachM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcMachM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryMachM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryMachM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryMachM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryMachM</module>
+
+        <module>../ExceptionHTMLJavaLibraryMachM</module>
+        <module>../J2MEExceptionLibraryMachM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryMachM</module>
+        <module>../J2MEUtilJavaLibraryMachM</module>
+        <module>../J2MEColorJavaLibraryMachM</module>
+        <module>../EventJ2MELibraryMachM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryMachM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryMachM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryMachM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryMachM</module>-->
+        <module>../logging/LoggingNoneMachM</module>
+        <module>../logging/LoggingJ2MEAllMachM</module>
+        <module>../logging/LoggingJ2MEExceptionMachM</module>
+        <!--<module>../logging/LoggingAndroidAllMachM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionMachM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryMachM</module>
+        
+        <module>../lib/BaseMathLibraryMachM</module>
+        <module>../lib/BasicMathLibraryMachM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryMachM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryMachM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryMachM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryMachM</module>
+        <module>../time/TimeJavaLibraryMachM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryMachM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryMachM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryMachM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryMachM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryMachM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOMachM</module>
+
+        <module>../lib/TrigBaseLibraryMachM</module>
+
+    </modules>
+
+</project>
+

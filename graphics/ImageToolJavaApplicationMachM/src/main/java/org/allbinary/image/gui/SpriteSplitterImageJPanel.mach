@@ -1,0 +1,840 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.gui
+# jclass SpriteSplitterImageJPanel extends JPanel implements ImageProcessedVisitor
+# jfield SpriteSplitterImageJPanel logUtil commonStrings commonSeps imageStrings imageProcessorInput result generateJButton heightReductionTextField increaseHeightTextField increaseWidthTextField jLabel1 jLabel2 jLabel3 jLabel4 jLabel5 jLabel6 jLabel7 jLabel8 jPanel1 jPanel2 spriteTypeJComboBox totalAnimationsJComboBox totalFramesJComboBox widthReductionTextField writeOverOriginalJCheckBox
+var SpriteSplitterImageJPanel__sinit: i64 = 0;
+fun SpriteSplitterImageJPanel__clinit() i64 {
+    if ((SpriteSplitterImageJPanel__sinit != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__sinit = 1;
+    JPanel__clinit();
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__initFields(this: i64) i64 {
+    SpriteSplitterImageJPanel__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_commonSeps(this, CommonSeps__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_imageStrings(this, ImageStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__init_1(this: i64, p_imageProcessorInput: i64) i64 {
+    var l_imageProcessorInput: i64 = p_imageProcessorInput;
+    JPanel__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__initFields(this);
+    SpriteSplitterImageJPanel__u_initComponents_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput);
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__new_1(p_imageProcessorInput: i64) i64 {
+    SpriteSplitterImageJPanel__clinit();
+    var this: i64 = jnew(jcid_SpriteSplitterImageJPanel, jsize_SpriteSplitterImageJPanel);
+    SpriteSplitterImageJPanel__init_1(this, p_imageProcessorInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__m_process_0(this: i64) i64 {
+    jm_start_0(SpriteSplitterImageJPanel_1__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__m_initComponents_0(this: i64) i64 {
+    SpriteSplitterImageJPanel__uset_writeOverOriginalJCheckBox(this, JCheckBox__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_widthReductionTextField(this, JTextField__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_jLabel5(this, JLabel__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_jPanel1(this, SpriteSplitterImageJPanel_2__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_jLabel4(this, JLabel__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_jLabel6(this, JLabel__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_heightReductionTextField(this, JTextField__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_generateJButton(this, JButton__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_jPanel2(this, JPanel__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_jLabel1(this, JLabel__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_totalFramesJComboBox(this, JComboBox__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = 70;
+    var l_animationStringArray2: i64 = jr_newArray(ji((l_size - 1)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 1;
+        var jfirst_N73253: u1 = jtrue;
+        for {
+            if ((!jfirst_N73253)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N73253 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            jr_aset(l_animationStringArray2, ji((l_index - 1)), jr_strOfLong(l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setModel_1__hO(SpriteSplitterImageJPanel__uget_totalFramesJComboBox(this), DefaultComboBoxModel__new_1(l_animationStringArray2));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_jLabel2(this, JLabel__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_totalAnimationsJComboBox(this, JComboBox__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_animationStringArray: i64 = jr_newArray(ji((l_size - 1)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 1;
+        var jfirst_N73584: u1 = jtrue;
+        for {
+            if ((!jfirst_N73584)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N73584 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            jr_aset(l_animationStringArray, ji((l_index - 1)), jr_strOfLong(l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setModel_1__hO(SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox(this), DefaultComboBoxModel__new_1(l_animationStringArray));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_jLabel3(this, JLabel__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_spriteTypeJComboBox(this, JComboBox__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setModel_1__hO(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this), DefaultComboBoxModel__new_1(jr_aput(jr_aput(jr_aput(jr_newArray(3), 0, jgetf_DIRECTIONAL_ANIMATIONS(SpriteSplitterUtil__s_getInstance_0())), 1, jgetf_HORIZONTAL_ANIMATIONS(SpriteSplitterUtil__s_getInstance_0())), 2, jgetf_HORIZONTAL_SPRITE(SpriteSplitterUtil__s_getInstance_0()))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_jLabel7(this, JLabel__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_increaseWidthTextField(this, JTextField__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_jLabel8(this, JLabel__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_increaseHeightTextField(this, JTextField__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this), jr_literal(?jls_9e790d2cf92e, "Write Over Original\0", 19));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_addActionListener_1__hO(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this), SpriteSplitterImageJPanel_3__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(SpriteSplitterImageJPanel__uget_widthReductionTextField(this), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_addActionListener_1__hO(SpriteSplitterImageJPanel__uget_widthReductionTextField(this), SpriteSplitterImageJPanel_4__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel5(this), jr_literal(?jls_3d3b6922a43e, "Less Width:\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel4(this), jr_literal(?jls_04f863f42aba, "Results:\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_jPanel1Layout: i64 = GroupLayout__new_1(SpriteSplitterImageJPanel__uget_jPanel1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setLayout_1__hO(SpriteSplitterImageJPanel__uget_jPanel1(this), l_jPanel1Layout);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setHorizontalGroup_1__hU(l_jPanel1Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_jPanel1Layout), SpriteSplitterImageJPanel__uget_jLabel4(this)), 0, 0, Short__sget_MAX_VALUE())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setVerticalGroup_1__hU(l_jPanel1Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_jPanel1Layout), SpriteSplitterImageJPanel__uget_jLabel4(this)), 0, 184, Short__sget_MAX_VALUE())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel6(this), jr_literal(?jls_63cd36196753, "Less Height:\0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(SpriteSplitterImageJPanel__uget_heightReductionTextField(this), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(SpriteSplitterImageJPanel__uget_generateJButton(this), jr_literal(?jls_f0b8f635837f, "Generate\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_addActionListener_1__hO(SpriteSplitterImageJPanel__uget_generateJButton(this), SpriteSplitterImageJPanel_5__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel1(this), jr_literal(?jls_dfc8646ee7ba, "Row Total:\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setSelectedIndex_1__hI(SpriteSplitterImageJPanel__uget_totalFramesJComboBox(this), 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_addActionListener_1__hO(SpriteSplitterImageJPanel__uget_totalFramesJComboBox(this), SpriteSplitterImageJPanel_6__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel2(this), jr_literal(?jls_e8fa66de213b, "Column Total :\0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setSelectedIndex_1__hI(SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox(this), 3);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_addActionListener_1__hO(SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox(this), SpriteSplitterImageJPanel_7__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel3(this), jr_literal(?jls_970eaf5d6007, "Type:\0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_addActionListener_1__hO(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this), SpriteSplitterImageJPanel_8__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_jPanel2Layout: i64 = GroupLayout__new_1(SpriteSplitterImageJPanel__uget_jPanel2(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setLayout_1__hO(SpriteSplitterImageJPanel__uget_jPanel2(this), l_jPanel2Layout);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setHorizontalGroup_1__hU(l_jPanel2Layout, jm_addGroup_2__hUU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addContainerGap_2__hUI(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_jPanel2Layout)), SpriteSplitterImageJPanel__uget_jLabel1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_totalFramesJComboBox(this), GroupLayout__sget_PREFERRED_SIZE(), 48, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_jLabel2(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox(this), GroupLayout__sget_PREFERRED_SIZE(), 39, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_jLabel3(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this), GroupLayout__sget_PREFERRED_SIZE(), 172, GroupLayout__sget_PREFERRED_SIZE()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGroup_1__hU(jm_addContainerGap_2__hUI(jm_createSequentialGroup_0(l_jPanel2Layout), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), SpriteSplitterImageJPanel__uget_jLabel1(this)), SpriteSplitterImageJPanel__uget_totalFramesJComboBox(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), SpriteSplitterImageJPanel__uget_jLabel2(this)), SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), SpriteSplitterImageJPanel__uget_jLabel3(this)), SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel7(this), jr_literal(?jls_2e0c2996573c, "More Width:\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(SpriteSplitterImageJPanel__uget_increaseWidthTextField(this), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_addActionListener_1__hO(SpriteSplitterImageJPanel__uget_increaseWidthTextField(this), SpriteSplitterImageJPanel_9__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel8(this), jr_literal(?jls_d97272f69fd3, "More Height:\0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(SpriteSplitterImageJPanel__uget_increaseHeightTextField(this), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_layout: i64 = GroupLayout__new_1(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setLayout_1__hO(this, l_layout);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_4__hOUII(jm_createSequentialGroup_0(l_layout), SpriteSplitterImageJPanel__uget_jPanel2(this), GroupLayout__sget_PREFERRED_SIZE(), 415, Short__sget_MAX_VALUE()), 78, 78, 78)), jm_addContainerGap_0(jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), jm_addGroup_1__hU(jm_addComponent_4__hOUUI(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), SpriteSplitterImageJPanel__uget_jPanel1(this), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), jm_addGap_3__hIII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_generateJButton(this))), jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), SpriteSplitterImageJPanel__uget_jLabel5(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_widthReductionTextField(this), GroupLayout__sget_PREFERRED_SIZE(), 41, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_jLabel6(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_heightReductionTextField(this), GroupLayout__sget_PREFERRED_SIZE(), 46, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_jLabel7(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_increaseWidthTextField(this), GroupLayout__sget_PREFERRED_SIZE(), 41, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_jLabel8(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_increaseHeightTextField(this), GroupLayout__sget_PREFERRED_SIZE(), 46, GroupLayout__sget_PREFERRED_SIZE()))), 0, 0, Short__sget_MAX_VALUE()))))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUUI(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_createSequentialGroup_0(l_layout), SpriteSplitterImageJPanel__uget_jPanel2(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_addComponent_4__hOUIU(jm_addComponent_1__hO(jm_createParallelGroup_1__hI(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), SpriteSplitterImageJPanel__uget_jLabel7(this)), SpriteSplitterImageJPanel__uget_increaseWidthTextField(this), GroupLayout__sget_PREFERRED_SIZE(), 22, GroupLayout__sget_PREFERRED_SIZE()), SpriteSplitterImageJPanel__uget_jLabel8(this)), SpriteSplitterImageJPanel__uget_increaseHeightTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_addComponent_4__hOUIU(jm_addComponent_1__hO(jm_createParallelGroup_1__hI(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), SpriteSplitterImageJPanel__uget_jLabel5(this)), SpriteSplitterImageJPanel__uget_widthReductionTextField(this), GroupLayout__sget_PREFERRED_SIZE(), 22, GroupLayout__sget_PREFERRED_SIZE()), SpriteSplitterImageJPanel__uget_jLabel6(this)), SpriteSplitterImageJPanel__uget_heightReductionTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hI(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this)), SpriteSplitterImageJPanel__uget_generateJButton(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_jPanel1(this), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__m_writeOverOriginalJCheckBoxActionPerformed_1__pO(this: i64, p_evt: i64) i64 {
+    var l_evt: i64 = p_evt;
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__m_generateJButtonActionPerformed_1__pO(this: i64, p_evt: i64) i64 {
+    var l_evt: i64 = p_evt;
+    jm_process_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__m_spriteTypeJComboBoxActionPerformed_1__pO(this: i64, p_evt: i64) i64 {
+    var l_evt: i64 = p_evt;
+    var l_spriteSplitterUtil: i64 = SpriteSplitterUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hU(SpriteSplitterImageJPanel__uget_jLabel1(this), jr_aget(jgetf_ANIMATIONS_LABELS(l_spriteSplitterUtil), jm_getSelectedIndex_0(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hU(SpriteSplitterImageJPanel__uget_jLabel2(this), jr_aget(jgetf_ANIMATIONS_LABELS(l_spriteSplitterUtil), ji((jm_getSelectedIndex_0(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this)) + 1))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__m_totalAnimationsJComboBoxActionPerformed_1__pO(this: i64, p_evt: i64) i64 {
+    var l_evt: i64 = p_evt;
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__m_totalFramesJComboBoxActionPerformed_1__pO(this: i64, p_evt: i64) i64 {
+    var l_evt: i64 = p_evt;
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__m_widthReductionTextFieldActionPerformed_1__pO(this: i64, p_evt: i64) i64 {
+    var l_evt: i64 = p_evt;
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__m_increaseWidthTextFieldActionPerformed_1__pO(this: i64, p_evt: i64) i64 {
+    var l_evt: i64 = p_evt;
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__m_getImageProcessorInput_0(this: i64) i64 {
+    ret SpriteSplitterImageJPanel__uget_imageProcessorInput(this);
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__m_setImageProcessorInput_1__pO(this: i64, p_imageProcessorInput: i64) i64 {
+    var l_imageProcessorInput: i64 = p_imageProcessorInput;
+    SpriteSplitterImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput);
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel__m_visit_3__pOSI(this: i64, p_generatedBufferedImage: i64, p_name: i64, p_index: i64) i64 {
+    var l_generatedBufferedImage: i64 = p_generatedBufferedImage;
+    var l_name: i64 = p_name;
+    var l_index: i64 = p_index;
+    jm_putF_3__hSOS(SpriteSplitterImageJPanel__uget_logUtil(this), jgetf_VISIT(SpriteSplitterImageJPanel__uget_commonStrings(this)), this, jgetf_VISIT(SpriteSplitterImageJPanel__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel__uset_result(this, l_generatedBufferedImage);
+    jm_repaint_0(jm_getParent_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_file: i64 = jr_aget(jm_getFiles_0(SpriteSplitterImageJPanel__uget_imageProcessorInput(this)), l_index);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jnot(jm_isSelected_0(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this))))) {
+        var l_filePath: i64 = jm_getAbsolutePath_0(l_file);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_extensionIndex: i64 = jm_indexOf_1__hS(l_filePath, jgetf_PNG_EXTENSION(SpriteSplitterImageJPanel__uget_imageStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        l_filePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(SpriteSplitterImageJPanel__uget_commonSeps(this))), l_name), jgetf_PNG_EXTENSION(SpriteSplitterImageJPanel__uget_imageStrings(this))));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        l_file = File__new_1(l_filePath);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_isWritten: i64 = ImageIO__s_write_3__hOSO(SpriteSplitterImageJPanel__uget_result(this), jgetf_PNG(SpriteSplitterImageJPanel__uget_imageStrings(this)), l_file);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(SpriteSplitterImageJPanel__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_2eb4e75251da, "File: \0", 6)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_file)), jr_literal(?jls_3a07d0d424cb, " Wrote: \0", 8)), l_isWritten)), this, jgetf_RUN(SpriteSplitterImageJPanel__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+# jclass SpriteSplitterImageJPanel_1 extends Thread
+# jfield SpriteSplitterImageJPanel_1 jouter
+# jouter SpriteSplitterImageJPanel_1 SpriteSplitterImageJPanel
+fun SpriteSplitterImageJPanel_1__clinit() i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_1__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_1__new_1(p_jouter: i64) i64 {
+    var this: i64 = jnew(jcid_SpriteSplitterImageJPanel_1, jsize_SpriteSplitterImageJPanel_1);
+    SpriteSplitterImageJPanel_1__uset_jouter(this, p_jouter);
+    Thread__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel_1__initFields(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_1__m_run_0(this: i64) i64 {
+    var l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    for {
+        var l_spriteSplitterUtil: i64 = SpriteSplitterUtil__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_spriteType: i64 = jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_spriteTypeJComboBox(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_totalFrames: i64 = Integer__s_valueOf_1__hO(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_totalFramesJComboBox(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_totalAnimations: i64 = Integer__s_valueOf_1__hO(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_totalAnimationsJComboBox(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_widthReduction: i64 = Integer__s_valueOf_1__hU(jm_getText_0(SpriteSplitterImageJPanel_1__uget_widthReductionTextField(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_heightReduction: i64 = Integer__s_valueOf_1__hU(jm_getText_0(SpriteSplitterImageJPanel_1__uget_heightReductionTextField(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_increaseWidth: i64 = Integer__s_valueOf_1__hU(jm_getText_0(SpriteSplitterImageJPanel_1__uget_increaseWidthTextField(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_increaseHeight: i64 = Integer__s_valueOf_1__hU(jm_getText_0(SpriteSplitterImageJPanel_1__uget_increaseHeightTextField(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_process_9__hUOOIIIISO(l_spriteSplitterUtil, jm_getImageProcessorInput_0(SpriteSplitterImageJPanel_1__uget_jouter(this)), l_totalFrames, l_totalAnimations, l_widthReduction, l_heightReduction, l_increaseWidth, l_increaseHeight, l_spriteType, SpriteSplitterImageJPanel_1__uget_jouter(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(SpriteSplitterImageJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(SpriteSplitterImageJPanel_1__uget_commonStrings(this)), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+# jclass SpriteSplitterImageJPanel_2 extends JPanel
+# jfield SpriteSplitterImageJPanel_2 jouter
+# jouter SpriteSplitterImageJPanel_2 SpriteSplitterImageJPanel
+fun SpriteSplitterImageJPanel_2__clinit() i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_2__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_2__new_1(p_jouter: i64) i64 {
+    var this: i64 = jnew(jcid_SpriteSplitterImageJPanel_2, jsize_SpriteSplitterImageJPanel_2);
+    SpriteSplitterImageJPanel_2__uset_jouter(this, p_jouter);
+    JPanel__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel_2__initFields(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_2__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    if (jt(jb((SpriteSplitterImageJPanel_2__uget_result(this) != 0)))) {
+        jm_drawImage_6__hUIIUUN(l_graphics, SpriteSplitterImageJPanel_2__uget_result(this), 0, 0, jm_getWidth_1__hN(SpriteSplitterImageJPanel_2__uget_result(this), 0), jm_getHeight_1__hN(SpriteSplitterImageJPanel_2__uget_result(this), 0), 0);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+# jclass SpriteSplitterImageJPanel_3 extends ActionListener
+# jfield SpriteSplitterImageJPanel_3 jouter
+# jouter SpriteSplitterImageJPanel_3 SpriteSplitterImageJPanel
+fun SpriteSplitterImageJPanel_3__clinit() i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_3__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_3__new_1(p_jouter: i64) i64 {
+    var this: i64 = jnew(jcid_SpriteSplitterImageJPanel_3, jsize_SpriteSplitterImageJPanel_3);
+    SpriteSplitterImageJPanel_3__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel_3__initFields(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_3__m_actionPerformed_1__pO(this: i64, p_evt: i64) i64 {
+    var l_evt: i64 = p_evt;
+    SpriteSplitterImageJPanel_3__u_writeOverOriginalJCheckBoxActionPerformed_1__hU(this, l_evt);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+# jclass SpriteSplitterImageJPanel_4 extends ActionListener
+# jfield SpriteSplitterImageJPanel_4 jouter
+# jouter SpriteSplitterImageJPanel_4 SpriteSplitterImageJPanel
+fun SpriteSplitterImageJPanel_4__clinit() i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_4__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_4__new_1(p_jouter: i64) i64 {
+    var this: i64 = jnew(jcid_SpriteSplitterImageJPanel_4, jsize_SpriteSplitterImageJPanel_4);
+    SpriteSplitterImageJPanel_4__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel_4__initFields(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_4__m_actionPerformed_1__pO(this: i64, p_evt: i64) i64 {
+    var l_evt: i64 = p_evt;
+    SpriteSplitterImageJPanel_4__u_widthReductionTextFieldActionPerformed_1__hU(this, l_evt);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+# jclass SpriteSplitterImageJPanel_5 extends ActionListener
+# jfield SpriteSplitterImageJPanel_5 jouter
+# jouter SpriteSplitterImageJPanel_5 SpriteSplitterImageJPanel
+fun SpriteSplitterImageJPanel_5__clinit() i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_5__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_5__new_1(p_jouter: i64) i64 {
+    var this: i64 = jnew(jcid_SpriteSplitterImageJPanel_5, jsize_SpriteSplitterImageJPanel_5);
+    SpriteSplitterImageJPanel_5__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel_5__initFields(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_5__m_actionPerformed_1__pO(this: i64, p_evt: i64) i64 {
+    var l_evt: i64 = p_evt;
+    SpriteSplitterImageJPanel_5__u_generateJButtonActionPerformed_1__hU(this, l_evt);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+# jclass SpriteSplitterImageJPanel_6 extends ActionListener
+# jfield SpriteSplitterImageJPanel_6 jouter
+# jouter SpriteSplitterImageJPanel_6 SpriteSplitterImageJPanel
+fun SpriteSplitterImageJPanel_6__clinit() i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_6__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_6__new_1(p_jouter: i64) i64 {
+    var this: i64 = jnew(jcid_SpriteSplitterImageJPanel_6, jsize_SpriteSplitterImageJPanel_6);
+    SpriteSplitterImageJPanel_6__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel_6__initFields(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_6__m_actionPerformed_1__pO(this: i64, p_evt: i64) i64 {
+    var l_evt: i64 = p_evt;
+    SpriteSplitterImageJPanel_6__u_totalFramesJComboBoxActionPerformed_1__hU(this, l_evt);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+# jclass SpriteSplitterImageJPanel_7 extends ActionListener
+# jfield SpriteSplitterImageJPanel_7 jouter
+# jouter SpriteSplitterImageJPanel_7 SpriteSplitterImageJPanel
+fun SpriteSplitterImageJPanel_7__clinit() i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_7__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_7__new_1(p_jouter: i64) i64 {
+    var this: i64 = jnew(jcid_SpriteSplitterImageJPanel_7, jsize_SpriteSplitterImageJPanel_7);
+    SpriteSplitterImageJPanel_7__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel_7__initFields(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_7__m_actionPerformed_1__pO(this: i64, p_evt: i64) i64 {
+    var l_evt: i64 = p_evt;
+    SpriteSplitterImageJPanel_7__u_totalAnimationsJComboBoxActionPerformed_1__hU(this, l_evt);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+# jclass SpriteSplitterImageJPanel_8 extends ActionListener
+# jfield SpriteSplitterImageJPanel_8 jouter
+# jouter SpriteSplitterImageJPanel_8 SpriteSplitterImageJPanel
+fun SpriteSplitterImageJPanel_8__clinit() i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_8__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_8__new_1(p_jouter: i64) i64 {
+    var this: i64 = jnew(jcid_SpriteSplitterImageJPanel_8, jsize_SpriteSplitterImageJPanel_8);
+    SpriteSplitterImageJPanel_8__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel_8__initFields(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_8__m_actionPerformed_1__pO(this: i64, p_evt: i64) i64 {
+    var l_evt: i64 = p_evt;
+    SpriteSplitterImageJPanel_8__u_spriteTypeJComboBoxActionPerformed_1__hU(this, l_evt);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+# jclass SpriteSplitterImageJPanel_9 extends ActionListener
+# jfield SpriteSplitterImageJPanel_9 jouter
+# jouter SpriteSplitterImageJPanel_9 SpriteSplitterImageJPanel
+fun SpriteSplitterImageJPanel_9__clinit() i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_9__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_9__new_1(p_jouter: i64) i64 {
+    var this: i64 = jnew(jcid_SpriteSplitterImageJPanel_9, jsize_SpriteSplitterImageJPanel_9);
+    SpriteSplitterImageJPanel_9__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteSplitterImageJPanel_9__initFields(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SpriteSplitterImageJPanel_9__m_actionPerformed_1__pO(this: i64, p_evt: i64) i64 {
+    var l_evt: i64 = p_evt;
+    SpriteSplitterImageJPanel_9__u_increaseWidthTextFieldActionPerformed_1__hU(this, l_evt);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_9e790d2cf92e: i64 = 0;
+var jls_3d3b6922a43e: i64 = 0;
+var jls_04f863f42aba: i64 = 0;
+var jls_63cd36196753: i64 = 0;
+var jls_f0b8f635837f: i64 = 0;
+var jls_dfc8646ee7ba: i64 = 0;
+var jls_e8fa66de213b: i64 = 0;
+var jls_970eaf5d6007: i64 = 0;
+var jls_2e0c2996573c: i64 = 0;
+var jls_d97272f69fd3: i64 = 0;
+var jls_2eb4e75251da: i64 = 0;
+var jls_3a07d0d424cb: i64 = 0;
+

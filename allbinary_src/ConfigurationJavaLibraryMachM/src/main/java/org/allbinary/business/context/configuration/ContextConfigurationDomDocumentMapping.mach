@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.configuration
+# jclass ContextConfigurationDomDocumentMapping extends Object implements DomDocumentMappingInterface
+# jfield ContextConfigurationDomDocumentMapping contextConfigurationInterface
+var ContextConfigurationDomDocumentMapping__sinit: i64 = 0;
+fun ContextConfigurationDomDocumentMapping__clinit() i64 {
+    if ((ContextConfigurationDomDocumentMapping__sinit != 0)) {
+        ret 0;
+    }
+    ContextConfigurationDomDocumentMapping__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ContextConfigurationDomDocumentMapping__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ContextConfigurationDomDocumentMapping__init_1(this: i64, p_contextConfigurationInterface: i64) i64 {
+    var l_contextConfigurationInterface: i64 = p_contextConfigurationInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ContextConfigurationDomDocumentMapping__initFields(this);
+    ContextConfigurationDomDocumentMapping__uset_contextConfigurationInterface(this, l_contextConfigurationInterface);
+    ret 0;
+    ret 0;
+}
+fun ContextConfigurationDomDocumentMapping__new_1(p_contextConfigurationInterface: i64) i64 {
+    ContextConfigurationDomDocumentMapping__clinit();
+    var this: i64 = jnew(jcid_ContextConfigurationDomDocumentMapping, jsize_ContextConfigurationDomDocumentMapping);
+    ContextConfigurationDomDocumentMapping__init_1(this, p_contextConfigurationInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ContextConfigurationDomDocumentMapping__m_toXmlDoc_0(this: i64) i64 {
+    var l_document: i64 = DomDocumentHelper__s_create_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_node: i64 = jm_toXmlNode_1__hO(ContextConfigurationView__new_1(ContextConfigurationDomDocumentMapping__uget_contextConfigurationInterface(this)), l_document);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hO(l_document, l_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_document;
+    ret 0;
+    ret 0;
+}
+fun ContextConfigurationDomDocumentMapping__m_toDomDocumentString_0(this: i64) i64 {
+    ret XmlDocumentHelper__s_toString_1__hO(jm_toXmlDoc_0(this));
+    ret 0;
+    ret 0;
+}
+

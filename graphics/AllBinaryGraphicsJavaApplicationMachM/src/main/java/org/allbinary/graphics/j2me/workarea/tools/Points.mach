@@ -1,0 +1,92 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.j2me.workarea.tools
+# jclass Points extends Object implements PointsInterface
+# jfield Points pointVector
+var Points__sinit: i64 = 0;
+fun Points__clinit() i64 {
+    if ((Points__sinit != 0)) {
+        ret 0;
+    }
+    Points__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun Points__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun Points__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Points__initFields(this);
+    Points__uset_pointVector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun Points__new_0() i64 {
+    Points__clinit();
+    var this: i64 = jnew(jcid_Points, jsize_Points);
+    Points__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun Points__m_init_0(this: i64) i64 {
+    jm_clear_0(Points__uget_pointVector(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun Points__m_getPoints_0(this: i64) i64 {
+    ret Points__uget_pointVector(this);
+    ret 0;
+    ret 0;
+}
+fun Points__m_addPoints_1__pO(this: i64, p_vector: i64) i64 {
+    var l_vector: i64 = p_vector;
+    jm_addAll2_1__hO(Points__uget_pointVector(this), l_vector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun Points__m_isValid_0(this: i64) i64 {
+    if (jt(jb((jm_size_0(Points__uget_pointVector(this)) > 1)))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun Points__m_getSize_0(this: i64) i64 {
+    ret jm_size_0(Points__uget_pointVector(this));
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,75 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log.config
+# jclass LogConfigsData extends Object
+# jfield LogConfigsData NAME
+var LogConfigsData__sinit: i64 = 0;
+var LogConfigsData__sv_instance: i64 = 0;
+fun LogConfigsData__sget_instance() i64 {
+    LogConfigsData__clinit();
+    ret LogConfigsData__sv_instance;
+    ret 0;
+}
+fun LogConfigsData__sset_instance(v: i64) i64 {
+    LogConfigsData__clinit();
+    LogConfigsData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun LogConfigsData__clinit() i64 {
+    if ((LogConfigsData__sinit != 0)) {
+        ret 0;
+    }
+    LogConfigsData__sinit = 1;
+    Object__clinit();
+    LogConfigsData__sv_instance = LogConfigsData__new_0();
+    ret 0;
+    ret 0;
+}
+fun LogConfigsData__initFields(this: i64) i64 {
+    LogConfigsData__uset_NAME(this, jr_literal(?jls_0a3371a70035, "LOG_CONFIGS_NAME\0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LogConfigsData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret LogConfigsData__initFields(this);
+    ret 0;
+}
+fun LogConfigsData__new_0() i64 {
+    LogConfigsData__clinit();
+    var this: i64 = jnew(jcid_LogConfigsData, jsize_LogConfigsData);
+    LogConfigsData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LogConfigsData__s_getInstance_0() i64 {
+    LogConfigsData__clinit();
+    ret LogConfigsData__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_0a3371a70035: i64 = 0;
+

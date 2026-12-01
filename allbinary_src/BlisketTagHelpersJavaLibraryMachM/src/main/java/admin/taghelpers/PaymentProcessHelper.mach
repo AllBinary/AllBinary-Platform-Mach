@@ -1,0 +1,67 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass PaymentProcessHelper extends TagHelper
+# jfield PaymentProcessHelper paymentProcessorComponent
+var PaymentProcessHelper__sinit: i64 = 0;
+fun PaymentProcessHelper__clinit() i64 {
+    if ((PaymentProcessHelper__sinit != 0)) {
+        ret 0;
+    }
+    PaymentProcessHelper__sinit = 1;
+    TagHelper__clinit();
+    ret 0;
+    ret 0;
+}
+fun PaymentProcessHelper__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun PaymentProcessHelper__init_2(this: i64, p_propertiesHashMap: i64, p_pageContext: i64) i64 {
+    var l_propertiesHashMap: i64 = p_propertiesHashMap;
+    var l_pageContext: i64 = p_pageContext;
+    TagHelper__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PaymentProcessHelper__initFields(this);
+    var l_transformInfoInterface: i64 = TransformInfoHttpFactory__s_getInstance_2__hOO(l_propertiesHashMap, l_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PaymentProcessHelper__uset_paymentProcessorComponent(this, PaymentProcessorComponent__new_1(l_transformInfoInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PaymentProcessHelper__new_2(p_propertiesHashMap: i64, p_pageContext: i64) i64 {
+    PaymentProcessHelper__clinit();
+    var this: i64 = jnew(jcid_PaymentProcessHelper, jsize_PaymentProcessHelper);
+    PaymentProcessHelper__init_2(this, p_propertiesHashMap, p_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PaymentProcessHelper__m_process_0(this: i64) i64 {
+    ret jm_view_0(PaymentProcessHelper__uget_paymentProcessorComponent(this));
+    ret 0;
+    ret 0;
+}
+

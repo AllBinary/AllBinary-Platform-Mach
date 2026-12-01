@@ -1,0 +1,132 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.pathfinding
+# jclass PathFindingNode extends Object
+# jfield PathFindingNode parent geographicMapCellPosition
+var PathFindingNode__sinit: i64 = 0;
+fun PathFindingNode__clinit() i64 {
+    if ((PathFindingNode__sinit != 0)) {
+        ret 0;
+    }
+    PathFindingNode__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun PathFindingNode__initFields(this: i64) i64 {
+    PathFindingNode__uset_parent(this, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PathFindingNode__uset_geographicMapCellPosition(this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PathFindingNode__init_2(this: i64, p_parent: i64, p_geographicMapCellPosition: i64) i64 {
+    var l_parent: i64 = p_parent;
+    var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PathFindingNode__initFields(this);
+    PathFindingNode__uset_parent(this, l_parent);
+    jm_setGeographicMapCellPositionP_1__hO(this, l_geographicMapCellPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((PathFindingNode__uget_geographicMapCellPosition(this) == SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())))) {
+        jthrow(Exception__new_1(jr_literal(?jls_8d013f1b46e1, "No GeographicMapCellPosition\0", 28)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun PathFindingNode__new_2(p_parent: i64, p_geographicMapCellPosition: i64) i64 {
+    PathFindingNode__clinit();
+    var this: i64 = jnew(jcid_PathFindingNode, jsize_PathFindingNode);
+    PathFindingNode__init_2(this, p_parent, p_geographicMapCellPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PathFindingNode__m_getParentP_0(this: i64) i64 {
+    ret PathFindingNode__uget_parent(this);
+    ret 0;
+    ret 0;
+}
+fun PathFindingNode__m_setGeographicMapCellPositionP_1__pO(this: i64, p_geographicMapCellPosition: i64) i64 {
+    var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    PathFindingNode__uset_geographicMapCellPosition(this, l_geographicMapCellPosition);
+    ret 0;
+    ret 0;
+}
+fun PathFindingNode__m_toString_0(this: i64) i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_classNameOf(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_b328728f4531, " Path: \0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(PathFindingNode__uget_geographicMapCellPosition(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_pathFindingNode: i64 = jm_getParentP_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    for (jt(jb((l_pathFindingNode != 0)))) {
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(jgetf_geographicMapCellPosition(l_pathFindingNode)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_pathFindingNode = jm_getParentP_0(l_pathFindingNode);
+        if ((jexc != 0)) {
+            brk;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_8d013f1b46e1: i64 = 0;
+var jls_b328728f4531: i64 = 0;
+

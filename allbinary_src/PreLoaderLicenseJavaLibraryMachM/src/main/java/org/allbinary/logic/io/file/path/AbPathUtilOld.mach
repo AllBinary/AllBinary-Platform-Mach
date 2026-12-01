@@ -1,0 +1,303 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file.path
+# jclass AbPathUtilOld extends Object
+# jfield AbPathUtilOld logUtil abPathData filePathData
+var AbPathUtilOld__sinit: i64 = 0;
+var AbPathUtilOld__sv_instance: i64 = 0;
+fun AbPathUtilOld__sget_instance() i64 {
+    AbPathUtilOld__clinit();
+    ret AbPathUtilOld__sv_instance;
+    ret 0;
+}
+fun AbPathUtilOld__sset_instance(v: i64) i64 {
+    AbPathUtilOld__clinit();
+    AbPathUtilOld__sv_instance = v;
+    ret v;
+    ret 0;
+}
+var AbPathUtilOld__sv_MIN: i64 = 0;
+fun AbPathUtilOld__sget_MIN() i64 {
+    AbPathUtilOld__clinit();
+    ret AbPathUtilOld__sv_MIN;
+    ret 0;
+}
+fun AbPathUtilOld__sset_MIN(v: i64) i64 {
+    AbPathUtilOld__clinit();
+    AbPathUtilOld__sv_MIN = v;
+    ret v;
+    ret 0;
+}
+fun AbPathUtilOld__clinit() i64 {
+    if ((AbPathUtilOld__sinit != 0)) {
+        ret 0;
+    }
+    AbPathUtilOld__sinit = 1;
+    Object__clinit();
+    AbPathUtilOld__sv_instance = AbPathUtilOld__new_0();
+    AbPathUtilOld__sv_MIN = 4;
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__initFields(this: i64) i64 {
+    AbPathUtilOld__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbPathUtilOld__uset_abPathData(this, AbPathData__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbPathUtilOld__uset_filePathData(this, FilePathData__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__s_getInstance_0() i64 {
+    AbPathUtilOld__clinit();
+    ret AbPathUtilOld__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbPathUtilOld__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__new_0() i64 {
+    AbPathUtilOld__clinit();
+    var this: i64 = jnew(jcid_AbPathUtilOld, jsize_AbPathUtilOld);
+    AbPathUtilOld__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AbPathUtilOld__m_getExtension_1__pO(this: i64, p_abFilePath: i64) i64 {
+    var l_abFilePath: i64 = p_abFilePath;
+    ret jm_getExtension_1__hS(this, jm_toString_0(l_abFilePath));
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__m_getExtension_1__pO(this: i64, p_abPath: i64) i64 {
+    var l_abPath: i64 = p_abPath;
+    ret jm_getExtension_1__hS(this, jm_toString_0(l_abPath));
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__m_getExtension_1__pS(this: i64, p_filePath: i64) i64 {
+    var l_filePath: i64 = p_filePath;
+    if (jt(jb((jm_length_0(l_filePath) < AbPathUtilOld__sget_MIN())))) {
+        jthrow(Exception__new_1(jr_literal(?jls_bc033bb9b136, "Could not be a file path since its less that 4 characters\0", 57)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_beginIndex: i64 = ji((jm_length_0(l_filePath) - AbPathUtilOld__sget_MIN()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_extension: i64 = jm_substring_1__hI(l_filePath, ji((l_beginIndex + 1)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_literal(?jls_a4cb129016a4, "FileExtension: \0", 15), l_extension), this, jr_literal(?jls_112aa7fe5764, "getExtension()\0", 14));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret l_extension;
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__m_getWithoutExtension_1__pO(this: i64, p_abFilePath: i64) i64 {
+    var l_abFilePath: i64 = p_abFilePath;
+    ret jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abFilePath));
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__m_getWithoutExtension_1__pO(this: i64, p_abPath: i64) i64 {
+    var l_abPath: i64 = p_abPath;
+    ret jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abPath));
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__m_getWithoutExtension_1__pS(this: i64, p_filePath: i64) i64 {
+    var l_filePath: i64 = p_filePath;
+    if (jt(jb((jm_length_0(l_filePath) < AbPathUtilOld__sget_MIN())))) {
+        jthrow(Exception__new_1(jr_literal(?jls_bc033bb9b136, "Could not be a file path since its less that 4 characters\0", 57)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_endIndex: i64 = ji((jm_length_0(l_filePath) - AbPathUtilOld__sget_MIN()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_pathWithoutExtension: i64 = jm_substring_2__hII(l_filePath, 0, l_endIndex);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_literal(?jls_6166c96900b1, "FileWithoutExtension: \0", 22), l_pathWithoutExtension), this, jr_literal(?jls_4e79b0d64f65, "getWithoutExtension()\0", 21));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret l_pathWithoutExtension;
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__m_isValid_1__pS(this: i64, p_path: i64) i64 {
+    var l_path: i64 = p_path;
+    if (jt(jm_isValidStart_1__hS(this, l_path))) {
+        if (jt(jm_isValidEnd_1__hS(this, l_path))) {
+            ret 1;
+        }
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__m_isValidStart_1__pS(this: i64, p_path: i64) i64 {
+    var l_path: i64 = p_path;
+    if (jt(jb((jm_charAt_1__hI(l_path, 0) == jgetf_SEPARATORCHAR(AbPathUtilOld__uget_abPathData(this)))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__m_isValidEnd_1__pS(this: i64, p_path: i64) i64 {
+    var l_path: i64 = p_path;
+    if (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_path))) {
+        ret 0;
+    }
+    if (jt(jb((jm_charAt_1__hI(l_path, ji((jm_length_0(l_path) - 1))) == jgetf_SEPARATORCHAR(AbPathUtilOld__uget_abPathData(this)))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__m_adjustStart_1__pS(this: i64, p_path: i64) i64 {
+    var l_path: i64 = p_path;
+    if (jt(jnot(jm_isValidStart_1__hS(this, l_path)))) {
+        l_path = jr_concat(jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)), l_path);
+    }
+    ret l_path;
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__m_adjustEnd_1__pS(this: i64, p_path: i64) i64 {
+    var l_path: i64 = p_path;
+    if (jt(jnot(jm_isValidEnd_1__hS(this, l_path)))) {
+        l_path = jr_concat(l_path, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)));
+    }
+    ret l_path;
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__m_adjust_1__pS(this: i64, p_path: i64) i64 {
+    var l_path: i64 = p_path;
+    if (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_path))) {
+        ret jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this));
+    }
+    if (jt(jb((jm_indexOf_1__hS(l_path, jr_literal(?jls_b9dc82602c22, "\\\0", 1)) >= 0)))) {
+        l_path = String__m_replaceChar_2(l_path, 92, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_abPathData(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret l_path;
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__m_getNameFromPath_1__pS(this: i64, p_categoryPath: i64) i64 {
+    var l_categoryPath: i64 = p_categoryPath;
+    var l_endIndex: i64 = jm_lastIndexOf_1__hS(l_categoryPath, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_endIndex < 0)))) {
+        l_endIndex = String__m_lastIndexOfChar_1(l_categoryPath, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_filePathData(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jb((l_endIndex < 0)))) {
+        ret l_categoryPath;
+    }
+    if (jt(jb((jm_length_0(l_categoryPath) == ji((l_endIndex + 1)))))) {
+        var l_categoryName: i64 = jm_substring_2__hII(l_categoryPath, 0, l_endIndex);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret jm_getNameFromPath_1__hS(this, l_categoryName);
+    } or {
+        var l_categoryName: i64 = jm_substring_1__hI(l_categoryPath, ji((l_endIndex + 1)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret l_categoryName;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbPathUtilOld__m_removeNameFromPath_1__pS(this: i64, p_categoryPath: i64) i64 {
+    var l_categoryPath: i64 = p_categoryPath;
+    var l_endIndex: i64 = jm_lastIndexOf_1__hS(l_categoryPath, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_endIndex < 0)))) {
+        l_endIndex = String__m_lastIndexOfChar_1(l_categoryPath, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_filePathData(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jb((l_endIndex < 0)))) {
+        ret AbPath__s_createAbPath_0();
+    }
+    if (jt(jb((jm_length_0(l_categoryPath) == ji((l_endIndex + 1)))))) {
+        ret jm_removeNameFromPath_1__hS(this, jm_substring_2__hII(l_categoryPath, 0, ji((l_endIndex - 1))));
+    } or {
+        var l_categoryName: i64 = jm_substring_2__hII(l_categoryPath, 0, l_endIndex);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret AbPath__new_2(l_categoryName, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    }
+    ret 0;
+    ret 0;
+}
+var jls_bc033bb9b136: i64 = 0;
+var jls_a4cb129016a4: i64 = 0;
+var jls_112aa7fe5764: i64 = 0;
+var jls_6166c96900b1: i64 = 0;
+var jls_4e79b0d64f65: i64 = 0;
+var jls_b9dc82602c22: i64 = 0;
+

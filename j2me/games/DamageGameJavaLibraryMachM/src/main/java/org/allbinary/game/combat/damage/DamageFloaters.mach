@@ -1,0 +1,74 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.combat.damage
+# jclass DamageFloaters extends Paintable
+var DamageFloaters__sinit: i64 = 0;
+var DamageFloaters__sv_SINGLETON: i64 = 0;
+fun DamageFloaters__sget_SINGLETON() i64 {
+    DamageFloaters__clinit();
+    ret DamageFloaters__sv_SINGLETON;
+    ret 0;
+}
+fun DamageFloaters__sset_SINGLETON(v: i64) i64 {
+    DamageFloaters__clinit();
+    DamageFloaters__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun DamageFloaters__clinit() i64 {
+    if ((DamageFloaters__sinit != 0)) {
+        ret 0;
+    }
+    DamageFloaters__sinit = 1;
+    Paintable__clinit();
+    DamageFloaters__sv_SINGLETON = DamageFloaters__new_0();
+    ret 0;
+    ret 0;
+}
+fun DamageFloaters__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DamageFloaters__init_0(this: i64) i64 {
+    Paintable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret DamageFloaters__initFields(this);
+    ret 0;
+}
+fun DamageFloaters__new_0() i64 {
+    DamageFloaters__clinit();
+    var this: i64 = jnew(jcid_DamageFloaters, jsize_DamageFloaters);
+    DamageFloaters__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DamageFloaters__s_getInstance_0() i64 {
+    DamageFloaters__clinit();
+    ret DamageFloaters__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+fun DamageFloaters__m_add_1__pI(this: i64, p_damage: i64) i64 {
+    var l_damage: i64 = p_damage;
+    ret 0;
+    ret 0;
+}
+

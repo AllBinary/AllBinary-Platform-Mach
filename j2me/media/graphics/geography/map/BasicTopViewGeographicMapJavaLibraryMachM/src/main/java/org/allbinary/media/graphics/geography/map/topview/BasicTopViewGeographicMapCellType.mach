@@ -1,0 +1,191 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.topview
+# jclass BasicTopViewGeographicMapCellType extends Object
+# jfield BasicTopViewGeographicMapCellType logUtil name cost types
+var BasicTopViewGeographicMapCellType__sinit: i64 = 0;
+fun BasicTopViewGeographicMapCellType__clinit() i64 {
+    if ((BasicTopViewGeographicMapCellType__sinit != 0)) {
+        ret 0;
+    }
+    BasicTopViewGeographicMapCellType__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicTopViewGeographicMapCellType__initFields(this: i64) i64 {
+    BasicTopViewGeographicMapCellType__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicTopViewGeographicMapCellType__s_createType_3__pSII(p_name: i64, p_type: i64, p_cost: i64) i64 {
+    BasicTopViewGeographicMapCellType__clinit();
+    var l_name: i64 = p_name;
+    var l_type: i64 = p_type;
+    var l_cost: i64 = p_cost;
+    var l_types: i64 = BasicArrayListS__new_1(1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hI(l_types, l_type);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret BasicTopViewGeographicMapCellType__new_3(l_name, l_types, l_cost);
+    ret 0;
+    ret 0;
+}
+fun BasicTopViewGeographicMapCellType__init_3(this: i64, p_name: i64, p_types: i64, p_cost: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_types: i64 = p_types;
+    var l_cost: i64 = p_cost;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTopViewGeographicMapCellType__initFields(this);
+    var l_size: i64 = jm_size_0(l_types);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_typeArray: i64 = jr_newArray(l_size);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_typeAsInteger: i64 = 0;
+    var l_type: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N68323: u1 = jtrue;
+        for {
+            if ((!jfirst_N68323)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N68323 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_typeAsInteger = (jm_get_1__hI(l_types, l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+            l_type = jm_intValue_0(l_typeAsInteger);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jr_aget(jm_getGeographicMapCellTypeArray_0(GeographicMapCellTypeFactory__s_getInstance_0()), l_type) == 0)))) {
+                RaceTrackGeographicMapCellType__new_4(l_name, l_type, l_cost, 0);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or {
+            }
+            jr_aset(l_typeArray, l_index, l_type);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTopViewGeographicMapCellType__uset_name(this, l_name);
+    BasicTopViewGeographicMapCellType__uset_cost(this, l_cost);
+    BasicTopViewGeographicMapCellType__uset_types(this, l_typeArray);
+    ret 0;
+    ret 0;
+}
+fun BasicTopViewGeographicMapCellType__new_3(p_name: i64, p_types: i64, p_cost: i64) i64 {
+    BasicTopViewGeographicMapCellType__clinit();
+    var this: i64 = jnew(jcid_BasicTopViewGeographicMapCellType, jsize_BasicTopViewGeographicMapCellType);
+    BasicTopViewGeographicMapCellType__init_3(this, p_name, p_types, p_cost);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicTopViewGeographicMapCellType__m_isType_1__pO(this: i64, p_type: i64) i64 {
+    var l_type: i64 = p_type;
+    ret jm_hasType_1__hI(this, jm_getType_0(l_type));
+    ret 0;
+    ret 0;
+}
+fun BasicTopViewGeographicMapCellType__m_hasType_1__pI(this: i64, p_type: i64) i64 {
+    var l_type: i64 = p_type;
+    var l_size: i64 = jr_alen(BasicTopViewGeographicMapCellType__uget_types(this));
+    {
+        var l_index: i64 = 0;
+        var jfirst_N68949: u1 = jtrue;
+        for {
+            if ((!jfirst_N68949)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N68949 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            if (jt(jb((jr_aget(BasicTopViewGeographicMapCellType__uget_types(this), l_index) == l_type)))) {
+                ret 1;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun BasicTopViewGeographicMapCellType__m_getTypes_0(this: i64) i64 {
+    ret BasicTopViewGeographicMapCellType__uget_types(this);
+    ret 0;
+    ret 0;
+}
+fun BasicTopViewGeographicMapCellType__m_toString_0(this: i64) i64 {
+    var l_stringMaker: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jr_alen(BasicTopViewGeographicMapCellType__uget_types(this));
+    {
+        var l_index: i64 = 0;
+        var jfirst_N69276: u1 = jtrue;
+        for {
+            if ((!jfirst_N69276)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N69276 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, jr_aget(BasicTopViewGeographicMapCellType__uget_types(this), l_index)), jgetf_COMMA(CommonSeps__s_getInstance_0()));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringMaker);
+    ret 0;
+    ret 0;
+}
+

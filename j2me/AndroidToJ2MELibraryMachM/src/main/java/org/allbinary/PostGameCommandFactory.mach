@@ -1,0 +1,92 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary
+# jclass PostGameCommandFactory extends Object
+var PostGameCommandFactory__sinit: i64 = 0;
+var PostGameCommandFactory__sv_instance: i64 = 0;
+fun PostGameCommandFactory__sget_instance() i64 {
+    PostGameCommandFactory__clinit();
+    ret PostGameCommandFactory__sv_instance;
+    ret 0;
+}
+fun PostGameCommandFactory__sset_instance(v: i64) i64 {
+    PostGameCommandFactory__clinit();
+    PostGameCommandFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun PostGameCommandFactory__clinit() i64 {
+    if ((PostGameCommandFactory__sinit != 0)) {
+        ret 0;
+    }
+    PostGameCommandFactory__sinit = 1;
+    Object__clinit();
+    PostGameCommandFactory__sv_instance = PostGameCommandFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun PostGameCommandFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun PostGameCommandFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret PostGameCommandFactory__initFields(this);
+    ret 0;
+}
+fun PostGameCommandFactory__new_0() i64 {
+    PostGameCommandFactory__clinit();
+    var this: i64 = jnew(jcid_PostGameCommandFactory, jsize_PostGameCommandFactory);
+    PostGameCommandFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PostGameCommandFactory__s_getInstance_0() i64 {
+    PostGameCommandFactory__clinit();
+    ret PostGameCommandFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun PostGameCommandFactory__m_addCommands_1__pO(this: i64, p_canvas: i64) i64 {
+    var l_canvas: i64 = p_canvas;
+    var l_operatingSystemInterface: i64 = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jnot(jm_isOverScan_0(l_operatingSystemInterface)))) {
+        jm_addCommand_1__hU(l_canvas, jgetf_TOGGLE_KEYBOARD(l_gameCommandsFactory));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

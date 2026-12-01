@@ -1,0 +1,129 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.modules.configuration
+# jclass UserConfiguration extends Object implements UserConfigurationInterface
+# jfield UserConfiguration userEmailConfigurationInterface timeCreated timeLastModified
+var UserConfiguration__sinit: i64 = 0;
+fun UserConfiguration__clinit() i64 {
+    if ((UserConfiguration__sinit != 0)) {
+        ret 0;
+    }
+    UserConfiguration__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun UserConfiguration__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun UserConfiguration__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserConfiguration__initFields(this);
+    UserConfiguration__uset_userEmailConfigurationInterface(this, UserEmailConfiguration__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserConfiguration__uset_timeCreated(this, TimeCreated__new_1(0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserConfiguration__uset_timeLastModified(this, TimeLastModified__new_1(0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserConfiguration__new_0() i64 {
+    UserConfiguration__clinit();
+    var this: i64 = jnew(jcid_UserConfiguration, jsize_UserConfiguration);
+    UserConfiguration__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UserConfiguration__init_1(this: i64, p_hashMap: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserConfiguration__initFields(this);
+    UserConfiguration__uset_userEmailConfigurationInterface(this, UserEmailConfiguration__new_1(l_hashMap));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserConfiguration__uset_timeCreated(this, TimeCreated__new_1(jm_get_1__hS(l_hashMap, jgetf_TIMECREATED(EntryData__s_getInstance_0()))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserConfiguration__uset_timeLastModified(this, TimeLastModified__new_1(jm_get_1__hS(l_hashMap, jgetf_LASTMODIFIED(EntryData__s_getInstance_0()))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserConfiguration__new_1(p_hashMap: i64) i64 {
+    UserConfiguration__clinit();
+    var this: i64 = jnew(jcid_UserConfiguration, jsize_UserConfiguration);
+    UserConfiguration__init_1(this, p_hashMap);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UserConfiguration__m_getUserEmailConfigurationInterface_0(this: i64) i64 {
+    ret UserConfiguration__uget_userEmailConfigurationInterface(this);
+    ret 0;
+    ret 0;
+}
+fun UserConfiguration__m_setUserEmailConfigurationInterface_1__pO(this: i64, p_userEmailConfigurationInterface: i64) i64 {
+    var l_userEmailConfigurationInterface: i64 = p_userEmailConfigurationInterface;
+    UserConfiguration__uset_userEmailConfigurationInterface(this, l_userEmailConfigurationInterface);
+    ret 0;
+    ret 0;
+}
+fun UserConfiguration__m_getTimeCreated_0(this: i64) i64 {
+    ret UserConfiguration__uget_timeCreated(this);
+    ret 0;
+    ret 0;
+}
+fun UserConfiguration__m_getTimeLastModified_0(this: i64) i64 {
+    ret UserConfiguration__uget_timeLastModified(this);
+    ret 0;
+    ret 0;
+}
+fun UserConfiguration__m_setTimeCreated_1__pO(this: i64, p_timeCreated: i64) i64 {
+    var l_timeCreated: i64 = p_timeCreated;
+    UserConfiguration__uset_timeCreated(this, l_timeCreated);
+    ret 0;
+    ret 0;
+}
+fun UserConfiguration__m_setTimeLastModified_1__pO(this: i64, p_timeLastModified: i64) i64 {
+    var l_timeLastModified: i64 = p_timeLastModified;
+    UserConfiguration__uset_timeLastModified(this, l_timeLastModified);
+    ret 0;
+    ret 0;
+}
+

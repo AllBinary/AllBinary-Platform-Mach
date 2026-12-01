@@ -1,0 +1,172 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.game
+# jclass HitPointGameObject extends MeteredGameObject implements HitPointGameObjectInterface
+# jfield HitPointGameObject damaged closeDeath HP_LABEL IS_DAMAGED_LABEL IS_CLOSE_DEATH_LABEL
+var HitPointGameObject__sinit: i64 = 0;
+fun HitPointGameObject__clinit() i64 {
+    if ((HitPointGameObject__sinit != 0)) {
+        ret 0;
+    }
+    HitPointGameObject__sinit = 1;
+    MeteredGameObject__clinit();
+    ret 0;
+    ret 0;
+}
+fun HitPointGameObject__initFields(this: i64) i64 {
+    HitPointGameObject__uset_damaged(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HitPointGameObject__uset_closeDeath(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HitPointGameObject__uset_HP_LABEL(this, jr_literal(?jls_41786f3f0485, "HP: \0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HitPointGameObject__uset_IS_DAMAGED_LABEL(this, jr_literal(?jls_185ee6f48084, "isDamaged: \0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HitPointGameObject__uset_IS_CLOSE_DEATH_LABEL(this, jr_literal(?jls_23c164cdf9a4, "isCloseDeath: \0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HitPointGameObject__init_4(this: i64, p_bufferedImage: i64, p_minX: i64, p_maxX: i64, p_y: i64) i64 {
+    var l_bufferedImage: i64 = p_bufferedImage;
+    var l_minX: i64 = p_minX;
+    var l_maxX: i64 = p_maxX;
+    var l_y: i64 = p_y;
+    MeteredGameObject__init_4(this, l_bufferedImage, l_minX, l_maxX, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HitPointGameObject__initFields(this);
+    if (jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(l_bufferedImage) - 1))))) < jf(jd(1.0)))))) {
+        jm_setDamaged_1__hZ(this, 1);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        jm_setDamaged_1__hZ(this, 0);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(l_bufferedImage) - 1))))) > jf(jd(0.25)))))) {
+        HitPointGameObject__uset_closeDeath(this, 0);
+    } or {
+        HitPointGameObject__uset_closeDeath(this, 1);
+    }
+    ret 0;
+    ret 0;
+}
+fun HitPointGameObject__new_4(p_bufferedImage: i64, p_minX: i64, p_maxX: i64, p_y: i64) i64 {
+    HitPointGameObject__clinit();
+    var this: i64 = jnew(jcid_HitPointGameObject, jsize_HitPointGameObject);
+    HitPointGameObject__init_4(this, p_bufferedImage, p_minX, p_maxX, p_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun HitPointGameObject__m_isMoreThan_1__pD(this: i64, p_aFloat: i64) i64 {
+    var l_aFloat: i64 = p_aFloat;
+    if (jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(jm_getRatios_0(this)) - 1))))) > jf(l_aFloat))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HitPointGameObject__m_isCloseDeath_0(this: i64) i64 {
+    ret HitPointGameObject__uget_closeDeath(this);
+    ret 0;
+    ret 0;
+}
+fun HitPointGameObject__m_setCloseDeath_1__pZ(this: i64, p_closeDeath: i64) i64 {
+    var l_closeDeath: i64 = p_closeDeath;
+    HitPointGameObject__uset_closeDeath(this, l_closeDeath);
+    ret 0;
+    ret 0;
+}
+fun HitPointGameObject__m_isDamaged_0(this: i64) i64 {
+    ret HitPointGameObject__uget_damaged(this);
+    ret 0;
+    ret 0;
+}
+fun HitPointGameObject__m_setDamaged_1__pZ(this: i64, p_damaged: i64) i64 {
+    var l_damaged: i64 = p_damaged;
+    HitPointGameObject__uset_damaged(this, l_damaged);
+    ret 0;
+    ret 0;
+}
+fun HitPointGameObject__m_toString_0(this: i64) i64 {
+    var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, HitPointGameObject__uget_HP_LABEL(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, MeteredGameObject__m_toString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, HitPointGameObject__uget_IS_DAMAGED_LABEL(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isDamaged_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, HitPointGameObject__uget_IS_CLOSE_DEATH_LABEL(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isCloseDeath_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_41786f3f0485: i64 = 0;
+var jls_185ee6f48084: i64 = 0;
+var jls_23c164cdf9a4: i64 = 0;
+

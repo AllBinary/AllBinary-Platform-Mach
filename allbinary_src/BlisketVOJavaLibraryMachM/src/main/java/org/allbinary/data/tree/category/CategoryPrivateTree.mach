@@ -1,0 +1,130 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tree.category
+# jclass CategoryPrivateTree extends Object
+# jfield CategoryPrivateTree logUtil categoryFactoryInterface
+var CategoryPrivateTree__sinit: i64 = 0;
+fun CategoryPrivateTree__clinit() i64 {
+    if ((CategoryPrivateTree__sinit != 0)) {
+        ret 0;
+    }
+    CategoryPrivateTree__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun CategoryPrivateTree__initFields(this: i64) i64 {
+    CategoryPrivateTree__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CategoryPrivateTree__init_1(this: i64, p_categoryFactoryInterface: i64) i64 {
+    var l_categoryFactoryInterface: i64 = p_categoryFactoryInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CategoryPrivateTree__initFields(this);
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())))) {
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_literal(?jls_97e712b6631a, "CategoryPrivateTree(CategoryFactoryInterface categoryFactoryInterface)\0", 70));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    CategoryPrivateTree__uset_categoryFactoryInterface(this, l_categoryFactoryInterface);
+    ret 0;
+    ret 0;
+}
+fun CategoryPrivateTree__new_1(p_categoryFactoryInterface: i64) i64 {
+    CategoryPrivateTree__clinit();
+    var this: i64 = jnew(jcid_CategoryPrivateTree, jsize_CategoryPrivateTree);
+    CategoryPrivateTree__init_1(this, p_categoryFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CategoryPrivateTree__m_save_1__pO(this: i64, p_categoryInterface: i64) i64 {
+    var l_categoryInterface: i64 = p_categoryInterface;
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jr_concat(jr_literal(?jls_5ec49d722edf, "Saving Category File: \0", 22), jr_strOf(jm_getFilePath_0(l_categoryInterface))), this, jr_literal(?jls_4eadf80e0926, "save()\0", 6));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_document: i64 = jm_toXmlDoc_0(CategoryComponent__new_1(l_categoryInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_cryptFileWriter: i64 = CryptFileWriter__new_2(jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(CategoryData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_write_2__hUO(l_cryptFileWriter, jm_getFilePath_0(l_categoryInterface), l_document);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jr_literal(?jls_26e6ee24a3ad, "end\0", 3), this, jr_literal(?jls_4eadf80e0926, "save()\0", 6));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun CategoryPrivateTree__m_delete_1__pO(this: i64, p_categoryInterface: i64) i64 {
+    var l_categoryInterface: i64 = p_categoryInterface;
+    if (jt(jm_isLeaf_0(l_categoryInterface))) {
+        var l_categoryFile: i64 = AbFile__s_createAbFileFromAbPath_1__hU(jm_getFilePath_0(l_categoryInterface));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jm_delete_0(l_categoryFile))) {
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+                jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jr_concat(jr_literal(?jls_48d3b17b0a78, "Removed: \0", 9), jr_strOf(jm_getFilePath_0(l_categoryInterface))), this, jr_literal(?jls_206220d0ddbb, "delete(CategoryInterface)\0", 25));
+                if ((jexc != 0)) {
+                    ret 0;
+                }
+            }
+        }
+    } or {
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jr_literal(?jls_083adc1603ae, "Not a leaf unable to remove\0", 27), this, jr_literal(?jls_206220d0ddbb, "delete(CategoryInterface)\0", 25));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_97e712b6631a: i64 = 0;
+var jls_5ec49d722edf: i64 = 0;
+var jls_4eadf80e0926: i64 = 0;
+var jls_26e6ee24a3ad: i64 = 0;
+var jls_48d3b17b0a78: i64 = 0;
+var jls_206220d0ddbb: i64 = 0;
+var jls_083adc1603ae: i64 = 0;
+

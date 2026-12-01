@@ -1,0 +1,63 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form
+# jclass ScrollSelectionFormVericalDx extends ItemIndexDx
+# jfield ScrollSelectionFormVericalDx scrollSelectionForm
+var ScrollSelectionFormVericalDx__sinit: i64 = 0;
+fun ScrollSelectionFormVericalDx__clinit() i64 {
+    if ((ScrollSelectionFormVericalDx__sinit != 0)) {
+        ret 0;
+    }
+    ScrollSelectionFormVericalDx__sinit = 1;
+    ItemIndexDx__clinit();
+    ret 0;
+    ret 0;
+}
+fun ScrollSelectionFormVericalDx__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ScrollSelectionFormVericalDx__init_1(this: i64, p_scrollSelectionForm: i64) i64 {
+    var l_scrollSelectionForm: i64 = p_scrollSelectionForm;
+    ItemIndexDx__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ScrollSelectionFormVericalDx__initFields(this);
+    ScrollSelectionFormVericalDx__uset_scrollSelectionForm(this, l_scrollSelectionForm);
+    ret 0;
+    ret 0;
+}
+fun ScrollSelectionFormVericalDx__new_1(p_scrollSelectionForm: i64) i64 {
+    ScrollSelectionFormVericalDx__clinit();
+    var this: i64 = jnew(jcid_ScrollSelectionFormVericalDx, jsize_ScrollSelectionFormVericalDx);
+    ScrollSelectionFormVericalDx__init_1(this, p_scrollSelectionForm);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ScrollSelectionFormVericalDx__m_getDx_4__pIOII(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 {
+    var l_index: i64 = p_index;
+    var l_item: i64 = p_item;
+    var l_dx: i64 = p_dx;
+    var l_dy: i64 = p_dy;
+    ret jm_getSelectedIndexForPointVerticalDx_4__hIOII(ScrollSelectionFormVericalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy);
+    ret 0;
+    ret 0;
+}
+

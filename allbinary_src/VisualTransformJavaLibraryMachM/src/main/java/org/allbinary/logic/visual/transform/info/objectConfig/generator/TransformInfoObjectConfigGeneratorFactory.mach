@@ -1,0 +1,106 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info.objectConfig.generator
+# jclass TransformInfoObjectConfigGeneratorFactory extends Object implements TransformInfoObjectConfigGeneratorFactoryInterface
+# jfield TransformInfoObjectConfigGeneratorFactory logUtil
+var TransformInfoObjectConfigGeneratorFactory__sinit: i64 = 0;
+var TransformInfoObjectConfigGeneratorFactory__sv_instance: i64 = 0;
+fun TransformInfoObjectConfigGeneratorFactory__sget_instance() i64 {
+    TransformInfoObjectConfigGeneratorFactory__clinit();
+    ret TransformInfoObjectConfigGeneratorFactory__sv_instance;
+    ret 0;
+}
+fun TransformInfoObjectConfigGeneratorFactory__sset_instance(v: i64) i64 {
+    TransformInfoObjectConfigGeneratorFactory__clinit();
+    TransformInfoObjectConfigGeneratorFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TransformInfoObjectConfigGeneratorFactory__clinit() i64 {
+    if ((TransformInfoObjectConfigGeneratorFactory__sinit != 0)) {
+        ret 0;
+    }
+    TransformInfoObjectConfigGeneratorFactory__sinit = 1;
+    Object__clinit();
+    TransformInfoObjectConfigGeneratorFactory__sv_instance = TransformInfoObjectConfigGeneratorFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun TransformInfoObjectConfigGeneratorFactory__initFields(this: i64) i64 {
+    TransformInfoObjectConfigGeneratorFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformInfoObjectConfigGeneratorFactory__s_getInstance_0() i64 {
+    TransformInfoObjectConfigGeneratorFactory__clinit();
+    ret TransformInfoObjectConfigGeneratorFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TransformInfoObjectConfigGeneratorFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfoObjectConfigGeneratorFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TransformInfoObjectConfigGeneratorFactory__new_0() i64 {
+    TransformInfoObjectConfigGeneratorFactory__clinit();
+    var this: i64 = jnew(jcid_TransformInfoObjectConfigGeneratorFactory, jsize_TransformInfoObjectConfigGeneratorFactory);
+    TransformInfoObjectConfigGeneratorFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    var l_type: i64 = jm_getOutputTypeName_0(jm_getObjectConfigInterface_0(l_transformInfoInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_putF_3__hSOS(TransformInfoObjectConfigGeneratorFactory__uget_logUtil(this), jr_concat(jr_literal(?jls_cdc4adb80180, "Generating Instance for type: \0", 30), l_type), this, jgetf_GET_INSTANCE(l_commonStrings));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jb((jt(jb((jt(jb((l_type == 0))) || jt(jb((jm_compareTo_1__hS(l_type, jgetf_RESPONSE(InputOutputTypeData__s_getInstance_0())) == 0)))))) || jt(jm_isChild_0(l_transformInfoInterface)))))) {
+        ret BasicGenerator__new_0();
+    } or (jt(jb((jm_compareTo_1__hU(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) == 0)))) {
+        ret StoreFileGenerator__new_1(l_transformInfoInterface);
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_7013810741a1, "No Such TransformInfoObjectConfigGenerator Type\0", 47)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_cdc4adb80180: i64 = 0;
+var jls_7013810741a1: i64 = 0;
+

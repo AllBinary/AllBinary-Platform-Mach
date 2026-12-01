@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.opengles
+# jclass OpenGLImageCacheFactory extends Object
+var OpenGLImageCacheFactory__sinit: i64 = 0;
+var OpenGLImageCacheFactory__sv_IMAGE_CACHE: i64 = 0;
+fun OpenGLImageCacheFactory__sget_IMAGE_CACHE() i64 {
+    OpenGLImageCacheFactory__clinit();
+    ret OpenGLImageCacheFactory__sv_IMAGE_CACHE;
+    ret 0;
+}
+fun OpenGLImageCacheFactory__sset_IMAGE_CACHE(v: i64) i64 {
+    OpenGLImageCacheFactory__clinit();
+    OpenGLImageCacheFactory__sv_IMAGE_CACHE = v;
+    ret v;
+    ret 0;
+}
+fun OpenGLImageCacheFactory__clinit() i64 {
+    if ((OpenGLImageCacheFactory__sinit != 0)) {
+        ret 0;
+    }
+    OpenGLImageCacheFactory__sinit = 1;
+    Object__clinit();
+    OpenGLImageCacheFactory__sv_IMAGE_CACHE = ImageCache__sget_NULL_IMAGE_CACHE();
+    ret 0;
+    ret 0;
+}
+fun OpenGLImageCacheFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun OpenGLImageCacheFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret OpenGLImageCacheFactory__initFields(this);
+    ret 0;
+}
+fun OpenGLImageCacheFactory__new_0() i64 {
+    OpenGLImageCacheFactory__clinit();
+    var this: i64 = jnew(jcid_OpenGLImageCacheFactory, jsize_OpenGLImageCacheFactory);
+    OpenGLImageCacheFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OpenGLImageCacheFactory__s_getInstance_0() i64 {
+    OpenGLImageCacheFactory__clinit();
+    ret OpenGLImageCacheFactory__sget_IMAGE_CACHE();
+    ret 0;
+    ret 0;
+}
+fun OpenGLImageCacheFactory__s_init_0() i64 {
+    OpenGLImageCacheFactory__clinit();
+    if (jt(jb((OpenGLImageCacheFactory__sget_IMAGE_CACHE() == 0)))) {
+    }
+    ret 0;
+    ret 0;
+}
+

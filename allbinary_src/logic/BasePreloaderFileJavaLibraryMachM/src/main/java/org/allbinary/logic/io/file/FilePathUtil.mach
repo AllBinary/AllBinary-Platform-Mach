@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass FilePathUtil extends Object
+var FilePathUtil__sinit: i64 = 0;
+fun FilePathUtil__clinit() i64 {
+    if ((FilePathUtil__sinit != 0)) {
+        ret 0;
+    }
+    FilePathUtil__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun FilePathUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun FilePathUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FilePathUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun FilePathUtil__new_0() i64 {
+    FilePathUtil__clinit();
+    var this: i64 = jnew(jcid_FilePathUtil, jsize_FilePathUtil);
+    FilePathUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun FilePathUtil__s_adjust_1__pS(p_path: i64) i64 {
+    FilePathUtil__clinit();
+    var l_path: i64 = p_path;
+    var l_abPathData: i64 = AbPathData__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_filePathData: i64 = FilePathData__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_path))) {
+        ret jgetf_PATH_START(l_filePathData);
+    }
+    l_path = String__m_replaceChar_2(l_path, jgetf_SEPARATORCHAR(l_abPathData), jgetf_SEPARATORCHAR(l_filePathData));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_path;
+    ret 0;
+    ret 0;
+}
+

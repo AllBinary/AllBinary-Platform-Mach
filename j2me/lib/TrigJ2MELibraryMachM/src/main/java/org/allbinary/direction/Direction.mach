@@ -1,0 +1,140 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.direction
+# jclass Direction extends Object
+# jfield Direction name otherName value frameFactor
+var Direction__sinit: i64 = 0;
+var Direction__sv_directionArray: i64 = 0;
+fun Direction__sget_directionArray() i64 {
+    Direction__clinit();
+    ret Direction__sv_directionArray;
+    ret 0;
+}
+fun Direction__sset_directionArray(v: i64) i64 {
+    Direction__clinit();
+    Direction__sv_directionArray = v;
+    ret v;
+    ret 0;
+}
+fun Direction__clinit() i64 {
+    if ((Direction__sinit != 0)) {
+        ret 0;
+    }
+    Direction__sinit = 1;
+    Object__clinit();
+    Direction__sv_directionArray = jr_newArray(13);
+    ret 0;
+    ret 0;
+}
+fun Direction__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun Direction__init_4(this: i64, p_name: i64, p_otherName: i64, p_value: i64, p_frameFactor: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_otherName: i64 = p_otherName;
+    var l_value: i64 = p_value;
+    var l_frameFactor: i64 = p_frameFactor;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Direction__initFields(this);
+    Direction__uset_name(this, l_name);
+    Direction__uset_otherName(this, l_otherName);
+    Direction__uset_value(this, l_value);
+    Direction__uset_frameFactor(this, l_frameFactor);
+    jr_aset(Direction__sget_directionArray(), l_value, this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun Direction__new_4(p_name: i64, p_otherName: i64, p_value: i64, p_frameFactor: i64) i64 {
+    Direction__clinit();
+    var this: i64 = jnew(jcid_Direction, jsize_Direction);
+    Direction__init_4(this, p_name, p_otherName, p_value, p_frameFactor);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun Direction__s_getInstance_1__pI(p_direction: i64) i64 {
+    Direction__clinit();
+    var l_direction: i64 = p_direction;
+    ret jr_aget(Direction__sget_directionArray(), l_direction);
+    ret 0;
+    ret 0;
+}
+fun Direction__m_getValue_0(this: i64) i64 {
+    ret Direction__uget_value(this);
+    ret 0;
+    ret 0;
+}
+fun Direction__m_getFrameFactor_0(this: i64) i64 {
+    ret Direction__uget_frameFactor(this);
+    ret 0;
+    ret 0;
+}
+fun Direction__m_getOtherName_0(this: i64) i64 {
+    ret Direction__uget_otherName(this);
+    ret 0;
+    ret 0;
+}
+fun Direction__m_getName_0(this: i64) i64 {
+    ret Direction__uget_name(this);
+    ret 0;
+    ret 0;
+}
+fun Direction__m_toString_0(this: i64) i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_4c83a94e6f03, "Direction: \0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_bf9148e1e2ae, " Or: \0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getOtherName_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_c2445330de00, " Value: \0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, Direction__uget_value(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_4c83a94e6f03: i64 = 0;
+var jls_bf9148e1e2ae: i64 = 0;
+var jls_c2445330de00: i64 = 0;
+

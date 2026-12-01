@@ -1,0 +1,55 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles
+# jclass NullOpenGLProcessorFactory extends Object
+var NullOpenGLProcessorFactory__sinit: i64 = 0;
+var NullOpenGLProcessorFactory__sv_instance: i64 = 0;
+fun NullOpenGLProcessorFactory__sget_instance() i64 {
+    NullOpenGLProcessorFactory__clinit();
+    ret NullOpenGLProcessorFactory__sv_instance;
+    ret 0;
+}
+fun NullOpenGLProcessorFactory__sset_instance(v: i64) i64 {
+    NullOpenGLProcessorFactory__clinit();
+    NullOpenGLProcessorFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun NullOpenGLProcessorFactory__clinit() i64 {
+    if ((NullOpenGLProcessorFactory__sinit != 0)) {
+        ret 0;
+    }
+    NullOpenGLProcessorFactory__sinit = 1;
+    Object__clinit();
+    NullOpenGLProcessorFactory__sv_instance = OpenGLProcessor__new_0();
+    ret 0;
+    ret 0;
+}
+fun NullOpenGLProcessorFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun NullOpenGLProcessorFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret NullOpenGLProcessorFactory__initFields(this);
+    ret 0;
+}
+fun NullOpenGLProcessorFactory__new_0() i64 {
+    NullOpenGLProcessorFactory__clinit();
+    var this: i64 = jnew(jcid_NullOpenGLProcessorFactory, jsize_NullOpenGLProcessorFactory);
+    NullOpenGLProcessorFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun NullOpenGLProcessorFactory__s_getInstance_0() i64 {
+    NullOpenGLProcessorFactory__clinit();
+    ret NullOpenGLProcessorFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,193 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageCopyUtil extends Object
+# jfield ImageCopyUtil logUtil commonStrings imageCreationUtil anchor gameFeatureFactory features NO_COPY
+var ImageCopyUtil__sinit: i64 = 0;
+var ImageCopyUtil__sv_instance: i64 = 0;
+fun ImageCopyUtil__sget_instance() i64 {
+    ImageCopyUtil__clinit();
+    ret ImageCopyUtil__sv_instance;
+    ret 0;
+}
+fun ImageCopyUtil__sset_instance(v: i64) i64 {
+    ImageCopyUtil__clinit();
+    ImageCopyUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ImageCopyUtil__clinit() i64 {
+    if ((ImageCopyUtil__sinit != 0)) {
+        ret 0;
+    }
+    ImageCopyUtil__sinit = 1;
+    Object__clinit();
+    ImageCopyUtil__sv_instance = ImageCopyUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun ImageCopyUtil__initFields(this: i64) i64 {
+    ImageCopyUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageCopyUtil__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageCopyUtil__uset_imageCreationUtil(this, ImageCreationUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageCopyUtil__uset_anchor(this, Anchor__sget_TOP_LEFT());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageCopyUtil__uset_gameFeatureFactory(this, GameFeatureFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageCopyUtil__uset_features(this, Features__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageCopyUtil__uset_NO_COPY(this, jr_literal(?jls_48f9bf7ef799, "J2ME does not need to copy images after initial loading\0", 55));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ImageCopyUtil__s_getInstance_0() i64 {
+    ImageCopyUtil__clinit();
+    ret ImageCopyUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ImageCopyUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageCopyUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ImageCopyUtil__new_0() i64 {
+    ImageCopyUtil__clinit();
+    var this: i64 = jnew(jcid_ImageCopyUtil, jsize_ImageCopyUtil);
+    ImageCopyUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ImageCopyUtil__m_createImageForRotation_1__pO(this: i64, p_originalImage: i64) i64 {
+    var l_originalImage: i64 = p_originalImage;
+    ret jm_createImage_1__hO(this, l_originalImage);
+    ret 0;
+    ret 0;
+}
+fun ImageCopyUtil__m_createImage_1__pO(this: i64, p_originalImage: i64) i64 {
+    var l_originalImage: i64 = p_originalImage;
+    if (jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this)))))) {
+        jm_put_4__hSOSO(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret l_originalImage;
+    }
+    var l_image: i64 = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_isMutable_0(l_image))) {
+        jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret l_image;
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_3893f7392ea9, "Not Mutable\0", 11)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p_canvasScale: i64, p_resize: i64) i64 {
+    var l_originalImage: i64 = p_originalImage;
+    var l_canvasScale: i64 = p_canvasScale;
+    var l_resize: i64 = p_resize;
+    if (jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this)))))) {
+        jm_put_4__hSOSO(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret l_originalImage;
+    }
+    var l_newWidth: i64 = jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getWidth_0(l_originalImage)))) * jf(l_canvasScale))))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_newHeight: i64 = jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getHeight_0(l_originalImage)))) * jf(l_canvasScale))))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(l_resize)) {
+        if (jt(jb((l_newWidth < l_newHeight)))) {
+            l_newWidth = l_newHeight;
+        }
+        if (jt(jb((l_newHeight < l_newWidth)))) {
+            l_newHeight = l_newWidth;
+        }
+    }
+    var l_image: i64 = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), l_newWidth, l_newHeight);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_isMutable_0(l_image))) {
+        var l_halfWidthDelta: i64 = jidiv((ji((l_newWidth - jm_getWidth_0(l_originalImage)))), 2);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_halfHeightDelta: i64 = jidiv((ji((l_newHeight - jm_getHeight_0(l_originalImage)))), 2);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_graphics: i64 = jm_getGraphics_0(l_image);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret l_image;
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_3893f7392ea9, "Not Mutable\0", 11)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_48f9bf7ef799: i64 = 0;
+var jls_3893f7392ea9: i64 = 0;
+

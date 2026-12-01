@@ -1,0 +1,71 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass GameYouLoseSound extends CompositeSound
+var GameYouLoseSound__sinit: i64 = 0;
+var GameYouLoseSound__sv_soundInterface: i64 = 0;
+fun GameYouLoseSound__sget_soundInterface() i64 {
+    GameYouLoseSound__clinit();
+    ret GameYouLoseSound__sv_soundInterface;
+    ret 0;
+}
+fun GameYouLoseSound__sset_soundInterface(v: i64) i64 {
+    GameYouLoseSound__clinit();
+    GameYouLoseSound__sv_soundInterface = v;
+    ret v;
+    ret 0;
+}
+fun GameYouLoseSound__clinit() i64 {
+    if ((GameYouLoseSound__sinit != 0)) {
+        ret 0;
+    }
+    GameYouLoseSound__sinit = 1;
+    CompositeSound__clinit();
+    GameYouLoseSound__sv_soundInterface = GameYouLoseSound__new_0();
+    ret 0;
+    ret 0;
+}
+fun GameYouLoseSound__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GameYouLoseSound__init_0(this: i64) i64 {
+    CompositeSound__init_1(this, jr_literal(?jls_695b26bb4a98, "resource:/wav/youlose.wav\0", 25));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameYouLoseSound__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GameYouLoseSound__new_0() i64 {
+    GameYouLoseSound__clinit();
+    var this: i64 = jnew(jcid_GameYouLoseSound, jsize_GameYouLoseSound);
+    GameYouLoseSound__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GameYouLoseSound__s_getInstance_0() i64 {
+    GameYouLoseSound__clinit();
+    ret GameYouLoseSound__sget_soundInterface();
+    ret 0;
+    ret 0;
+}
+var jls_695b26bb4a98: i64 = 0;
+

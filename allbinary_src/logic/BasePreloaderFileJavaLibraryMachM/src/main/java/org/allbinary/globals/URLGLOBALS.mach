@@ -1,0 +1,94 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.globals
+# jclass URLGLOBALS extends Object
+var URLGLOBALS__sinit: i64 = 0;
+var URLGLOBALS__sv_urlGlobalsInterface: i64 = 0;
+fun URLGLOBALS__sget_urlGlobalsInterface() i64 {
+    URLGLOBALS__clinit();
+    ret URLGLOBALS__sv_urlGlobalsInterface;
+    ret 0;
+}
+fun URLGLOBALS__sset_urlGlobalsInterface(v: i64) i64 {
+    URLGLOBALS__clinit();
+    URLGLOBALS__sv_urlGlobalsInterface = v;
+    ret v;
+    ret 0;
+}
+fun URLGLOBALS__clinit() i64 {
+    if ((URLGLOBALS__sinit != 0)) {
+        ret 0;
+    }
+    URLGLOBALS__sinit = 1;
+    Object__clinit();
+    URLGLOBALS__sv_urlGlobalsInterface = AppUrlGlobals__sget_NULL_APP_URL_GLOBALS();
+    ret 0;
+    ret 0;
+}
+fun URLGLOBALS__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun URLGLOBALS__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret URLGLOBALS__initFields(this);
+    ret 0;
+}
+fun URLGLOBALS__new_0() i64 {
+    URLGLOBALS__clinit();
+    var this: i64 = jnew(jcid_URLGLOBALS, jsize_URLGLOBALS);
+    URLGLOBALS__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun URLGLOBALS__s_init_1__pO(p_urlGlobalsInterface: i64) i64 {
+    URLGLOBALS__clinit();
+    var l_urlGlobalsInterface: i64 = p_urlGlobalsInterface;
+    URLGLOBALS__sset_urlGlobalsInterface(l_urlGlobalsInterface);
+    ret 0;
+    ret 0;
+}
+fun URLGLOBALS__s_isTestingMode_0() i64 {
+    URLGLOBALS__clinit();
+    ret jm_isTestingMode_0(URLGLOBALS__sget_urlGlobalsInterface());
+    ret 0;
+    ret 0;
+}
+fun URLGLOBALS__s_getWebappPath_0() i64 {
+    URLGLOBALS__clinit();
+    ret jm_getWebappPath_0(URLGLOBALS__sget_urlGlobalsInterface());
+    ret 0;
+    ret 0;
+}
+fun URLGLOBALS__s_getTestHtmlPath_0() i64 {
+    URLGLOBALS__clinit();
+    ret jm_getTestHtmlPath_0(URLGLOBALS__sget_urlGlobalsInterface());
+    ret 0;
+    ret 0;
+}
+fun URLGLOBALS__s_getMainPath_0() i64 {
+    URLGLOBALS__clinit();
+    ret jm_getMainPath_0(URLGLOBALS__sget_urlGlobalsInterface());
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,130 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.gateway.transaction
+# jclass PaymentTransactionInterfaceFactory extends Object
+# jfield PaymentTransactionInterfaceFactory logUtil
+var PaymentTransactionInterfaceFactory__sinit: i64 = 0;
+var PaymentTransactionInterfaceFactory__sv_instance: i64 = 0;
+fun PaymentTransactionInterfaceFactory__sget_instance() i64 {
+    PaymentTransactionInterfaceFactory__clinit();
+    ret PaymentTransactionInterfaceFactory__sv_instance;
+    ret 0;
+}
+fun PaymentTransactionInterfaceFactory__sset_instance(v: i64) i64 {
+    PaymentTransactionInterfaceFactory__clinit();
+    PaymentTransactionInterfaceFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun PaymentTransactionInterfaceFactory__clinit() i64 {
+    if ((PaymentTransactionInterfaceFactory__sinit != 0)) {
+        ret 0;
+    }
+    PaymentTransactionInterfaceFactory__sinit = 1;
+    Object__clinit();
+    PaymentTransactionInterfaceFactory__sv_instance = PaymentTransactionInterfaceFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun PaymentTransactionInterfaceFactory__initFields(this: i64) i64 {
+    PaymentTransactionInterfaceFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PaymentTransactionInterfaceFactory__s_getInstance_0() i64 {
+    PaymentTransactionInterfaceFactory__clinit();
+    ret PaymentTransactionInterfaceFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun PaymentTransactionInterfaceFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PaymentTransactionInterfaceFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun PaymentTransactionInterfaceFactory__new_0() i64 {
+    PaymentTransactionInterfaceFactory__clinit();
+    var this: i64 = jnew(jcid_PaymentTransactionInterfaceFactory, jsize_PaymentTransactionInterfaceFactory);
+    PaymentTransactionInterfaceFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PaymentTransactionInterfaceFactory__m_getInstance_1__pO(this: i64, p_orderReview: i64) i64 {
+    var l_orderReview: i64 = p_orderReview;
+    for {
+        var l_gatewayName: i64 = jm_getPaymentMethod_0(l_orderReview);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((l_gatewayName != 0)))) {
+            var l_paymentType: i64 = jm_get_1__hS(PaymentTypeUtil__s_getInstance_0(), l_gatewayName);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_paymentTransactionInterfaceFactoryInterface: i64 = jm_getPaymentTransactionInterfaceFactoryInterface_0(l_paymentType);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_paymentTransactionInterface: i64 = jm_getInstance_1__hO(l_paymentTransactionInterfaceFactoryInterface, l_orderReview);
+            if ((jexc != 0)) {
+                brk;
+            }
+            ret l_paymentTransactionInterface;
+        }
+        jthrow(Exception__new_1(jr_concat(jr_concat(jr_literal(?jls_f551ffac34a5, "Failed to create PaymentTransactionInterface: \0", 46), jr_literal(?jls_c0097c30e614, "GatewayName is: \0", 16)), l_gatewayName)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_put_4__hSOSU(PaymentTransactionInterfaceFactory__uget_logUtil(this), jr_literal(?jls_78057f92d6d3, "Failed to generate test data\0", 28), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_f551ffac34a5: i64 = 0;
+var jls_c0097c30e614: i64 = 0;
+var jls_78057f92d6d3: i64 = 0;
+

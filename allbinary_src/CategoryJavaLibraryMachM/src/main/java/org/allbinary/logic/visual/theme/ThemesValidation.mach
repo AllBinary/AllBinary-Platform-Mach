@@ -1,0 +1,155 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.theme
+# jclass ThemesValidation extends Validation implements DomNodeInterface
+# jfield ThemesValidation themeVector
+var ThemesValidation__sinit: i64 = 0;
+fun ThemesValidation__clinit() i64 {
+    if ((ThemesValidation__sinit != 0)) {
+        ret 0;
+    }
+    ThemesValidation__sinit = 1;
+    Validation__clinit();
+    ret 0;
+    ret 0;
+}
+fun ThemesValidation__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ThemesValidation__init_0(this: i64) i64 {
+    Validation__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ThemesValidation__initFields(this);
+    ThemesValidation__uset_themeVector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ThemesValidation__new_0() i64 {
+    ThemesValidation__clinit();
+    var this: i64 = jnew(jcid_ThemesValidation, jsize_ThemesValidation);
+    ThemesValidation__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ThemesValidation__init_1(this: i64, p_node: i64) i64 {
+    var l_node: i64 = p_node;
+    Validation__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ThemesValidation__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ThemesValidation__new_1(p_node: i64) i64 {
+    ThemesValidation__clinit();
+    var this: i64 = jnew(jcid_ThemesValidation, jsize_ThemesValidation);
+    ThemesValidation__init_1(this, p_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ThemesValidation__init_b_1(this: i64, p_hashMap: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    Validation__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ThemesValidation__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ThemesValidation__new_b_1(p_hashMap: i64) i64 {
+    ThemesValidation__clinit();
+    var this: i64 = jnew(jcid_ThemesValidation, jsize_ThemesValidation);
+    ThemesValidation__init_b_1(this, p_hashMap);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ThemesValidation__m_isValid_0(this: i64) i64 {
+    ret 1;
+    ret 0;
+    ret 0;
+}
+fun ThemesValidation__m_validationInfo_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun ThemesValidation__m_toValidationInfoDoc_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun ThemesValidation__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun ThemesValidation__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    var l_node: i64 = jm_createElement_1__hS(l_document, jgetf_NAME(ThemesData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(ThemesValidation__uget_themeVector(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_i: i64 = 0;
+        var jfirst_N68921: u1 = jtrue;
+        for {
+            if ((!jfirst_N68921)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N68921 = jfalse;
+            if ((!jt(jb((l_i < l_size))))) {
+                brk;
+            }
+            var l_themeDomNodeInterface: i64 = jm_get_1__hI(ThemesValidation__uget_themeVector(this), l_i);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_themeDomNodeInterface, l_document));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_node;
+    ret 0;
+    ret 0;
+}
+

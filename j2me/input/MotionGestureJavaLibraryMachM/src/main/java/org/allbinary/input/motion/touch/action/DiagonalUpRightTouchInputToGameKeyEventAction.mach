@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.touch.action
+# jclass DiagonalUpRightTouchInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+var DiagonalUpRightTouchInputToGameKeyEventAction__sinit: i64 = 0;
+var DiagonalUpRightTouchInputToGameKeyEventAction__sv_instance: i64 = 0;
+fun DiagonalUpRightTouchInputToGameKeyEventAction__sget_instance() i64 {
+    DiagonalUpRightTouchInputToGameKeyEventAction__clinit();
+    ret DiagonalUpRightTouchInputToGameKeyEventAction__sv_instance;
+    ret 0;
+}
+fun DiagonalUpRightTouchInputToGameKeyEventAction__sset_instance(v: i64) i64 {
+    DiagonalUpRightTouchInputToGameKeyEventAction__clinit();
+    DiagonalUpRightTouchInputToGameKeyEventAction__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun DiagonalUpRightTouchInputToGameKeyEventAction__clinit() i64 {
+    if ((DiagonalUpRightTouchInputToGameKeyEventAction__sinit != 0)) {
+        ret 0;
+    }
+    DiagonalUpRightTouchInputToGameKeyEventAction__sinit = 1;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    DiagonalUpRightTouchInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun DiagonalUpRightTouchInputToGameKeyEventAction__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0() i64 {
+    DiagonalUpRightTouchInputToGameKeyEventAction__clinit();
+    if (jt(jb((DiagonalUpRightTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
+        DiagonalUpRightTouchInputToGameKeyEventAction__sset_instance(DiagonalUpRightTouchInputToGameKeyEventAction__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret DiagonalUpRightTouchInputToGameKeyEventAction__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun DiagonalUpRightTouchInputToGameKeyEventAction__init_0(this: i64) i64 {
+    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(?jls_9a1ce186786b, "Diagonal Up Right Action\0", 24), jgetf_DIAGONAL_UP_RIGHT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DiagonalUpRightTouchInputToGameKeyEventAction__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun DiagonalUpRightTouchInputToGameKeyEventAction__new_0() i64 {
+    DiagonalUpRightTouchInputToGameKeyEventAction__clinit();
+    var this: i64 = jnew(jcid_DiagonalUpRightTouchInputToGameKeyEventAction, jsize_DiagonalUpRightTouchInputToGameKeyEventAction);
+    DiagonalUpRightTouchInputToGameKeyEventAction__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_9a1ce186786b: i64 = 0;
+

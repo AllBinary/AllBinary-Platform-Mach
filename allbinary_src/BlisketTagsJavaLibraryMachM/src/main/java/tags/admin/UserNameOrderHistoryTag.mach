@@ -1,0 +1,103 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage tags.admin
+# jclass UserNameOrderHistoryTag extends StoreValidationTransformTag
+# jfield UserNameOrderHistoryTag status
+var UserNameOrderHistoryTag__sinit: i64 = 0;
+fun UserNameOrderHistoryTag__clinit() i64 {
+    if ((UserNameOrderHistoryTag__sinit != 0)) {
+        ret 0;
+    }
+    UserNameOrderHistoryTag__sinit = 1;
+    StoreValidationTransformTag__clinit();
+    ret 0;
+    ret 0;
+}
+fun UserNameOrderHistoryTag__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun UserNameOrderHistoryTag__init_0(this: i64) i64 {
+    StoreValidationTransformTag__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserNameOrderHistoryTag__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun UserNameOrderHistoryTag__new_0() i64 {
+    UserNameOrderHistoryTag__clinit();
+    var this: i64 = jnew(jcid_UserNameOrderHistoryTag, jsize_UserNameOrderHistoryTag);
+    UserNameOrderHistoryTag__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UserNameOrderHistoryTag__m_setStatus_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    UserNameOrderHistoryTag__uset_status(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun UserNameOrderHistoryTag__m_doStartTag_0(this: i64) i64 {
+    for {
+        jm_setName_1__hS(this, jr_literal(?jls_640fb435d489, "Range Order History View\0", 24));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_setObjectFile_1__hS(this, jr_literal(?jls_945593007fb9, "views.admin.orderhistory.UserNameOrderHistoryView\0", 49));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((jm_getCommand_0(this) != 0)))) {
+            if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0)))) {
+            } or {
+                jthrow(Exception__new_1(jr_concat(jr_literal(?jls_4e7be25845cb, "No Such View Command: \0", 22), jr_strOf(jm_getCommand_0(this)))));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            ret StoreValidationTransformTag__m_doStartTag_0(this);
+        }
+        jthrow(Exception__new_1(jr_literal(?jls_e319f5752e87, "Command Null\0", 12)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(UserNameOrderHistoryTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret UserNameOrderHistoryTag__uget_SKIP_BODY(this);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_640fb435d489: i64 = 0;
+var jls_945593007fb9: i64 = 0;
+var jls_4e7be25845cb: i64 = 0;
+var jls_e319f5752e87: i64 = 0;
+

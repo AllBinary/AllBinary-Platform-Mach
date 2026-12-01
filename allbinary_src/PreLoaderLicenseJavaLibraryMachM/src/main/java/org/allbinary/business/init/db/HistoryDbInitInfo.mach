@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.init.db
+# jclass HistoryDbInitInfo extends DbInitInfo
+var HistoryDbInitInfo__sinit: i64 = 0;
+var HistoryDbInitInfo__sv_INITFILE: i64 = 0;
+fun HistoryDbInitInfo__sget_INITFILE() i64 {
+    HistoryDbInitInfo__clinit();
+    ret HistoryDbInitInfo__sv_INITFILE;
+    ret 0;
+}
+fun HistoryDbInitInfo__sset_INITFILE(v: i64) i64 {
+    HistoryDbInitInfo__clinit();
+    HistoryDbInitInfo__sv_INITFILE = v;
+    ret v;
+    ret 0;
+}
+fun HistoryDbInitInfo__clinit() i64 {
+    if ((HistoryDbInitInfo__sinit != 0)) {
+        ret 0;
+    }
+    HistoryDbInitInfo__sinit = 1;
+    DbInitInfo__clinit();
+    HistoryDbInitInfo__sv_INITFILE = jr_literal(?jls_7dfca9f579de, "historydbinitdata.dat\0", 21);
+    ret 0;
+    ret 0;
+}
+fun HistoryDbInitInfo__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun HistoryDbInitInfo__init_0(this: i64) i64 {
+    DbInitInfo__init_2(this, HistoryDbInitInfo__uget_INITFILE(this), 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HistoryDbInitInfo__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun HistoryDbInitInfo__new_0() i64 {
+    HistoryDbInitInfo__clinit();
+    var this: i64 = jnew(jcid_HistoryDbInitInfo, jsize_HistoryDbInitInfo);
+    HistoryDbInitInfo__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun HistoryDbInitInfo__init_1(this: i64, p_read: i64) i64 {
+    var l_read: i64 = p_read;
+    DbInitInfo__init_2(this, HistoryDbInitInfo__uget_INITFILE(this), l_read);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HistoryDbInitInfo__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun HistoryDbInitInfo__new_1(p_read: i64) i64 {
+    HistoryDbInitInfo__clinit();
+    var this: i64 = jnew(jcid_HistoryDbInitInfo, jsize_HistoryDbInitInfo);
+    HistoryDbInitInfo__init_1(this, p_read);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_7dfca9f579de: i64 = 0;
+

@@ -1,0 +1,155 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.event.handler
+# jclass UserEmailEventHandler extends Object
+# jfield UserEmailEventHandler emailVector emailInfo userEmailEventNameData
+var UserEmailEventHandler__sinit: i64 = 0;
+fun UserEmailEventHandler__clinit() i64 {
+    if ((UserEmailEventHandler__sinit != 0)) {
+        ret 0;
+    }
+    UserEmailEventHandler__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun UserEmailEventHandler__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun UserEmailEventHandler__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserEmailEventHandler__initFields(this);
+    UserEmailEventHandler__uset_emailVector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserEmailEventHandler__new_0() i64 {
+    UserEmailEventHandler__clinit();
+    var this: i64 = jnew(jcid_UserEmailEventHandler, jsize_UserEmailEventHandler);
+    UserEmailEventHandler__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UserEmailEventHandler__m_receiveEmailInfo_2__pOO(this: i64, p_userEmailEventNameData: i64, p_emailInfo: i64) i64 {
+    var l_userEmailEventNameData: i64 = p_userEmailEventNameData;
+    var l_emailInfo: i64 = p_emailInfo;
+    UserEmailEventHandler__uset_userEmailEventNameData(this, l_userEmailEventNameData);
+    UserEmailEventHandler__uset_emailInfo(this, l_emailInfo);
+    jm_fireEmailEvent_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserEmailEventHandler__m_addListener_1__pO(this: i64, p_vector: i64) i64 {
+    var l_vector: i64 = p_vector;
+    var l_size: i64 = jm_size_0(l_vector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N68325: u1 = jtrue;
+        for {
+            if ((!jfirst_N68325)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N68325 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_userEmailEventListenerInterface: i64 = jm_get_1__hI(l_vector, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_addListener_1__hO(this, l_userEmailEventListenerInterface);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserEmailEventHandler__m_addListener_1__pO(this: i64, p_emailEventListenerInterface: i64) i64 {
+    var l_emailEventListenerInterface: i64 = p_emailEventListenerInterface;
+    jm_add_1__hO(UserEmailEventHandler__uget_emailVector(this), l_emailEventListenerInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserEmailEventHandler__m_removeListener_1__pO(this: i64, p_emailEventListenerInterface: i64) i64 {
+    var l_emailEventListenerInterface: i64 = p_emailEventListenerInterface;
+    jm_remove_1__hO(UserEmailEventHandler__uget_emailVector(this), l_emailEventListenerInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserEmailEventHandler__m_fireEmailEvent_0(this: i64) i64 {
+    var l_emailEvent: i64 = EmailEvent__new_4(this, UserEmailEventHandler__uget_userEmailEventNameData(this), UserEmailEventHandler__uget_emailInfo(this), 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(UserEmailEventHandler__uget_emailVector(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N68826: u1 = jtrue;
+        for {
+            if ((!jfirst_N68826)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N68826 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_emailEventListenerInterface: i64 = jm_get_1__hI(UserEmailEventHandler__uget_emailVector(this), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_onEmailSendRequest_1__hO(l_emailEventListenerInterface, l_emailEvent);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

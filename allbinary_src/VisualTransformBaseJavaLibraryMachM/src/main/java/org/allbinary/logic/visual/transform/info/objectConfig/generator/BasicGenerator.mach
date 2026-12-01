@@ -1,0 +1,69 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info.objectConfig.generator
+# jclass BasicGenerator extends TransformInfoObjectConfigGenerator
+# jfield BasicGenerator logUtil
+var BasicGenerator__sinit: i64 = 0;
+fun BasicGenerator__clinit() i64 {
+    if ((BasicGenerator__sinit != 0)) {
+        ret 0;
+    }
+    BasicGenerator__sinit = 1;
+    TransformInfoObjectConfigGenerator__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicGenerator__initFields(this: i64) i64 {
+    BasicGenerator__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicGenerator__init_0(this: i64) i64 {
+    TransformInfoObjectConfigGenerator__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicGenerator__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun BasicGenerator__new_0() i64 {
+    BasicGenerator__clinit();
+    var this: i64 = jnew(jcid_BasicGenerator, jsize_BasicGenerator);
+    BasicGenerator__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicGenerator__m_process_1__pS(this: i64, p_input: i64) i64 {
+    var l_input: i64 = p_input;
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(BasicGenerator__uget_logUtil(this), jr_literal(?jls_863e5faff555, "Processing\0", 10), this, jgetf_PROCESS(BasicGenerator__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret l_input;
+    ret 0;
+    ret 0;
+}
+var jls_863e5faff555: i64 = 0;
+

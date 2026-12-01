@@ -1,0 +1,94 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.analog
+# jclass AnalogLocationInputFactory extends Object
+# jfield AnalogLocationInputFactory list
+var AnalogLocationInputFactory__sinit: i64 = 0;
+var AnalogLocationInputFactory__sv_instance: i64 = 0;
+fun AnalogLocationInputFactory__sget_instance() i64 {
+    AnalogLocationInputFactory__clinit();
+    ret AnalogLocationInputFactory__sv_instance;
+    ret 0;
+}
+fun AnalogLocationInputFactory__sset_instance(v: i64) i64 {
+    AnalogLocationInputFactory__clinit();
+    AnalogLocationInputFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AnalogLocationInputFactory__clinit() i64 {
+    if ((AnalogLocationInputFactory__sinit != 0)) {
+        ret 0;
+    }
+    AnalogLocationInputFactory__sinit = 1;
+    Object__clinit();
+    AnalogLocationInputFactory__sv_instance = AnalogLocationInputFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun AnalogLocationInputFactory__initFields(this: i64) i64 {
+    AnalogLocationInputFactory__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AnalogLocationInputFactory__s_getInstance_0() i64 {
+    AnalogLocationInputFactory__clinit();
+    ret AnalogLocationInputFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun AnalogLocationInputFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AnalogLocationInputFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun AnalogLocationInputFactory__new_0() i64 {
+    AnalogLocationInputFactory__clinit();
+    var this: i64 = jnew(jcid_AnalogLocationInputFactory, jsize_AnalogLocationInputFactory);
+    AnalogLocationInputFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AnalogLocationInputFactory__m_addPlayer_1__pI(this: i64, p_playerInputId: i64) i64 {
+    var l_playerInputId: i64 = p_playerInputId;
+    var l_analogLocationInput: i64 = AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT();
+    if (jt(jb((l_playerInputId < jm_size_0(AnalogLocationInputFactory__uget_list(this)))))) {
+        l_analogLocationInput = jm_get_1__hI(AnalogLocationInputFactory__uget_list(this), l_playerInputId);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jb((l_analogLocationInput == AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT())))) {
+        l_analogLocationInput = AnalogLocationInput__new_1(l_playerInputId);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun AnalogLocationInputFactory__m_getInstanceForPlayer_1__pI(this: i64, p_playerInputId: i64) i64 {
+    var l_playerInputId: i64 = p_playerInputId;
+    ret jm_get_1__hI(AnalogLocationInputFactory__uget_list(this), l_playerInputId);
+    ret 0;
+    ret 0;
+}
+fun AnalogLocationInputFactory__m_getList_0(this: i64) i64 {
+    ret AnalogLocationInputFactory__uget_list(this);
+    ret 0;
+    ret 0;
+}
+

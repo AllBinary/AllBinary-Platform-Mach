@@ -1,0 +1,209 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation
+# jclass VectorMirrorGenerator extends Object
+# jfield VectorMirrorGenerator logUtil vectorAnimationUtil
+var VectorMirrorGenerator__sinit: i64 = 0;
+var VectorMirrorGenerator__sv_instance: i64 = 0;
+fun VectorMirrorGenerator__sget_instance() i64 {
+    VectorMirrorGenerator__clinit();
+    ret VectorMirrorGenerator__sv_instance;
+    ret 0;
+}
+fun VectorMirrorGenerator__sset_instance(v: i64) i64 {
+    VectorMirrorGenerator__clinit();
+    VectorMirrorGenerator__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun VectorMirrorGenerator__clinit() i64 {
+    if ((VectorMirrorGenerator__sinit != 0)) {
+        ret 0;
+    }
+    VectorMirrorGenerator__sinit = 1;
+    Object__clinit();
+    VectorMirrorGenerator__sv_instance = VectorMirrorGenerator__new_0();
+    ret 0;
+    ret 0;
+}
+fun VectorMirrorGenerator__initFields(this: i64) i64 {
+    VectorMirrorGenerator__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VectorMirrorGenerator__uset_vectorAnimationUtil(this, VectorAnimationUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun VectorMirrorGenerator__s_getInstance_0() i64 {
+    VectorMirrorGenerator__clinit();
+    ret VectorMirrorGenerator__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun VectorMirrorGenerator__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VectorMirrorGenerator__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun VectorMirrorGenerator__new_0() i64 {
+    VectorMirrorGenerator__clinit();
+    var this: i64 = jnew(jcid_VectorMirrorGenerator, jsize_VectorMirrorGenerator);
+    VectorMirrorGenerator__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i64, p_width: i64) i64 {
+    var l_points: i64 = p_points;
+    var l_width: i64 = p_width;
+    for {
+        var l_pointFactory: i64 = PointFactory__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_pointBasicArrayList: i64 = 0;
+        var l_nextPoints: i64 = 0;
+        var l_size2: i64 = 0;
+        var l_size: i64 = jr_alen(l_points);
+        var l_pointsBasicArrayList: i64 = BasicArrayListS__new_1(l_size);
+        if ((jexc != 0)) {
+            brk;
+        }
+        {
+            var l_frame: i64 = 0;
+            var jfirst_N68710: u1 = jtrue;
+            for {
+                if ((!jfirst_N68710)) {
+                    l_frame = ji((l_frame + 1));
+                }
+                jfirst_N68710 = jfalse;
+                if ((!jt(jb((l_frame < l_size))))) {
+                    brk;
+                }
+                l_nextPoints = jr_aget(l_points, l_frame);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                l_size2 = jr_alen(l_nextPoints);
+                l_pointBasicArrayList = BasicArrayListS__new_1(l_size2);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                {
+                    var l_index: i64 = 0;
+                    var jfirst_N68828: u1 = jtrue;
+                    for {
+                        if ((!jfirst_N68828)) {
+                            l_index = ji((l_index + 1));
+                        }
+                        jfirst_N68828 = jfalse;
+                        if ((!jt(jb((l_index < l_size2))))) {
+                            brk;
+                        }
+                        jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1)));
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                    }
+                }
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N69097: u1 = jtrue;
+            for {
+                if ((!jfirst_N69097)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N69097 = jfalse;
+                if ((!jt(jb((l_index < jr_alen(l_points)))))) {
+                    brk;
+                }
+                jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_newPoints: i64 = jm_toAnimationArrayFromListOfPointList_1__hO(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_newPoints;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(VectorMirrorGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret jgetf_NULL_INT_ARRAY_ARRAY_ARRAY(NullUtil__s_getInstance_0());
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun VectorMirrorGenerator__m_getInstance_2__pOI(this: i64, p_pointBasicArrayList: i64, p_width: i64) i64 {
+    var l_pointBasicArrayList: i64 = p_pointBasicArrayList;
+    var l_width: i64 = p_width;
+    var l_graphicsPipe: i64 = BasicGraphicsPipeline__new_1(l_pointBasicArrayList);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_createMatrix_0(l_graphicsPipe);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_mirror_1__hI(l_graphicsPipe, l_width);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_getMatrix_0(l_graphicsPipe);
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,109 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2003 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass CollidableRTSBehavior extends CollidableDestroyableDamageableBehavior
+var CollidableRTSBehavior__sinit: i64 = 0;
+fun CollidableRTSBehavior__clinit() i64 {
+    if ((CollidableRTSBehavior__sinit != 0)) {
+        ret 0;
+    }
+    CollidableRTSBehavior__sinit = 1;
+    CollidableDestroyableDamageableBehavior__clinit();
+    ret 0;
+    ret 0;
+}
+fun CollidableRTSBehavior__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun CollidableRTSBehavior__init_1(this: i64, p_collidable: i64) i64 {
+    var l_collidable: i64 = p_collidable;
+    CollidableDestroyableDamageableBehavior__init_1(this, l_collidable);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CollidableRTSBehavior__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun CollidableRTSBehavior__new_1(p_collidable: i64) i64 {
+    CollidableRTSBehavior__clinit();
+    var this: i64 = jnew(jcid_CollidableRTSBehavior, jsize_CollidableRTSBehavior);
+    CollidableRTSBehavior__init_1(this, p_collidable);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CollidableRTSBehavior__m_isCollision_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 {
+    var l_ownerLayer: i64 = p_ownerLayer;
+    var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
+    var l_collisionTypeFactory: i64 = CollisionTypeFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_collisionType: i64 = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))))) {
+    } or (jt(jb((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory))))) {
+        ret CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+    } or {
+        if (jt(jb((jt(jb((jt(jb((jt(jb((jm_getX2_0(l_collidableInterfaceCompositeInterface) <= jm_getXP_0(l_ownerLayer)))) || jt(jb((jm_getY2_0(l_collidableInterfaceCompositeInterface) <= jm_getYP_0(l_ownerLayer))))))) || jt(jb((jm_getYP_0(l_collidableInterfaceCompositeInterface) >= jm_getY2_0(l_ownerLayer))))))) || jt(jb((jm_getXP_0(l_collidableInterfaceCompositeInterface) >= jm_getX2_0(l_ownerLayer)))))))) {
+            ret 0;
+        } or {
+            ret 1;
+        }
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun CollidableRTSBehavior__m_collide_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 {
+    var l_ownerLayer: i64 = p_ownerLayer;
+    var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
+    var l_collisionTypeFactory: i64 = CollisionTypeFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_collisionType: i64 = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))))) {
+    } or (jt(jb((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory))))) {
+        CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        jm_collideNone_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun CollidableRTSBehavior__m_collideNone_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterface: i64) i64 {
+    var l_ownerLayer: i64 = p_ownerLayer;
+    var l_collidableInterface: i64 = p_collidableInterface;
+    ret 0;
+    ret 0;
+}
+

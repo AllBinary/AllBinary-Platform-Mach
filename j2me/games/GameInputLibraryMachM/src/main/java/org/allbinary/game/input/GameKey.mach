@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass GameKey extends Input
+var GameKey__sinit: i64 = 0;
+var GameKey__sv_NULL_GAME_KEY: i64 = 0;
+fun GameKey__sget_NULL_GAME_KEY() i64 {
+    GameKey__clinit();
+    ret GameKey__sv_NULL_GAME_KEY;
+    ret 0;
+}
+fun GameKey__sset_NULL_GAME_KEY(v: i64) i64 {
+    GameKey__clinit();
+    GameKey__sv_NULL_GAME_KEY = v;
+    ret v;
+    ret 0;
+}
+fun GameKey__clinit() i64 {
+    if ((GameKey__sinit != 0)) {
+        ret 0;
+    }
+    GameKey__sinit = 1;
+    Input__clinit();
+    GameKey__sv_NULL_GAME_KEY = GameKey__new_2(((-1)), jgetf_NULL_STRING(StringUtil__s_getInstance_0()));
+    ret 0;
+    ret 0;
+}
+fun GameKey__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GameKey__init_2(this: i64, p_key: i64, p_name: i64) i64 {
+    var l_key: i64 = p_key;
+    var l_name: i64 = p_name;
+    Input__init_2(this, l_key, l_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameKey__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GameKey__new_2(p_key: i64, p_name: i64) i64 {
+    GameKey__clinit();
+    var this: i64 = jnew(jcid_GameKey, jsize_GameKey);
+    GameKey__init_2(this, p_key, p_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GameKey__m_toString_0(this: i64) i64 {
+    ret jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_59bef5cdc2f5, "GameKey \0", 8)), Input__m_toString_0(this)));
+    ret 0;
+    ret 0;
+}
+var jls_59bef5cdc2f5: i64 = 0;
+

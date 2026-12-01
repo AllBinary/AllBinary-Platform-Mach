@@ -1,0 +1,68 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.canvas
+# jclass CustomGameMenuUtil extends Object
+var CustomGameMenuUtil__sinit: i64 = 0;
+fun CustomGameMenuUtil__clinit() i64 {
+    if ((CustomGameMenuUtil__sinit != 0)) {
+        ret 0;
+    }
+    CustomGameMenuUtil__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun CustomGameMenuUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun CustomGameMenuUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret CustomGameMenuUtil__initFields(this);
+    ret 0;
+}
+fun CustomGameMenuUtil__new_0() i64 {
+    CustomGameMenuUtil__clinit();
+    var this: i64 = jnew(jcid_CustomGameMenuUtil, jsize_CustomGameMenuUtil);
+    CustomGameMenuUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CustomGameMenuUtil__s_add_1__pO(p_canvas: i64) i64 {
+    CustomGameMenuUtil__clinit();
+    var l_canvas: i64 = p_canvas;
+    var l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(AppletUtil__s_isAppletLoader_1__hO(l_canvas))) {
+    } or (jt(J2MEUtil__s_isHTML_0())) {
+    } or {
+        jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+

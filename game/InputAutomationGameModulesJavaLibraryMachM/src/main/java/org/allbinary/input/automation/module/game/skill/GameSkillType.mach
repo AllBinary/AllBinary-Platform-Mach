@@ -1,0 +1,148 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.game.skill
+# jclass GameSkillType extends Object
+# jfield GameSkillType SPELL_GAME_SKILL_TYPE name
+var GameSkillType__sinit: i64 = 0;
+var GameSkillType__sv_MANA: i64 = 0;
+fun GameSkillType__sget_MANA() i64 {
+    GameSkillType__clinit();
+    ret GameSkillType__sv_MANA;
+    ret 0;
+}
+fun GameSkillType__sset_MANA(v: i64) i64 {
+    GameSkillType__clinit();
+    GameSkillType__sv_MANA = v;
+    ret v;
+    ret 0;
+}
+var GameSkillType__sv_REPLENISH: i64 = 0;
+fun GameSkillType__sget_REPLENISH() i64 {
+    GameSkillType__clinit();
+    ret GameSkillType__sv_REPLENISH;
+    ret 0;
+}
+fun GameSkillType__sset_REPLENISH(v: i64) i64 {
+    GameSkillType__clinit();
+    GameSkillType__sv_REPLENISH = v;
+    ret v;
+    ret 0;
+}
+var GameSkillType__sv_TIMED: i64 = 0;
+fun GameSkillType__sget_TIMED() i64 {
+    GameSkillType__clinit();
+    ret GameSkillType__sv_TIMED;
+    ret 0;
+}
+fun GameSkillType__sset_TIMED(v: i64) i64 {
+    GameSkillType__clinit();
+    GameSkillType__sv_TIMED = v;
+    ret v;
+    ret 0;
+}
+var GameSkillType__sv_ATTACK: i64 = 0;
+fun GameSkillType__sget_ATTACK() i64 {
+    GameSkillType__clinit();
+    ret GameSkillType__sv_ATTACK;
+    ret 0;
+}
+fun GameSkillType__sset_ATTACK(v: i64) i64 {
+    GameSkillType__clinit();
+    GameSkillType__sv_ATTACK = v;
+    ret v;
+    ret 0;
+}
+var GameSkillType__sv_TRANSPORT: i64 = 0;
+fun GameSkillType__sget_TRANSPORT() i64 {
+    GameSkillType__clinit();
+    ret GameSkillType__sv_TRANSPORT;
+    ret 0;
+}
+fun GameSkillType__sset_TRANSPORT(v: i64) i64 {
+    GameSkillType__clinit();
+    GameSkillType__sv_TRANSPORT = v;
+    ret v;
+    ret 0;
+}
+fun GameSkillType__clinit() i64 {
+    if ((GameSkillType__sinit != 0)) {
+        ret 0;
+    }
+    GameSkillType__sinit = 1;
+    Object__clinit();
+    GameSkillType__sv_MANA = GameSkillType__new_1(jr_literal(?jls_4d0081c7ae12, "Mana\0", 4));
+    GameSkillType__sv_REPLENISH = GameSkillType__new_1(jr_literal(?jls_efdde5b44308, "Replenish\0", 9));
+    GameSkillType__sv_TIMED = GameSkillType__new_1(jr_literal(?jls_45ccdd6a7635, "Timed\0", 5));
+    GameSkillType__sv_ATTACK = GameSkillType__new_1(jr_literal(?jls_8df343f17ab3, "Attack\0", 6));
+    GameSkillType__sv_TRANSPORT = GameSkillType__new_1(jr_literal(?jls_06f3b50b6455, "Transport\0", 9));
+    ret 0;
+    ret 0;
+}
+fun GameSkillType__initFields(this: i64) i64 {
+    GameSkillType__uset_SPELL_GAME_SKILL_TYPE(this, jr_literal(?jls_4eb6a3e6701f, "SpellGameSkillType: \0", 20));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GameSkillType__init_1(this: i64, p_name: i64) i64 {
+    var l_name: i64 = p_name;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameSkillType__initFields(this);
+    jm_setName_1__hS(this, l_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GameSkillType__new_1(p_name: i64) i64 {
+    GameSkillType__clinit();
+    var this: i64 = jnew(jcid_GameSkillType, jsize_GameSkillType);
+    GameSkillType__init_1(this, p_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GameSkillType__m_getName_0(this: i64) i64 {
+    ret GameSkillType__uget_name(this);
+    ret 0;
+    ret 0;
+}
+fun GameSkillType__m_setName_1__pS(this: i64, p_name: i64) i64 {
+    var l_name: i64 = p_name;
+    GameSkillType__uset_name(this, l_name);
+    ret 0;
+    ret 0;
+}
+fun GameSkillType__m_toString_0(this: i64) i64 {
+    ret jr_concat(GameSkillType__uget_SPELL_GAME_SKILL_TYPE(this), jm_getName_0(this));
+    ret 0;
+    ret 0;
+}
+var jls_4d0081c7ae12: i64 = 0;
+var jls_efdde5b44308: i64 = 0;
+var jls_45ccdd6a7635: i64 = 0;
+var jls_8df343f17ab3: i64 = 0;
+var jls_06f3b50b6455: i64 = 0;
+var jls_4eb6a3e6701f: i64 = 0;
+

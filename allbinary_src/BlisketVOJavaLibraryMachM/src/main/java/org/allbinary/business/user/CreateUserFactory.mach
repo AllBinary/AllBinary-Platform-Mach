@@ -1,0 +1,82 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user
+# jclass CreateUserFactory extends Object
+var CreateUserFactory__sinit: i64 = 0;
+fun CreateUserFactory__clinit() i64 {
+    if ((CreateUserFactory__sinit != 0)) {
+        ret 0;
+    }
+    CreateUserFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun CreateUserFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun CreateUserFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CreateUserFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun CreateUserFactory__new_0() i64 {
+    CreateUserFactory__clinit();
+    var this: i64 = jnew(jcid_CreateUserFactory, jsize_CreateUserFactory);
+    CreateUserFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CreateUserFactory__s_getInstance_1__pO(p_hashMap: i64) i64 {
+    CreateUserFactory__clinit();
+    var l_hashMap: i64 = p_hashMap;
+    if (jt(jb((l_hashMap != 0)))) {
+        var l_roleString: i64 = jm_get_1__hS(l_hashMap, jm_toString_0(UserRoleData__sget_NAME()));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_roleString)))) {
+            var l_role: i64 = UserRoleB__s_getRole_1__hS(l_roleString);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            ret jm_getInstance_1__hO(jm_getUserFactory_0(l_role), l_hashMap);
+        } or {
+            jthrow(Exception__new_1(jr_literal(?jls_5687b7a6d575, "No Role Specified\0", 17)));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_ed19d3b389cf, "Null HashMap\0", 12)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_5687b7a6d575: i64 = 0;
+var jls_ed19d3b389cf: i64 = 0;
+

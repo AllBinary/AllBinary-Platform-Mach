@@ -1,0 +1,72 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2007 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.resource
+# jclass TouchButtonDowngradeResource extends TouchButtonResource
+var TouchButtonDowngradeResource__sinit: i64 = 0;
+var TouchButtonDowngradeResource__sv_instance: i64 = 0;
+fun TouchButtonDowngradeResource__sget_instance() i64 {
+    TouchButtonDowngradeResource__clinit();
+    ret TouchButtonDowngradeResource__sv_instance;
+    ret 0;
+}
+fun TouchButtonDowngradeResource__sset_instance(v: i64) i64 {
+    TouchButtonDowngradeResource__clinit();
+    TouchButtonDowngradeResource__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TouchButtonDowngradeResource__clinit() i64 {
+    if ((TouchButtonDowngradeResource__sinit != 0)) {
+        ret 0;
+    }
+    TouchButtonDowngradeResource__sinit = 1;
+    TouchButtonResource__clinit();
+    TouchButtonDowngradeResource__sv_instance = TouchButtonDowngradeResource__new_0();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonDowngradeResource__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TouchButtonDowngradeResource__s_getInstance_0() i64 {
+    TouchButtonDowngradeResource__clinit();
+    ret TouchButtonDowngradeResource__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonDowngradeResource__init_0(this: i64) i64 {
+    TouchButtonResource__init_2(this, jr_literal(?jls_15cf1333e212, "/touch_button_downgrade_64_by_64.png\0", 36), jr_literal(?jls_191f9d72036b, "/touch_button_downgrade_hint_64_by_64.png\0", 41));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonDowngradeResource__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TouchButtonDowngradeResource__new_0() i64 {
+    TouchButtonDowngradeResource__clinit();
+    var this: i64 = jnew(jcid_TouchButtonDowngradeResource, jsize_TouchButtonDowngradeResource);
+    TouchButtonDowngradeResource__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_15cf1333e212: i64 = 0;
+var jls_191f9d72036b: i64 = 0;
+

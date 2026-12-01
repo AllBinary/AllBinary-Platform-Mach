@@ -1,0 +1,80 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.gyro
+# jclass AccelerometerSensorUpdateProcessor extends Processor
+var AccelerometerSensorUpdateProcessor__sinit: i64 = 0;
+fun AccelerometerSensorUpdateProcessor__clinit() i64 {
+    if ((AccelerometerSensorUpdateProcessor__sinit != 0)) {
+        ret 0;
+    }
+    AccelerometerSensorUpdateProcessor__sinit = 1;
+    Processor__clinit();
+    ret 0;
+    ret 0;
+}
+fun AccelerometerSensorUpdateProcessor__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AccelerometerSensorUpdateProcessor__init_0(this: i64) i64 {
+    Processor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AccelerometerSensorUpdateProcessor__initFields(this);
+    ret 0;
+}
+fun AccelerometerSensorUpdateProcessor__new_0() i64 {
+    AccelerometerSensorUpdateProcessor__clinit();
+    var this: i64 = jnew(jcid_AccelerometerSensorUpdateProcessor, jsize_AccelerometerSensorUpdateProcessor);
+    AccelerometerSensorUpdateProcessor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AccelerometerSensorUpdateProcessor__m_process_0(this: i64) i64 {
+    var l_sensorFeatureFactory: i64 = SensorFeatureFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory)))) {
+        jm_setCompleteMotionGestureInputEventListener_1__hO(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory)))) {
+        jm_setCompleteMotionGestureInputEventListener_1__hO(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(l_sensorFeatureFactory)))) {
+        jm_setCompleteMotionGestureInputEventListener_1__hU(AccelerometerSensorFactory__s_getInstance_0(), NoCompleteMotionGestureInputEventListener__s_getInstance_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_5d8dca41022b, "Sensor Feature Not Set\0", 22)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_5d8dca41022b: i64 = 0;
+

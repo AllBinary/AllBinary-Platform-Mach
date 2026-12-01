@@ -1,0 +1,140 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageArrayRotationUtil extends Object
+# jfield ImageArrayRotationUtil logUtil commonStrings TOTAL_ANGLE
+var ImageArrayRotationUtil__sinit: i64 = 0;
+var ImageArrayRotationUtil__sv_instance: i64 = 0;
+fun ImageArrayRotationUtil__sget_instance() i64 {
+    ImageArrayRotationUtil__clinit();
+    ret ImageArrayRotationUtil__sv_instance;
+    ret 0;
+}
+fun ImageArrayRotationUtil__sset_instance(v: i64) i64 {
+    ImageArrayRotationUtil__clinit();
+    ImageArrayRotationUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ImageArrayRotationUtil__clinit() i64 {
+    if ((ImageArrayRotationUtil__sinit != 0)) {
+        ret 0;
+    }
+    ImageArrayRotationUtil__sinit = 1;
+    Object__clinit();
+    ImageArrayRotationUtil__sv_instance = ImageArrayRotationUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun ImageArrayRotationUtil__initFields(this: i64) i64 {
+    ImageArrayRotationUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageArrayRotationUtil__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageArrayRotationUtil__uset_TOTAL_ANGLE(this, jr_literal(?jls_f544b017c68d, "totalAngle: \0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ImageArrayRotationUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ImageArrayRotationUtil__initFields(this);
+    ret 0;
+}
+fun ImageArrayRotationUtil__new_0() i64 {
+    ImageArrayRotationUtil__clinit();
+    var this: i64 = jnew(jcid_ImageArrayRotationUtil, jsize_ImageArrayRotationUtil);
+    ImageArrayRotationUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ImageArrayRotationUtil__s_getInstance_0() i64 {
+    ImageArrayRotationUtil__clinit();
+    ret ImageArrayRotationUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ImageArrayRotationUtil__m_process_3__pOSO(this: i64, p_imageProcessorInput: i64, p_input: i64, p_visitor: i64) i64 {
+    var l_imageProcessorInput: i64 = p_imageProcessorInput;
+    var l_input: i64 = p_input;
+    var l_visitor: i64 = p_visitor;
+    var l_totalAngle: i64 = 0;
+    if (jt(jb((l_input == jgetf_UP(ImageArrayRotationUtil__uget_commonStrings(this)))))) {
+        l_totalAngle = Integer__s_valueOf_1__hI(((-90)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (jt(jb((l_input == jgetf_DOWN(ImageArrayRotationUtil__uget_commonStrings(this)))))) {
+        l_totalAngle = Integer__s_valueOf_1__hI(90);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        l_totalAngle = Integer__s_valueOfString_1(l_input);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_generatedBufferedImage: i64 = 0;
+    var l_bufferedImageArray: i64 = jm_getBufferedImageArray_0(l_imageProcessorInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N68476: u1 = jtrue;
+        for {
+            if ((!jfirst_N68476)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N68476 = jfalse;
+            if ((!jt(jb((l_index < jr_alen(l_bufferedImageArray)))))) {
+                brk;
+            }
+            jm_putF_3__hSOS(ImageArrayRotationUtil__uget_logUtil(this), jr_concat(ImageArrayRotationUtil__uget_TOTAL_ANGLE(this), jr_strOf(l_totalAngle)), this, jgetf_RUN(ImageArrayRotationUtil__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+            l_generatedBufferedImage = jm_getRotatedImage_2__hOI(ImageJ2SERotationUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_intValue_0(l_totalAngle));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_input, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_f544b017c68d: i64 = 0;
+

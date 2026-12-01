@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.init.db
+# jclass StaticPagesDbInitInfo extends DbInitInfo
+var StaticPagesDbInitInfo__sinit: i64 = 0;
+var StaticPagesDbInitInfo__sv_INITFILE: i64 = 0;
+fun StaticPagesDbInitInfo__sget_INITFILE() i64 {
+    StaticPagesDbInitInfo__clinit();
+    ret StaticPagesDbInitInfo__sv_INITFILE;
+    ret 0;
+}
+fun StaticPagesDbInitInfo__sset_INITFILE(v: i64) i64 {
+    StaticPagesDbInitInfo__clinit();
+    StaticPagesDbInitInfo__sv_INITFILE = v;
+    ret v;
+    ret 0;
+}
+fun StaticPagesDbInitInfo__clinit() i64 {
+    if ((StaticPagesDbInitInfo__sinit != 0)) {
+        ret 0;
+    }
+    StaticPagesDbInitInfo__sinit = 1;
+    DbInitInfo__clinit();
+    StaticPagesDbInitInfo__sv_INITFILE = jr_literal(?jls_0438ff7b8174, "staticpagesbinitdata.dat\0", 24);
+    ret 0;
+    ret 0;
+}
+fun StaticPagesDbInitInfo__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun StaticPagesDbInitInfo__init_0(this: i64) i64 {
+    DbInitInfo__init_2(this, StaticPagesDbInitInfo__uget_INITFILE(this), 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StaticPagesDbInitInfo__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun StaticPagesDbInitInfo__new_0() i64 {
+    StaticPagesDbInitInfo__clinit();
+    var this: i64 = jnew(jcid_StaticPagesDbInitInfo, jsize_StaticPagesDbInitInfo);
+    StaticPagesDbInitInfo__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun StaticPagesDbInitInfo__init_1(this: i64, p_read: i64) i64 {
+    var l_read: i64 = p_read;
+    DbInitInfo__init_2(this, StaticPagesDbInitInfo__uget_INITFILE(this), l_read);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StaticPagesDbInitInfo__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun StaticPagesDbInitInfo__new_1(p_read: i64) i64 {
+    StaticPagesDbInitInfo__clinit();
+    var this: i64 = jnew(jcid_StaticPagesDbInitInfo, jsize_StaticPagesDbInitInfo);
+    StaticPagesDbInitInfo__init_1(this, p_read);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_0438ff7b8174: i64 = 0;
+

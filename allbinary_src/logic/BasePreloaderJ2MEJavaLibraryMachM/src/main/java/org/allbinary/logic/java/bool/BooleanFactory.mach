@@ -1,0 +1,106 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.java.bool
+# jclass BooleanFactory extends Object
+# jfield BooleanFactory TRUE FALSE TRUE_STRING FALSE_STRING YES NO
+var BooleanFactory__sinit: i64 = 0;
+var BooleanFactory__sv_instance: i64 = 0;
+fun BooleanFactory__sget_instance() i64 {
+    BooleanFactory__clinit();
+    ret BooleanFactory__sv_instance;
+    ret 0;
+}
+fun BooleanFactory__sset_instance(v: i64) i64 {
+    BooleanFactory__clinit();
+    BooleanFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun BooleanFactory__clinit() i64 {
+    if ((BooleanFactory__sinit != 0)) {
+        ret 0;
+    }
+    BooleanFactory__sinit = 1;
+    Object__clinit();
+    BooleanFactory__sv_instance = BooleanFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun BooleanFactory__initFields(this: i64) i64 {
+    BooleanFactory__uset_TRUE(this, Boolean__new_1(1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BooleanFactory__uset_FALSE(this, Boolean__new_1(0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BooleanFactory__uset_TRUE_STRING(this, jm_toString_0(BooleanFactory__uget_TRUE(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BooleanFactory__uset_FALSE_STRING(this, jm_toString_0(BooleanFactory__uget_FALSE(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BooleanFactory__uset_YES(this, jr_literal(?jls_f2bcbdecd2a0, "yes\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BooleanFactory__uset_NO(this, jr_literal(?jls_1259f9fda4c1, "no\0", 2));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BooleanFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret BooleanFactory__initFields(this);
+    ret 0;
+}
+fun BooleanFactory__new_0() i64 {
+    BooleanFactory__clinit();
+    var this: i64 = jnew(jcid_BooleanFactory, jsize_BooleanFactory);
+    BooleanFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BooleanFactory__s_getInstance_0() i64 {
+    BooleanFactory__clinit();
+    ret BooleanFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun BooleanFactory__m_toStringb_1__pZ(this: i64, p_bool: i64) i64 {
+    var l_bool: i64 = p_bool;
+    if (jt(l_bool)) {
+        ret BooleanFactory__uget_TRUE_STRING(this);
+    } or {
+        ret BooleanFactory__uget_FALSE_STRING(this);
+    }
+    ret 0;
+    ret 0;
+}
+var jls_f2bcbdecd2a0: i64 = 0;
+var jls_1259f9fda4c1: i64 = 0;
+

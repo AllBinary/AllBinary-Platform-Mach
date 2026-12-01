@@ -1,0 +1,84 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.http.file.upload
+# jclass HttpFilePermissionsUtil extends Object
+var HttpFilePermissionsUtil__sinit: i64 = 0;
+var HttpFilePermissionsUtil__sv_instance: i64 = 0;
+fun HttpFilePermissionsUtil__sget_instance() i64 {
+    HttpFilePermissionsUtil__clinit();
+    ret HttpFilePermissionsUtil__sv_instance;
+    ret 0;
+}
+fun HttpFilePermissionsUtil__sset_instance(v: i64) i64 {
+    HttpFilePermissionsUtil__clinit();
+    HttpFilePermissionsUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun HttpFilePermissionsUtil__clinit() i64 {
+    if ((HttpFilePermissionsUtil__sinit != 0)) {
+        ret 0;
+    }
+    HttpFilePermissionsUtil__sinit = 1;
+    Object__clinit();
+    HttpFilePermissionsUtil__sv_instance = HttpFilePermissionsUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun HttpFilePermissionsUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun HttpFilePermissionsUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret HttpFilePermissionsUtil__initFields(this);
+    ret 0;
+}
+fun HttpFilePermissionsUtil__new_0() i64 {
+    HttpFilePermissionsUtil__clinit();
+    var this: i64 = jnew(jcid_HttpFilePermissionsUtil, jsize_HttpFilePermissionsUtil);
+    HttpFilePermissionsUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun HttpFilePermissionsUtil__s_getInstance_0() i64 {
+    HttpFilePermissionsUtil__clinit();
+    ret HttpFilePermissionsUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun HttpFilePermissionsUtil__m_create_1__pO(this: i64, p_path: i64) i64 {
+    var l_path: i64 = p_path;
+    var l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_path);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jnot(jm_isFile_0(l_file)))) {
+        jm_createNewFile_0(l_file);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+

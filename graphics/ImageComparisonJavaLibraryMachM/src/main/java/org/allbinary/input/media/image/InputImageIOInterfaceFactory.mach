@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.media.image
+# jclass InputImageIOInterfaceFactory extends Object
+var InputImageIOInterfaceFactory__sinit: i64 = 0;
+fun InputImageIOInterfaceFactory__clinit() i64 {
+    if ((InputImageIOInterfaceFactory__sinit != 0)) {
+        ret 0;
+    }
+    InputImageIOInterfaceFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun InputImageIOInterfaceFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun InputImageIOInterfaceFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InputImageIOInterfaceFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun InputImageIOInterfaceFactory__new_0() i64 {
+    InputImageIOInterfaceFactory__clinit();
+    var this: i64 = jnew(jcid_InputImageIOInterfaceFactory, jsize_InputImageIOInterfaceFactory);
+    InputImageIOInterfaceFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InputImageIOInterfaceFactory__s_getInstance_1__pO(p_imageType: i64) i64 {
+    InputImageIOInterfaceFactory__clinit();
+    var l_imageType: i64 = p_imageType;
+    if (jt(jb((l_imageType == InputImageType__sget_CAPTURE())))) {
+        ret CapturedImageInputOutput__new_0();
+    } or (jt(jb((l_imageType == InputImageType__sget_COMPARISON())))) {
+        ret ComparisonImageInputOutput__new_0();
+    } or (jt(jb((l_imageType == InputImageType__sget_MOTION())))) {
+        ret MotionRectanglesImageInputOutput__new_0();
+    } or {
+        jthrow(Exception__new_1(jr_concat(jr_literal(?jls_9ed21a67d9f0, "No ImageIOInterface for: \0", 25), jm_toString_0(l_imageType))));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_9ed21a67d9f0: i64 = 0;
+

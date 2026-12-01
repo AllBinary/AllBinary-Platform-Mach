@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.midlet
+# jclass MidletIcon extends Object
+var MidletIcon__sinit: i64 = 0;
+var MidletIcon__sv_RESOURCE: i64 = 0;
+fun MidletIcon__sget_RESOURCE() i64 {
+    MidletIcon__clinit();
+    ret MidletIcon__sv_RESOURCE;
+    ret 0;
+}
+fun MidletIcon__sset_RESOURCE(v: i64) i64 {
+    MidletIcon__clinit();
+    MidletIcon__sv_RESOURCE = v;
+    ret v;
+    ret 0;
+}
+fun MidletIcon__clinit() i64 {
+    if ((MidletIcon__sinit != 0)) {
+        ret 0;
+    }
+    MidletIcon__sinit = 1;
+    Object__clinit();
+    MidletIcon__sv_RESOURCE = jr_literal(?jls_fd9523752d90, "icon\0", 4);
+    ret 0;
+    ret 0;
+}
+fun MidletIcon__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MidletIcon__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret MidletIcon__initFields(this);
+    ret 0;
+}
+fun MidletIcon__new_0() i64 {
+    MidletIcon__clinit();
+    var this: i64 = jnew(jcid_MidletIcon, jsize_MidletIcon);
+    MidletIcon__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_fd9523752d90: i64 = 0;
+

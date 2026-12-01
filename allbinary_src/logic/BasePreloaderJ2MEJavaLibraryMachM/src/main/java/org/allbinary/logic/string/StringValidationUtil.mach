@@ -1,0 +1,197 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.string
+# jclass StringValidationUtil extends Object
+# jfield StringValidationUtil stringUtil tsUtil
+var StringValidationUtil__sinit: i64 = 0;
+var StringValidationUtil__sv_instance: i64 = 0;
+fun StringValidationUtil__sget_instance() i64 {
+    StringValidationUtil__clinit();
+    ret StringValidationUtil__sv_instance;
+    ret 0;
+}
+fun StringValidationUtil__sset_instance(v: i64) i64 {
+    StringValidationUtil__clinit();
+    StringValidationUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun StringValidationUtil__clinit() i64 {
+    if ((StringValidationUtil__sinit != 0)) {
+        ret 0;
+    }
+    StringValidationUtil__sinit = 1;
+    Object__clinit();
+    StringValidationUtil__sv_instance = StringValidationUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun StringValidationUtil__initFields(this: i64) i64 {
+    StringValidationUtil__uset_stringUtil(this, StringUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StringValidationUtil__uset_tsUtil(this, TsUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StringValidationUtil__s_getInstance_0() i64 {
+    StringValidationUtil__clinit();
+    ret StringValidationUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun StringValidationUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StringValidationUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun StringValidationUtil__new_0() i64 {
+    StringValidationUtil__clinit();
+    var this: i64 = jnew(jcid_StringValidationUtil, jsize_StringValidationUtil);
+    StringValidationUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun StringValidationUtil__m_containsSpaces_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    if (jt(jb((String__m_indexOfChar_1(l_value, 32) >= 0)))) {
+        ret 1;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun StringValidationUtil__m_isNumber_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    var l_numberOfDecimalPoints: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N66526: u1 = jtrue;
+        for {
+            if ((!jfirst_N66526)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N66526 = jfalse;
+            if ((!jt(jb((l_index < jm_length_0(l_value)))))) {
+                brk;
+            }
+            var l_digit: i64 = jm_charAt_1__hI(l_value, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jt(jnot(jm_isNumberFromChar_1__hC(this, l_digit))) && jt(jb((l_digit != 46))))))) {
+                ret 0;
+            }
+            if (jt(jb((l_digit == 46)))) {
+                l_numberOfDecimalPoints = ji((l_numberOfDecimalPoints + 1));
+                if (jt(jb((l_numberOfDecimalPoints > 1)))) {
+                    ret 0;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 1;
+    ret 0;
+    ret 0;
+}
+fun StringValidationUtil__m_isNumberFromChar_1__pC(this: i64, p_digit: i64) i64 {
+    var l_digit: i64 = p_digit;
+    if (jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((l_digit != 48))) && jt(jb((l_digit != 49)))))) && jt(jb((l_digit != 50)))))) && jt(jb((l_digit != 51)))))) && jt(jb((l_digit != 52)))))) && jt(jb((l_digit != 53)))))) && jt(jb((l_digit != 54)))))) && jt(jb((l_digit != 55)))))) && jt(jb((l_digit != 56)))))) && jt(jb((l_digit != 57))))))) {
+        ret 0;
+    }
+    ret 1;
+    ret 0;
+    ret 0;
+}
+fun StringValidationUtil__m_isValidRequired_3__pSII(this: i64, p_value: i64, p_min: i64, p_max: i64) i64 {
+    var l_value: i64 = p_value;
+    var l_min: i64 = p_min;
+    var l_max: i64 = p_max;
+    if (jt(jb((jt(jb((jm_length_0(l_value) < l_min))) || jt(jb((jm_length_0(l_value) > l_max))))))) {
+        ret 0;
+    }
+    ret 1;
+    ret 0;
+    ret 0;
+}
+fun StringValidationUtil__m_isValidRequiredNumber_3__pSII(this: i64, p_value: i64, p_min: i64, p_max: i64) i64 {
+    var l_value: i64 = p_value;
+    var l_min: i64 = p_min;
+    var l_max: i64 = p_max;
+    if (jt(jb((jt(jb((jt(jm_isEmpty_1__hS(this, l_value)) || jt(jb((jm_length_0(l_value) < l_min)))))) || jt(jb((jm_length_0(l_value) > l_max))))))) {
+        ret 0;
+    }
+    if (jt(jnot(jm_isNumber_1__hS(this, l_value)))) {
+        ret 0;
+    }
+    ret 1;
+    ret 0;
+    ret 0;
+}
+fun StringValidationUtil__m_isValidNotRequired_3__pSII(this: i64, p_value: i64, p_min: i64, p_max: i64) i64 {
+    var l_value: i64 = p_value;
+    var l_min: i64 = p_min;
+    var l_max: i64 = p_max;
+    if (jt(jb((jm_length_0(l_value) > 0)))) {
+        if (jt(jb((jt(jb((jm_length_0(l_value) < l_min))) || jt(jb((jm_length_0(l_value) > l_max))))))) {
+            ret 0;
+        }
+    }
+    ret 1;
+    ret 0;
+    ret 0;
+}
+fun StringValidationUtil__m_isValidNotRequiredNumber_3__pSII(this: i64, p_value: i64, p_min: i64, p_max: i64) i64 {
+    var l_value: i64 = p_value;
+    var l_min: i64 = p_min;
+    var l_max: i64 = p_max;
+    if (jt(jb((jm_length_0(l_value) > 0)))) {
+        if (jt(jb((jt(jb((jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_value, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) == 0))) || jt(jb((jm_length_0(l_value) < l_min)))))) || jt(jb((jm_length_0(l_value) > l_max))))))) {
+            ret 0;
+        }
+        if (jt(jnot(jm_isNumber_1__hS(this, l_value)))) {
+            ret 0;
+        }
+    }
+    ret 1;
+    ret 0;
+    ret 0;
+}
+fun StringValidationUtil__m_isEmpty_1__pS(this: i64, p_string: i64) i64 {
+    var l_string: i64 = p_string;
+    if (jt(jb((jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) != 0))) && jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_EMPTY_STRING(StringValidationUtil__uget_stringUtil(this))) != 0))))))) {
+        ret 0;
+    } or {
+        ret 1;
+    }
+    ret 0;
+    ret 0;
+}
+

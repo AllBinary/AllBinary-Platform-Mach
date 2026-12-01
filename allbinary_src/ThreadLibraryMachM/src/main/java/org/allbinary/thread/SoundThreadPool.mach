@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.thread
+# jclass SoundThreadPool extends Object
+var SoundThreadPool__sinit: i64 = 0;
+var SoundThreadPool__sv_instance: i64 = 0;
+fun SoundThreadPool__sget_instance() i64 {
+    SoundThreadPool__clinit();
+    ret SoundThreadPool__sv_instance;
+    ret 0;
+}
+fun SoundThreadPool__sset_instance(v: i64) i64 {
+    SoundThreadPool__clinit();
+    SoundThreadPool__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun SoundThreadPool__clinit() i64 {
+    if ((SoundThreadPool__sinit != 0)) {
+        ret 0;
+    }
+    SoundThreadPool__sinit = 1;
+    Object__clinit();
+    SoundThreadPool__sv_instance = ThreadPool__new_3(jr_literal(?jls_3f97d53d6643, "Sound\0", 5), 1, ThreadPool__sget_NORMAL_PRIORITY());
+    ret 0;
+    ret 0;
+}
+fun SoundThreadPool__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SoundThreadPool__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret SoundThreadPool__initFields(this);
+    ret 0;
+}
+fun SoundThreadPool__new_0() i64 {
+    SoundThreadPool__clinit();
+    var this: i64 = jnew(jcid_SoundThreadPool, jsize_SoundThreadPool);
+    SoundThreadPool__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SoundThreadPool__s_getInstance_0() i64 {
+    SoundThreadPool__clinit();
+    ret SoundThreadPool__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_3f97d53d6643: i64 = 0;
+

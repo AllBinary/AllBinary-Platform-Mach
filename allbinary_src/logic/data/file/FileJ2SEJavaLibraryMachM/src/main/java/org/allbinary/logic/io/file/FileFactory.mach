@@ -1,0 +1,96 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass FileFactory extends Object
+var FileFactory__sinit: i64 = 0;
+var FileFactory__sv_instance: i64 = 0;
+fun FileFactory__sget_instance() i64 {
+    FileFactory__clinit();
+    ret FileFactory__sv_instance;
+    ret 0;
+}
+fun FileFactory__sset_instance(v: i64) i64 {
+    FileFactory__clinit();
+    FileFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun FileFactory__clinit() i64 {
+    if ((FileFactory__sinit != 0)) {
+        ret 0;
+    }
+    FileFactory__sinit = 1;
+    Object__clinit();
+    FileFactory__sv_instance = FileFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun FileFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun FileFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret FileFactory__initFields(this);
+    ret 0;
+}
+fun FileFactory__new_0() i64 {
+    FileFactory__clinit();
+    var this: i64 = jnew(jcid_FileFactory, jsize_FileFactory);
+    FileFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun FileFactory__s_getInstance_0() i64 {
+    FileFactory__clinit();
+    ret FileFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun FileFactory__m_getInstance_1__pS(this: i64, p_filePath: i64) i64 {
+    var l_filePath: i64 = p_filePath;
+    ret AbFile__s_createAbFileFromRawPath_1__hS(l_filePath);
+    ret 0;
+    ret 0;
+}
+fun FileFactory__m_getInstance_2__pOS(this: i64, p_file: i64, p_childFilePath: i64) i64 {
+    var l_file: i64 = p_file;
+    var l_childFilePath: i64 = p_childFilePath;
+    ret AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath);
+    ret 0;
+    ret 0;
+}
+fun FileFactory__m_isFile_1__pS(this: i64, p_path: i64) i64 {
+    var l_path: i64 = p_path;
+    var l_file: i64 = AbFile__s_createAbFile_1__hS(l_path);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_exists_0(l_file))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

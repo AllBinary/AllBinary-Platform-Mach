@@ -1,0 +1,254 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.midlet
+# jclass AllBinaryMidlet extends MIDlet implements CommandListener
+# jfield AllBinaryMidlet logUtil commonStrings SET_DISPLAY SETTING_ _DISPLAY_ SETTING_NO_TITLE hashtable midletDestroyed
+var AllBinaryMidlet__sinit: i64 = 0;
+var AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET: i64 = 0;
+fun AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET() i64 {
+    AllBinaryMidlet__clinit();
+    ret AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET;
+    ret 0;
+}
+fun AllBinaryMidlet__sset_NULL_ALLBINARY_MIDLET(v: i64) i64 {
+    AllBinaryMidlet__clinit();
+    AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = v;
+    ret v;
+    ret 0;
+}
+fun AllBinaryMidlet__clinit() i64 {
+    if ((AllBinaryMidlet__sinit != 0)) {
+        ret 0;
+    }
+    AllBinaryMidlet__sinit = 1;
+    MIDlet__clinit();
+    AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__initFields(this: i64) i64 {
+    AllBinaryMidlet__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryMidlet__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryMidlet__uset_SET_DISPLAY(this, jr_literal(?jls_ec4596e51522, "setDisplay\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryMidlet__uset_SETTING_(this, jr_literal(?jls_15b71b85baee, "Setting: \0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryMidlet__uset__DISPLAY_(this, jr_literal(?jls_553f5cc360aa, " Display: \0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryMidlet__uset_SETTING_NO_TITLE(this, jr_literal(?jls_f89fbe884a61, "Setting: No Title, Display: \0", 28));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryMidlet__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__s_getNullInstance_0() i64 {
+    AllBinaryMidlet__clinit();
+    if (jt(jb((AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
+        AllBinaryMidlet__sset_NULL_ALLBINARY_MIDLET(AllBinaryMidlet__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET();
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__init_0(this: i64) i64 {
+    MIDlet__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryMidlet__initFields(this);
+    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jgetf_CONSTRUCTOR(AllBinaryMidlet__uget_commonStrings(this)), this, jr_literal(?jls_d53326302626, "AllBinaryMidlet::AllBinaryMidlet\0", 32));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__new_0() i64 {
+    AllBinaryMidlet__clinit();
+    var this: i64 = jnew(jcid_AllBinaryMidlet, jsize_AllBinaryMidlet);
+    AllBinaryMidlet__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AllBinaryMidlet__m_setDisplay_1__pO(this: i64, p_newDisplay: i64) i64 {
+    var l_newDisplay: i64 = p_newDisplay;
+    var l_title: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_newDisplay != NullCanvas__sget_NULL_CANVAS())))) {
+        l_title = jm_getTitle_0(l_newDisplay);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_display: i64 = jm_getDisplay_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setCurrent_1__hO(l_display, l_newDisplay);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__m_getDisplay_0(this: i64) i64 {
+    ret Display__s_getDisplay_1__hO(this);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__m_getCurrentDisplayable_0(this: i64) i64 {
+    ret jm_getCurrent_0(Display__s_getDisplay_1__hO(this));
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__m_setDestroyed_1__pZ(this: i64, p_destroyed: i64) i64 {
+    var l_destroyed: i64 = p_destroyed;
+    AllBinaryMidlet__uset_midletDestroyed(this, l_destroyed);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__m_isDestroyed_0(this: i64) i64 {
+    ret AllBinaryMidlet__uget_midletDestroyed(this);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__m_startApp_0(this: i64) i64 {
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__m_pauseApp_0(this: i64) i64 {
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__m_destroyAppInRunnable_2__pZZ(this: i64, p_unconditional: i64, p_isProgress: i64) i64 {
+    var l_unconditional: i64 = p_unconditional;
+    var l_isProgress: i64 = p_isProgress;
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__m_destroyApp_1__pZ(this: i64, p_unconditional: i64) i64 {
+    var l_unconditional: i64 = p_unconditional;
+    var l_METHOD_NAME: i64 = jr_literal(?jls_54cfebe7955a, "AllBinaryMidlet::destroyApp\0", 27);
+    for {
+        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jgetf_START(AllBinaryMidlet__uget_commonStrings(this)), this, l_METHOD_NAME);
+        if ((jexc != 0)) {
+            brk;
+        }
+        PreLogUtil__s_put_3__hSOS(Memory__s_getInfo_0(), this, l_METHOD_NAME);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_setDestroyed_1__hZ(this, 1);
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AllBinaryMidlet__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryMidlet__uget_commonStrings(this)), this, l_METHOD_NAME, l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__m_setStartStateHashtable_1__pO(this: i64, p_hashtable: i64) i64 {
+    var l_hashtable: i64 = p_hashtable;
+    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_literal(?jls_4d8af7763ceb, "setStartStateHashtable\0", 22));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryMidlet__uset_hashtable(this, l_hashtable);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__m_getStartStateHashtable_0(this: i64) i64 {
+    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), AllBinaryMidlet__uget_hashtable(this)))), this, jr_literal(?jls_3028712b9224, "getStartStateHashtable\0", 22));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AllBinaryMidlet__uget_hashtable(this);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__m_getCurrentStateHashtable_0(this: i64) i64 {
+    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jgetf_START(AllBinaryMidlet__uget_commonStrings(this)), this, jr_literal(?jls_57f9d59ea869, "getStateHashtable\0", 17));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_displayable: i64) i64 {
+    var l_command: i64 = p_command;
+    var l_displayable: i64 = p_displayable;
+    ret 0;
+    ret 0;
+}
+var jls_ec4596e51522: i64 = 0;
+var jls_15b71b85baee: i64 = 0;
+var jls_553f5cc360aa: i64 = 0;
+var jls_f89fbe884a61: i64 = 0;
+var jls_d53326302626: i64 = 0;
+var jls_54cfebe7955a: i64 = 0;
+var jls_4d8af7763ceb: i64 = 0;
+var jls_3028712b9224: i64 = 0;
+var jls_57f9d59ea869: i64 = 0;
+

@@ -1,0 +1,113 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.osgi
+# jclass InputAutomationModuleOSGIServiceVisitor extends Object implements OSGIServiceVisitorInterface
+# jfield InputAutomationModuleOSGIServiceVisitor logUtil commonStrings
+var InputAutomationModuleOSGIServiceVisitor__sinit: i64 = 0;
+fun InputAutomationModuleOSGIServiceVisitor__clinit() i64 {
+    if ((InputAutomationModuleOSGIServiceVisitor__sinit != 0)) {
+        ret 0;
+    }
+    InputAutomationModuleOSGIServiceVisitor__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun InputAutomationModuleOSGIServiceVisitor__initFields(this: i64) i64 {
+    InputAutomationModuleOSGIServiceVisitor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InputAutomationModuleOSGIServiceVisitor__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputAutomationModuleOSGIServiceVisitor__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InputAutomationModuleOSGIServiceVisitor__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun InputAutomationModuleOSGIServiceVisitor__new_0() i64 {
+    InputAutomationModuleOSGIServiceVisitor__clinit();
+    var this: i64 = jnew(jcid_InputAutomationModuleOSGIServiceVisitor, jsize_InputAutomationModuleOSGIServiceVisitor);
+    InputAutomationModuleOSGIServiceVisitor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO(this: i64, p_anyType: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    ret jm_visit_1__hO(this, l_anyType);
+    ret 0;
+    ret 0;
+}
+fun InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO(this: i64, p_osgiServiceInterface: i64) i64 {
+    var l_osgiServiceInterface: i64 = p_osgiServiceInterface;
+    for {
+        var l_inputAutomationModuleService: i64 = l_osgiServiceInterface;
+        var l_inputAutomationModuleInterfaceArray: i64 = jm_getInputAutomationModuleInterfaceArray_0(l_inputAutomationModuleService);
+        if ((jexc != 0)) {
+            brk;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N68828: u1 = jtrue;
+            for {
+                if ((!jfirst_N68828)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N68828 = jfalse;
+                if ((!jt(jb((l_index < jr_alen(l_inputAutomationModuleInterfaceArray)))))) {
+                    brk;
+                }
+                jm_onAdd_1__hU(InputAutomationJFrame__s_getInstance_0(), InputAutomationConfigurationUtil__s_getChangeEvent_1__hO(jr_aget(l_inputAutomationModuleInterfaceArray, l_index)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret 1;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(InputAutomationModuleOSGIServiceVisitor__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationModuleOSGIServiceVisitor__uget_commonStrings(this)), this, jr_literal(?jls_ef0f1e6dadb9, "visit\0", 5), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_ef0f1e6dadb9: i64 = 0;
+

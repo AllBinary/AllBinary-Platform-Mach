@@ -1,0 +1,283 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.html.select
+# jclass HtmlSelect extends HtmlTag
+# jfield HtmlSelect END STARTSELECT ENDSELECT SIZE NAME STARTOPTION SELETED ENDOPTION before name after size selected options multiple isMultipleSelect
+var HtmlSelect__sinit: i64 = 0;
+fun HtmlSelect__clinit() i64 {
+    if ((HtmlSelect__sinit != 0)) {
+        ret 0;
+    }
+    HtmlSelect__sinit = 1;
+    HtmlTag__clinit();
+    ret 0;
+    ret 0;
+}
+fun HtmlSelect__initFields(this: i64) i64 {
+    HtmlSelect__uset_END(this, jr_literal(?jls_2943b8a7f6d0, ">\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlSelect__uset_STARTSELECT(this, jr_literal(?jls_d9e542dec648, "<SELECT \0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlSelect__uset_ENDSELECT(this, jr_literal(?jls_eb90bad11a74, "</SELECT>\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlSelect__uset_SIZE(this, jr_literal(?jls_5248d1e7978c, "SIZE=\"\0", 6));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlSelect__uset_NAME(this, jr_literal(?jls_38ecd955a942, "NAME=\"\0", 6));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlSelect__uset_STARTOPTION(this, jr_literal(?jls_a8b9a58723f9, "<OPTION\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlSelect__uset_SELETED(this, jr_literal(?jls_1a2fd3038554, "SELECTED\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlSelect__uset_ENDOPTION(this, jr_literal(?jls_9be105bad723, "</OPTION>\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlSelect__uset_multiple(this, jr_literal(?jls_d6d54c19f417, "multiple\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlSelect__uset_isMultipleSelect(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HtmlSelect__init_4(this: i64, p_before: i64, p_size: i64, p_name: i64, p_after: i64) i64 {
+    var l_before: i64 = p_before;
+    var l_size: i64 = p_size;
+    var l_name: i64 = p_name;
+    var l_after: i64 = p_after;
+    HtmlTag__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HtmlSelect__initFields(this);
+    HtmlSelect__uset_before(this, l_before);
+    HtmlSelect__uset_size(this, l_size);
+    HtmlSelect__uset_name(this, l_name);
+    HtmlSelect__uset_after(this, l_after);
+    HtmlSelect__uset_options(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HtmlSelect__new_4(p_before: i64, p_size: i64, p_name: i64, p_after: i64) i64 {
+    HtmlSelect__clinit();
+    var this: i64 = jnew(jcid_HtmlSelect, jsize_HtmlSelect);
+    HtmlSelect__init_4(this, p_before, p_size, p_name, p_after);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun HtmlSelect__m_addOption_1__pS(this: i64, p_key: i64) i64 {
+    var l_key: i64 = p_key;
+    jm_add_1__hS(HtmlSelect__uget_options(this), l_key);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HtmlSelect__m_addOptions_1__pS(this: i64, p_fileName: i64) i64 {
+    var l_fileName: i64 = p_fileName;
+    for {
+        var l_lineReader: i64 = LineReader__new_1(l_fileName);
+        if ((jexc != 0)) {
+            brk;
+        }
+        for (jt(jm_hasNext_0(l_lineReader))) {
+            var l_option: i64 = jm_next_0(l_lineReader);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_addOption_1__hS(this, l_option);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_addOption_1__hS(this, jr_literal(?jls_13bc3d4ff27e, "Error\0", 5));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HtmlSelect__m_setSelected_1__pS(this: i64, p_selected: i64) i64 {
+    var l_selected: i64 = p_selected;
+    HtmlSelect__uset_selected(this, l_selected);
+    ret 0;
+    ret 0;
+}
+fun HtmlSelect__m_isMultiple_0(this: i64) i64 {
+    ret HtmlSelect__uget_isMultipleSelect(this);
+    ret 0;
+    ret 0;
+}
+fun HtmlSelect__m_setMultiple_1__pZ(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    HtmlSelect__uset_isMultipleSelect(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun HtmlSelect__m_getOptions_0(this: i64) i64 {
+    var l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_result: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+    var l_optionsArray: i64 = jm_toArray_0(HtmlSelect__uget_options(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_optionsSize: i64 = jr_alen(l_optionsArray);
+    {
+        var l_i: i64 = 0;
+        var jfirst_N70350: u1 = jtrue;
+        for {
+            if ((!jfirst_N70350)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N70350 = jfalse;
+            if ((!jt(jb((l_i < l_optionsSize))))) {
+                brk;
+            }
+            var l_value: i64 = jr_aget(l_optionsArray, l_i);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0))))))) {
+                l_result = jr_concat(l_result, HtmlSelect__uget_STARTOPTION(this));
+                l_result = jr_concat(l_result, HtmlSelect__uget_END(this));
+                l_result = jr_concat(l_result, l_value);
+                l_result = jr_concat(l_result, HtmlSelect__uget_ENDOPTION(this));
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_result;
+    ret 0;
+    ret 0;
+}
+fun HtmlSelect__m_toString_0(this: i64) i64 {
+    var l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_result: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+    var l_attributeKeys: i64 = jm_toArray_0(jm_keySet_0(HtmlSelect__uget_otherAttributes(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_attributeSize: i64 = jr_alen(l_attributeKeys);
+    l_result = HtmlSelect__uget_before(this);
+    l_result = jr_concat(l_result, HtmlSelect__uget_STARTSELECT(this));
+    l_result = jr_concat(l_result, HtmlSelect__uget_NAME(this));
+    l_result = jr_concat(l_result, HtmlSelect__uget_name(this));
+    l_result = jr_concat(l_result, jr_literal(?jls_ece83cd66cd8, "\" \0", 2));
+    l_result = jr_concat(l_result, HtmlSelect__uget_SIZE(this));
+    l_result = jr_concat(l_result, HtmlSelect__uget_size(this));
+    l_result = jr_concat(l_result, jr_literal(?jls_ece83cd66cd8, "\" \0", 2));
+    {
+        var l_i: i64 = 0;
+        var jfirst_N71111: u1 = jtrue;
+        for {
+            if ((!jfirst_N71111)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N71111 = jfalse;
+            if ((!jt(jb((l_i < l_attributeSize))))) {
+                brk;
+            }
+            var l_key: i64 = jr_aget(l_attributeKeys, l_i);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_value: i64 = jm_get_1__hS(HtmlSelect__uget_otherAttributes(this), l_key);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0))))))) {
+                l_result = jr_concat(l_result, l_key);
+                l_result = jr_concat(l_result, jr_literal(?jls_8e6a8ddf7255, "=\"\0", 2));
+                l_result = jr_concat(l_result, l_value);
+                l_result = jr_concat(l_result, jr_literal(?jls_ece83cd66cd8, "\" \0", 2));
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_isMultiple_0(this))) {
+        l_result = jr_concat(l_result, jr_concat(jr_concat(jr_literal(?jls_2d2eb730d6df, " \0", 1), HtmlSelect__uget_multiple(this)), jr_literal(?jls_2d2eb730d6df, " \0", 1)));
+    }
+    l_result = jr_concat(l_result, HtmlSelect__uget_END(this));
+    l_result = jr_concat(l_result, jr_strOf(jm_getOptions_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    l_result = jr_concat(l_result, HtmlSelect__uget_ENDSELECT(this));
+    l_result = jr_concat(l_result, HtmlSelect__uget_after(this));
+    ret l_result;
+    ret 0;
+    ret 0;
+}
+var jls_2943b8a7f6d0: i64 = 0;
+var jls_d9e542dec648: i64 = 0;
+var jls_eb90bad11a74: i64 = 0;
+var jls_5248d1e7978c: i64 = 0;
+var jls_38ecd955a942: i64 = 0;
+var jls_a8b9a58723f9: i64 = 0;
+var jls_1a2fd3038554: i64 = 0;
+var jls_9be105bad723: i64 = 0;
+var jls_d6d54c19f417: i64 = 0;
+var jls_13bc3d4ff27e: i64 = 0;
+var jls_ece83cd66cd8: i64 = 0;
+var jls_8e6a8ddf7255: i64 = 0;
+var jls_2d2eb730d6df: i64 = 0;
+

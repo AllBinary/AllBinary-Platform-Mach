@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.installer
+# jclass DynamicInitDb extends InitDb
+var DynamicInitDb__sinit: i64 = 0;
+fun DynamicInitDb__clinit() i64 {
+    if ((DynamicInitDb__sinit != 0)) {
+        ret 0;
+    }
+    DynamicInitDb__sinit = 1;
+    InitDb__clinit();
+    ret 0;
+    ret 0;
+}
+fun DynamicInitDb__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DynamicInitDb__init_1(this: i64, p_abeClientInformation: i64) i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    InitDb__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DynamicInitDb__initFields(this);
+    jm_setHelper_1__hU(this, InitDbHelperFactory__s_getInstance_1__hO(l_abeClientInformation));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DynamicInitDb__new_1(p_abeClientInformation: i64) i64 {
+    DynamicInitDb__clinit();
+    var this: i64 = jnew(jcid_DynamicInitDb, jsize_DynamicInitDb);
+    DynamicInitDb__init_1(this, p_abeClientInformation);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DynamicInitDb__init_2(this: i64, p_abeClientInformation: i64, p_databaseConnectionInfoInterface: i64) i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_databaseConnectionInfoInterface: i64 = p_databaseConnectionInfoInterface;
+    InitDb__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DynamicInitDb__initFields(this);
+    jm_setHelper_1__hU(this, InitDbHelperFactory__s_getInstance_2__hOO(l_abeClientInformation, l_databaseConnectionInfoInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DynamicInitDb__new_2(p_abeClientInformation: i64, p_databaseConnectionInfoInterface: i64) i64 {
+    DynamicInitDb__clinit();
+    var this: i64 = jnew(jcid_DynamicInitDb, jsize_DynamicInitDb);
+    DynamicInitDb__init_2(this, p_abeClientInformation, p_databaseConnectionInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+

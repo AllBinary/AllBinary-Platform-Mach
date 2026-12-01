@@ -1,0 +1,91 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.gyro
+# jclass OrientationToGameKeyEvent extends Object
+# jfield OrientationToGameKeyEvent allBinaryGyroSensor MIN
+var OrientationToGameKeyEvent__sinit: i64 = 0;
+fun OrientationToGameKeyEvent__clinit() i64 {
+    if ((OrientationToGameKeyEvent__sinit != 0)) {
+        ret 0;
+    }
+    OrientationToGameKeyEvent__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun OrientationToGameKeyEvent__initFields(this: i64) i64 {
+    OrientationToGameKeyEvent__uset_MIN(this, 15);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OrientationToGameKeyEvent__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OrientationToGameKeyEvent__initFields(this);
+    if (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(SensorFeatureFactory__s_getInstance_0())))) {
+        OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, NoGyroSensor__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_5c5ea84a8775, "Not Such Feature\0", 16)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun OrientationToGameKeyEvent__new_0() i64 {
+    OrientationToGameKeyEvent__clinit();
+    var this: i64 = jnew(jcid_OrientationToGameKeyEvent, jsize_OrientationToGameKeyEvent);
+    OrientationToGameKeyEvent__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO(this: i64, p_allBinaryGyroSensor: i64) i64 {
+    var l_allBinaryGyroSensor: i64 = p_allBinaryGyroSensor;
+    OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, l_allBinaryGyroSensor);
+    ret 0;
+    ret 0;
+}
+fun OrientationToGameKeyEvent__m_getAllBinaryGyroSensor_0(this: i64) i64 {
+    ret OrientationToGameKeyEvent__uget_allBinaryGyroSensor(this);
+    ret 0;
+    ret 0;
+}
+fun OrientationToGameKeyEvent__m_process_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII(this: i64, p_orientation: i64, p_yaw: i64, p_pitch: i64, p_roll: i64) i64 {
+    var l_orientation: i64 = p_orientation;
+    var l_yaw: i64 = p_yaw;
+    var l_pitch: i64 = p_pitch;
+    var l_roll: i64 = p_roll;
+    ret 0;
+    ret 0;
+}
+var jls_5c5ea84a8775: i64 = 0;
+

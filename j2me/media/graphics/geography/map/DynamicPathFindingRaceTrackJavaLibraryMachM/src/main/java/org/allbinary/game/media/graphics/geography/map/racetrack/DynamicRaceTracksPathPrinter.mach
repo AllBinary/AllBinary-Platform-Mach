@@ -1,0 +1,113 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.media.graphics.geography.map.racetrack
+# jclass DynamicRaceTracksPathPrinter extends RaceTracksPathPrinter
+# jfield DynamicRaceTracksPathPrinter logUtil
+var DynamicRaceTracksPathPrinter__sinit: i64 = 0;
+fun DynamicRaceTracksPathPrinter__clinit() i64 {
+    if ((DynamicRaceTracksPathPrinter__sinit != 0)) {
+        ret 0;
+    }
+    DynamicRaceTracksPathPrinter__sinit = 1;
+    RaceTracksPathPrinter__clinit();
+    ret 0;
+    ret 0;
+}
+fun DynamicRaceTracksPathPrinter__initFields(this: i64) i64 {
+    DynamicRaceTracksPathPrinter__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DynamicRaceTracksPathPrinter__init_0(this: i64) i64 {
+    RaceTracksPathPrinter__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret DynamicRaceTracksPathPrinter__initFields(this);
+    ret 0;
+}
+fun DynamicRaceTracksPathPrinter__new_0() i64 {
+    DynamicRaceTracksPathPrinter__clinit();
+    var this: i64 = jnew(jcid_DynamicRaceTracksPathPrinter, jsize_DynamicRaceTracksPathPrinter);
+    DynamicRaceTracksPathPrinter__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI(this: i64, p_raceTrackGeographicMapInterfaceFactoryInterface: i64, p_pathFindingInfo: i64, p_size: i64) i64 {
+    var l_raceTrackGeographicMapInterfaceFactoryInterface: i64 = p_raceTrackGeographicMapInterfaceFactoryInterface;
+    var l_pathFindingInfo: i64 = p_pathFindingInfo;
+    var l_size: i64 = p_size;
+    for {
+        {
+            var l_index: i64 = 0;
+            var jfirst_N70585: u1 = jtrue;
+            for {
+                if ((!jfirst_N70585)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N70585 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_geographicMapInterface: i64 = jm_getTrackInstance_1__hU(l_raceTrackGeographicMapInterfaceFactoryInterface, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_index));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_list: i64 = jm_createList_4__hOUOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_pathFindingInfo, 10);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jr_println(jr_concat(jr_literal(?jls_b3f4ec614aad, "Track \0", 6), jr_strOfLong(l_index)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_printPaths_1__hO(this, l_list);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(DynamicRaceTracksPathPrinter__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_b3f4ec614aad: i64 = 0;
+

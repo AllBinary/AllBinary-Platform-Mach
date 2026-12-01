@@ -1,0 +1,79 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game
+# jclass BasicGameInfoFactory extends Object
+# jfield BasicGameInfoFactory currentReleaseIndex currentDestroyIndex total
+var BasicGameInfoFactory__sinit: i64 = 0;
+var BasicGameInfoFactory__sv_SINGLETON: i64 = 0;
+fun BasicGameInfoFactory__sget_SINGLETON() i64 {
+    BasicGameInfoFactory__clinit();
+    ret BasicGameInfoFactory__sv_SINGLETON;
+    ret 0;
+}
+fun BasicGameInfoFactory__sset_SINGLETON(v: i64) i64 {
+    BasicGameInfoFactory__clinit();
+    BasicGameInfoFactory__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun BasicGameInfoFactory__clinit() i64 {
+    if ((BasicGameInfoFactory__sinit != 0)) {
+        ret 0;
+    }
+    BasicGameInfoFactory__sinit = 1;
+    Object__clinit();
+    BasicGameInfoFactory__sv_SINGLETON = BasicGameInfoFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun BasicGameInfoFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun BasicGameInfoFactory__s_getInstance_0() i64 {
+    BasicGameInfoFactory__clinit();
+    ret BasicGameInfoFactory__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+fun BasicGameInfoFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicGameInfoFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun BasicGameInfoFactory__new_0() i64 {
+    BasicGameInfoFactory__clinit();
+    var this: i64 = jnew(jcid_BasicGameInfoFactory, jsize_BasicGameInfoFactory);
+    BasicGameInfoFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicGameInfoFactory__m_init_1__pI(this: i64, p_total: i64) i64 {
+    var l_total: i64 = p_total;
+    BasicGameInfoFactory__uset_currentReleaseIndex(this, 0);
+    BasicGameInfoFactory__uset_currentDestroyIndex(this, 0);
+    BasicGameInfoFactory__uset_total(this, l_total);
+    ret 0;
+    ret 0;
+}
+fun BasicGameInfoFactory__m_isPeaked_0(this: i64) i64 {
+    if (jt(jb((BasicGameInfoFactory__uget_currentDestroyIndex(this) >= BasicGameInfoFactory__uget_total(this))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicGameInfoFactory__m_howManyLeft_0(this: i64) i64 {
+    ret ji((BasicGameInfoFactory__uget_total(this) - BasicGameInfoFactory__uget_currentDestroyIndex(this)));
+    ret 0;
+    ret 0;
+}
+

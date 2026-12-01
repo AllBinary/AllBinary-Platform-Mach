@@ -1,0 +1,82 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass AlphaProcessor extends ModifierBaseProcessor
+var AlphaProcessor__sinit: i64 = 0;
+var AlphaProcessor__sv_instanceC: i64 = 0;
+fun AlphaProcessor__sget_instanceC() i64 {
+    AlphaProcessor__clinit();
+    ret AlphaProcessor__sv_instanceC;
+    ret 0;
+}
+fun AlphaProcessor__sset_instanceC(v: i64) i64 {
+    AlphaProcessor__clinit();
+    AlphaProcessor__sv_instanceC = v;
+    ret v;
+    ret 0;
+}
+fun AlphaProcessor__clinit() i64 {
+    if ((AlphaProcessor__sinit != 0)) {
+        ret 0;
+    }
+    AlphaProcessor__sinit = 1;
+    ModifierBaseProcessor__clinit();
+    AlphaProcessor__sv_instanceC = AlphaProcessor__new_0();
+    ret 0;
+    ret 0;
+}
+fun AlphaProcessor__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AlphaProcessor__init_0(this: i64) i64 {
+    ModifierBaseProcessor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AlphaProcessor__initFields(this);
+    ret 0;
+}
+fun AlphaProcessor__new_0() i64 {
+    AlphaProcessor__clinit();
+    var this: i64 = jnew(jcid_AlphaProcessor, jsize_AlphaProcessor);
+    AlphaProcessor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AlphaProcessor__s_getInstance_0() i64 {
+    AlphaProcessor__clinit();
+    ret AlphaProcessor__sget_instanceC();
+    ret 0;
+    ret 0;
+}
+fun AlphaProcessor__m_updateAlpha_5__pOOOII(this: i64, p_imageModifierUtil: i64, p_originalImage: i64, p_imageToShow: i64, p_index: i64, p_alpha: i64) i64 {
+    var l_imageModifierUtil: i64 = p_imageModifierUtil;
+    var l_originalImage: i64 = p_originalImage;
+    var l_imageToShow: i64 = p_imageToShow;
+    var l_index: i64 = p_index;
+    var l_alpha: i64 = p_alpha;
+    jm_setAlpha_4__hOOII(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_alpha);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

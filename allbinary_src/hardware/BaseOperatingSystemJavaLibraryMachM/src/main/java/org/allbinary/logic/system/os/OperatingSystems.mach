@@ -1,0 +1,140 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.os
+# jclass OperatingSystems extends Object
+# jfield OperatingSystems LINUX WINDOWS SOLARIS WINDOWS2000 WINDOWS_NT WINDOWS_10 WINDOWS_11 WINDOWS_VISTA WINDOWS_XP ANDROID HARMONY unknownSpecificOSAllowed
+var OperatingSystems__sinit: i64 = 0;
+var OperatingSystems__sv_instance: i64 = 0;
+fun OperatingSystems__sget_instance() i64 {
+    OperatingSystems__clinit();
+    ret OperatingSystems__sv_instance;
+    ret 0;
+}
+fun OperatingSystems__sset_instance(v: i64) i64 {
+    OperatingSystems__clinit();
+    OperatingSystems__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun OperatingSystems__clinit() i64 {
+    if ((OperatingSystems__sinit != 0)) {
+        ret 0;
+    }
+    OperatingSystems__sinit = 1;
+    Object__clinit();
+    OperatingSystems__sv_instance = OperatingSystems__new_0();
+    ret 0;
+    ret 0;
+}
+fun OperatingSystems__initFields(this: i64) i64 {
+    OperatingSystems__uset_LINUX(this, jr_literal(?jls_17ff6f872511, "Linux\0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OperatingSystems__uset_WINDOWS(this, jr_literal(?jls_7d257a063ca5, "Windows\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OperatingSystems__uset_SOLARIS(this, jr_literal(?jls_8a2085fdf01b, "Solaris\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OperatingSystems__uset_WINDOWS2000(this, jr_literal(?jls_5b5a530d9c6c, "Windows 2000\0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OperatingSystems__uset_WINDOWS_NT(this, jr_literal(?jls_bda199776945, "Windows NT\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OperatingSystems__uset_WINDOWS_10(this, jr_literal(?jls_b4e9c918708c, "Windows 10\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OperatingSystems__uset_WINDOWS_11(this, jr_literal(?jls_26f4078027a1, "Windows 11\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OperatingSystems__uset_WINDOWS_VISTA(this, jr_literal(?jls_c26cd0e512df, "Windows Vista\0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OperatingSystems__uset_WINDOWS_XP(this, jr_literal(?jls_a90536f26202, "Windows XP\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OperatingSystems__uset_ANDROID(this, OperatingSystems__uget_LINUX(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OperatingSystems__uset_HARMONY(this, jr_literal(?jls_1520d6fc1c24, "HarmonyOS\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OperatingSystems__uset_unknownSpecificOSAllowed(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OperatingSystems__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OperatingSystems__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun OperatingSystems__new_0() i64 {
+    OperatingSystems__clinit();
+    var this: i64 = jnew(jcid_OperatingSystems, jsize_OperatingSystems);
+    OperatingSystems__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OperatingSystems__m_isUnknownSpecificOSAllowed_0(this: i64) i64 {
+    ret OperatingSystems__uget_unknownSpecificOSAllowed(this);
+    ret 0;
+    ret 0;
+}
+fun OperatingSystems__m_setUnknownSpecificOSAllowed_1__pZ(this: i64, p_aUnknownSpecificOSAllowed: i64) i64 {
+    var l_aUnknownSpecificOSAllowed: i64 = p_aUnknownSpecificOSAllowed;
+    OperatingSystems__uset_unknownSpecificOSAllowed(this, l_aUnknownSpecificOSAllowed);
+    ret 0;
+    ret 0;
+}
+fun OperatingSystems__s_getInstance_0() i64 {
+    OperatingSystems__clinit();
+    ret OperatingSystems__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_17ff6f872511: i64 = 0;
+var jls_7d257a063ca5: i64 = 0;
+var jls_8a2085fdf01b: i64 = 0;
+var jls_5b5a530d9c6c: i64 = 0;
+var jls_bda199776945: i64 = 0;
+var jls_b4e9c918708c: i64 = 0;
+var jls_26f4078027a1: i64 = 0;
+var jls_c26cd0e512df: i64 = 0;
+var jls_a90536f26202: i64 = 0;
+var jls_1520d6fc1c24: i64 = 0;
+

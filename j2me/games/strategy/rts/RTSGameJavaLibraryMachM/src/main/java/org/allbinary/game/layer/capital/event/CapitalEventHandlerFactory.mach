@@ -1,0 +1,119 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2003 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.capital.event
+# jclass CapitalEventHandlerFactory extends Object
+var CapitalEventHandlerFactory__sinit: i64 = 0;
+var CapitalEventHandlerFactory__sv_capitalEventHandlerArray: i64 = 0;
+fun CapitalEventHandlerFactory__sget_capitalEventHandlerArray() i64 {
+    CapitalEventHandlerFactory__clinit();
+    ret CapitalEventHandlerFactory__sv_capitalEventHandlerArray;
+    ret 0;
+}
+fun CapitalEventHandlerFactory__sset_capitalEventHandlerArray(v: i64) i64 {
+    CapitalEventHandlerFactory__clinit();
+    CapitalEventHandlerFactory__sv_capitalEventHandlerArray = v;
+    ret v;
+    ret 0;
+}
+fun CapitalEventHandlerFactory__clinit() i64 {
+    if ((CapitalEventHandlerFactory__sinit != 0)) {
+        ret 0;
+    }
+    CapitalEventHandlerFactory__sinit = 1;
+    Object__clinit();
+    CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_newArray(10);
+    {
+        var l_index: i64 = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1));
+        var jfirst_N67645: u1 = jtrue;
+        for {
+            if ((!jfirst_N67645)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N67645 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            jr_aset(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index, CapitalEventHandler__new_0());
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CapitalEventHandlerFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun CapitalEventHandlerFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret CapitalEventHandlerFactory__initFields(this);
+    ret 0;
+}
+fun CapitalEventHandlerFactory__new_0() i64 {
+    CapitalEventHandlerFactory__clinit();
+    var this: i64 = jnew(jcid_CapitalEventHandlerFactory, jsize_CapitalEventHandlerFactory);
+    CapitalEventHandlerFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CapitalEventHandlerFactory__s_getInstance_1__pO(p_groupInterface: i64) i64 {
+    CapitalEventHandlerFactory__clinit();
+    var l_groupInterface: i64 = p_groupInterface;
+    var l_groupId: i64 = jm_getGroupId_0(l_groupInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jr_aget(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_groupId);
+    ret 0;
+    ret 0;
+}
+fun CapitalEventHandlerFactory__s_removeAll_0() i64 {
+    CapitalEventHandlerFactory__clinit();
+    {
+        var l_index: i64 = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1));
+        var jfirst_N67944: u1 = jtrue;
+        for {
+            if ((!jfirst_N67944)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N67944 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            jm_removeAllListeners_0(jr_aget(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

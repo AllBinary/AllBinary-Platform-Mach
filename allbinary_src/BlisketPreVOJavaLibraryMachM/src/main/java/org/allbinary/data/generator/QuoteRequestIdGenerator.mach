@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.generator
+# jclass QuoteRequestIdGenerator extends UniqueIdGenerator
+# jfield QuoteRequestIdGenerator IDFILE
+var QuoteRequestIdGenerator__sinit: i64 = 0;
+fun QuoteRequestIdGenerator__clinit() i64 {
+    if ((QuoteRequestIdGenerator__sinit != 0)) {
+        ret 0;
+    }
+    QuoteRequestIdGenerator__sinit = 1;
+    UniqueIdGenerator__clinit();
+    ret 0;
+    ret 0;
+}
+fun QuoteRequestIdGenerator__initFields(this: i64) i64 {
+    QuoteRequestIdGenerator__uset_IDFILE(this, jr_literal(?jls_3ce852ad3554, "quoterequestId\0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun QuoteRequestIdGenerator__init_0(this: i64) i64 {
+    UniqueIdGenerator__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    QuoteRequestIdGenerator__initFields(this);
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, QuoteRequestIdGenerator__uget_IDFILE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, UniqueIdGenerator__sget_EXT());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UniqueIdGenerator__m_setFile_2__hSS(this, jm_toString_0(l_stringBuffer), QuoteRequestIdGenerator__uget_IDFILE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun QuoteRequestIdGenerator__new_0() i64 {
+    QuoteRequestIdGenerator__clinit();
+    var this: i64 = jnew(jcid_QuoteRequestIdGenerator, jsize_QuoteRequestIdGenerator);
+    QuoteRequestIdGenerator__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_3ce852ad3554: i64 = 0;
+

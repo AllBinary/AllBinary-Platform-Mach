@@ -1,0 +1,122 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.role
+# jclass StoreRoleFactory extends Object
+# jfield StoreRoleFactory roles subscriberRoles wholesaleRoles
+var StoreRoleFactory__sinit: i64 = 0;
+var StoreRoleFactory__sv_instance: i64 = 0;
+fun StoreRoleFactory__sget_instance() i64 {
+    StoreRoleFactory__clinit();
+    ret StoreRoleFactory__sv_instance;
+    ret 0;
+}
+fun StoreRoleFactory__sset_instance(v: i64) i64 {
+    StoreRoleFactory__clinit();
+    StoreRoleFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun StoreRoleFactory__clinit() i64 {
+    if ((StoreRoleFactory__sinit != 0)) {
+        ret 0;
+    }
+    StoreRoleFactory__sinit = 1;
+    Object__clinit();
+    StoreRoleFactory__sv_instance = StoreRoleFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun StoreRoleFactory__initFields(this: i64) i64 {
+    StoreRoleFactory__uset_roles(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreRoleFactory__uset_subscriberRoles(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreRoleFactory__uset_wholesaleRoles(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StoreRoleFactory__s_getInstance_0() i64 {
+    StoreRoleFactory__clinit();
+    ret StoreRoleFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun StoreRoleFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreRoleFactory__initFields(this);
+    var l_basicUserRoleFactory: i64 = BasicUserRoleFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(StoreRoleFactory__uget_roles(this), jgetf_CUSTOMER(l_basicUserRoleFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(StoreRoleFactory__uget_roles(this), jgetf_SUBSCRIBERCUSTOMER(l_basicUserRoleFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(StoreRoleFactory__uget_roles(this), jgetf_WHOLESALECUSTOMER(l_basicUserRoleFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(StoreRoleFactory__uget_subscriberRoles(this), jgetf_SUBSCRIBERCUSTOMER(l_basicUserRoleFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(StoreRoleFactory__uget_wholesaleRoles(this), jgetf_WHOLESALECUSTOMER(l_basicUserRoleFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StoreRoleFactory__new_0() i64 {
+    StoreRoleFactory__clinit();
+    var this: i64 = jnew(jcid_StoreRoleFactory, jsize_StoreRoleFactory);
+    StoreRoleFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun StoreRoleFactory__m_getRoles_0(this: i64) i64 {
+    ret StoreRoleFactory__uget_roles(this);
+    ret 0;
+    ret 0;
+}
+fun StoreRoleFactory__m_getSubscriberRoles_0(this: i64) i64 {
+    ret StoreRoleFactory__uget_subscriberRoles(this);
+    ret 0;
+    ret 0;
+}
+fun StoreRoleFactory__m_getWholesaleRoles_0(this: i64) i64 {
+    ret StoreRoleFactory__uget_wholesaleRoles(this);
+    ret 0;
+    ret 0;
+}
+

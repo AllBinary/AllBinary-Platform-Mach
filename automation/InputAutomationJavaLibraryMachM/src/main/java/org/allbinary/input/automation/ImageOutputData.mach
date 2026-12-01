@@ -1,0 +1,66 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation
+# jclass ImageOutputData extends Object
+var ImageOutputData__sinit: i64 = 0;
+var ImageOutputData__sv_SAVE_PATH: i64 = 0;
+fun ImageOutputData__sget_SAVE_PATH() i64 {
+    ImageOutputData__clinit();
+    ret ImageOutputData__sv_SAVE_PATH;
+    ret 0;
+}
+fun ImageOutputData__sset_SAVE_PATH(v: i64) i64 {
+    ImageOutputData__clinit();
+    ImageOutputData__sv_SAVE_PATH = v;
+    ret v;
+    ret 0;
+}
+fun ImageOutputData__clinit() i64 {
+    if ((ImageOutputData__sinit != 0)) {
+        ret 0;
+    }
+    ImageOutputData__sinit = 1;
+    Object__clinit();
+    ImageOutputData__sv_SAVE_PATH = jm_toString_0(jm_appendchar_1__hC(jm_append_1__hS(jm_appendchar_1__hC(jm_append_1__hS(StringMaker__new_0(), System__s_getProperty_1__hS(jr_literal(?jls_60371eefb1cd, "user.dir\0", 8))), jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0())), jr_literal(?jls_7b704a7cce1c, "saves\0", 5)), jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0())));
+    ret 0;
+    ret 0;
+}
+fun ImageOutputData__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ImageOutputData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageOutputData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ImageOutputData__new_0() i64 {
+    ImageOutputData__clinit();
+    var this: i64 = jnew(jcid_ImageOutputData, jsize_ImageOutputData);
+    ImageOutputData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_60371eefb1cd: i64 = 0;
+var jls_7b704a7cce1c: i64 = 0;
+

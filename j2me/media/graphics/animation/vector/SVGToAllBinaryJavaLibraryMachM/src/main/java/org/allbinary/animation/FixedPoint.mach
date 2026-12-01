@@ -1,0 +1,92 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation
+# jclass FixedPoint extends Object
+# jfield FixedPoint ONE
+var FixedPoint__sinit: i64 = 0;
+var FixedPoint__sv_instance: i64 = 0;
+fun FixedPoint__sget_instance() i64 {
+    FixedPoint__clinit();
+    ret FixedPoint__sv_instance;
+    ret 0;
+}
+fun FixedPoint__sset_instance(v: i64) i64 {
+    FixedPoint__clinit();
+    FixedPoint__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun FixedPoint__clinit() i64 {
+    if ((FixedPoint__sinit != 0)) {
+        ret 0;
+    }
+    FixedPoint__sinit = 1;
+    Object__clinit();
+    FixedPoint__sv_instance = FixedPoint__new_0();
+    ret 0;
+    ret 0;
+}
+fun FixedPoint__initFields(this: i64) i64 {
+    FixedPoint__uset_ONE(this, jishl(1, 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun FixedPoint__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret FixedPoint__initFields(this);
+    ret 0;
+}
+fun FixedPoint__new_0() i64 {
+    FixedPoint__clinit();
+    var this: i64 = jnew(jcid_FixedPoint, jsize_FixedPoint);
+    FixedPoint__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun FixedPoint__s_getInstance_0() i64 {
+    FixedPoint__clinit();
+    ret FixedPoint__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun FixedPoint__m_toFixed_1__pD(this: i64, p_val: i64) i64 {
+    var l_val: i64 = p_val;
+    ret jr_d2i((jd((jf(l_val) * jf(jd(65536.0))))));
+    ret 0;
+    ret 0;
+}
+fun FixedPoint__m_toFixed_1__pD(this: i64, p_val: i64) i64 {
+    var l_val: i64 = p_val;
+    ret jr_d2i((jd2f(jd((jf(l_val) * jf(jd(65536.0)))))));
+    ret 0;
+    ret 0;
+}
+fun FixedPoint__m_mul_2__pII(this: i64, p_a: i64, p_b: i64) i64 {
+    var l_a: i64 = p_a;
+    var l_b: i64 = p_b;
+    ret ji((jlshr((jlmul(l_a, l_b)), 16)));
+    ret 0;
+    ret 0;
+}
+fun FixedPoint__m_div_2__pII(this: i64, p_a: i64, p_b: i64) i64 {
+    var l_a: i64 = p_a;
+    var l_b: i64 = p_b;
+    ret ji((jldiv((jlshl((l_a), 16)), l_b)));
+    ret 0;
+    ret 0;
+}
+fun FixedPoint__m_toInt_1__pI(this: i64, p_fixed: i64) i64 {
+    var l_fixed: i64 = p_fixed;
+    ret jishr(l_fixed, 16);
+    ret 0;
+    ret 0;
+}
+

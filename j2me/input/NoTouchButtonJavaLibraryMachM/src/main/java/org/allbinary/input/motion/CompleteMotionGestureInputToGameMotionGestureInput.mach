@@ -1,0 +1,83 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion
+# jclass CompleteMotionGestureInputToGameMotionGestureInput extends Object
+# jfield CompleteMotionGestureInputToGameMotionGestureInput commonStrings
+var CompleteMotionGestureInputToGameMotionGestureInput__sinit: i64 = 0;
+var CompleteMotionGestureInputToGameMotionGestureInput__sv_instance: i64 = 0;
+fun CompleteMotionGestureInputToGameMotionGestureInput__sget_instance() i64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__clinit();
+    ret CompleteMotionGestureInputToGameMotionGestureInput__sv_instance;
+    ret 0;
+}
+fun CompleteMotionGestureInputToGameMotionGestureInput__sset_instance(v: i64) i64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__clinit();
+    CompleteMotionGestureInputToGameMotionGestureInput__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun CompleteMotionGestureInputToGameMotionGestureInput__clinit() i64 {
+    if ((CompleteMotionGestureInputToGameMotionGestureInput__sinit != 0)) {
+        ret 0;
+    }
+    CompleteMotionGestureInputToGameMotionGestureInput__sinit = 1;
+    Object__clinit();
+    CompleteMotionGestureInputToGameMotionGestureInput__sv_instance = CompleteMotionGestureInputToGameMotionGestureInput__new_0();
+    ret 0;
+    ret 0;
+}
+fun CompleteMotionGestureInputToGameMotionGestureInput__initFields(this: i64) i64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CompleteMotionGestureInputToGameMotionGestureInput__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret CompleteMotionGestureInputToGameMotionGestureInput__initFields(this);
+    ret 0;
+}
+fun CompleteMotionGestureInputToGameMotionGestureInput__new_0() i64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__clinit();
+    var this: i64 = jnew(jcid_CompleteMotionGestureInputToGameMotionGestureInput, jsize_CompleteMotionGestureInputToGameMotionGestureInput);
+    CompleteMotionGestureInputToGameMotionGestureInput__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CompleteMotionGestureInputToGameMotionGestureInput__s_getInstance_0() i64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__clinit();
+    ret CompleteMotionGestureInputToGameMotionGestureInput__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this: i64) i64 {
+    PreLogUtil__s_put_3__hSOS(jr_literal(?jls_3d9a0de0becc, "No Touch Button = No Compound Motion Gestures\0", 45), this, jgetf_INIT(CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_3d9a0de0becc: i64 = 0;
+

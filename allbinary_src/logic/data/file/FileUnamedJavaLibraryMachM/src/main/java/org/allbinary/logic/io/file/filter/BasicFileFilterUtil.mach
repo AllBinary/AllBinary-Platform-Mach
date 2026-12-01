@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file.filter
+# jclass BasicFileFilterUtil extends Object
+var BasicFileFilterUtil__sinit: i64 = 0;
+fun BasicFileFilterUtil__clinit() i64 {
+    if ((BasicFileFilterUtil__sinit != 0)) {
+        ret 0;
+    }
+    BasicFileFilterUtil__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicFileFilterUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun BasicFileFilterUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicFileFilterUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun BasicFileFilterUtil__new_0() i64 {
+    BasicFileFilterUtil__clinit();
+    var this: i64 = jnew(jcid_BasicFileFilterUtil, jsize_BasicFileFilterUtil);
+    BasicFileFilterUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicFileFilterUtil__s_getInstance_1__pS(p_extension: i64) i64 {
+    BasicFileFilterUtil__clinit();
+    var l_extension: i64 = p_extension;
+    var l_vector: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_vector, l_extension);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_includeFileExtensionsBooleanFileVisitor: i64 = IncludeFileExtensionsBooleanFileVisitor__new_1(l_vector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret VisitorFileFilter__new_1(l_includeFileExtensionsBooleanFileVisitor);
+    ret 0;
+    ret 0;
+}
+

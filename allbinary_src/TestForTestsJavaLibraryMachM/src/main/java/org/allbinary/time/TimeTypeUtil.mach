@@ -1,0 +1,131 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.time
+# jclass TimeTypeUtil extends Object
+# jfield TimeTypeUtil NIGHT DAY
+var TimeTypeUtil__sinit: i64 = 0;
+var TimeTypeUtil__sv_instance: i64 = 0;
+fun TimeTypeUtil__sget_instance() i64 {
+    TimeTypeUtil__clinit();
+    ret TimeTypeUtil__sv_instance;
+    ret 0;
+}
+fun TimeTypeUtil__sset_instance(v: i64) i64 {
+    TimeTypeUtil__clinit();
+    TimeTypeUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TimeTypeUtil__clinit() i64 {
+    if ((TimeTypeUtil__sinit != 0)) {
+        ret 0;
+    }
+    TimeTypeUtil__sinit = 1;
+    Object__clinit();
+    TimeTypeUtil__sv_instance = TimeTypeUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun TimeTypeUtil__initFields(this: i64) i64 {
+    TimeTypeUtil__uset_NIGHT(this, jr_literal(?jls_79af011916a1, "Night\0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TimeTypeUtil__uset_DAY(this, jr_literal(?jls_4f789c874815, "Day\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TimeTypeUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret TimeTypeUtil__initFields(this);
+    ret 0;
+}
+fun TimeTypeUtil__new_0() i64 {
+    TimeTypeUtil__clinit();
+    var this: i64 = jnew(jcid_TimeTypeUtil, jsize_TimeTypeUtil);
+    TimeTypeUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TimeTypeUtil__s_getInstance_0() i64 {
+    TimeTypeUtil__clinit();
+    ret TimeTypeUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TimeTypeUtil__m_isNight_0(this: i64) i64 {
+    var l_hoursOfDay: i64 = jm_getHourOfDay_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jb((jt(jb((l_hoursOfDay < 6))) || jt(jb((l_hoursOfDay > 18)))));
+    ret 0;
+    ret 0;
+}
+fun TimeTypeUtil__m_getHourOfDay_0(this: i64) i64 {
+    var l_calendar: i64 = Calendar__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_get_1__hI(l_calendar, Calendar__sget_HOUR_OF_DAY());
+    ret 0;
+    ret 0;
+}
+fun TimeTypeUtil__m_getNightOrDay_0(this: i64) i64 {
+    var jif1: i64 = 0;
+    if (jt(jm_isNight_0(this))) {
+        jif1 = TimeTypeUtil__uget_NIGHT(this);
+    } or {
+        jif1 = TimeTypeUtil__uget_DAY(this);
+    }
+    ret jif1;
+    ret 0;
+    ret 0;
+}
+fun TimeTypeUtil__m_getHourOfDay_1__pL(this: i64, p_timeInMillis: i64) i64 {
+    var l_timeInMillis: i64 = p_timeInMillis;
+    var l_calendar: i64 = Calendar__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setTimeInMillis_1__hL(l_calendar, l_timeInMillis);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_get_1__hI(l_calendar, Calendar__sget_HOUR_OF_DAY());
+    ret 0;
+    ret 0;
+}
+fun TimeTypeUtil__m_isNight_1__pL(this: i64, p_timeInMillis: i64) i64 {
+    var l_timeInMillis: i64 = p_timeInMillis;
+    var l_hoursOfDay: i64 = jm_getHourOfDay_1__hL(this, l_timeInMillis);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jb((jt(jb((l_hoursOfDay < 6))) || jt(jb((l_hoursOfDay > 18)))));
+    ret 0;
+    ret 0;
+}
+fun TimeTypeUtil__m_getNightOrDay_1__pL(this: i64, p_timeInMillis: i64) i64 {
+    var l_timeInMillis: i64 = p_timeInMillis;
+    var jif1: i64 = 0;
+    if (jt(jm_isNight_1__hL(this, l_timeInMillis))) {
+        jif1 = TimeTypeUtil__uget_NIGHT(this);
+    } or {
+        jif1 = TimeTypeUtil__uget_DAY(this);
+    }
+    ret jif1;
+    ret 0;
+    ret 0;
+}
+var jls_79af011916a1: i64 = 0;
+var jls_4f789c874815: i64 = 0;
+

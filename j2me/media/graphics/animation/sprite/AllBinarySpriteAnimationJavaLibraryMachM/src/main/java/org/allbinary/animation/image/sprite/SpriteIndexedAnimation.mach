@@ -1,0 +1,219 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image.sprite
+# jclass SpriteIndexedAnimation extends IndexedAnimation implements ColorCompositeInterface
+# jfield SpriteIndexedAnimation sprite image basicColorArray
+var SpriteIndexedAnimation__sinit: i64 = 0;
+fun SpriteIndexedAnimation__clinit() i64 {
+    if ((SpriteIndexedAnimation__sinit != 0)) {
+        ret 0;
+    }
+    SpriteIndexedAnimation__sinit = 1;
+    IndexedAnimation__clinit();
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__init_4(this: i64, p_sprite: i64, p_image: i64, p_basicColorArray: i64, p_animationBehavior: i64) i64 {
+    var l_sprite: i64 = p_sprite;
+    var l_image: i64 = p_image;
+    var l_basicColorArray: i64 = p_basicColorArray;
+    var l_animationBehavior: i64 = p_animationBehavior;
+    IndexedAnimation__init_1(this, l_animationBehavior);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpriteIndexedAnimation__initFields(this);
+    SpriteIndexedAnimation__uset_sprite(this, l_sprite);
+    SpriteIndexedAnimation__uset_image(this, l_image);
+    SpriteIndexedAnimation__uset_basicColorArray(this, l_basicColorArray);
+    if (jt(jb((jt(jb((jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)) != 0))) && jt(jb((jm_getSize_0(this) != jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))))))))) {
+        jthrow(Exception__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())), jm_getSize_0(this)), jr_literal(?jls_4dd933fcfc02, "!=\0", 2)), jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))))));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__new_4(p_sprite: i64, p_image: i64, p_basicColorArray: i64, p_animationBehavior: i64) i64 {
+    SpriteIndexedAnimation__clinit();
+    var this: i64 = jnew(jcid_SpriteIndexedAnimation, jsize_SpriteIndexedAnimation);
+    SpriteIndexedAnimation__init_4(this, p_sprite, p_image, p_basicColorArray, p_animationBehavior);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_getAnimationSize_0(this: i64) i64 {
+    ret jm_getSize_0(this);
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 {
+    var l_basicColor: i64 = p_basicColor;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N73762: u1 = jtrue;
+        for {
+            if ((!jfirst_N73762)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N73762 = jfalse;
+            if ((!jt(jb((l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))))))) {
+                brk;
+            }
+            if (jt(jb((l_basicColor == jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), l_index))))) {
+                jm_setFrame_1__hI(this, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_getBasicColorP_0(this: i64) i64 {
+    if (jt(jb((jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)) < jm_getFrame_0(this))))) {
+        ret jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), jm_getFrame_0(this));
+    } or {
+        ret jgetf_WHITE(BasicColorFactory__s_getInstance_0());
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_paintFrame_4__pOIII(this: i64, p_graphics: i64, p_frame: i64, p_x: i64, p_y: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_frame: i64 = p_frame;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    jm_setFrame_1__hI(this, l_frame);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setPosition_2__hII(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    jm_setPosition_2__hII(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_nextFrame_0(this: i64) i64 {
+    jm_nextFrame_0(SpriteIndexedAnimation__uget_sprite(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_previousFrame_0(this: i64) i64 {
+    jm_prevFrame_0(SpriteIndexedAnimation__uget_sprite(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_getSize_0(this: i64) i64 {
+    ret jm_getRawFrameCount_0(SpriteIndexedAnimation__uget_sprite(this));
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_setFrame_1__pI(this: i64, p_frame: i64) i64 {
+    var l_frame: i64 = p_frame;
+    jm_setFrame_1__hI(SpriteIndexedAnimation__uget_sprite(this), l_frame);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_getFrame_0(this: i64) i64 {
+    ret jm_getFrame_0(SpriteIndexedAnimation__uget_sprite(this));
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_isLastFrame_0(this: i64) i64 {
+    if (jt(jb((jm_getFrame_0(SpriteIndexedAnimation__uget_sprite(this)) == ji((jm_getSize_0(this) - 1)))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_getLastFrame_0(this: i64) i64 {
+    ret jm_getSize_0(this);
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) i64 {
+    var l_sequence: i64 = p_sequence;
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_getSequence_0(this: i64) i64 {
+    ret PrimitiveIntUtil__s_getArrayInstance_0();
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_close_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SpriteIndexedAnimation__m_finalize_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+var jls_4dd933fcfc02: i64 = 0;
+

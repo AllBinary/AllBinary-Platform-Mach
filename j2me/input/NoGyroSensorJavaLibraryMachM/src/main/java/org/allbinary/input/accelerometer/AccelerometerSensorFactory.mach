@@ -1,0 +1,106 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.accelerometer
+# jclass AccelerometerSensorFactory extends Object
+var AccelerometerSensorFactory__sinit: i64 = 0;
+var AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor: i64 = 0;
+fun AccelerometerSensorFactory__sget_allBinaryAccelerometerSensor() i64 {
+    AccelerometerSensorFactory__clinit();
+    ret AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor;
+    ret 0;
+}
+fun AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor(v: i64) i64 {
+    AccelerometerSensorFactory__clinit();
+    AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = v;
+    ret v;
+    ret 0;
+}
+fun AccelerometerSensorFactory__clinit() i64 {
+    if ((AccelerometerSensorFactory__sinit != 0)) {
+        ret 0;
+    }
+    AccelerometerSensorFactory__sinit = 1;
+    Object__clinit();
+    AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR();
+    ret 0;
+    ret 0;
+}
+fun AccelerometerSensorFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AccelerometerSensorFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AccelerometerSensorFactory__initFields(this);
+    ret 0;
+}
+fun AccelerometerSensorFactory__new_0() i64 {
+    AccelerometerSensorFactory__clinit();
+    var this: i64 = jnew(jcid_AccelerometerSensorFactory, jsize_AccelerometerSensorFactory);
+    AccelerometerSensorFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AccelerometerSensorFactory__s_init_0() i64 {
+    AccelerometerSensorFactory__clinit();
+    var l_features: i64 = Features__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_sensorFeatureFactory: i64 = SensorFeatureFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_isFeature_1__hU(l_features, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory)))) {
+        jthrow(Exception__new_1(jr_literal(?jls_2da2649f5596, "No Orientation Sensors\0", 22)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (jt(jm_isFeature_1__hU(l_features, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory)))) {
+        jthrow(Exception__new_1(jr_literal(?jls_6e6da8326237, "No Simulation Sensors\0", 21)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (jt(jm_isFeature_1__hU(l_features, jgetf_NO_ORIENTATION(l_sensorFeatureFactory)))) {
+        AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor(NoAccelerometerSensor__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_e0495cde1a95, "Not Such SensorFeature\0", 22)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun AccelerometerSensorFactory__s_getInstance_0() i64 {
+    AccelerometerSensorFactory__clinit();
+    ret AccelerometerSensorFactory__sget_allBinaryAccelerometerSensor();
+    ret 0;
+    ret 0;
+}
+var jls_2da2649f5596: i64 = 0;
+var jls_6e6da8326237: i64 = 0;
+var jls_e0495cde1a95: i64 = 0;
+

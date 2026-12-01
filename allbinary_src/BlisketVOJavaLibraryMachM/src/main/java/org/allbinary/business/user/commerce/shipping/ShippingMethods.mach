@@ -1,0 +1,126 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.shipping
+# jclass ShippingMethods extends Object implements ShippingMethodsInterface
+# jfield ShippingMethods logUtil commonStrings shippingVector defaultShippingMethodInterface
+var ShippingMethods__sinit: i64 = 0;
+fun ShippingMethods__clinit() i64 {
+    if ((ShippingMethods__sinit != 0)) {
+        ret 0;
+    }
+    ShippingMethods__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ShippingMethods__initFields(this: i64) i64 {
+    ShippingMethods__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShippingMethods__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ShippingMethods__init_2(this: i64, p_abeClientInformation: i64, p_storeFrontInterface: i64) i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_storeFrontInterface: i64 = p_storeFrontInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShippingMethods__initFields(this);
+    ShippingMethods__uset_defaultShippingMethodInterface(this, jm_getDefaultInstance_0(ShippingMethodsFactory__new_2(l_abeClientInformation, l_storeFrontInterface)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShippingMethods__uset_shippingVector(this, jm_getInstance_0(ShippingMethodsFactory__new_2(l_abeClientInformation, l_storeFrontInterface)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ShippingMethods__new_2(p_abeClientInformation: i64, p_storeFrontInterface: i64) i64 {
+    ShippingMethods__clinit();
+    var this: i64 = jnew(jcid_ShippingMethods, jsize_ShippingMethods);
+    ShippingMethods__init_2(this, p_abeClientInformation, p_storeFrontInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ShippingMethods__m_get_0(this: i64) i64 {
+    ret ShippingMethods__uget_shippingVector(this);
+    ret 0;
+    ret 0;
+}
+fun ShippingMethods__m_getShippingInterface_1__pS(this: i64, p_name: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_shipping: i64 = 0;
+    var l_size: i64 = jm_size_0(ShippingMethods__uget_shippingVector(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N70384: u1 = jtrue;
+        for {
+            if ((!jfirst_N70384)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N70384 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_shipping = jm_get_1__hI(ShippingMethods__uget_shippingVector(this), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jm_compareTo_1__hS(l_name, jm_getName_0(l_shipping)) == 0)))) {
+                ret l_shipping;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_error: i64 = jr_concat(jr_literal(?jls_1b1f2ec97d61, "Error Finding Shipping: \0", 24), l_name);
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SHIPPINGERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(ShippingMethods__uget_logUtil(this), jgetf_EXCEPTION(ShippingMethods__uget_commonStrings(this)), this, jr_literal(?jls_99d7a0a45704, "getShippingInterface(String name)\0", 33));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    jthrow(Exception__new_1(l_error));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ShippingMethods__m_getDefault_0(this: i64) i64 {
+    ret ShippingMethods__uget_defaultShippingMethodInterface(this);
+    ret 0;
+    ret 0;
+}
+var jls_1b1f2ec97d61: i64 = 0;
+var jls_99d7a0a45704: i64 = 0;
+

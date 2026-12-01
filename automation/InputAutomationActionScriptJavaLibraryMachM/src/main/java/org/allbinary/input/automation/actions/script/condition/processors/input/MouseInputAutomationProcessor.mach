@@ -1,0 +1,104 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+# jclass MouseInputAutomationProcessor extends Object
+var MouseInputAutomationProcessor__sinit: i64 = 0;
+fun MouseInputAutomationProcessor__clinit() i64 {
+    if ((MouseInputAutomationProcessor__sinit != 0)) {
+        ret 0;
+    }
+    MouseInputAutomationProcessor__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun MouseInputAutomationProcessor__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MouseInputAutomationProcessor__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MouseInputAutomationProcessor__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun MouseInputAutomationProcessor__new_0() i64 {
+    MouseInputAutomationProcessor__clinit();
+    var this: i64 = jnew(jcid_MouseInputAutomationProcessor, jsize_MouseInputAutomationProcessor);
+    MouseInputAutomationProcessor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MouseInputAutomationProcessor__s_process_1__pO(p_mouseActionScriptInputInterface: i64) i64 {
+    MouseInputAutomationProcessor__clinit();
+    var l_mouseActionScriptInputInterface: i64 = p_mouseActionScriptInputInterface;
+    var l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSSS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_8de149ac1dd8, "Start - Processing Mouse Input at: \0", 35)), jm_toString_0(jm_getPoint_0(l_mouseActionScriptInputInterface))), jr_literal(?jls_b19ee80bc7b0, " clicks: \0", 9)), jm_getButtonClicks_0(l_mouseActionScriptInputInterface))), jr_literal(?jls_7933540e75a5, "MouseInputAutomationProcessor\0", 29), jgetf_PROCESS(l_commonStrings));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_inputRobotInterface: i64 = jm_getInputRobotInterface_0(l_mouseActionScriptInputInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jt(jb((jgetf_x(jm_getPoint_0(l_mouseActionScriptInputInterface)) != ((-1))))) && jt(jb((jgetf_y(jm_getPoint_0(l_mouseActionScriptInputInterface)) != ((-1))))))))) {
+        jm_mouseMove_1__hU(l_inputRobotInterface, jm_getPoint_0(l_mouseActionScriptInputInterface));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    Thread__s_sleep_1__hU(jm_getTime_0(l_mouseActionScriptInputInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jm_getButtonClicks_0(l_mouseActionScriptInputInterface) != 0)))) {
+        jm_mousePress_1__hI(l_inputRobotInterface, jm_getButtonClicks_0(l_mouseActionScriptInputInterface));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        Thread__s_sleep_1__hU(jm_getTime_0(l_mouseActionScriptInputInterface));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_mouseRelease_1__hI(l_inputRobotInterface, jm_getButtonClicks_0(l_mouseActionScriptInputInterface));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    Thread__s_sleep_1__hU(jm_getTime_0(l_mouseActionScriptInputInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_8de149ac1dd8: i64 = 0;
+var jls_b19ee80bc7b0: i64 = 0;
+var jls_7933540e75a5: i64 = 0;
+

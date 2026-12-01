@@ -1,0 +1,68 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.mapping.event
+# jclass InputMappingEvent extends AllBinaryEventObject
+# jfield InputMappingEvent inputToGameKeyMapping
+var InputMappingEvent__sinit: i64 = 0;
+fun InputMappingEvent__clinit() i64 {
+    if ((InputMappingEvent__sinit != 0)) {
+        ret 0;
+    }
+    InputMappingEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    ret 0;
+    ret 0;
+}
+fun InputMappingEvent__initFields(this: i64) i64 {
+    InputMappingEvent__uset_inputToGameKeyMapping(this, InputToGameKeyMapping__s_getNullInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputMappingEvent__init_1(this: i64, p_anyType: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InputMappingEvent__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun InputMappingEvent__new_1(p_anyType: i64) i64 {
+    InputMappingEvent__clinit();
+    var this: i64 = jnew(jcid_InputMappingEvent, jsize_InputMappingEvent);
+    InputMappingEvent__init_1(this, p_anyType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InputMappingEvent__m_setInputToGameKeyMapping_1__pO(this: i64, p_inputToGameKeyMapping: i64) i64 {
+    var l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
+    InputMappingEvent__uset_inputToGameKeyMapping(this, l_inputToGameKeyMapping);
+    ret 0;
+    ret 0;
+}
+fun InputMappingEvent__m_getInputToGameKeyMapping_0(this: i64) i64 {
+    ret InputMappingEvent__uget_inputToGameKeyMapping(this);
+    ret 0;
+    ret 0;
+}
+

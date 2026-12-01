@@ -1,0 +1,80 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics
+# jclass OpenGLBitmapFactory extends PlatformBitmapBaseFactory
+# jfield OpenGLBitmapFactory ARGB_8888
+var OpenGLBitmapFactory__sinit: i64 = 0;
+var OpenGLBitmapFactory__sv_instance: i64 = 0;
+fun OpenGLBitmapFactory__sget_instance() i64 {
+    OpenGLBitmapFactory__clinit();
+    ret OpenGLBitmapFactory__sv_instance;
+    ret 0;
+}
+fun OpenGLBitmapFactory__sset_instance(v: i64) i64 {
+    OpenGLBitmapFactory__clinit();
+    OpenGLBitmapFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun OpenGLBitmapFactory__clinit() i64 {
+    if ((OpenGLBitmapFactory__sinit != 0)) {
+        ret 0;
+    }
+    OpenGLBitmapFactory__sinit = 1;
+    PlatformBitmapBaseFactory__clinit();
+    OpenGLBitmapFactory__sv_instance = OpenGLBitmapFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun OpenGLBitmapFactory__initFields(this: i64) i64 {
+    OpenGLBitmapFactory__uset_ARGB_8888(this, OpenGLBitmapConfig__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OpenGLBitmapFactory__init_0(this: i64) i64 {
+    PlatformBitmapBaseFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret OpenGLBitmapFactory__initFields(this);
+    ret 0;
+}
+fun OpenGLBitmapFactory__new_0() i64 {
+    OpenGLBitmapFactory__clinit();
+    var this: i64 = jnew(jcid_OpenGLBitmapFactory, jsize_OpenGLBitmapFactory);
+    OpenGLBitmapFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OpenGLBitmapFactory__s_getInstance_0() i64 {
+    OpenGLBitmapFactory__clinit();
+    ret OpenGLBitmapFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun OpenGLBitmapFactory__m_createBitmap_3__pIIO(this: i64, p_width: i64, p_height: i64, p_config: i64) i64 {
+    var l_width: i64 = p_width;
+    var l_height: i64 = p_height;
+    var l_config: i64 = p_config;
+    ret OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+    ret 0;
+    ret 0;
+}
+fun OpenGLBitmapFactory__m_decodeStream_1__pO(this: i64, p_inputStream: i64) i64 {
+    var l_inputStream: i64 = p_inputStream;
+    ret OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+    ret 0;
+    ret 0;
+}
+fun OpenGLBitmapFactory__m_createBitmap_1__pO(this: i64, p_image: i64) i64 {
+    var l_image: i64 = p_image;
+    ret OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+    ret 0;
+    ret 0;
+}
+

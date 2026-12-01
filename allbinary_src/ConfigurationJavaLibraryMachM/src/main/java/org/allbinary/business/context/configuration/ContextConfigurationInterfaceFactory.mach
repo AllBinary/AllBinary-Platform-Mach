@@ -1,0 +1,106 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.configuration
+# jclass ContextConfigurationInterfaceFactory extends Object
+var ContextConfigurationInterfaceFactory__sinit: i64 = 0;
+var ContextConfigurationInterfaceFactory__sv_instance: i64 = 0;
+fun ContextConfigurationInterfaceFactory__sget_instance() i64 {
+    ContextConfigurationInterfaceFactory__clinit();
+    ret ContextConfigurationInterfaceFactory__sv_instance;
+    ret 0;
+}
+fun ContextConfigurationInterfaceFactory__sset_instance(v: i64) i64 {
+    ContextConfigurationInterfaceFactory__clinit();
+    ContextConfigurationInterfaceFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ContextConfigurationInterfaceFactory__clinit() i64 {
+    if ((ContextConfigurationInterfaceFactory__sinit != 0)) {
+        ret 0;
+    }
+    ContextConfigurationInterfaceFactory__sinit = 1;
+    Object__clinit();
+    ContextConfigurationInterfaceFactory__sv_instance = ContextConfigurationInterfaceFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun ContextConfigurationInterfaceFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ContextConfigurationInterfaceFactory__s_getInstance_0() i64 {
+    ContextConfigurationInterfaceFactory__clinit();
+    ret ContextConfigurationInterfaceFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ContextConfigurationInterfaceFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ContextConfigurationInterfaceFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ContextConfigurationInterfaceFactory__new_0() i64 {
+    ContextConfigurationInterfaceFactory__clinit();
+    var this: i64 = jnew(jcid_ContextConfigurationInterfaceFactory, jsize_ContextConfigurationInterfaceFactory);
+    ContextConfigurationInterfaceFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ContextConfigurationInterfaceFactory__m_getInstance_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    var l_contextConfigurationData: i64 = ContextConfigurationData__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_contextConfigurationNode: i64 = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(l_contextConfigurationData), jm_getChildNodes_0(l_document));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_getContextConfigurationInterface_0(ContextConfigurationView__new_1(l_contextConfigurationNode));
+    ret 0;
+    ret 0;
+}
+fun ContextConfigurationInterfaceFactory__m_getInstance_1__pS(this: i64, p_contextName: i64) i64 {
+    var l_contextName: i64 = p_contextName;
+    var l_abPath: i64 = ContextConfigurationPathUtil__s_getAbPath_1__hS(l_contextName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_contextConfigurationData: i64 = ContextConfigurationData__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_documentString: i64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_contextConfigurationData), jgetf_ENCRYPTED_EXTENSION(l_contextConfigurationData)), l_abPath);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_document: i64 = DomDocumentHelper__s_create_1__hS(l_documentString);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_getInstance_1__hO(this, l_document);
+    ret 0;
+    ret 0;
+}
+

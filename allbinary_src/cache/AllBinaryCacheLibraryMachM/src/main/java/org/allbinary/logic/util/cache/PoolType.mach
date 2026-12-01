@@ -1,0 +1,66 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2007 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.cache
+# jclass PoolType extends Object
+# jfield PoolType cacheType
+var PoolType__sinit: i64 = 0;
+fun PoolType__clinit() i64 {
+    if ((PoolType__sinit != 0)) {
+        ret 0;
+    }
+    PoolType__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun PoolType__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun PoolType__init_1(this: i64, p_cacheType: i64) i64 {
+    var l_cacheType: i64 = p_cacheType;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PoolType__initFields(this);
+    PoolType__uset_cacheType(this, l_cacheType);
+    ret 0;
+    ret 0;
+}
+fun PoolType__new_1(p_cacheType: i64) i64 {
+    PoolType__clinit();
+    var this: i64 = jnew(jcid_PoolType, jsize_PoolType);
+    PoolType__init_1(this, p_cacheType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PoolType__m_getCacheType_0(this: i64) i64 {
+    ret PoolType__uget_cacheType(this);
+    ret 0;
+    ret 0;
+}
+fun PoolType__m_toString_0(this: i64) i64 {
+    var l_POOL_TYPE: i64 = jr_literal(?jls_4fe710337f1d, "PoolType: \0", 10);
+    ret jr_concat(l_POOL_TYPE, jm_toString_0(jm_getCacheType_0(this)));
+    ret 0;
+    ret 0;
+}
+var jls_4fe710337f1d: i64 = 0;
+

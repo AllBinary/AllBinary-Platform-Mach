@@ -1,0 +1,271 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score.remote
+# jclass RemoteHighScores extends HighScores
+# jfield RemoteHighScores logUtil enumerationUtil abeClientInformation softwareInformation ascending ASCENDING
+var RemoteHighScores__sinit: i64 = 0;
+var RemoteHighScores__sv_hashTable: i64 = 0;
+fun RemoteHighScores__sget_hashTable() i64 {
+    RemoteHighScores__clinit();
+    ret RemoteHighScores__sv_hashTable;
+    ret 0;
+}
+fun RemoteHighScores__sset_hashTable(v: i64) i64 {
+    RemoteHighScores__clinit();
+    RemoteHighScores__sv_hashTable = v;
+    ret v;
+    ret 0;
+}
+fun RemoteHighScores__clinit() i64 {
+    if ((RemoteHighScores__sinit != 0)) {
+        ret 0;
+    }
+    RemoteHighScores__sinit = 1;
+    HighScores__clinit();
+    RemoteHighScores__sv_hashTable = jm_createHashtable_0(StdUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun RemoteHighScores__initFields(this: i64) i64 {
+    RemoteHighScores__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RemoteHighScores__uset_enumerationUtil(this, EnumerationUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RemoteHighScores__uset_ASCENDING(this, jr_literal(?jls_7f8a652626da, "ASCENDING\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RemoteHighScores__init_7(this: i64, p_abeClientInformation: i64, p_softwareInformation: i64, p_gameInfo: i64, p_heading: i64, p_columnTwoHeading: i64, p_ascending: i64, p_preload: i64) i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_softwareInformation: i64 = p_softwareInformation;
+    var l_gameInfo: i64 = p_gameInfo;
+    var l_heading: i64 = p_heading;
+    var l_columnTwoHeading: i64 = p_columnTwoHeading;
+    var l_ascending: i64 = p_ascending;
+    var l_preload: i64 = p_preload;
+    HighScores__init_3(this, jm_toString_0(l_gameInfo), l_heading, l_columnTwoHeading);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RemoteHighScores__initFields(this);
+    RemoteHighScores__uset_abeClientInformation(this, l_abeClientInformation);
+    RemoteHighScores__uset_softwareInformation(this, l_softwareInformation);
+    jm_setAscending_1__hO(this, l_ascending);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(l_preload)) {
+        jm_process_3__hOOO(RemoteHighScoresProcessorFactory__s_getInstance_0(), this, RemoteHighScores__uget_abeClientInformation(this), l_gameInfo);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun RemoteHighScores__new_7(p_abeClientInformation: i64, p_softwareInformation: i64, p_gameInfo: i64, p_heading: i64, p_columnTwoHeading: i64, p_ascending: i64, p_preload: i64) i64 {
+    RemoteHighScores__clinit();
+    var this: i64 = jnew(jcid_RemoteHighScores, jsize_RemoteHighScores);
+    RemoteHighScores__init_7(this, p_abeClientInformation, p_softwareInformation, p_gameInfo, p_heading, p_columnTwoHeading, p_ascending, p_preload);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun RemoteHighScores__s_getInstance_6__pOOOSSO(p_abeClientInformation: i64, p_softwareInformation: i64, p_gameInfo: i64, p_heading: i64, p_columnTwoHeading: i64, p_isAscending: i64) i64 {
+    RemoteHighScores__clinit();
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_softwareInformation: i64 = p_softwareInformation;
+    var l_gameInfo: i64 = p_gameInfo;
+    var l_heading: i64 = p_heading;
+    var l_columnTwoHeading: i64 = p_columnTwoHeading;
+    var l_isAscending: i64 = p_isAscending;
+    ret RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1);
+    ret 0;
+    ret 0;
+}
+fun RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ(p_abeClientInformation: i64, p_softwareInformation: i64, p_gameInfo: i64, p_heading: i64, p_columnTwoHeading: i64, p_isAscending: i64, p_preload: i64) i64 {
+    RemoteHighScores__clinit();
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_softwareInformation: i64 = p_softwareInformation;
+    var l_gameInfo: i64 = p_gameInfo;
+    var l_heading: i64 = p_heading;
+    var l_columnTwoHeading: i64 = p_columnTwoHeading;
+    var l_isAscending: i64 = p_isAscending;
+    var l_preload: i64 = p_preload;
+    var l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    for {
+        var l_highScores: i64 = jm_get_1__hO(RemoteHighScores__sget_hashTable(), l_gameInfo);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((l_highScores == 0)))) {
+            l_highScores = RemoteHighScores__new_7(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, l_preload);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_put_2__hOO(RemoteHighScores__sget_hashTable(), l_gameInfo, l_highScores);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_highScores;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSUSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), RemoteErrorHighScoresSingletonFactory__s_getInstance_0(), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret RemoteErrorHighScoresSingletonFactory__s_getInstance_0();
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RemoteHighScores__m_addHighScore_1__pO(this: i64, p_newHighScore: i64) i64 {
+    var l_newHighScore: i64 = p_newHighScore;
+    jm_process_3__hOOO(RemoteHighScoresSubmissionProcessorFactory__s_getInstance_0(), this, RemoteHighScores__uget_abeClientInformation(this), l_newHighScore);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RemoteHighScores__m_update_1__pO(this: i64, p_hashtable: i64) i64 {
+    var l_hashtable: i64 = p_hashtable;
+    jm_clear_0(jm_getList_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_vector: i64 = jm_get_1__hO(l_hashtable, jgetf_HIGH_SCORES(RemoteHighScoresData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_vector != 0)))) {
+        var l_size: i64 = jm_size_0(l_vector);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N72817: u1 = jtrue;
+            for {
+                if ((!jfirst_N72817)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N72817 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_highScoreVector: i64 = jm_get_1__hI(l_vector, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_displayName: i64 = jm_get_1__hI(l_highScoreVector, 0);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_score: i64 = jm_get_1__hI(l_highScoreVector, 1);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_longScore: i64 = Long__s_parseLong_1__hS(l_score);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_highScore: i64 = HighScore__new_4(((-1)), l_displayName, 0, l_longScore);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_add_1__hO(jm_getList_0(this), l_highScore);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        var l_NEXT_ELEMENT: i64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NEXT(CommonLabels__s_getInstance_0())), jr_literal(?jls_28c5a0beca14, "Element: \0", 9)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_enumeration: i64 = jm_elements_0(l_hashtable);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_nextElement: i64 = 0;
+        for (jt(jm_hasMoreElements_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration))) {
+            l_nextElement = jm_nextElement_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_putF_3__hSOS(RemoteHighScores__uget_logUtil(this), jr_concat(l_NEXT_ELEMENT, jr_strOf(l_nextElement)), this, jgetf_PROCESS(l_commonStrings));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun RemoteHighScores__m_setAscending_1__pO(this: i64, p_ascending: i64) i64 {
+    var l_ascending: i64 = p_ascending;
+    RemoteHighScores__uset_ascending(this, l_ascending);
+    ret 0;
+    ret 0;
+}
+fun RemoteHighScores__m_getAscending_0(this: i64) i64 {
+    ret RemoteHighScores__uget_ascending(this);
+    ret 0;
+    ret 0;
+}
+fun RemoteHighScores__m_getSoftwareInformation_0(this: i64) i64 {
+    ret RemoteHighScores__uget_softwareInformation(this);
+    ret 0;
+    ret 0;
+}
+var jls_7f8a652626da: i64 = 0;
+var jls_28c5a0beca14: i64 = 0;
+

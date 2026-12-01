@@ -1,0 +1,127 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.resource
+# jclass ResourceRelativeRelationshipFactory extends Object implements ResourceRelativeRelationshipFactoryInterface
+# jfield ResourceRelativeRelationshipFactory basicArrayListUtil hashtable initialized
+var ResourceRelativeRelationshipFactory__sinit: i64 = 0;
+fun ResourceRelativeRelationshipFactory__clinit() i64 {
+    if ((ResourceRelativeRelationshipFactory__sinit != 0)) {
+        ret 0;
+    }
+    ResourceRelativeRelationshipFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ResourceRelativeRelationshipFactory__initFields(this: i64) i64 {
+    ResourceRelativeRelationshipFactory__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ResourceRelativeRelationshipFactory__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ResourceRelativeRelationshipFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ResourceRelativeRelationshipFactory__initFields(this);
+    ret 0;
+}
+fun ResourceRelativeRelationshipFactory__new_0() i64 {
+    ResourceRelativeRelationshipFactory__clinit();
+    var this: i64 = jnew(jcid_ResourceRelativeRelationshipFactory, jsize_ResourceRelativeRelationshipFactory);
+    ResourceRelativeRelationshipFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ResourceRelativeRelationshipFactory__m_init_1__pI(this: i64, p_level: i64) i64 {
+    var l_level: i64 = p_level;
+    jm_setInitialized_1__hZ(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1__pS(this: i64, p_resource: i64) i64 {
+    var l_resource: i64 = p_resource;
+    var l_listCanBeNull: i64 = jm_get_1__hS(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_listCanBeNull == 0)))) {
+        ret jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this));
+    }
+    ret l_listCanBeNull;
+    ret 0;
+    ret 0;
+}
+fun ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO(this: i64, p_resource: i64, p_hardPoint: i64) i64 {
+    var l_resource: i64 = p_resource;
+    var l_hardPoint: i64 = p_hardPoint;
+    var l_list: i64 = jm_getResourceRelativeRelationshipList_1__hS(this, l_resource);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_list == jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this)))))) {
+        l_list = BasicArrayListD__new_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    jm_add_1__hO(l_list, l_hardPoint);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSO(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource, l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ResourceRelativeRelationshipFactory__m_isLoadingLevel_1__pI(this: i64, p_level: i64) i64 {
+    var l_level: i64 = p_level;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun ResourceRelativeRelationshipFactory__m_isFeature_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun ResourceRelativeRelationshipFactory__m_setInitialized_1__pZ(this: i64, p_initialized: i64) i64 {
+    var l_initialized: i64 = p_initialized;
+    ResourceRelativeRelationshipFactory__uset_initialized(this, l_initialized);
+    ret 0;
+    ret 0;
+}
+fun ResourceRelativeRelationshipFactory__m_isInitialized_0(this: i64) i64 {
+    ret ResourceRelativeRelationshipFactory__uget_initialized(this);
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,127 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.hud
+# jclass LapInfo extends Object
+# jfield LapInfo numberOfLaps totalLaps
+var LapInfo__sinit: i64 = 0;
+var LapInfo__sv_NULL_LAP_INFO: i64 = 0;
+fun LapInfo__sget_NULL_LAP_INFO() i64 {
+    LapInfo__clinit();
+    ret LapInfo__sv_NULL_LAP_INFO;
+    ret 0;
+}
+fun LapInfo__sset_NULL_LAP_INFO(v: i64) i64 {
+    LapInfo__clinit();
+    LapInfo__sv_NULL_LAP_INFO = v;
+    ret v;
+    ret 0;
+}
+fun LapInfo__clinit() i64 {
+    if ((LapInfo__sinit != 0)) {
+        ret 0;
+    }
+    LapInfo__sinit = 1;
+    Object__clinit();
+    LapInfo__sv_NULL_LAP_INFO = LapInfo__new_1(((-1)));
+    ret 0;
+    ret 0;
+}
+fun LapInfo__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun LapInfo__init_1(this: i64, p_totalLaps: i64) i64 {
+    var l_totalLaps: i64 = p_totalLaps;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LapInfo__initFields(this);
+    LapInfo__uset_totalLaps(this, l_totalLaps);
+    LapInfo__uset_numberOfLaps(this, 1);
+    ret 0;
+    ret 0;
+}
+fun LapInfo__new_1(p_totalLaps: i64) i64 {
+    LapInfo__clinit();
+    var this: i64 = jnew(jcid_LapInfo, jsize_LapInfo);
+    LapInfo__init_1(this, p_totalLaps);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LapInfo__m_add_0(this: i64) i64 {
+    LapInfo__uset_numberOfLaps(this, ji((LapInfo__uget_numberOfLaps(this) + 1)));
+    ret 0;
+    ret 0;
+}
+fun LapInfo__m_getCurrentLap_0(this: i64) i64 {
+    ret LapInfo__uget_numberOfLaps(this);
+    ret 0;
+    ret 0;
+}
+fun LapInfo__m_getTotalLaps_0(this: i64) i64 {
+    ret LapInfo__uget_totalLaps(this);
+    ret 0;
+    ret 0;
+}
+fun LapInfo__m_isDone_0(this: i64) i64 {
+    if (jt(jb((LapInfo__uget_numberOfLaps(this) >= LapInfo__uget_totalLaps(this))))) {
+        ret 1;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun LapInfo__m_toString_0(this: i64) i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_425ad912d1bd, "isDone: \0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isDone_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_febd86eeb8dc, " CurrentLap: \0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_4f72fea7822c, " Total Laps: \0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_425ad912d1bd: i64 = 0;
+var jls_febd86eeb8dc: i64 = 0;
+var jls_4f72fea7822c: i64 = 0;
+

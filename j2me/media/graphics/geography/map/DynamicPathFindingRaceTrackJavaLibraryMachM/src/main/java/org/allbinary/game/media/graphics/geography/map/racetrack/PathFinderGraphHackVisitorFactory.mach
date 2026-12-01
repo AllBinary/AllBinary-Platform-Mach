@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.media.graphics.geography.map.racetrack
+# jclass PathFinderGraphHackVisitorFactory extends PathFinderGraphVisitorFactoryBase
+# jfield PathFinderGraphHackVisitorFactory edgeMinimum minPathWeight maxPathWeight
+var PathFinderGraphHackVisitorFactory__sinit: i64 = 0;
+fun PathFinderGraphHackVisitorFactory__clinit() i64 {
+    if ((PathFinderGraphHackVisitorFactory__sinit != 0)) {
+        ret 0;
+    }
+    PathFinderGraphHackVisitorFactory__sinit = 1;
+    PathFinderGraphVisitorFactoryBase__clinit();
+    ret 0;
+    ret 0;
+}
+fun PathFinderGraphHackVisitorFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun PathFinderGraphHackVisitorFactory__init_3(this: i64, p_edgeMinimum: i64, p_minPathWeight: i64, p_maxPathWeight: i64) i64 {
+    var l_edgeMinimum: i64 = p_edgeMinimum;
+    var l_minPathWeight: i64 = p_minPathWeight;
+    var l_maxPathWeight: i64 = p_maxPathWeight;
+    PathFinderGraphVisitorFactoryBase__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PathFinderGraphHackVisitorFactory__initFields(this);
+    PathFinderGraphHackVisitorFactory__uset_edgeMinimum(this, l_edgeMinimum);
+    PathFinderGraphHackVisitorFactory__uset_minPathWeight(this, l_minPathWeight);
+    PathFinderGraphHackVisitorFactory__uset_maxPathWeight(this, l_maxPathWeight);
+    ret 0;
+    ret 0;
+}
+fun PathFinderGraphHackVisitorFactory__new_3(p_edgeMinimum: i64, p_minPathWeight: i64, p_maxPathWeight: i64) i64 {
+    PathFinderGraphHackVisitorFactory__clinit();
+    var this: i64 = jnew(jcid_PathFinderGraphHackVisitorFactory, jsize_PathFinderGraphHackVisitorFactory);
+    PathFinderGraphHackVisitorFactory__init_3(this, p_edgeMinimum, p_minPathWeight, p_maxPathWeight);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PathFinderGraphHackVisitorFactory__m_getInstance_1__pO(this: i64, p_geographicMapInterface: i64) i64 {
+    var l_geographicMapInterface: i64 = p_geographicMapInterface;
+    ret PathFinderGraphHackVisitor__new_4(l_geographicMapInterface, PathFinderGraphHackVisitorFactory__uget_edgeMinimum(this), PathFinderGraphHackVisitorFactory__uget_minPathWeight(this), PathFinderGraphHackVisitorFactory__uget_maxPathWeight(this));
+    ret 0;
+    ret 0;
+}
+

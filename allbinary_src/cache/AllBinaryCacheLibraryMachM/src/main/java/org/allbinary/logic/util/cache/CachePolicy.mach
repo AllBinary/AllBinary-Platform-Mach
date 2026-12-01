@@ -1,0 +1,91 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.cache
+# jclass CachePolicy extends Object
+# jfield CachePolicy name maxTime maxSize
+var CachePolicy__sinit: i64 = 0;
+fun CachePolicy__clinit() i64 {
+    if ((CachePolicy__sinit != 0)) {
+        ret 0;
+    }
+    CachePolicy__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun CachePolicy__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun CachePolicy__init_3(this: i64, p_name: i64, p_maxTime: i64, p_maxSize: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_maxTime: i64 = p_maxTime;
+    var l_maxSize: i64 = p_maxSize;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CachePolicy__initFields(this);
+    CachePolicy__uset_name(this, l_name);
+    jm_setMaxTime_1__hL(this, l_maxTime);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setMaxSize_1__hL(this, l_maxSize);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CachePolicy__new_3(p_name: i64, p_maxTime: i64, p_maxSize: i64) i64 {
+    CachePolicy__clinit();
+    var this: i64 = jnew(jcid_CachePolicy, jsize_CachePolicy);
+    CachePolicy__init_3(this, p_name, p_maxTime, p_maxSize);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CachePolicy__m_getMaxTime_0(this: i64) i64 {
+    ret CachePolicy__uget_maxTime(this);
+    ret 0;
+    ret 0;
+}
+fun CachePolicy__m_setMaxTime_1__pL(this: i64, p_maxTime: i64) i64 {
+    var l_maxTime: i64 = p_maxTime;
+    CachePolicy__uset_maxTime(this, l_maxTime);
+    ret 0;
+    ret 0;
+}
+fun CachePolicy__m_getMaxSize_0(this: i64) i64 {
+    ret CachePolicy__uget_maxSize(this);
+    ret 0;
+    ret 0;
+}
+fun CachePolicy__m_setMaxSize_1__pL(this: i64, p_maxSize: i64) i64 {
+    var l_maxSize: i64 = p_maxSize;
+    CachePolicy__uset_maxSize(this, l_maxSize);
+    ret 0;
+    ret 0;
+}
+fun CachePolicy__m_getName_0(this: i64) i64 {
+    ret CachePolicy__uget_name(this);
+    ret 0;
+    ret 0;
+}
+

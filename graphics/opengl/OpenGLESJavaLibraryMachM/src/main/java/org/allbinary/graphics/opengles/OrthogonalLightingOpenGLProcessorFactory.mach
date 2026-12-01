@@ -1,0 +1,78 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles
+# jclass OrthogonalLightingOpenGLProcessorFactory extends Object
+# jfield OrthogonalLightingOpenGLProcessorFactory sceneLightingOrthogonalModeOpenGLProcessor sceneLightsOrthogonalModeOpenGLProcessor
+var OrthogonalLightingOpenGLProcessorFactory__sinit: i64 = 0;
+var OrthogonalLightingOpenGLProcessorFactory__sv_instance: i64 = 0;
+fun OrthogonalLightingOpenGLProcessorFactory__sget_instance() i64 {
+    OrthogonalLightingOpenGLProcessorFactory__clinit();
+    ret OrthogonalLightingOpenGLProcessorFactory__sv_instance;
+    ret 0;
+}
+fun OrthogonalLightingOpenGLProcessorFactory__sset_instance(v: i64) i64 {
+    OrthogonalLightingOpenGLProcessorFactory__clinit();
+    OrthogonalLightingOpenGLProcessorFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun OrthogonalLightingOpenGLProcessorFactory__clinit() i64 {
+    if ((OrthogonalLightingOpenGLProcessorFactory__sinit != 0)) {
+        ret 0;
+    }
+    OrthogonalLightingOpenGLProcessorFactory__sinit = 1;
+    Object__clinit();
+    OrthogonalLightingOpenGLProcessorFactory__sv_instance = OrthogonalLightingOpenGLProcessorFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun OrthogonalLightingOpenGLProcessorFactory__initFields(this: i64) i64 {
+    OrthogonalLightingOpenGLProcessorFactory__uset_sceneLightingOrthogonalModeOpenGLProcessor(this, NullOpenGLProcessorFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OrthogonalLightingOpenGLProcessorFactory__uset_sceneLightsOrthogonalModeOpenGLProcessor(this, NullOpenGLProcessorFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OrthogonalLightingOpenGLProcessorFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret OrthogonalLightingOpenGLProcessorFactory__initFields(this);
+    ret 0;
+}
+fun OrthogonalLightingOpenGLProcessorFactory__new_0() i64 {
+    OrthogonalLightingOpenGLProcessorFactory__clinit();
+    var this: i64 = jnew(jcid_OrthogonalLightingOpenGLProcessorFactory, jsize_OrthogonalLightingOpenGLProcessorFactory);
+    OrthogonalLightingOpenGLProcessorFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OrthogonalLightingOpenGLProcessorFactory__s_getInstance_0() i64 {
+    OrthogonalLightingOpenGLProcessorFactory__clinit();
+    ret OrthogonalLightingOpenGLProcessorFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+

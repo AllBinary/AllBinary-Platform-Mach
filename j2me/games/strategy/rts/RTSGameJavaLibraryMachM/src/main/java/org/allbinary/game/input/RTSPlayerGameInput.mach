@@ -1,0 +1,527 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2003 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass RTSPlayerGameInput extends PlayerGameInput
+# jfield RTSPlayerGameInput inputProcessorArray removeInputProcessorArray inputList isSingleKeyProcessing gameCanvas motionGestureInputList scrollPlayerGameInput selectedRTSLayerPlayerGameInput towerInfoPaintable rtsPlayerLayerInterface layerPositionFinderInterface selectedRtsFormInput
+var RTSPlayerGameInput__sinit: i64 = 0;
+fun RTSPlayerGameInput__clinit() i64 {
+    if ((RTSPlayerGameInput__sinit != 0)) {
+        ret 0;
+    }
+    RTSPlayerGameInput__sinit = 1;
+    PlayerGameInput__clinit();
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__initFields(this: i64) i64 {
+    RTSPlayerGameInput__uset_inputProcessorArray(this, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSPlayerGameInput__uset_removeInputProcessorArray(this, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSPlayerGameInput__uset_isSingleKeyProcessing(this, jb((jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SINGLE_KEY_REPEAT_PRESS(InputFeatureFactory__s_getInstance_0()))) || jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SINGLE_KEY_PRESS(InputFeatureFactory__s_getInstance_0()))))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSPlayerGameInput__uset_motionGestureInputList(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSPlayerGameInput__uset_selectedRtsFormInput(this, NullRTSFormInputFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__init_7(this: i64, p_gameCanvas: i64, p_inputList: i64, p_playerInputId: i64, p_towerInfoPaintable: i64, p_rtsPlayerLayerInterface: i64, p_layerPositionFinderInterface: i64, p_selectRTSLayerVisitorFactoryInterface: i64) i64 {
+    var l_gameCanvas: i64 = p_gameCanvas;
+    var l_inputList: i64 = p_inputList;
+    var l_playerInputId: i64 = p_playerInputId;
+    var l_towerInfoPaintable: i64 = p_towerInfoPaintable;
+    var l_rtsPlayerLayerInterface: i64 = p_rtsPlayerLayerInterface;
+    var l_layerPositionFinderInterface: i64 = p_layerPositionFinderInterface;
+    var l_selectRTSLayerVisitorFactoryInterface: i64 = p_selectRTSLayerVisitorFactoryInterface;
+    PlayerGameInput__init_3(this, l_inputList, BasicArrayListD__new_0(), l_playerInputId);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSPlayerGameInput__initFields(this);
+    jm_initInputProcessors_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSPlayerGameInput__uset_gameCanvas(this, l_gameCanvas);
+    RTSPlayerGameInput__uset_inputList(this, l_inputList);
+    RTSPlayerGameInput__uset_towerInfoPaintable(this, l_towerInfoPaintable);
+    RTSPlayerGameInput__uset_rtsPlayerLayerInterface(this, l_rtsPlayerLayerInterface);
+    RTSPlayerGameInput__uset_selectedRTSLayerPlayerGameInput(this, SelectedRTSLayersPlayerGameInput__new_5(jm_getRTSLayerInfoPaintable_0(this), jm_getRtsPlayerLayerInterface_0(this), RTSPlayerGameInput__uget_inputList(this), l_playerInputId, l_selectRTSLayerVisitorFactoryInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this) != NullRTSLayer__sget_NULL_RTS_LAYER())))) {
+        jm_setSelectedRtsFormInput_1__hU(this, jm_getRTSFormInput_0(RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_geographicMapCompositeInterface: i64 = jm_getLayerManager_0(RTSPlayerGameInput__uget_gameCanvas(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_geographicMapInterface: i64 = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSPlayerGameInput__uset_scrollPlayerGameInput(this, ScrollMapPlayerGameInput__new_3(l_geographicMapInterface, RTSPlayerGameInput__uget_inputList(this), l_playerInputId));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSPlayerGameInput__uset_layerPositionFinderInterface(this, l_layerPositionFinderInterface);
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__new_7(p_gameCanvas: i64, p_inputList: i64, p_playerInputId: i64, p_towerInfoPaintable: i64, p_rtsPlayerLayerInterface: i64, p_layerPositionFinderInterface: i64, p_selectRTSLayerVisitorFactoryInterface: i64) i64 {
+    RTSPlayerGameInput__clinit();
+    var this: i64 = jnew(jcid_RTSPlayerGameInput, jsize_RTSPlayerGameInput);
+    RTSPlayerGameInput__init_7(this, p_gameCanvas, p_inputList, p_playerInputId, p_towerInfoPaintable, p_rtsPlayerLayerInterface, p_layerPositionFinderInterface, p_selectRTSLayerVisitorFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(this: i64, p_allBinaryGameLayerManager: i64) i64 {
+    var l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
+    jm_setAllBinaryGameLayerManager_1__hO(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(this), l_allBinaryGameLayerManager);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((RTSPlayerGameInput__uget_selectedRtsFormInput(this) != NullRTSFormInputFactory__s_getInstance_0())))) {
+        jm_setAllBinaryGameLayerManager_1__hO(RTSPlayerGameInput__uget_selectedRtsFormInput(this), l_allBinaryGameLayerManager);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO(this: i64, p_displayChangeEvent: i64) i64 {
+    var l_displayChangeEvent: i64 = p_displayChangeEvent;
+    for {
+        jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jgetf_START(RTSPlayerGameInput__uget_commonStrings(this)), this, jr_literal(?jls_6db473088c08, "onDisplayChangeEvent\0", 20));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_update_0(jm_getRTSLayerInfoPaintable_0(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(RTSPlayerGameInput__uget_logUtil(this), jgetf_EXCEPTION(RTSPlayerGameInput__uget_commonStrings(this)), this, jr_literal(?jls_6db473088c08, "onDisplayChangeEvent\0", 20), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_left_0(this: i64) i64 {
+    jm_processInputKey_1__hU(jm_getCurrentScrollSelectionForm_0(RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this)), Canvas__sget_LEFT());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_right_0(this: i64) i64 {
+    jm_processInputKey_1__hU(jm_getCurrentScrollSelectionForm_0(RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this)), Canvas__sget_RIGHT());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_initInputProcessors_0(this: i64) i64 {
+    jr_aset(RTSPlayerGameInput__uget_inputProcessorArray(this), Canvas__sget_LEFT(), RTSPlayerLeftGameInputProcessor__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(RTSPlayerGameInput__uget_inputProcessorArray(this), Canvas__sget_KEY_NUM0(), jr_aget(RTSPlayerGameInput__uget_inputProcessorArray(this), Canvas__sget_LEFT()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(RTSPlayerGameInput__uget_inputProcessorArray(this), Canvas__sget_RIGHT(), RTSPlayerRightGameInputProcessor__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(RTSPlayerGameInput__uget_inputProcessorArray(this), Canvas__sget_KEY_POUND(), jr_aget(RTSPlayerGameInput__uget_inputProcessorArray(this), Canvas__sget_RIGHT()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(RTSPlayerGameInput__uget_removeInputProcessorArray(this), Canvas__sget_KEY_NUM1(), RTSPlayerFireGameInputProcessor__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(RTSPlayerGameInput__uget_removeInputProcessorArray(this), Canvas__sget_KEY_NUM3(), jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this), Canvas__sget_KEY_NUM1()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(RTSPlayerGameInput__uget_removeInputProcessorArray(this), Canvas__sget_KEY_NUM3(), jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this), Canvas__sget_KEY_NUM1()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(RTSPlayerGameInput__uget_removeInputProcessorArray(this), Canvas__sget_LEFT(), jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this), Canvas__sget_KEY_NUM1()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(RTSPlayerGameInput__uget_removeInputProcessorArray(this), Canvas__sget_RIGHT(), jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this), Canvas__sget_KEY_NUM1()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(RTSPlayerGameInput__uget_removeInputProcessorArray(this), Canvas__sget_KEY_NUM0(), jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this), Canvas__sget_KEY_NUM1()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(RTSPlayerGameInput__uget_removeInputProcessorArray(this), Canvas__sget_KEY_POUND(), jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this), Canvas__sget_KEY_NUM1()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameInputProcessorUtil__s_init_1__hA(RTSPlayerGameInput__uget_inputProcessorArray(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameInputProcessorUtil__s_init_1__hA(RTSPlayerGameInput__uget_removeInputProcessorArray(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_processInput_1__pO(this: i64, p_layerManager: i64) i64 {
+    var l_layerManager: i64 = p_layerManager;
+    for {
+        jm_processMotionInput_1__hO(this, l_layerManager);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_size: i64 = jm_size_0(RTSPlayerGameInput__uget_inputList(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_key: i64 = 0;
+        {
+            var l_index: i64 = 0;
+            var jfirst_N97708: u1 = jtrue;
+            for {
+                if ((!jfirst_N97708)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N97708 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_gameKeyEvent: i64 = jm_get_1__hI(RTSPlayerGameInput__uget_inputList(this), l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                l_key = jm_getKey_0(l_gameKeyEvent);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_processInputKey_1__hI(jm_getScrollPlayerGameInput_0(this), l_key);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_processInputKey_1__hI(jm_getSelectedBuildingPlayerGameInput_0(this), l_key);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_processEvent_2__hOO(jr_aget(RTSPlayerGameInput__uget_inputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_processEvent_2__hOO(jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_isIsSingleKeyProcessing_0(this))) {
+            jm_clear_0(this);
+            if ((jexc != 0)) {
+                brk;
+            }
+        } or {
+            jm_update_0(this);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(RTSPlayerGameInput__uget_logUtil(this), jgetf_EXCEPTION(RTSPlayerGameInput__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(RTSPlayerGameInput__uget_gameInputStrings(this)), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_processMotionInput_1__pO(this: i64, p_layerManager: i64) i64 {
+    var l_layerManager: i64 = p_layerManager;
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_select_1__pO(this: i64, p_motionGestureEvent: i64) i64 {
+    var l_motionGestureEvent: i64 = p_motionGestureEvent;
+    var l_point: i64 = jm_getCurrentPoint_0(l_motionGestureEvent);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_geographicMapCompositeInterface: i64 = jm_getLayerManager_0(RTSPlayerGameInput__uget_gameCanvas(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_geographicMapInterface: i64 = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_allBinaryTiledLayer: i64 = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_x: i64 = ji((jm_getX_0(l_point) + jm_getXP_0(l_allBinaryTiledLayer)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_y: i64 = ji((jm_getY_0(l_point) + jm_getYP_0(l_allBinaryTiledLayer)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_geographicMapCellPosition: i64 = jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterface, l_x, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())))) {
+        jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_layer: i64 = jm_getLayerInterface_1__hO(RTSPlayerGameInput__uget_layerPositionFinderInterface(this), l_geographicMapCellPosition);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jb((l_layer == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())))) {
+            l_layer = CollidableDestroyableDamageableLayer__s_getNullInstance_0();
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        } or {
+            l_geographicMapCellPosition = jm_getCellPositionAtXY_2__hII(l_geographicMapInterface, jm_getXP_0(l_layer), jm_getYP_0(l_layer));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        var l_foundRTSLayer: i64 = l_layer;
+        jm_setSelectedRTSLayer_2__hOO(this, l_foundRTSLayer, l_geographicMapCellPosition);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        var l_commonLabels: i64 = CommonLabels__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_d19bb8447b55, "Off Of Map -\0", 12)), jgetf_WIDTH_LABEL(l_commonLabels)), jm_getWidth_0(l_allBinaryTiledLayer)), jgetf_HEIGHT_LABEL(l_commonLabels)), jm_getHeight_0(l_allBinaryTiledLayer))), this, jr_literal(?jls_c459d417b803, "select\0", 6));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(this: i64, p_rtsLayer: i64, p_geographicMapCellPosition: i64) i64 {
+    var l_rtsLayer: i64 = p_rtsLayer;
+    var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    jm_setSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_geographicMapCellPosition: i64 = jm_getSelectedGeographicCellPosition_0(jm_getSelectedRtsFormInput_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_geographicMapCompositeInterface: i64 = jm_getLayerManager_0(RTSPlayerGameInput__uget_gameCanvas(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_geographicMapInterface: i64 = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_allBinaryTiledLayer: i64 = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setColor_1__hI(l_graphics, jm_intValue_0(jgetf_GREEN(BasicColorFactory__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_list: i64 = jm_getPaintSelectedRTSLayersList_0(jm_getSelectedBuildingPlayerGameInput_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_width: i64 = 0;
+    var l_height: i64 = 0;
+    if (jt(jb((jm_size_0(l_list) > 0)))) {
+        {
+            var l_index: i64 = ji((jm_size_0(l_list) - 1));
+            var jfirst_N100237: u1 = jtrue;
+            for {
+                if ((!jfirst_N100237)) {
+                    l_index = ji((l_index - 1));
+                }
+                jfirst_N100237 = jfalse;
+                if ((!jt(jb((l_index >= 0))))) {
+                    brk;
+                }
+                var l_rtsLayer: i64 = jm_get_1__hI(l_list, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                l_width = jm_getWidth_0(l_rtsLayer);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                l_height = jm_getHeight_0(l_rtsLayer);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_drawRect_4__hIIII(l_graphics, ji((jm_getXP_0(l_rtsLayer) - jm_getXP_0(l_allBinaryTiledLayer))), ji((jm_getYP_0(l_rtsLayer) - jm_getYP_0(l_allBinaryTiledLayer))), l_width, l_height);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (jt(jb((l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())))) {
+        var l_point: i64 = jm_getPoint_0(l_geographicMapCellPosition);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        l_width = jm_getCellWidth_0(l_allBinaryTiledLayer);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        l_height = jm_getCellHeight_0(l_allBinaryTiledLayer);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_drawRect_4__hIIII(l_graphics, ji((jm_getX_0(l_point) - jm_getXP_0(l_allBinaryTiledLayer))), ji((jm_getY_0(l_point) - jm_getYP_0(l_allBinaryTiledLayer))), l_width, l_height);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_updatePaintable_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_getSelectedBuildingPlayerGameInput_0(this: i64) i64 {
+    ret RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(this);
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_getSelectedRtsFormInput_0(this: i64) i64 {
+    ret RTSPlayerGameInput__uget_selectedRtsFormInput(this);
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO(this: i64, p_selectedRtsFormInput: i64) i64 {
+    var l_selectedRtsFormInput: i64 = p_selectedRtsFormInput;
+    jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_a950573b00a0, "RTSFormInput: \0", 14)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_literal(?jls_06243905c05d, "setSelectedRtsFormInput\0", 23));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSPlayerGameInput__uset_selectedRtsFormInput(this, l_selectedRtsFormInput);
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_getRtsPlayerLayerInterface_0(this: i64) i64 {
+    ret RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this);
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_getRTSLayerInfoPaintable_0(this: i64) i64 {
+    ret RTSPlayerGameInput__uget_towerInfoPaintable(this);
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_getMotionGestureInputList_0(this: i64) i64 {
+    ret RTSPlayerGameInput__uget_motionGestureInputList(this);
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_getGameCanvas_0(this: i64) i64 {
+    ret RTSPlayerGameInput__uget_gameCanvas(this);
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_isIsSingleKeyProcessing_0(this: i64) i64 {
+    ret RTSPlayerGameInput__uget_isSingleKeyProcessing(this);
+    ret 0;
+    ret 0;
+}
+fun RTSPlayerGameInput__m_getScrollPlayerGameInput_0(this: i64) i64 {
+    ret RTSPlayerGameInput__uget_scrollPlayerGameInput(this);
+    ret 0;
+    ret 0;
+}
+var jls_6db473088c08: i64 = 0;
+var jls_d19bb8447b55: i64 = 0;
+var jls_c459d417b803: i64 = 0;
+var jls_a950573b00a0: i64 = 0;
+var jls_06243905c05d: i64 = 0;
+

@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game
+# jclass IntermissionFactory extends Object
+# jfield IntermissionFactory START_LEVEL_INTERMISSION_GAME_STATE WAIT_LEVEL_INTERMISSION_GAME_STATE SHOW_RESULTS_LEVEL_INTERMISSION_GAME_STATE SHOW_HIGH_SCORE_LEVEL_INTERMISSION_GAME_STATE
+var IntermissionFactory__sinit: i64 = 0;
+var IntermissionFactory__sv_instance: i64 = 0;
+fun IntermissionFactory__sget_instance() i64 {
+    IntermissionFactory__clinit();
+    ret IntermissionFactory__sv_instance;
+    ret 0;
+}
+fun IntermissionFactory__sset_instance(v: i64) i64 {
+    IntermissionFactory__clinit();
+    IntermissionFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun IntermissionFactory__clinit() i64 {
+    if ((IntermissionFactory__sinit != 0)) {
+        ret 0;
+    }
+    IntermissionFactory__sinit = 1;
+    Object__clinit();
+    IntermissionFactory__sv_instance = IntermissionFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun IntermissionFactory__initFields(this: i64) i64 {
+    IntermissionFactory__uset_START_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_literal(?jls_7361f9460652, "START_LEVEL_INTERMISSION_GAME_STATE\0", 35)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    IntermissionFactory__uset_WAIT_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_literal(?jls_1788c7a675b7, "WAIT_LEVEL_INTERMISSION_GAME_STATE\0", 34)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    IntermissionFactory__uset_SHOW_RESULTS_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_literal(?jls_05c2ac9b86ab, "SHOW_RESULTS_LEVEL_INTERMISSION_GAME_STATE\0", 42)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    IntermissionFactory__uset_SHOW_HIGH_SCORE_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_literal(?jls_ddcbb321069e, "SHOW_HIGH_SCORE_LEVEL_INTERMISSION_GAME_STATE\0", 45)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun IntermissionFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret IntermissionFactory__initFields(this);
+    ret 0;
+}
+fun IntermissionFactory__new_0() i64 {
+    IntermissionFactory__clinit();
+    var this: i64 = jnew(jcid_IntermissionFactory, jsize_IntermissionFactory);
+    IntermissionFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun IntermissionFactory__s_getInstance_0() i64 {
+    IntermissionFactory__clinit();
+    ret IntermissionFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_7361f9460652: i64 = 0;
+var jls_1788c7a675b7: i64 = 0;
+var jls_05c2ac9b86ab: i64 = 0;
+var jls_ddcbb321069e: i64 = 0;
+

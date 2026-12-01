@@ -1,0 +1,270 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass PreGameSelectionGameInputProcessor extends Processor implements GameInputProcessorInterface PlayerGameInputCompositeInterface
+# jfield PreGameSelectionGameInputProcessor logUtil gameCanvas preGameSelectorPaintable inputTimeHelper nextGameState playerGameInput lockedIndex abRunnable
+var PreGameSelectionGameInputProcessor__sinit: i64 = 0;
+fun PreGameSelectionGameInputProcessor__clinit() i64 {
+    if ((PreGameSelectionGameInputProcessor__sinit != 0)) {
+        ret 0;
+    }
+    PreGameSelectionGameInputProcessor__sinit = 1;
+    Processor__clinit();
+    ret 0;
+    ret 0;
+}
+fun PreGameSelectionGameInputProcessor__initFields(this: i64) i64 {
+    PreGameSelectionGameInputProcessor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PreGameSelectionGameInputProcessor__uset_inputTimeHelper(this, TimeDelayHelper__new_1(650));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PreGameSelectionGameInputProcessor__uset_abRunnable(this, PreGameSelectionRunnable__new_2(this, this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PreGameSelectionGameInputProcessor__init_4(this: i64, p_gameCanvas: i64, p_preGameSelectorPaintable: i64, p_nextGameState: i64, p_lockedIndex: i64) i64 {
+    var l_gameCanvas: i64 = p_gameCanvas;
+    var l_preGameSelectorPaintable: i64 = p_preGameSelectorPaintable;
+    var l_nextGameState: i64 = p_nextGameState;
+    var l_lockedIndex: i64 = p_lockedIndex;
+    Processor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PreGameSelectionGameInputProcessor__initFields(this);
+    PreGameSelectionGameInputProcessor__uset_gameCanvas(this, l_gameCanvas);
+    PreGameSelectionGameInputProcessor__uset_preGameSelectorPaintable(this, l_preGameSelectorPaintable);
+    PreGameSelectionGameInputProcessor__uset_nextGameState(this, l_nextGameState);
+    PreGameSelectionGameInputProcessor__uset_playerGameInput(this, GameInputProcessorComposite__new_2(jr_literal(?jls_da7672ea4e7f, "Pre Game Selection\0", 18), this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PreGameSelectionGameInputProcessor__uset_lockedIndex(this, l_lockedIndex);
+    ret 0;
+    ret 0;
+}
+fun PreGameSelectionGameInputProcessor__new_4(p_gameCanvas: i64, p_preGameSelectorPaintable: i64, p_nextGameState: i64, p_lockedIndex: i64) i64 {
+    PreGameSelectionGameInputProcessor__clinit();
+    var this: i64 = jnew(jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor);
+    PreGameSelectionGameInputProcessor__init_4(this, p_gameCanvas, p_preGameSelectorPaintable, p_nextGameState, p_lockedIndex);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PreGameSelectionGameInputProcessor__m_process_0(this: i64) i64 {
+    jm_update_0(jm_getPlayerGameInput_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PreGameSelectionGameInputProcessor__m_onInput_1__pO(this: i64, p_list: i64) i64 {
+    var l_list: i64 = p_list;
+    var l_size: i64 = jm_size_0(l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N85179: u1 = jtrue;
+        for {
+            if ((!jfirst_N85179)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N85179 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_anyType: i64 = jm_get_1__hI(l_list, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_key: i64 = GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jt(jb((jt(jb((jt(jb((l_key == Canvas__sget_LEFT()))) || jt(jb((l_key == Canvas__sget_RIGHT())))))) || jt(jb((l_key == Canvas__sget_UP())))))) || jt(jb((l_key == Canvas__sget_DOWN()))))))) {
+                if (jt(jm_isTimeTNT_0(PreGameSelectionGameInputProcessor__uget_inputTimeHelper(this)))) {
+                    jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_processInputKey_1__hI(jm_getPreGameSelectionForm_0(jm_getPreGameSelectorPaintable_0(this)), l_key);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    brk;
+                }
+            } or (jt(jb((l_key == Canvas__sget_KEY_NUM0())))) {
+                var l_selectedIndex: i64 = jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(PreGameSelectionGameInputProcessor__uget_preGameSelectorPaintable(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((jt(jb((l_selectedIndex < PreGameSelectionGameInputProcessor__uget_lockedIndex(this)))) || jt(jnot(jm_isLocked_0(LockedUtil__s_getInstance_0()))))))) {
+                    if (jt(jnot(jm_isRunning_0(PreGameSelectionGameInputProcessor__uget_abRunnable(this))))) {
+                        jm_setRunning_1__hZ(PreGameSelectionGameInputProcessor__uget_abRunnable(this), 1);
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                        jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this));
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                    }
+                    brk;
+                } or {
+                    jm_fire_0(LockedFeatureNotificationUtil__s_getInstance_0());
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_clear_0(l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PreGameSelectionGameInputProcessor__m_getPreGameSelectorPaintable_0(this: i64) i64 {
+    ret PreGameSelectionGameInputProcessor__uget_preGameSelectorPaintable(this);
+    ret 0;
+    ret 0;
+}
+fun PreGameSelectionGameInputProcessor__m_processInput_1__pO(this: i64, p_layerManager: i64) i64 {
+    var l_layerManager: i64 = p_layerManager;
+    ret 0;
+    ret 0;
+}
+fun PreGameSelectionGameInputProcessor__m_initInputProcessors_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun PreGameSelectionGameInputProcessor__m_getName_0(this: i64) i64 {
+    ret jm_toString_0(this);
+    ret 0;
+    ret 0;
+}
+fun PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0(this: i64) i64 {
+    ret PreGameSelectionGameInputProcessor__uget_playerGameInput(this);
+    ret 0;
+    ret 0;
+}
+# jclass PreGameSelectionRunnable extends Processor
+# jfield PreGameSelectionRunnable jouter inputProcessor
+# jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
+var PreGameSelectionRunnable__sinit: i64 = 0;
+fun PreGameSelectionRunnable__clinit() i64 {
+    if ((PreGameSelectionRunnable__sinit != 0)) {
+        ret 0;
+    }
+    PreGameSelectionRunnable__sinit = 1;
+    Processor__clinit();
+    ret 0;
+    ret 0;
+}
+fun PreGameSelectionRunnable__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun PreGameSelectionGameInputProcessor__init_1(this: i64, p_inputProcessor: i64) i64 {
+    var l_inputProcessor: i64 = p_inputProcessor;
+    Processor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PreGameSelectionGameInputProcessor__initFields(this);
+    PreGameSelectionGameInputProcessor__uset_inputProcessor(this, l_inputProcessor);
+    ret 0;
+    ret 0;
+}
+fun PreGameSelectionGameInputProcessor__new_1(p_inputProcessor: i64) i64 {
+    PreGameSelectionGameInputProcessor__clinit();
+    var this: i64 = jnew(jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor);
+    PreGameSelectionGameInputProcessor__init_1(this, p_inputProcessor);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PreGameSelectionGameInputProcessor__m_run_0(this: i64) i64 {
+    for {
+        jm_setRunning_1__hZ(this, 1);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_setRunning_1__hZ(this, 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_setRunning_1__hZ(this, 0);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_logUtil: i64 = LogUtil__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_da7672ea4e7f: i64 = 0;
+

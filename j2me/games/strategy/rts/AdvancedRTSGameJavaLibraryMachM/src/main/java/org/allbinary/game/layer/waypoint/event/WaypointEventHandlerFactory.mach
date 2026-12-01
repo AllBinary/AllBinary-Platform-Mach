@@ -1,0 +1,99 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.waypoint.event
+# jclass WaypointEventHandlerFactory extends Object
+var WaypointEventHandlerFactory__sinit: i64 = 0;
+var WaypointEventHandlerFactory__sv_eventHandlerArray: i64 = 0;
+fun WaypointEventHandlerFactory__sget_eventHandlerArray() i64 {
+    WaypointEventHandlerFactory__clinit();
+    ret WaypointEventHandlerFactory__sv_eventHandlerArray;
+    ret 0;
+}
+fun WaypointEventHandlerFactory__sset_eventHandlerArray(v: i64) i64 {
+    WaypointEventHandlerFactory__clinit();
+    WaypointEventHandlerFactory__sv_eventHandlerArray = v;
+    ret v;
+    ret 0;
+}
+fun WaypointEventHandlerFactory__clinit() i64 {
+    if ((WaypointEventHandlerFactory__sinit != 0)) {
+        ret 0;
+    }
+    WaypointEventHandlerFactory__sinit = 1;
+    Object__clinit();
+    WaypointEventHandlerFactory__sv_eventHandlerArray = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(10), 0, WaypointEventHandler__new_0()), 1, WaypointEventHandler__new_0()), 2, WaypointEventHandler__new_0()), 3, WaypointEventHandler__new_0()), 4, WaypointEventHandler__new_0()), 5, WaypointEventHandler__new_0()), 6, WaypointEventHandler__new_0()), 7, WaypointEventHandler__new_0()), 8, WaypointEventHandler__new_0()), 9, WaypointEventHandler__new_0());
+    ret 0;
+    ret 0;
+}
+fun WaypointEventHandlerFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun WaypointEventHandlerFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret WaypointEventHandlerFactory__initFields(this);
+    ret 0;
+}
+fun WaypointEventHandlerFactory__new_0() i64 {
+    WaypointEventHandlerFactory__clinit();
+    var this: i64 = jnew(jcid_WaypointEventHandlerFactory, jsize_WaypointEventHandlerFactory);
+    WaypointEventHandlerFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun WaypointEventHandlerFactory__s_getInstance_1__pO(p_groupInterface: i64) i64 {
+    WaypointEventHandlerFactory__clinit();
+    var l_groupInterface: i64 = p_groupInterface;
+    var l_groupId: i64 = jm_getGroupId_0(l_groupInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_groupId);
+    ret 0;
+    ret 0;
+}
+fun WaypointEventHandlerFactory__s_removeAll_0() i64 {
+    WaypointEventHandlerFactory__clinit();
+    {
+        var l_index: i64 = ji((jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1));
+        var jfirst_N67895: u1 = jtrue;
+        for {
+            if ((!jfirst_N67895)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N67895 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            jm_removeAllListeners_0(jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

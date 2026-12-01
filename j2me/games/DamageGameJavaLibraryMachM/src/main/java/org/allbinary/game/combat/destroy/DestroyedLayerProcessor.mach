@@ -1,0 +1,146 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.combat.destroy
+# jclass DestroyedLayerProcessor extends BasicLayerProcessor
+var DestroyedLayerProcessor__sinit: i64 = 0;
+var DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR: i64 = 0;
+fun DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR() i64 {
+    DestroyedLayerProcessor__clinit();
+    ret DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR;
+    ret 0;
+}
+fun DestroyedLayerProcessor__sset_DESTROYED_LAYER_PROCESSOR(v: i64) i64 {
+    DestroyedLayerProcessor__clinit();
+    DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = v;
+    ret v;
+    ret 0;
+}
+fun DestroyedLayerProcessor__clinit() i64 {
+    if ((DestroyedLayerProcessor__sinit != 0)) {
+        ret 0;
+    }
+    DestroyedLayerProcessor__sinit = 1;
+    BasicLayerProcessor__clinit();
+    DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = BasicLayerProcessor__sget_NULL_LAYER_PROCESSOR();
+    ret 0;
+    ret 0;
+}
+fun DestroyedLayerProcessor__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DestroyedLayerProcessor__init_0(this: i64) i64 {
+    BasicLayerProcessor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DestroyedLayerProcessor__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun DestroyedLayerProcessor__new_0() i64 {
+    DestroyedLayerProcessor__clinit();
+    var this: i64 = jnew(jcid_DestroyedLayerProcessor, jsize_DestroyedLayerProcessor);
+    DestroyedLayerProcessor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DestroyedLayerProcessor__s_init_0() i64 {
+    DestroyedLayerProcessor__clinit();
+    DestroyedLayerProcessor__sset_DESTROYED_LAYER_PROCESSOR(DestroyedLayerProcessor__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DestroyedLayerProcessor__s_getInstance_0() i64 {
+    DestroyedLayerProcessor__clinit();
+    ret DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR();
+    ret 0;
+    ret 0;
+}
+fun DestroyedLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 {
+    var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    var l_list: i64 = jm_getList_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_destroyedEventHandler: i64 = DestroyedEventHandler__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_destroyEventCircularStaticPool: i64 = DestroyEventCircularStaticPool__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_destroyedEvent: i64 = 0;
+    var l_layerInterface: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N74046: u1 = jtrue;
+        for {
+            if ((!jfirst_N74046)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N74046 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_layerInterfaceCanBeNull: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_layerInterfaceCanBeNull != 0)))) {
+                l_layerInterface = l_layerInterfaceCanBeNull;
+                jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or {
+                var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_clear_0(l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

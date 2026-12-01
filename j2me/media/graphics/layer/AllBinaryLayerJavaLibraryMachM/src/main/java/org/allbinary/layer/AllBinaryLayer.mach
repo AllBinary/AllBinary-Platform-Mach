@@ -1,0 +1,401 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.layer
+# jclass AllBinaryLayer extends Layer implements LayerInterface
+# jfield AllBinaryLayer viewPositionEvent halfWidth halfHeight name viewPosition
+var AllBinaryLayer__sinit: i64 = 0;
+var AllBinaryLayer__sv_NULL_ALLBINARY_LAYER: i64 = 0;
+fun AllBinaryLayer__sget_NULL_ALLBINARY_LAYER() i64 {
+    AllBinaryLayer__clinit();
+    ret AllBinaryLayer__sv_NULL_ALLBINARY_LAYER;
+    ret 0;
+}
+fun AllBinaryLayer__sset_NULL_ALLBINARY_LAYER(v: i64) i64 {
+    AllBinaryLayer__clinit();
+    AllBinaryLayer__sv_NULL_ALLBINARY_LAYER = v;
+    ret v;
+    ret 0;
+}
+var AllBinaryLayer__sv_TYPE: i64 = 0;
+fun AllBinaryLayer__sget_TYPE() i64 {
+    AllBinaryLayer__clinit();
+    ret AllBinaryLayer__sv_TYPE;
+    ret 0;
+}
+fun AllBinaryLayer__sset_TYPE(v: i64) i64 {
+    AllBinaryLayer__clinit();
+    AllBinaryLayer__sv_TYPE = v;
+    ret v;
+    ret 0;
+}
+fun AllBinaryLayer__clinit() i64 {
+    if ((AllBinaryLayer__sinit != 0)) {
+        ret 0;
+    }
+    AllBinaryLayer__sinit = 1;
+    Layer__clinit();
+    AllBinaryLayer__sv_NULL_ALLBINARY_LAYER = AllBinaryLayer__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RectangleFactory__sget_SINGLETON(), ViewPositionBase__sget_NULL_VIEW_POSITION());
+    AllBinaryLayer__sv_TYPE = jr_literal(?jls_229196adf543, "Type: \0", 6);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__initFields(this: i64) i64 {
+    AllBinaryLayer__uset_viewPositionEvent(this, ViewPositionEvent__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryLayer__uset_viewPosition(this, ViewPositionBase__sget_NULL_VIEW_POSITION());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__init_3(this: i64, p_name: i64, p_rectangle: i64, p_viewPosition: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_rectangle: i64 = p_rectangle;
+    var l_viewPosition: i64 = p_viewPosition;
+    Layer__init_2(this, jm_getWidth_0(l_rectangle), jm_getHeight_0(l_rectangle));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryLayer__initFields(this);
+    var l_localName: i64 = 0;
+    l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryLayer__uset_name(this, l_localName);
+    var l_point: i64 = jm_getPoint_0(l_rectangle);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setPosition_3__hIII(this, jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setHalfWidth_1__hI(this, (jishr(jm_getWidth_0(this), 1)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setHalfHeight_1__hI(this, (jishr(jm_getHeight_0(this), 1)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryLayer__uset_viewPosition(this, l_viewPosition);
+    jm_setAllbinaryLayer_1__hO(AllBinaryLayer__uget_viewPosition(this), this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__new_3(p_name: i64, p_rectangle: i64, p_viewPosition: i64) i64 {
+    AllBinaryLayer__clinit();
+    var this: i64 = jnew(jcid_AllBinaryLayer, jsize_AllBinaryLayer);
+    AllBinaryLayer__init_3(this, p_name, p_rectangle, p_viewPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AllBinaryLayer__m_setPosition_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i64) i64 {
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    var l_z: i64 = p_z;
+    Layer__m_setPosition_3__hIII(this, l_x, l_y, l_z);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_moveDXYZ_3__pIII(this: i64, p_dx: i64, p_dy: i64, p_dz: i64) i64 {
+    var l_dx: i64 = p_dx;
+    var l_dy: i64 = p_dy;
+    var l_dz: i64 = p_dz;
+    Layer__m_moveDXYZ_3__hIII(this, l_dx, l_dy, l_dz);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getXP_0(this: i64) i64 {
+    ret Layer__m_getXP_0(this);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getYP_0(this: i64) i64 {
+    ret Layer__m_getYP_0(this);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getZP_0(this: i64) i64 {
+    ret Layer__m_getZP_0(this);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getWidth_0(this: i64) i64 {
+    ret Layer__m_getWidth_0(this);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getHeight_0(this: i64) i64 {
+    ret Layer__m_getHeight_0(this);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_setVisible_1__pZ(this: i64, p_visible: i64) i64 {
+    var l_visible: i64 = p_visible;
+    Layer__m_setVisible_1__hZ(this, l_visible);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_isVisible_0(this: i64) i64 {
+    ret Layer__m_isVisible_0(this);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    Layer__m_paint_1__hO(this, l_graphics);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_onChangeEvent_1__pO(this: i64, p_layerManagerEvent: i64) i64 {
+    var l_layerManagerEvent: i64 = p_layerManagerEvent;
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getX2_0(this: i64) i64 {
+    ret ji((jm_getXP_0(this) + jm_getWidth_0(this)));
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getY2_0(this: i64) i64 {
+    ret ji((jm_getYP_0(this) + jm_getHeight_0(this)));
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getZ2_0(this: i64) i64 {
+    ret ji((jladd(jm_getZP_0(this), jm_getDepth_0(this))));
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getName_0(this: i64) i64 {
+    ret AllBinaryLayer__uget_name(this);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_setHalfWidth_1__pI(this: i64, p_halfWidth: i64) i64 {
+    var l_halfWidth: i64 = p_halfWidth;
+    AllBinaryLayer__uset_halfWidth(this, l_halfWidth);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getHalfWidth_0(this: i64) i64 {
+    ret AllBinaryLayer__uget_halfWidth(this);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_setHalfHeight_1__pI(this: i64, p_halfHeight: i64) i64 {
+    var l_halfHeight: i64 = p_halfHeight;
+    AllBinaryLayer__uset_halfHeight(this, l_halfHeight);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getHalfHeight_0(this: i64) i64 {
+    ret AllBinaryLayer__uget_halfHeight(this);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getHalfDepth_0(this: i64) i64 {
+    ret jidiv(ji(jm_getDepth_0(this)), 2);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getViewPosition_0(this: i64) i64 {
+    ret AllBinaryLayer__uget_viewPosition(this);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_setViewPosition_1__pO(this: i64, p_viewPosition: i64) i64 {
+    var l_viewPosition: i64 = p_viewPosition;
+    AllBinaryLayer__uset_viewPosition(this, l_viewPosition);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getGroupInterface_0(this: i64) i64 {
+    ret jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_implmentsTickableInterface_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_implmentsGameInputInterface_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_implmentsArtificialIntelligenceCompositeInterface_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_implmentsCollidableInterface_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_implementsThreedInterface_0(this: i64) i64 {
+    ret jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getType_0(this: i64) i64 {
+    ret ((-1));
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_getMultiPlayerType_0(this: i64) i64 {
+    ret ((-1));
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_toStringAppend_1__pO(this: i64, p_stringBuffer: i64) i64 {
+    var l_stringBuffer: i64 = p_stringBuffer;
+    var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_positionStrings: i64 = PositionStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_commonLabels: i64 = CommonLabels__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_COLON(l_commonSeps));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getType_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getXP_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getYP_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getZP_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getWidth_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getHeight_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryLayer__m_toString_0(this: i64) i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_toStringAppend_1__hO(this, l_stringBuffer);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_229196adf543: i64 = 0;
+

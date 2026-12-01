@@ -1,0 +1,71 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.licensing
+# jclass ClientInformationFactory extends Object
+var ClientInformationFactory__sinit: i64 = 0;
+fun ClientInformationFactory__clinit() i64 {
+    if ((ClientInformationFactory__sinit != 0)) {
+        ret 0;
+    }
+    ClientInformationFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ClientInformationFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ClientInformationFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ClientInformationFactory__initFields(this);
+    ret 0;
+}
+fun ClientInformationFactory__new_0() i64 {
+    ClientInformationFactory__clinit();
+    var this: i64 = jnew(jcid_ClientInformationFactory, jsize_ClientInformationFactory);
+    ClientInformationFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ClientInformationFactory__m_getInstance_0(this: i64) i64 {
+    var l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(l_logUtil, jgetf_NOT_IMPLEMENTED(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ClientInformation__new_4(jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil));
+    ret 0;
+    ret 0;
+}
+

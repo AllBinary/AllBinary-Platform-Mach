@@ -1,0 +1,175 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary
+# jclass TsUtil extends Object
+var TsUtil__sinit: i64 = 0;
+var TsUtil__sv_instance: i64 = 0;
+fun TsUtil__sget_instance() i64 {
+    TsUtil__clinit();
+    ret TsUtil__sv_instance;
+    ret 0;
+}
+fun TsUtil__sset_instance(v: i64) i64 {
+    TsUtil__clinit();
+    TsUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TsUtil__clinit() i64 {
+    if ((TsUtil__sinit != 0)) {
+        ret 0;
+    }
+    TsUtil__sinit = 1;
+    Object__clinit();
+    TsUtil__sv_instance = TsUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun TsUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TsUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret TsUtil__initFields(this);
+    ret 0;
+}
+fun TsUtil__new_0() i64 {
+    TsUtil__clinit();
+    var this: i64 = jnew(jcid_TsUtil, jsize_TsUtil);
+    TsUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TsUtil__s_getInstance_0() i64 {
+    TsUtil__clinit();
+    ret TsUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TsUtil__m_longBitsToDouble_1__pL(this: i64, p_bits: i64) i64 {
+    var l_bits: i64 = p_bits;
+    ret Double__s_longBitsToDouble_1__hL(l_bits);
+    ret 0;
+    ret 0;
+}
+fun TsUtil__m_intBitsToFloat_1__pI(this: i64, p_bits: i64) i64 {
+    var l_bits: i64 = p_bits;
+    ret Float__s_intBitsToFloat_1__hI(l_bits);
+    ret 0;
+    ret 0;
+}
+fun TsUtil__m_hashCode_1__pO(this: i64, p_anyType: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    ret jm_hashCode_0(l_anyType);
+    ret 0;
+    ret 0;
+}
+fun TsUtil__m_waitFor_2__pOL(this: i64, p_any: i64, p_timeoutMillis: i64) i64 {
+    var l_any: i64 = p_any;
+    var l_timeoutMillis: i64 = p_timeoutMillis;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TsUtil__m_getRecord_2__pOI(this: i64, p_anyType: i64, p_recordId: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    var l_recordId: i64 = p_recordId;
+    var l_recordStore: i64 = l_anyType;
+    var l_data: i64 = 0;
+    {
+        l_data = jr_newArray(jm_getRecordSize_1__hI(l_recordStore, l_recordId));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var jif1: i64 = 0;
+    if (jt(jb((jr_alen(l_data) < 1)))) {
+        jif1 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
+    } or {
+        jif1 = l_data;
+    }
+    ret jif1;
+    ret 0;
+    ret 0;
+}
+fun TsUtil__m_compareTo_2__pSS(this: i64, p_a: i64, p_b: i64) i64 {
+    var l_a: i64 = p_a;
+    var l_b: i64 = p_b;
+    ret jm_compareTo_1__hS(l_a, l_b);
+    ret 0;
+    ret 0;
+}
+fun TsUtil__m_equalIgnoreCase_2__pSS(this: i64, p_a: i64, p_b: i64) i64 {
+    var l_a: i64 = p_a;
+    var l_b: i64 = p_b;
+    ret jm_equalsIgnoreCase_1__hS(l_a, l_b);
+    ret 0;
+    ret 0;
+}
+fun TsUtil__m_equalsNotstring_2__pOO(this: i64, p_anyType: i64, p_object2: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    var l_object2: i64 = p_object2;
+    ret jm_equals_1__hO(l_anyType, l_object2);
+    ret 0;
+    ret 0;
+}
+fun TsUtil__m_toNumberFromChar_1__pC(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    ret l_value;
+    ret 0;
+    ret 0;
+}
+fun TsUtil__m_toNumber_1__pI(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    ret l_value;
+    ret 0;
+    ret 0;
+}
+fun TsUtil__m_getByteArray_1__pS(this: i64, p_string: i64) i64 {
+    var l_string: i64 = p_string;
+    ret jm_getBytes_0(l_string);
+    ret 0;
+    ret 0;
+}
+fun TsUtil__m_isItemListener_1__pO(this: i64, p_owner: i64) i64 {
+    var l_owner: i64 = p_owner;
+    if (jt(jb(jisa(jclass(l_owner), jcid_Form)))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TsUtil__m_gc_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+

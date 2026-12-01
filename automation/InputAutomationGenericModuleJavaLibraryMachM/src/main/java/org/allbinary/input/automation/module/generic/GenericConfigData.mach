@@ -1,0 +1,135 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic
+# jclass GenericConfigData extends Object
+var GenericConfigData__sinit: i64 = 0;
+var GenericConfigData__sv_RELATIVE_PATH: i64 = 0;
+fun GenericConfigData__sget_RELATIVE_PATH() i64 {
+    GenericConfigData__clinit();
+    ret GenericConfigData__sv_RELATIVE_PATH;
+    ret 0;
+}
+fun GenericConfigData__sset_RELATIVE_PATH(v: i64) i64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_RELATIVE_PATH = v;
+    ret v;
+    ret 0;
+}
+var GenericConfigData__sv_CONFIG_PATH: i64 = 0;
+fun GenericConfigData__sget_CONFIG_PATH() i64 {
+    GenericConfigData__clinit();
+    ret GenericConfigData__sv_CONFIG_PATH;
+    ret 0;
+}
+fun GenericConfigData__sset_CONFIG_PATH(v: i64) i64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_CONFIG_PATH = v;
+    ret v;
+    ret 0;
+}
+var GenericConfigData__sv_MODULE_RELATIVE_PATH: i64 = 0;
+fun GenericConfigData__sget_MODULE_RELATIVE_PATH() i64 {
+    GenericConfigData__clinit();
+    ret GenericConfigData__sv_MODULE_RELATIVE_PATH;
+    ret 0;
+}
+fun GenericConfigData__sset_MODULE_RELATIVE_PATH(v: i64) i64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_MODULE_RELATIVE_PATH = v;
+    ret v;
+    ret 0;
+}
+var GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH: i64 = 0;
+fun GenericConfigData__sget_GAME_MODULE_RELATIVE_PATH() i64 {
+    GenericConfigData__clinit();
+    ret GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH;
+    ret 0;
+}
+fun GenericConfigData__sset_GAME_MODULE_RELATIVE_PATH(v: i64) i64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH = v;
+    ret v;
+    ret 0;
+}
+var GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH: i64 = 0;
+fun GenericConfigData__sget_MMO_GAME_MODULE_RELATIVE_PATH() i64 {
+    GenericConfigData__clinit();
+    ret GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH;
+    ret 0;
+}
+fun GenericConfigData__sset_MMO_GAME_MODULE_RELATIVE_PATH(v: i64) i64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH = v;
+    ret v;
+    ret 0;
+}
+var GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH: i64 = 0;
+fun GenericConfigData__sget_FREE_MMO_GAME_MODULE_RELATIVE_PATH() i64 {
+    GenericConfigData__clinit();
+    ret GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH;
+    ret 0;
+}
+fun GenericConfigData__sset_FREE_MMO_GAME_MODULE_RELATIVE_PATH(v: i64) i64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH = v;
+    ret v;
+    ret 0;
+}
+fun GenericConfigData__clinit() i64 {
+    if ((GenericConfigData__sinit != 0)) {
+        ret 0;
+    }
+    GenericConfigData__sinit = 1;
+    Object__clinit();
+    GenericConfigData__sv_RELATIVE_PATH = jr_literal(?jls_45ad78d7cdef, "./\0", 2);
+    GenericConfigData__sv_CONFIG_PATH = jr_literal(?jls_88740bce8522, "modules/configs/\0", 16);
+    GenericConfigData__sv_MODULE_RELATIVE_PATH = jr_concat(jr_concat(GenericConfigData__sget_RELATIVE_PATH(), GenericConfigData__sget_CONFIG_PATH()), jr_literal(?jls_d9e69354500c, "allbinary/input/automation/module/\0", 34));
+    GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH = jr_concat(GenericConfigData__sget_MODULE_RELATIVE_PATH(), jr_literal(?jls_ba02ae8ee9ef, "game/\0", 5));
+    GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH = jr_concat(GenericConfigData__sget_GAME_MODULE_RELATIVE_PATH(), jr_literal(?jls_1c610e05cb9f, "mmog/\0", 5));
+    GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH = jr_literal(?jls_44759c279c8a, "free/\0", 5);
+    ret 0;
+    ret 0;
+}
+fun GenericConfigData__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GenericConfigData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GenericConfigData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GenericConfigData__new_0() i64 {
+    GenericConfigData__clinit();
+    var this: i64 = jnew(jcid_GenericConfigData, jsize_GenericConfigData);
+    GenericConfigData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_45ad78d7cdef: i64 = 0;
+var jls_88740bce8522: i64 = 0;
+var jls_d9e69354500c: i64 = 0;
+var jls_ba02ae8ee9ef: i64 = 0;
+var jls_1c610e05cb9f: i64 = 0;
+var jls_44759c279c8a: i64 = 0;
+

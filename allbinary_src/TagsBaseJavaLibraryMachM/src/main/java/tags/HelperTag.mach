@@ -1,0 +1,101 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage tags
+# jclass HelperTag extends PropertiesTag
+# jfield HelperTag logUtil tagHelperFactoryInterface anyType
+var HelperTag__sinit: i64 = 0;
+fun HelperTag__clinit() i64 {
+    if ((HelperTag__sinit != 0)) {
+        ret 0;
+    }
+    HelperTag__sinit = 1;
+    PropertiesTag__clinit();
+    ret 0;
+    ret 0;
+}
+fun HelperTag__initFields(this: i64) i64 {
+    HelperTag__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HelperTag__init_1(this: i64, p_tagHelperFactoryInterface: i64) i64 {
+    var l_tagHelperFactoryInterface: i64 = p_tagHelperFactoryInterface;
+    PropertiesTag__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HelperTag__initFields(this);
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(HelperTag__uget_logUtil(this), jgetf_START(HelperTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(HelperTag__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    HelperTag__uset_tagHelperFactoryInterface(this, l_tagHelperFactoryInterface);
+    ret 0;
+    ret 0;
+}
+fun HelperTag__new_1(p_tagHelperFactoryInterface: i64) i64 {
+    HelperTag__clinit();
+    var this: i64 = jnew(jcid_HelperTag, jsize_HelperTag);
+    HelperTag__init_1(this, p_tagHelperFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun HelperTag__m_setHelper_0(this: i64) i64 {
+    if (jt(jb((HelperTag__uget_anyType(this) == 0)))) {
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(HelperTag__uget_logUtil(this), jr_concat(jr_literal(?jls_c9b1f8ad4ff2, "Creating TagHelper with: \x0a\0", 26), jm_toString_0(jm_getPropertiesHashMap_0(this))), this, jr_literal(?jls_8d906e2e4711, "doStartTag\0", 10));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        HelperTag__uset_anyType(this, jm_getInstance_2__hUU(HelperTag__uget_tagHelperFactoryInterface(this), jm_getPropertiesHashMap_0(this), HelperTag__uget_pageContext(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun HelperTag__m_getHelper_0(this: i64) i64 {
+    ret HelperTag__uget_anyType(this);
+    ret 0;
+    ret 0;
+}
+fun HelperTag__m_doEndTag_0(this: i64) i64 {
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(HelperTag__uget_logUtil(this), jr_literal(?jls_477e9932e2cd, "Tag Ended\0", 9), this, jr_literal(?jls_716770487d9b, "doEndTag\0", 8));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    HelperTag__uset_anyType(this, 0);
+    ret PropertiesTag__m_doEndTag_0(this);
+    ret 0;
+    ret 0;
+}
+var jls_c9b1f8ad4ff2: i64 = 0;
+var jls_8d906e2e4711: i64 = 0;
+var jls_477e9932e2cd: i64 = 0;
+var jls_716770487d9b: i64 = 0;
+

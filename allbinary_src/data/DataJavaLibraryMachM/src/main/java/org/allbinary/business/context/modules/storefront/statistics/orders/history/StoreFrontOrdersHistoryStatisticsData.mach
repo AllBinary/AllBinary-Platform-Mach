@@ -1,0 +1,101 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.modules.storefront.statistics.orders.history
+# jclass StoreFrontOrdersHistoryStatisticsData extends Object
+# jfield StoreFrontOrdersHistoryStatisticsData NAME NUMBEROFORDERS SUBTOTAL SHIPPINGCOST TAXES TOTAL
+var StoreFrontOrdersHistoryStatisticsData__sinit: i64 = 0;
+var StoreFrontOrdersHistoryStatisticsData__sv_instance: i64 = 0;
+fun StoreFrontOrdersHistoryStatisticsData__sget_instance() i64 {
+    StoreFrontOrdersHistoryStatisticsData__clinit();
+    ret StoreFrontOrdersHistoryStatisticsData__sv_instance;
+    ret 0;
+}
+fun StoreFrontOrdersHistoryStatisticsData__sset_instance(v: i64) i64 {
+    StoreFrontOrdersHistoryStatisticsData__clinit();
+    StoreFrontOrdersHistoryStatisticsData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun StoreFrontOrdersHistoryStatisticsData__clinit() i64 {
+    if ((StoreFrontOrdersHistoryStatisticsData__sinit != 0)) {
+        ret 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__sinit = 1;
+    Object__clinit();
+    StoreFrontOrdersHistoryStatisticsData__sv_instance = StoreFrontOrdersHistoryStatisticsData__new_0();
+    ret 0;
+    ret 0;
+}
+fun StoreFrontOrdersHistoryStatisticsData__initFields(this: i64) i64 {
+    StoreFrontOrdersHistoryStatisticsData__uset_NAME(this, jr_literal(?jls_3413a95118f9, "STOREFRONT_ORDERS_HISTORY_STATISTICS_NAME\0", 41));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_NUMBEROFORDERS(this, jr_literal(?jls_d0138568682e, "STOREFRONT_ORDERS_HISTORY_STATISTICS_NUMBER_OF_ORDERS\0", 53));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_SUBTOTAL(this, jr_literal(?jls_9912cabd5190, "STOREFRONT_ORDERS_HISTORY_STATISTICS_SUBTOTAL\0", 45));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_SHIPPINGCOST(this, jr_literal(?jls_2b6c824f6109, "STOREFRONT_ORDERS_HISTORY_STATISTICS_SHIPPINGCOST\0", 49));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_TAXES(this, jr_literal(?jls_2e4e5e56cf03, "STOREFRONT_ORDERS_HISTORY_STATISTICS_TAXES\0", 42));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_TOTAL(this, jr_literal(?jls_d00257e05cc5, "STOREFRONT_ORDERS_HISTORY_STATISTICS_TOTAL\0", 42));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StoreFrontOrdersHistoryStatisticsData__s_getInstance_0() i64 {
+    StoreFrontOrdersHistoryStatisticsData__clinit();
+    ret StoreFrontOrdersHistoryStatisticsData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun StoreFrontOrdersHistoryStatisticsData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun StoreFrontOrdersHistoryStatisticsData__new_0() i64 {
+    StoreFrontOrdersHistoryStatisticsData__clinit();
+    var this: i64 = jnew(jcid_StoreFrontOrdersHistoryStatisticsData, jsize_StoreFrontOrdersHistoryStatisticsData);
+    StoreFrontOrdersHistoryStatisticsData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_3413a95118f9: i64 = 0;
+var jls_d0138568682e: i64 = 0;
+var jls_9912cabd5190: i64 = 0;
+var jls_2b6c824f6109: i64 = 0;
+var jls_2e4e5e56cf03: i64 = 0;
+var jls_d00257e05cc5: i64 = 0;
+

@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.physics.friction
+# jclass FrictionData extends Object
+var FrictionData__sinit: i64 = 0;
+var FrictionData__sv_FRICTION_DENOMINATOR: i64 = 0;
+fun FrictionData__sget_FRICTION_DENOMINATOR() i64 {
+    FrictionData__clinit();
+    ret FrictionData__sv_FRICTION_DENOMINATOR;
+    ret 0;
+}
+fun FrictionData__sset_FRICTION_DENOMINATOR(v: i64) i64 {
+    FrictionData__clinit();
+    FrictionData__sv_FRICTION_DENOMINATOR = v;
+    ret v;
+    ret 0;
+}
+fun FrictionData__clinit() i64 {
+    if ((FrictionData__sinit != 0)) {
+        ret 0;
+    }
+    FrictionData__sinit = 1;
+    Object__clinit();
+    FrictionData__sv_FRICTION_DENOMINATOR = 100;
+    ret 0;
+    ret 0;
+}
+fun FrictionData__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun FrictionData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FrictionData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun FrictionData__new_0() i64 {
+    FrictionData__clinit();
+    var this: i64 = jnew(jcid_FrictionData, jsize_FrictionData);
+    FrictionData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun FrictionData__s_getFrictionDenominator_0() i64 {
+    FrictionData__clinit();
+    ret FrictionData__sget_FRICTION_DENOMINATOR();
+    ret 0;
+    ret 0;
+}
+

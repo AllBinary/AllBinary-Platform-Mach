@@ -1,0 +1,87 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass ImageArrayRotationAnimationPool extends BasicArrayListResetablePool
+var ImageArrayRotationAnimationPool__sinit: i64 = 0;
+var ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL: i64 = 0;
+fun ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL() i64 {
+    ImageArrayRotationAnimationPool__clinit();
+    ret ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL;
+    ret 0;
+}
+fun ImageArrayRotationAnimationPool__sset_IMAGE_ROTATION_ANIMATION_POOL(v: i64) i64 {
+    ImageArrayRotationAnimationPool__clinit();
+    ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL = v;
+    ret v;
+    ret 0;
+}
+fun ImageArrayRotationAnimationPool__clinit() i64 {
+    if ((ImageArrayRotationAnimationPool__sinit != 0)) {
+        ret 0;
+    }
+    ImageArrayRotationAnimationPool__sinit = 1;
+    BasicArrayListResetablePool__clinit();
+    ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL = ImageArrayRotationAnimationPool__new_1(ImageArrayRotationAnimationCacheableInterfaceFactory__new_0());
+    ret 0;
+    ret 0;
+}
+fun ImageArrayRotationAnimationPool__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ImageArrayRotationAnimationPool__init_1(this: i64, p_cacheableInterfaceFactoryInterface: i64) i64 {
+    var l_cacheableInterfaceFactoryInterface: i64 = p_cacheableInterfaceFactoryInterface;
+    BasicArrayListResetablePool__init_1(this, l_cacheableInterfaceFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageArrayRotationAnimationPool__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ImageArrayRotationAnimationPool__new_1(p_cacheableInterfaceFactoryInterface: i64) i64 {
+    ImageArrayRotationAnimationPool__clinit();
+    var this: i64 = jnew(jcid_ImageArrayRotationAnimationPool, jsize_ImageArrayRotationAnimationPool);
+    ImageArrayRotationAnimationPool__init_1(this, p_cacheableInterfaceFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ImageArrayRotationAnimationPool__s_getInstance_0() i64 {
+    ImageArrayRotationAnimationPool__clinit();
+    ret ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL();
+    ret 0;
+    ret 0;
+}
+fun ImageArrayRotationAnimationPool__m_remove_1__pO(this: i64, p_key: i64) i64 {
+    var l_key: i64 = p_key;
+    var l_cacheableInterface: i64 = BasicArrayListResetablePool__m_remove_1__hO(this, l_key);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_allBinaryImageRotationAnimationInfo: i64 = l_key;
+    var l_imageArrayRotationAnimationCacheable: i64 = (l_cacheableInterface);
+    jm_setImageArray_1__hU(l_imageArrayRotationAnimationCacheable, jm_getImageArray_0(l_allBinaryImageRotationAnimationInfo));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_cacheableInterface;
+    ret 0;
+    ret 0;
+}
+

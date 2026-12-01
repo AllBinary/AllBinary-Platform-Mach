@@ -1,0 +1,197 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.modules.storefront.statistics.users
+# jclass StoreFrontUsersStatistics extends Object implements StoreFrontUsersStatisticsInterface
+# jfield StoreFrontUsersStatistics totalNumberOfUsers totalUsersByRoleHashMap
+var StoreFrontUsersStatistics__sinit: i64 = 0;
+fun StoreFrontUsersStatistics__clinit() i64 {
+    if ((StoreFrontUsersStatistics__sinit != 0)) {
+        ret 0;
+    }
+    StoreFrontUsersStatistics__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun StoreFrontUsersStatistics__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun StoreFrontUsersStatistics__init_1(this: i64, p_storeFrontInterface: i64) i64 {
+    var l_storeFrontInterface: i64 = p_storeFrontInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontUsersStatistics__initFields(this);
+    StoreFrontUsersStatistics__uset_totalUsersByRoleHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_userEntityInterface: i64 = UserEntityFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_userVector: i64 = jm_getCustomers_0(l_userEntityInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontUsersStatistics__uset_totalNumberOfUsers(this, Long__new_1(jm_size_0(l_userVector)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_userVector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N70029: u1 = jtrue;
+        for {
+            if ((!jfirst_N70029)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N70029 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_userInterface: i64 = jm_get_1__hI(l_userVector, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_nextUserRole: i64 = jm_getRole_0(l_userInterface);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_currentNumberOfUsersForRole: i64 = jm_getNewTotal_1__hO(this, l_nextUserRole);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_put_2__hOO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole, l_currentNumberOfUsersForRole);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StoreFrontUsersStatistics__new_1(p_storeFrontInterface: i64) i64 {
+    StoreFrontUsersStatistics__clinit();
+    var this: i64 = jnew(jcid_StoreFrontUsersStatistics, jsize_StoreFrontUsersStatistics);
+    StoreFrontUsersStatistics__init_1(this, p_storeFrontInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun StoreFrontUsersStatistics__m_getNewTotal_1__pO(this: i64, p_userRole: i64) i64 {
+    var l_userRole: i64 = p_userRole;
+    var l_numberOfUsersForRoleLong: i64 = jm_get_1__hO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_userRole);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_numberOfUsersForRoleLong == 0)))) {
+        l_numberOfUsersForRoleLong = Long__new_1(0);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret Long__new_1(jladd(jm_longValue_0(l_numberOfUsersForRoleLong), 1));
+    ret 0;
+    ret 0;
+}
+fun StoreFrontUsersStatistics__m_getNumberOfUsers_0(this: i64) i64 {
+    ret StoreFrontUsersStatistics__uget_totalNumberOfUsers(this);
+    ret 0;
+    ret 0;
+}
+fun StoreFrontUsersStatistics__m_getNumberOfUsersByRole_1__pS(this: i64, p_role: i64) i64 {
+    var l_role: i64 = p_role;
+    var l_totalForRole: i64 = jm_get_1__hS(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_role);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_totalForRole;
+    ret 0;
+    ret 0;
+}
+fun StoreFrontUsersStatistics__m_toHashMap_0(this: i64) i64 {
+    var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_NUMBEROFUSERS(StoreFrontUsersStatisticsData__s_getInstance_0()), jm_toString_0(jm_getNumberOfUsers_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_setOfUserRoles: i64 = jm_keySet_0(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_nextUserRole: i64 = 0;
+    var l_userRoleArray: i64 = jm_toArray_0(l_setOfUserRoles);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jr_alen(l_userRoleArray);
+    {
+        var l_index: i64 = 0;
+        var jfirst_N71049: u1 = jtrue;
+        for {
+            if ((!jfirst_N71049)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N71049 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_nextUserRole = jr_aget(l_userRoleArray, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_totalForRole: i64 = jm_get_1__hO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_put_2__hSS(l_hashMap, jm_toString_0(l_nextUserRole), jm_toString_0(l_totalForRole));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_hashMap;
+    ret 0;
+    ret 0;
+}
+fun StoreFrontUsersStatistics__m_toVector_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun StoreFrontUsersStatistics__m_getKey_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+

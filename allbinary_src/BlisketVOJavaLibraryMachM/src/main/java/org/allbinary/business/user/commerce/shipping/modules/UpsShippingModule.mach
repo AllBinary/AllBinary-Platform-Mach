@@ -1,0 +1,78 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.shipping.modules
+# jclass UpsShippingModule extends Object implements ShippingInterface
+# jfield UpsShippingModule name description
+var UpsShippingModule__sinit: i64 = 0;
+fun UpsShippingModule__clinit() i64 {
+    if ((UpsShippingModule__sinit != 0)) {
+        ret 0;
+    }
+    UpsShippingModule__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun UpsShippingModule__initFields(this: i64) i64 {
+    UpsShippingModule__uset_name(this, jr_literal(?jls_2efda80fccb9, "UPS\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UpsShippingModule__uset_description(this, jr_literal(?jls_114532f5f902, "Brown Mail\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UpsShippingModule__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UpsShippingModule__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun UpsShippingModule__new_0() i64 {
+    UpsShippingModule__clinit();
+    var this: i64 = jnew(jcid_UpsShippingModule, jsize_UpsShippingModule);
+    UpsShippingModule__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UpsShippingModule__m_getCost_1__pO(this: i64, p_order: i64) i64 {
+    var l_order: i64 = p_order;
+    ret Money__new_0();
+    ret 0;
+    ret 0;
+}
+fun UpsShippingModule__m_getDescription_0(this: i64) i64 {
+    ret UpsShippingModule__uget_description(this);
+    ret 0;
+    ret 0;
+}
+fun UpsShippingModule__m_getName_0(this: i64) i64 {
+    ret UpsShippingModule__uget_name(this);
+    ret 0;
+    ret 0;
+}
+var jls_2efda80fccb9: i64 = 0;
+var jls_114532f5f902: i64 = 0;
+

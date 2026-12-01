@@ -1,0 +1,162 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.bundle.logic.preloader
+# jclass AllBinaryPreloaderActivator extends Object implements BundleActivator
+# jfield AllBinaryPreloaderActivator logUtil commonStrings
+var AllBinaryPreloaderActivator__sinit: i64 = 0;
+var AllBinaryPreloaderActivator__sv_context: i64 = 0;
+fun AllBinaryPreloaderActivator__sget_context() i64 {
+    AllBinaryPreloaderActivator__clinit();
+    ret AllBinaryPreloaderActivator__sv_context;
+    ret 0;
+}
+fun AllBinaryPreloaderActivator__sset_context(v: i64) i64 {
+    AllBinaryPreloaderActivator__clinit();
+    AllBinaryPreloaderActivator__sv_context = v;
+    ret v;
+    ret 0;
+}
+var AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME: i64 = 0;
+fun AllBinaryPreloaderActivator__sget_CRYPT_REGISTRY_NAME() i64 {
+    AllBinaryPreloaderActivator__clinit();
+    ret AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME;
+    ret 0;
+}
+fun AllBinaryPreloaderActivator__sset_CRYPT_REGISTRY_NAME(v: i64) i64 {
+    AllBinaryPreloaderActivator__clinit();
+    AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME = v;
+    ret v;
+    ret 0;
+}
+fun AllBinaryPreloaderActivator__clinit() i64 {
+    if ((AllBinaryPreloaderActivator__sinit != 0)) {
+        ret 0;
+    }
+    AllBinaryPreloaderActivator__sinit = 1;
+    Object__clinit();
+    AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME = jr_literal(?jls_d95b99284a19, "bundle.abcs.logic.system.loader.CryptService\0", 44);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryPreloaderActivator__initFields(this: i64) i64 {
+    AllBinaryPreloaderActivator__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryPreloaderActivator__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryPreloaderActivator__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryPreloaderActivator__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun AllBinaryPreloaderActivator__new_0() i64 {
+    AllBinaryPreloaderActivator__clinit();
+    var this: i64 = jnew(jcid_AllBinaryPreloaderActivator, jsize_AllBinaryPreloaderActivator);
+    AllBinaryPreloaderActivator__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AllBinaryPreloaderActivator__s_getBundleContext_0() i64 {
+    AllBinaryPreloaderActivator__clinit();
+    ret AllBinaryPreloaderActivator__sget_context();
+    ret 0;
+    ret 0;
+}
+fun AllBinaryPreloaderActivator__m_start_1__pO(this: i64, p_context: i64) i64 {
+    var l_context: i64 = p_context;
+    for {
+        jm_putF_3__hSOS(AllBinaryPreloaderActivator__uget_logUtil(this), jgetf_START(AllBinaryPreloaderActivator__uget_commonStrings(this)), this, jr_literal(?jls_a228ffb6cdee, "start\0", 5));
+        if ((jexc != 0)) {
+            brk;
+        }
+        AllBinaryPreloaderActivator__sset_context(l_context);
+        jm_registerAsService_0(this);
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AllBinaryPreloaderActivator__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryPreloaderActivator__uget_commonStrings(this)), this, jr_literal(?jls_a228ffb6cdee, "start\0", 5), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryPreloaderActivator__m_registerAsService_0(this: i64) i64 {
+    var l_properties: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_serviceRegistration: i64 = jm_registerService_3__hSOO(AllBinaryPreloaderActivator__sget_context(), AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME(this), CryptServiceFactory__new_0(), l_properties);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_serviceReference: i64 = jm_getReference_0(l_serviceRegistration);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    l_serviceReference = jm_getServiceReference_1__hS(AllBinaryPreloaderActivator__sget_context(), AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_serviceReference == 0)))) {
+        jthrow(Exception__new_1(jr_literal(?jls_2178f5b33f65, "No Such Service Reference\0", 25)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun AllBinaryPreloaderActivator__m_stop_1__pO(this: i64, p_context: i64) i64 {
+    var l_context: i64 = p_context;
+    jm_putF_3__hSOS(AllBinaryPreloaderActivator__uget_logUtil(this), jgetf_START(AllBinaryPreloaderActivator__uget_commonStrings(this)), this, jr_literal(?jls_186b7b6f3433, "stop\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_d95b99284a19: i64 = 0;
+var jls_a228ffb6cdee: i64 = 0;
+var jls_2178f5b33f65: i64 = 0;
+var jls_186b7b6f3433: i64 = 0;
+

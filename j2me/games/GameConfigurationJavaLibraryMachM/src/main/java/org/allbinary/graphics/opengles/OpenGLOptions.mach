@@ -1,0 +1,107 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles
+# jclass OpenGLOptions extends Object
+var OpenGLOptions__sinit: i64 = 0;
+fun OpenGLOptions__clinit() i64 {
+    if ((OpenGLOptions__sinit != 0)) {
+        ret 0;
+    }
+    OpenGLOptions__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun OpenGLOptions__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun OpenGLOptions__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret OpenGLOptions__initFields(this);
+    ret 0;
+}
+fun OpenGLOptions__new_0() i64 {
+    OpenGLOptions__clinit();
+    var this: i64 = jnew(jcid_OpenGLOptions, jsize_OpenGLOptions);
+    OpenGLOptions__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OpenGLOptions__m_init_0(this: i64) i64 {
+    var l_openGLFeatureFactory: i64 = OpenGLFeatureFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_OPTIONS(l_openGLFeatureFactory)))) {
+        var l_openGLMultipleList: i64 = BasicArrayListD__new_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hU(l_openGLMultipleList, jgetf_OPENGL(l_openGLFeatureFactory));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_2__hSO(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_literal(?jls_dd6f98ddb87a, "OpenGL (Complete Restart)\0", 25), l_openGLMultipleList);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_openGLVersionSelectorMultipleList: i64 = BasicArrayListD__new_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hU(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hU(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_literal(?jls_c295513a8f37, "OpenGL Version Selector\0", 23), l_openGLVersionSelectorMultipleList);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_openGLImageColorMultipleList: i64 = BasicArrayListD__new_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hU(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hU(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_literal(?jls_4bb1f18a45c6, "OpenGL Image Color RGBA\0", 23), l_openGLImageColorMultipleList);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_dd6f98ddb87a: i64 = 0;
+var jls_c295513a8f37: i64 = 0;
+var jls_4bb1f18a45c6: i64 = 0;
+

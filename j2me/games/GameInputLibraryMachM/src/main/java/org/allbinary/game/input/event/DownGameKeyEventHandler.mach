@@ -1,0 +1,190 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.event
+# jclass DownGameKeyEventHandler extends DownGameKeyEventHandlerBase
+# jfield DownGameKeyEventHandler playerInputIdFactory
+var DownGameKeyEventHandler__sinit: i64 = 0;
+var DownGameKeyEventHandler__sv_instance: i64 = 0;
+fun DownGameKeyEventHandler__sget_instance() i64 {
+    DownGameKeyEventHandler__clinit();
+    ret DownGameKeyEventHandler__sv_instance;
+    ret 0;
+}
+fun DownGameKeyEventHandler__sset_instance(v: i64) i64 {
+    DownGameKeyEventHandler__clinit();
+    DownGameKeyEventHandler__sv_instance = v;
+    ret v;
+    ret 0;
+}
+var DownGameKeyEventHandler__sv_instanceArray: i64 = 0;
+fun DownGameKeyEventHandler__sget_instanceArray() i64 {
+    DownGameKeyEventHandler__clinit();
+    ret DownGameKeyEventHandler__sv_instanceArray;
+    ret 0;
+}
+fun DownGameKeyEventHandler__sset_instanceArray(v: i64) i64 {
+    DownGameKeyEventHandler__clinit();
+    DownGameKeyEventHandler__sv_instanceArray = v;
+    ret v;
+    ret 0;
+}
+fun DownGameKeyEventHandler__clinit() i64 {
+    if ((DownGameKeyEventHandler__sinit != 0)) {
+        ret 0;
+    }
+    DownGameKeyEventHandler__sinit = 1;
+    DownGameKeyEventHandlerBase__clinit();
+    DownGameKeyEventHandler__sv_instance = DownGameKeyEventHandler__new_0();
+    DownGameKeyEventHandler__sv_instanceArray = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(6), 0, DownGameKeyEventHandlerBase__new_0()), 1, DownGameKeyEventHandlerBase__new_0()), 2, DownGameKeyEventHandlerBase__new_0()), 3, DownGameKeyEventHandlerBase__new_0()), 4, DownGameKeyEventHandlerBase__new_0()), 5, DownGameKeyEventHandlerBase__new_0());
+    ret 0;
+    ret 0;
+}
+fun DownGameKeyEventHandler__initFields(this: i64) i64 {
+    DownGameKeyEventHandler__uset_playerInputIdFactory(this, LocalPlayerInputIdFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DownGameKeyEventHandler__s_getInstance_0() i64 {
+    DownGameKeyEventHandler__clinit();
+    ret DownGameKeyEventHandler__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun DownGameKeyEventHandler__m_getInstanceForDevice_1__pI(this: i64, p_deviceId: i64) i64 {
+    var l_deviceId: i64 = p_deviceId;
+    var l_playerInputId: i64 = jm_getPlayerForDevice_1__hI(DownGameKeyEventHandler__uget_playerInputIdFactory(this), l_deviceId);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_playerInputId);
+    ret 0;
+    ret 0;
+}
+fun DownGameKeyEventHandler__m_getInstanceForPlayer_1__pI(this: i64, p_playerInputId: i64) i64 {
+    var l_playerInputId: i64 = p_playerInputId;
+    ret jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_playerInputId);
+    ret 0;
+    ret 0;
+}
+fun DownGameKeyEventHandler__init_0(this: i64) i64 {
+    DownGameKeyEventHandlerBase__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DownGameKeyEventHandler__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun DownGameKeyEventHandler__new_0() i64 {
+    DownGameKeyEventHandler__clinit();
+    var this: i64 = jnew(jcid_DownGameKeyEventHandler, jsize_DownGameKeyEventHandler);
+    DownGameKeyEventHandler__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DownGameKeyEventHandler__m_removeAllListeners_0(this: i64) i64 {
+    DownGameKeyEventHandlerBase__m_removeAllListeners_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1));
+        var jfirst_N67439: u1 = jtrue;
+        for {
+            if ((!jfirst_N67439)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N67439 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            jm_removeAllListeners_0(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64, p_eventListenerInterface: i64) i64 {
+    var l_eventListenerInterface: i64 = p_eventListenerInterface;
+    DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1));
+        var jfirst_N67640: u1 = jtrue;
+        for {
+            if ((!jfirst_N67640)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N67640 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            jm_removeListenerSingleThreaded_1__hO(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DownGameKeyEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) i64 {
+    var l_eventListenerInterface: i64 = p_eventListenerInterface;
+    DownGameKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1));
+        var jfirst_N67872: u1 = jtrue;
+        for {
+            if ((!jfirst_N67872)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N67872 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            jm_removeListener_1__hO(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

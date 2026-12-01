@@ -1,0 +1,204 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.comparison
+# jclass ImageComparisonResult extends Object
+# jfield ImageComparisonResult logUtil commonStrings bufferedImages name isSameHeight isSameWidth imageHeight imageWidth nonMatchingPixelVector frameOne frameTwo pixelsThatMatch pixelsIgnored tolerance matchingPercent
+var ImageComparisonResult__sinit: i64 = 0;
+fun ImageComparisonResult__clinit() i64 {
+    if ((ImageComparisonResult__sinit != 0)) {
+        ret 0;
+    }
+    ImageComparisonResult__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResult__initFields(this: i64) i64 {
+    ImageComparisonResult__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageComparisonResult__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageComparisonResult__uset_bufferedImages(this, jr_newArray(2));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageComparisonResult__uset_matchingPercent(this, jd2f(jl2d(((-1)))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResult__init_6(this: i64, p_name: i64, p_bufferedImage: i64, p_bufferedImage2: i64, p_frameOne: i64, p_frameTwo: i64, p_tolerance: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_bufferedImage: i64 = p_bufferedImage;
+    var l_bufferedImage2: i64 = p_bufferedImage2;
+    var l_frameOne: i64 = p_frameOne;
+    var l_frameTwo: i64 = p_frameTwo;
+    var l_tolerance: i64 = p_tolerance;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageComparisonResult__initFields(this);
+    ImageComparisonResult__uset_name(this, l_name);
+    ImageComparisonResult__uset_nonMatchingPixelVector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(ImageComparisonResult__uget_bufferedImages(this), 0, l_bufferedImage);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(ImageComparisonResult__uget_bufferedImages(this), 1, l_bufferedImage2);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageComparisonResult__uset_frameOne(this, l_frameOne);
+    ImageComparisonResult__uset_frameTwo(this, l_frameTwo);
+    jm_setTolerance_1__hI(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_imageHeight: i64 = jm_getHeight_0(l_bufferedImage);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_imageWidth: i64 = jm_getWidth_0(l_bufferedImage);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jm_getHeight_0(l_bufferedImage) != jm_getHeight_0(l_bufferedImage2))))) {
+        ImageComparisonResult__uset_isSameHeight(this, 0);
+        if (jt(jb((l_imageHeight > jm_getHeight_0(l_bufferedImage2))))) {
+            l_imageHeight = jm_getHeight_0(l_bufferedImage2);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    } or {
+        ImageComparisonResult__uset_isSameHeight(this, 1);
+    }
+    if (jt(jb((jm_getWidth_0(l_bufferedImage) != jm_getWidth_0(l_bufferedImage2))))) {
+        ImageComparisonResult__uset_isSameWidth(this, 0);
+        if (jt(jb((l_imageWidth > jm_getWidth_0(l_bufferedImage2))))) {
+            l_imageWidth = jm_getWidth_0(l_bufferedImage2);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    } or {
+        ImageComparisonResult__uset_isSameWidth(this, 1);
+    }
+    ImageComparisonResult__uset_imageWidth(this, l_imageWidth);
+    ImageComparisonResult__uset_imageHeight(this, l_imageHeight);
+    if (jt(jb((jt(jnot(ImageComparisonResult__uget_isSameWidth(this))) || jt(jnot(ImageComparisonResult__uget_isSameHeight(this))))))) {
+        var l_imageUtil: i64 = ImageUtil__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_literal(?jls_72e6819bb15a, "Images were not the same size? Most likely a resolution change.\0", 63), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_literal(?jls_85b6e094b96b, "1: \0", 3), jm_toString_1__hO(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_literal(?jls_a842cda1d66e, "2: \0", 3), jm_toString_1__hO(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResult__new_6(p_name: i64, p_bufferedImage: i64, p_bufferedImage2: i64, p_frameOne: i64, p_frameTwo: i64, p_tolerance: i64) i64 {
+    ImageComparisonResult__clinit();
+    var this: i64 = jnew(jcid_ImageComparisonResult, jsize_ImageComparisonResult);
+    ImageComparisonResult__init_6(this, p_name, p_bufferedImage, p_bufferedImage2, p_frameOne, p_frameTwo, p_tolerance);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ImageComparisonResult__m_getMatchingPercent_0(this: i64) i64 {
+    if (jt(jb((jf(ImageComparisonResult__uget_matchingPercent(this)) == jf(jd2f(jl2d(((-1))))))))) {
+        ImageComparisonResult__uset_matchingPercent(this, jd2f(jd((jf(jd2f(jl2d(ImageComparisonResult__uget_pixelsThatMatch(this)))) / jf(jd2f(jl2d((ji((ImageComparisonResult__uget_imageWidth(this) * ImageComparisonResult__uget_imageHeight(this)))))))))));
+    }
+    ret ImageComparisonResult__uget_matchingPercent(this);
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResult__m_add_1__pO(this: i64, p_pixel: i64) i64 {
+    var l_pixel: i64 = p_pixel;
+    jm_add_1__hO(ImageComparisonResult__uget_nonMatchingPixelVector(this), l_pixel);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResult__m_getNonMatchingPixelVector_0(this: i64) i64 {
+    ret ImageComparisonResult__uget_nonMatchingPixelVector(this);
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResult__m_toString_0(this: i64) i64 {
+    ret jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_409c88d5259c, "ImageComparisonInfo: \0", 21)), ImageComparisonResult__uget_name(this)), jr_literal(?jls_08be0338bf39, " Number Of Matching Pixels: \0", 28)), ImageComparisonResult__uget_pixelsThatMatch(this)), jr_literal(?jls_0165963b263a, "\x0aNumber Of Non-Matching Pixels: \0", 32)), jm_size_0(jm_getNonMatchingPixelVector_0(this))), jr_literal(?jls_80904169a776, "\x0aNumber Of Pixels Ignored: \0", 27)), ImageComparisonResult__uget_pixelsIgnored(this)), jr_literal(?jls_5c59d0815913, "\x0aMatching Percentage: \0", 22)), jm_getMatchingPercent_0(this)));
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResult__m_getBufferedImages_0(this: i64) i64 {
+    ret ImageComparisonResult__uget_bufferedImages(this);
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResult__m_getTolerance_0(this: i64) i64 {
+    ret ImageComparisonResult__uget_tolerance(this);
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResult__m_setTolerance_1__pI(this: i64, p_tolerance: i64) i64 {
+    var l_tolerance: i64 = p_tolerance;
+    ImageComparisonResult__uset_tolerance(this, l_tolerance);
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResult__m_getFrameOne_0(this: i64) i64 {
+    ret ImageComparisonResult__uget_frameOne(this);
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResult__m_getFrameTwo_0(this: i64) i64 {
+    ret ImageComparisonResult__uget_frameTwo(this);
+    ret 0;
+    ret 0;
+}
+var jls_72e6819bb15a: i64 = 0;
+var jls_85b6e094b96b: i64 = 0;
+var jls_a842cda1d66e: i64 = 0;
+var jls_409c88d5259c: i64 = 0;
+var jls_08be0338bf39: i64 = 0;
+var jls_0165963b263a: i64 = 0;
+var jls_80904169a776: i64 = 0;
+var jls_5c59d0815913: i64 = 0;
+

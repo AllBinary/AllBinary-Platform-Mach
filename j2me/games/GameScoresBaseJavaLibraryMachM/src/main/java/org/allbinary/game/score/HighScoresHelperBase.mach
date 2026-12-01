@@ -1,0 +1,117 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score
+# jclass HighScoresHelperBase extends Object implements HighScoresHelperBaseInterface
+# jfield HighScoresHelperBase logUtil highScoresArrayP
+var HighScoresHelperBase__sinit: i64 = 0;
+fun HighScoresHelperBase__clinit() i64 {
+    if ((HighScoresHelperBase__sinit != 0)) {
+        ret 0;
+    }
+    HighScoresHelperBase__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun HighScoresHelperBase__initFields(this: i64) i64 {
+    HighScoresHelperBase__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HighScoresHelperBase__uset_highScoresArrayP(this, jgetf_highScoresArray(LastFetchHighScoresFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HighScoresHelperBase__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret HighScoresHelperBase__initFields(this);
+    ret 0;
+}
+fun HighScoresHelperBase__new_0() i64 {
+    HighScoresHelperBase__clinit();
+    var this: i64 = jnew(jcid_HighScoresHelperBase, jsize_HighScoresHelperBase);
+    HighScoresHelperBase__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun HighScoresHelperBase__m_setHighScoresArray_1__pA(this: i64, p_highScoresArrayP: i64) i64 {
+    var l_highScoresArrayP: i64 = p_highScoresArrayP;
+    if (jt(jb((l_highScoresArrayP != 0)))) {
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_putF_3__hSOS(HighScoresHelperBase__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_highScoresArrayP))), this, jr_literal(?jls_e48909a80fd0, "setHighScoresArray\0", 18));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_putF_3__hSOS(HighScoresHelperBase__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_literal(?jls_e48909a80fd0, "setHighScoresArray\0", 18));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    HighScoresHelperBase__uset_highScoresArrayP(this, l_highScoresArrayP);
+    ret 0;
+    ret 0;
+}
+fun HighScoresHelperBase__m_getNextHighScores_0(this: i64) i64 {
+    ret NullHighScoresSingletonFactory__s_getInstance_0();
+    ret 0;
+    ret 0;
+}
+fun HighScoresHelperBase__m_isAnyHighScores_0(this: i64) i64 {
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HighScoresHelperBase__m_setSelectedHighScores_1__pO(this: i64, p_selectedHighScores: i64) i64 {
+    var l_selectedHighScores: i64 = p_selectedHighScores;
+    ret 0;
+    ret 0;
+}
+fun HighScoresHelperBase__m_getSelectedHighScores_0(this: i64) i64 {
+    ret NullHighScoresSingletonFactory__s_getInstance_0();
+    ret 0;
+    ret 0;
+}
+fun HighScoresHelperBase__m_getHighScoresArray_0(this: i64) i64 {
+    ret HighScoresHelperBase__uget_highScoresArrayP(this);
+    ret 0;
+    ret 0;
+}
+fun HighScoresHelperBase__m_selectHighScores_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+var jls_e48909a80fd0: i64 = 0;
+

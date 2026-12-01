@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.trackball.action
+# jclass DownTrackballInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+var DownTrackballInputToGameKeyEventAction__sinit: i64 = 0;
+var DownTrackballInputToGameKeyEventAction__sv_instance: i64 = 0;
+fun DownTrackballInputToGameKeyEventAction__sget_instance() i64 {
+    DownTrackballInputToGameKeyEventAction__clinit();
+    ret DownTrackballInputToGameKeyEventAction__sv_instance;
+    ret 0;
+}
+fun DownTrackballInputToGameKeyEventAction__sset_instance(v: i64) i64 {
+    DownTrackballInputToGameKeyEventAction__clinit();
+    DownTrackballInputToGameKeyEventAction__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun DownTrackballInputToGameKeyEventAction__clinit() i64 {
+    if ((DownTrackballInputToGameKeyEventAction__sinit != 0)) {
+        ret 0;
+    }
+    DownTrackballInputToGameKeyEventAction__sinit = 1;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    DownTrackballInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun DownTrackballInputToGameKeyEventAction__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DownTrackballInputToGameKeyEventAction__s_getInstance_0() i64 {
+    DownTrackballInputToGameKeyEventAction__clinit();
+    if (jt(jb((DownTrackballInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
+        DownTrackballInputToGameKeyEventAction__sset_instance(DownTrackballInputToGameKeyEventAction__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret DownTrackballInputToGameKeyEventAction__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun DownTrackballInputToGameKeyEventAction__init_0(this: i64) i64 {
+    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(?jls_d8ef9b296212, "Down Action\0", 11), jgetf_DOWN(TrackballMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DownTrackballInputToGameKeyEventAction__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun DownTrackballInputToGameKeyEventAction__new_0() i64 {
+    DownTrackballInputToGameKeyEventAction__clinit();
+    var this: i64 = jnew(jcid_DownTrackballInputToGameKeyEventAction, jsize_DownTrackballInputToGameKeyEventAction);
+    DownTrackballInputToGameKeyEventAction__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_d8ef9b296212: i64 = 0;
+

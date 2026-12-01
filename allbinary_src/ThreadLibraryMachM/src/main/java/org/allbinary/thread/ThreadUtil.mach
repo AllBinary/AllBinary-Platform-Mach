@@ -1,0 +1,105 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.thread
+# jclass ThreadUtil extends Object
+# jfield ThreadUtil logUtil JOIN
+var ThreadUtil__sinit: i64 = 0;
+var ThreadUtil__sv_instance: i64 = 0;
+fun ThreadUtil__sget_instance() i64 {
+    ThreadUtil__clinit();
+    ret ThreadUtil__sv_instance;
+    ret 0;
+}
+fun ThreadUtil__sset_instance(v: i64) i64 {
+    ThreadUtil__clinit();
+    ThreadUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ThreadUtil__clinit() i64 {
+    if ((ThreadUtil__sinit != 0)) {
+        ret 0;
+    }
+    ThreadUtil__sinit = 1;
+    Object__clinit();
+    ThreadUtil__sv_instance = ThreadUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun ThreadUtil__initFields(this: i64) i64 {
+    ThreadUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ThreadUtil__uset_JOIN(this, jr_literal(?jls_2025fbe1ef9d, "join\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ThreadUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ThreadUtil__initFields(this);
+    ret 0;
+}
+fun ThreadUtil__new_0() i64 {
+    ThreadUtil__clinit();
+    var this: i64 = jnew(jcid_ThreadUtil, jsize_ThreadUtil);
+    ThreadUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ThreadUtil__s_getInstance_0() i64 {
+    ThreadUtil__clinit();
+    ret ThreadUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ThreadUtil__m_isRunning_1__pO(this: i64, p_thread: i64) i64 {
+    var l_thread: i64 = p_thread;
+    if (jt(jb((jt(jb((l_thread != 0))) && jt(jm_isAlive_0(l_thread)))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ThreadUtil__m_join_1__pO(this: i64, p_thread: i64) i64 {
+    var l_thread: i64 = p_thread;
+    if (jt(jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread))) {
+        jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this), jr_literal(?jls_7f589bc5acb3, "Waiting for Thread To Join/End\0", 30), this, ThreadUtil__uget_JOIN(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_join_0(l_thread);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_2025fbe1ef9d: i64 = 0;
+var jls_7f589bc5acb3: i64 = 0;
+

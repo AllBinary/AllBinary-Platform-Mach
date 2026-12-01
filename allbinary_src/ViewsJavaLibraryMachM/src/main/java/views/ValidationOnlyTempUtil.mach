@@ -1,0 +1,113 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views
+# jclass ValidationOnlyTempUtil extends Object
+# jfield ValidationOnlyTempUtil logUtil
+var ValidationOnlyTempUtil__sinit: i64 = 0;
+var ValidationOnlyTempUtil__sv_instance: i64 = 0;
+fun ValidationOnlyTempUtil__sget_instance() i64 {
+    ValidationOnlyTempUtil__clinit();
+    ret ValidationOnlyTempUtil__sv_instance;
+    ret 0;
+}
+fun ValidationOnlyTempUtil__sset_instance(v: i64) i64 {
+    ValidationOnlyTempUtil__clinit();
+    ValidationOnlyTempUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ValidationOnlyTempUtil__clinit() i64 {
+    if ((ValidationOnlyTempUtil__sinit != 0)) {
+        ret 0;
+    }
+    ValidationOnlyTempUtil__sinit = 1;
+    Object__clinit();
+    ValidationOnlyTempUtil__sv_instance = ValidationOnlyTempUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun ValidationOnlyTempUtil__initFields(this: i64) i64 {
+    ValidationOnlyTempUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ValidationOnlyTempUtil__s_getInstance_0() i64 {
+    ValidationOnlyTempUtil__clinit();
+    ret ValidationOnlyTempUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ValidationOnlyTempUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ValidationOnlyTempUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ValidationOnlyTempUtil__new_0() i64 {
+    ValidationOnlyTempUtil__clinit();
+    var this: i64 = jnew(jcid_ValidationOnlyTempUtil, jsize_ValidationOnlyTempUtil);
+    ValidationOnlyTempUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ValidationOnlyTempUtil__m_view_1__pO(this: i64, p_validationComponentInterface: i64) i64 {
+    var l_validationComponentInterface: i64 = p_validationComponentInterface;
+    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    for {
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(ValidationOnlyTempUtil__uget_logUtil(this), jr_concat(jr_literal(?jls_e79cc91b7373, "View Name: \0", 11), jm_getName_0(jm_getTransformInfoInterface_0(l_validationComponentInterface))), this, jr_literal(?jls_ec378f1e691a, "view()\0", 6));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(ValidationOnlyTempUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(?jls_ec378f1e691a, "view()\0", 6), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_e79cc91b7373: i64 = 0;
+var jls_ec378f1e691a: i64 = 0;
+

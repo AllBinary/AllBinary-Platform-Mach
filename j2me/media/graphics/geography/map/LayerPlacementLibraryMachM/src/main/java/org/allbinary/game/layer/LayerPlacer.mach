@@ -1,0 +1,207 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass LayerPlacer extends Object
+# jfield LayerPlacer enumerationUtil layerInterfaceVisitor dimension
+var LayerPlacer__sinit: i64 = 0;
+fun LayerPlacer__clinit() i64 {
+    if ((LayerPlacer__sinit != 0)) {
+        ret 0;
+    }
+    LayerPlacer__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun LayerPlacer__initFields(this: i64) i64 {
+    LayerPlacer__uset_enumerationUtil(this, EnumerationUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LayerPlacer__init_2(this: i64, p_layerInterfaceVisitor: i64, p_dimension: i64) i64 {
+    var l_layerInterfaceVisitor: i64 = p_layerInterfaceVisitor;
+    var l_dimension: i64 = p_dimension;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LayerPlacer__initFields(this);
+    LayerPlacer__uset_layerInterfaceVisitor(this, l_layerInterfaceVisitor);
+    LayerPlacer__uset_dimension(this, l_dimension);
+    ret 0;
+    ret 0;
+}
+fun LayerPlacer__new_2(p_layerInterfaceVisitor: i64, p_dimension: i64) i64 {
+    LayerPlacer__clinit();
+    var this: i64 = jnew(jcid_LayerPlacer, jsize_LayerPlacer);
+    LayerPlacer__init_2(this, p_layerInterfaceVisitor, p_dimension);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LayerPlacer__m_processList_1__pO(this: i64, p_list: i64) i64 {
+    var l_list: i64 = p_list;
+    var l_size: i64 = jm_size_0(l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_layerPlacementInterface: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N70008: u1 = jtrue;
+        for {
+            if ((!jfirst_N70008)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N70008 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_layerPlacementInterface = jr_aget(jgetf_objectArray(l_list), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_process_1__hO(this, l_layerPlacementInterface);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LayerPlacer__m_process_1__pO(this: i64, p_layerPlacementInterface: i64) i64 {
+    var l_layerPlacementInterface: i64 = p_layerPlacementInterface;
+    var l_relativePoint: i64 = jm_getPoint_1__hO(this, l_layerPlacementInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_layerInterfaceFactory: i64 = LayerInterfaceFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_hashtable: i64 = jm_getInstance_0(l_layerPlacementInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_enumeration: i64 = jm_keys_0(l_hashtable);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_point: i64 = 0;
+    var l_layerHashtable: i64 = 0;
+    var l_x: i64 = 0;
+    var l_y: i64 = 0;
+    var l_z: i64 = 0;
+    var l_layerInterface: i64 = 0;
+    for (jt(jm_hasMoreElements_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration))) {
+        l_point = jm_nextElement_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration);
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_layerHashtable = jm_get_1__hO(l_hashtable, l_point);
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_x = ji((jm_getX_0(l_point) + jm_getX_0(l_relativePoint)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_y = ji((jm_getY_0(l_point) + jm_getY_0(l_relativePoint)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_z = ji((jm_getZ_0(l_point) + jm_getZ_0(l_relativePoint)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_layerInterface = jm_getNexInstance_4__hOIII(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_visit_1__hO(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface);
+        if ((jexc != 0)) {
+            brk;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LayerPlacer__m_getPoint_1__pO(this: i64, p_layerPlacementInterface: i64) i64 {
+    var l_layerPlacementInterface: i64 = p_layerPlacementInterface;
+    var l_pointFactory: i64 = PointFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_layerPlacementType: i64 = jm_getLayerType_0(l_layerPlacementInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_layerPlacementType == jgetf_MAP(LayerPlacementTypeFactory__s_getInstance_0()))))) {
+        var l_width: i64 = jm_getWidth_0(l_layerPlacementInterface);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_height: i64 = jm_getHeight_0(l_layerPlacementInterface);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_x: i64 = (jidiv((ji((jm_getX_0(LayerPlacer__uget_dimension(this)) - l_width))), 2));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_y: i64 = (jidiv((ji((jm_getY_0(LayerPlacer__uget_dimension(this)) - l_height))), 2));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret jm_createXY_2__hII(l_pointFactory, l_x, l_y);
+    } or (jt(jb((l_layerPlacementType == jgetf_UP(LayerPlacementTypeFactory__s_getInstance_0()))))) {
+        var l_width: i64 = jm_getWidth_0(l_layerPlacementInterface);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_height: i64 = jm_getHeight_0(l_layerPlacementInterface);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_x: i64 = (jidiv((ji((jm_getX_0(LayerPlacer__uget_dimension(this)) - l_width))), 2));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_y: i64 = ji((0 - l_height));
+        ret jm_createXY_2__hII(l_pointFactory, l_x, l_y);
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_5d743dc6d942, "PlacementType Not Recognized\0", 28)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_5d743dc6d942: i64 = 0;
+

@@ -1,0 +1,200 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.types
+# jclass BasicPaymentType extends Object
+# jfield BasicPaymentType name value paymentGatewayInterfaceFactoryInterface paymentGatewayDomNodeFactoryInterface
+var BasicPaymentType__sinit: i64 = 0;
+fun BasicPaymentType__clinit() i64 {
+    if ((BasicPaymentType__sinit != 0)) {
+        ret 0;
+    }
+    BasicPaymentType__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicPaymentType__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun BasicPaymentType__init_1(this: i64, p_paymentMethod: i64) i64 {
+    var l_paymentMethod: i64 = p_paymentMethod;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicPaymentType__initFields(this);
+    jm_init_1__hS(this, l_paymentMethod);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicPaymentType__new_1(p_paymentMethod: i64) i64 {
+    BasicPaymentType__clinit();
+    var this: i64 = jnew(jcid_BasicPaymentType, jsize_BasicPaymentType);
+    BasicPaymentType__init_1(this, p_paymentMethod);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicPaymentType__init_3(this: i64, p_paymentMethod: i64, p_paymentGatewayInterfaceFactoryInterface: i64, p_paymentGatewayDomNodeFactoryInterface: i64) i64 {
+    var l_paymentMethod: i64 = p_paymentMethod;
+    var l_paymentGatewayInterfaceFactoryInterface: i64 = p_paymentGatewayInterfaceFactoryInterface;
+    var l_paymentGatewayDomNodeFactoryInterface: i64 = p_paymentGatewayDomNodeFactoryInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicPaymentType__initFields(this);
+    jm_init_1__hS(this, l_paymentMethod);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicPaymentType__uset_paymentGatewayInterfaceFactoryInterface(this, l_paymentGatewayInterfaceFactoryInterface);
+    BasicPaymentType__uset_paymentGatewayDomNodeFactoryInterface(this, l_paymentGatewayDomNodeFactoryInterface);
+    ret 0;
+    ret 0;
+}
+fun BasicPaymentType__new_3(p_paymentMethod: i64, p_paymentGatewayInterfaceFactoryInterface: i64, p_paymentGatewayDomNodeFactoryInterface: i64) i64 {
+    BasicPaymentType__clinit();
+    var this: i64 = jnew(jcid_BasicPaymentType, jsize_BasicPaymentType);
+    BasicPaymentType__init_3(this, p_paymentMethod, p_paymentGatewayInterfaceFactoryInterface, p_paymentGatewayDomNodeFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicPaymentType__m_init_1__pS(this: i64, p_paymentMethod: i64) i64 {
+    var l_paymentMethod: i64 = p_paymentMethod;
+    var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_UNDERSCORE: i64 = jr_literal(?jls_3a314ed01bf0, "_\0", 1);
+    jm_put_2__hSS(l_hashMap, jgetf_SPACE(CommonSeps__s_getInstance_0()), l_UNDERSCORE);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()), l_UNDERSCORE);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jr_literal(?jls_da7ce12bd71c, "-\0", 1), l_UNDERSCORE);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_replace: i64 = Replace__new_1(l_hashMap);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicPaymentType__uset_name(this, jm_all_1__hS(l_replace, l_paymentMethod));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicPaymentType__uset_value(this, l_paymentMethod);
+    jm_add_1__hO(BasicPaymentTypeUtil__s_getInstance_0(), this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicPaymentType__m_getName_0(this: i64) i64 {
+    ret BasicPaymentType__uget_name(this);
+    ret 0;
+    ret 0;
+}
+fun BasicPaymentType__m_getValue_0(this: i64) i64 {
+    ret BasicPaymentType__uget_value(this);
+    ret 0;
+    ret 0;
+}
+fun BasicPaymentType__m_getPaymentGatewayInterfaceFactoryInterface_0(this: i64) i64 {
+    if (jt(jb((BasicPaymentType__uget_paymentGatewayInterfaceFactoryInterface(this) == 0)))) {
+        jthrow(Exception__new_1(jr_literal(?jls_6a7ad1d4d41b, "PaymentGatewayInterfaceFactoryInterface is Null\0", 47)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret BasicPaymentType__uget_paymentGatewayInterfaceFactoryInterface(this);
+    ret 0;
+    ret 0;
+}
+fun BasicPaymentType__m_getPaymentGatewayDomNodeFactoryInterface_0(this: i64) i64 {
+    if (jt(jb((BasicPaymentType__uget_paymentGatewayDomNodeFactoryInterface(this) == 0)))) {
+        jthrow(Exception__new_1(jr_literal(?jls_b42464c0c82f, "PaymentGatewayDomNodeFactoryInterface is Null\0", 45)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret BasicPaymentType__uget_paymentGatewayDomNodeFactoryInterface(this);
+    ret 0;
+    ret 0;
+}
+fun BasicPaymentType__m_getKey_0(this: i64) i64 {
+    ret jm_getName_0(this);
+    ret 0;
+    ret 0;
+}
+fun BasicPaymentType__m_toVector_0(this: i64) i64 {
+    var l_vector: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_vector, BasicPaymentType__uget_name(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_vector, BasicPaymentType__uget_value(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_vector;
+    ret 0;
+    ret 0;
+}
+fun BasicPaymentType__m_toHashMap_0(this: i64) i64 {
+    var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_NAME()), BasicPaymentType__uget_name(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_VALUE()), BasicPaymentType__uget_value(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_hashMap;
+    ret 0;
+    ret 0;
+}
+fun BasicPaymentType__m_toString_0(this: i64) i64 {
+    ret BasicPaymentType__uget_name(this);
+    ret 0;
+    ret 0;
+}
+var jls_3a314ed01bf0: i64 = 0;
+var jls_da7ce12bd71c: i64 = 0;
+var jls_6a7ad1d4d41b: i64 = 0;
+var jls_b42464c0c82f: i64 = 0;
+

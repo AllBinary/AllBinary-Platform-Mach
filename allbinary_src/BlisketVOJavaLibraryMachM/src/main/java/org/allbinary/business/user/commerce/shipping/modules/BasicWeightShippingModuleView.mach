@@ -1,0 +1,163 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.shipping.modules
+# jclass BasicWeightShippingModuleView extends BasicWeightShippingModule implements DomNodeInterface
+# jfield BasicWeightShippingModuleView logUtil
+var BasicWeightShippingModuleView__sinit: i64 = 0;
+fun BasicWeightShippingModuleView__clinit() i64 {
+    if ((BasicWeightShippingModuleView__sinit != 0)) {
+        ret 0;
+    }
+    BasicWeightShippingModuleView__sinit = 1;
+    BasicWeightShippingModule__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicWeightShippingModuleView__initFields(this: i64) i64 {
+    BasicWeightShippingModuleView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicWeightShippingModuleView__init_0(this: i64) i64 {
+    BasicWeightShippingModule__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicWeightShippingModuleView__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun BasicWeightShippingModuleView__new_0() i64 {
+    BasicWeightShippingModuleView__clinit();
+    var this: i64 = jnew(jcid_BasicWeightShippingModuleView, jsize_BasicWeightShippingModuleView);
+    BasicWeightShippingModuleView__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicWeightShippingModuleView__m_isValid_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun BasicWeightShippingModuleView__m_toValidationInfoDoc_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun BasicWeightShippingModuleView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun BasicWeightShippingModuleView__m_validationInfo_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun BasicWeightShippingModuleView__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    for {
+        var l_shippingMethodNode: i64 = jm_createElement_1__hS(l_document, ShippingMethodData__sget_NAME());
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_shippingMethodNode;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BasicWeightShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(BasicWeightShippingModuleView__uget_commonStrings(this)), this, jr_literal(?jls_35ebb3bcf06b, "toXmlNode\0", 9), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicWeightShippingModuleView__m_toXmlDoc_0(this: i64) i64 {
+    for {
+        var l_document: i64 = DomDocumentHelper__s_create_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_document;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BasicWeightShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(BasicWeightShippingModuleView__uget_commonStrings(this)), this, jr_literal(?jls_50857cfc0e41, "toXmlDoc\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicWeightShippingModuleView__m_view_0(this: i64) i64 {
+    for {
+        ret jgetf_NOT_IMPLEMENTED(BasicWeightShippingModuleView__uget_commonStrings(this));
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(BasicWeightShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(BasicWeightShippingModuleView__uget_commonStrings(this)), this, jr_literal(?jls_8c33d972e828, "view\0", 4), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_35ebb3bcf06b: i64 = 0;
+var jls_50857cfc0e41: i64 = 0;
+var jls_8c33d972e828: i64 = 0;
+

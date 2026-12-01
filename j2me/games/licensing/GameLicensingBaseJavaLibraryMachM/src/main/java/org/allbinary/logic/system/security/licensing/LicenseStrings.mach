@@ -1,0 +1,75 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.licensing
+# jclass LicenseStrings extends Object
+# jfield LicenseStrings LOCKED
+var LicenseStrings__sinit: i64 = 0;
+var LicenseStrings__sv_instance: i64 = 0;
+fun LicenseStrings__sget_instance() i64 {
+    LicenseStrings__clinit();
+    ret LicenseStrings__sv_instance;
+    ret 0;
+}
+fun LicenseStrings__sset_instance(v: i64) i64 {
+    LicenseStrings__clinit();
+    LicenseStrings__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun LicenseStrings__clinit() i64 {
+    if ((LicenseStrings__sinit != 0)) {
+        ret 0;
+    }
+    LicenseStrings__sinit = 1;
+    Object__clinit();
+    LicenseStrings__sv_instance = LicenseStrings__new_0();
+    ret 0;
+    ret 0;
+}
+fun LicenseStrings__initFields(this: i64) i64 {
+    LicenseStrings__uset_LOCKED(this, jr_literal(?jls_e170b296fb8a, "Demo Locked Feature\0", 19));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LicenseStrings__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret LicenseStrings__initFields(this);
+    ret 0;
+}
+fun LicenseStrings__new_0() i64 {
+    LicenseStrings__clinit();
+    var this: i64 = jnew(jcid_LicenseStrings, jsize_LicenseStrings);
+    LicenseStrings__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LicenseStrings__s_getInstance_0() i64 {
+    LicenseStrings__clinit();
+    ret LicenseStrings__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_e170b296fb8a: i64 = 0;
+

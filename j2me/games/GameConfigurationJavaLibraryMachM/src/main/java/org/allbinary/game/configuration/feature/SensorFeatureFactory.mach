@@ -1,0 +1,111 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.feature
+# jclass SensorFeatureFactory extends Object
+# jfield SensorFeatureFactory NO_ORIENTATION ORIENTATION_SENSORS SIMULATED_ORIENTATION_SENSORS YAW YAW_MINUS_RIGHT_PLUS_LEFT YAW_MINUS_LEFT_PLUS_RIGHT PITCH ROLL
+var SensorFeatureFactory__sinit: i64 = 0;
+var SensorFeatureFactory__sv_instance: i64 = 0;
+fun SensorFeatureFactory__sget_instance() i64 {
+    SensorFeatureFactory__clinit();
+    ret SensorFeatureFactory__sv_instance;
+    ret 0;
+}
+fun SensorFeatureFactory__sset_instance(v: i64) i64 {
+    SensorFeatureFactory__clinit();
+    SensorFeatureFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun SensorFeatureFactory__clinit() i64 {
+    if ((SensorFeatureFactory__sinit != 0)) {
+        ret 0;
+    }
+    SensorFeatureFactory__sinit = 1;
+    Object__clinit();
+    SensorFeatureFactory__sv_instance = SensorFeatureFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun SensorFeatureFactory__initFields(this: i64) i64 {
+    SensorFeatureFactory__uset_NO_ORIENTATION(this, SensorFeature__new_1(jr_literal(?jls_22b96b9edc5d, "No Orientation\0", 14)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SensorFeatureFactory__uset_ORIENTATION_SENSORS(this, SensorFeature__new_1(jr_literal(?jls_87dd72a59597, "Orientation Sensors\0", 19)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SensorFeatureFactory__uset_SIMULATED_ORIENTATION_SENSORS(this, SensorFeature__new_1(jr_literal(?jls_c6b396ef6910, "Simulated Orientation Sensors\0", 29)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SensorFeatureFactory__uset_YAW(this, SensorFeature__new_1(jr_literal(?jls_73ad917249b8, "Yaw\0", 3)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SensorFeatureFactory__uset_YAW_MINUS_RIGHT_PLUS_LEFT(this, SensorFeature__new_1(jr_literal(?jls_da98b69d5532, "Yaw -Right +Left\0", 16)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SensorFeatureFactory__uset_YAW_MINUS_LEFT_PLUS_RIGHT(this, SensorFeature__new_1(jr_literal(?jls_534c39f4bbb6, "Yaw -Left +Right \0", 17)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SensorFeatureFactory__uset_PITCH(this, SensorFeature__new_1(jr_literal(?jls_da19b8182839, "Pitch\0", 5)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SensorFeatureFactory__uset_ROLL(this, SensorFeature__new_1(jr_literal(?jls_a427606e62ae, "Roll\0", 4)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SensorFeatureFactory__s_getInstance_0() i64 {
+    SensorFeatureFactory__clinit();
+    ret SensorFeatureFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun SensorFeatureFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SensorFeatureFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun SensorFeatureFactory__new_0() i64 {
+    SensorFeatureFactory__clinit();
+    var this: i64 = jnew(jcid_SensorFeatureFactory, jsize_SensorFeatureFactory);
+    SensorFeatureFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_22b96b9edc5d: i64 = 0;
+var jls_87dd72a59597: i64 = 0;
+var jls_c6b396ef6910: i64 = 0;
+var jls_73ad917249b8: i64 = 0;
+var jls_da98b69d5532: i64 = 0;
+var jls_534c39f4bbb6: i64 = 0;
+var jls_da19b8182839: i64 = 0;
+var jls_a427606e62ae: i64 = 0;
+

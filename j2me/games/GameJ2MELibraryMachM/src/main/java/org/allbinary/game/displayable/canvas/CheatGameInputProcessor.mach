@@ -1,0 +1,184 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass CheatGameInputProcessor extends PlayerGameInput
+# jfield CheatGameInputProcessor PROCESS_GAME gameCanvas gameKeyFactory
+var CheatGameInputProcessor__sinit: i64 = 0;
+var CheatGameInputProcessor__sv_inputProcessor: i64 = 0;
+fun CheatGameInputProcessor__sget_inputProcessor() i64 {
+    CheatGameInputProcessor__clinit();
+    ret CheatGameInputProcessor__sv_inputProcessor;
+    ret 0;
+}
+fun CheatGameInputProcessor__sset_inputProcessor(v: i64) i64 {
+    CheatGameInputProcessor__clinit();
+    CheatGameInputProcessor__sv_inputProcessor = v;
+    ret v;
+    ret 0;
+}
+fun CheatGameInputProcessor__clinit() i64 {
+    if ((CheatGameInputProcessor__sinit != 0)) {
+        ret 0;
+    }
+    CheatGameInputProcessor__sinit = 1;
+    PlayerGameInput__clinit();
+    CheatGameInputProcessor__sv_inputProcessor = SpecialGameInputFactory__sget_NO_SPECIAL_GAME_INPUT();
+    ret 0;
+    ret 0;
+}
+fun CheatGameInputProcessor__initFields(this: i64) i64 {
+    CheatGameInputProcessor__uset_PROCESS_GAME(this, jr_literal(?jls_8b993fa27801, "processGame\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CheatGameInputProcessor__uset_gameKeyFactory(this, GameKeyFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CheatGameInputProcessor__init_1(this: i64, p_gameCanvas: i64) i64 {
+    var l_gameCanvas: i64 = p_gameCanvas;
+    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CheatGameInputProcessor__initFields(this);
+    CheatGameInputProcessor__uset_gameCanvas(this, l_gameCanvas);
+    ret 0;
+    ret 0;
+}
+fun CheatGameInputProcessor__new_1(p_gameCanvas: i64) i64 {
+    CheatGameInputProcessor__clinit();
+    var this: i64 = jnew(jcid_CheatGameInputProcessor, jsize_CheatGameInputProcessor);
+    CheatGameInputProcessor__init_1(this, p_gameCanvas);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CheatGameInputProcessor__m_update_0(this: i64) i64 {
+    for {
+        var l_gameLayerManager: i64 = jm_getLayerManager_0(CheatGameInputProcessor__uget_gameCanvas(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_list: i64 = jm_getGameKeyEventList_0(this);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_size: i64 = jm_size_0(l_list);
+        if ((jexc != 0)) {
+            brk;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N83136: u1 = jtrue;
+            for {
+                if ((!jfirst_N83136)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N83136 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_anyType: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_key: i64 = GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((l_key == jm_getId_0(jgetf_LEVEL_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this))))))) {
+                    jm_strafeLeft_0(CheatGameInputProcessor__sget_inputProcessor());
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    brk;
+                } or (jt(jb((l_key == jm_getId_0(jgetf_LEVEL_UP(CheatGameInputProcessor__uget_gameKeyFactory(this))))))) {
+                    jm_strafeRight_0(CheatGameInputProcessor__sget_inputProcessor());
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    brk;
+                }
+                if (jt(jb((l_key == jm_getId_0(jgetf_LEFT(CheatGameInputProcessor__uget_gameKeyFactory(this))))))) {
+                    jm_left_0(CheatGameInputProcessor__sget_inputProcessor());
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    brk;
+                } or (jt(jb((l_key == jm_getId_0(jgetf_RIGHT(CheatGameInputProcessor__uget_gameKeyFactory(this))))))) {
+                    jm_right_0(CheatGameInputProcessor__sget_inputProcessor());
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    brk;
+                } or (jt(jb((l_key == jm_getId_0(jgetf_UP(CheatGameInputProcessor__uget_gameKeyFactory(this))))))) {
+                    jm_up_0(CheatGameInputProcessor__sget_inputProcessor());
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    brk;
+                } or (jt(jb((l_key == jm_getId_0(jgetf_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this))))))) {
+                    jm_down_0(CheatGameInputProcessor__sget_inputProcessor());
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    brk;
+                } or (jt(jb((l_key == jm_getId_0(jgetf_KEY_NUM1(CheatGameInputProcessor__uget_gameKeyFactory(this))))))) {
+                    jm_special1_2__hOU(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE());
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    brk;
+                } or (jt(jb((l_key == jm_getId_0(jgetf_KEY_NUM3(CheatGameInputProcessor__uget_gameKeyFactory(this))))))) {
+                    jm_special2_2__hOU(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE());
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_clear_0(l_list);
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(CheatGameInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(CheatGameInputProcessor__uget_commonStrings(this)), this, jgetf_UPDATE(CheatGameInputProcessor__uget_commonStrings(this)), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_8b993fa27801: i64 = 0;
+

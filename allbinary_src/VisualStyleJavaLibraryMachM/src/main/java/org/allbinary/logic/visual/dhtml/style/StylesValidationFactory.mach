@@ -1,0 +1,184 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.style
+# jclass StylesValidationFactory extends Object
+# jfield StylesValidationFactory logUtil
+var StylesValidationFactory__sinit: i64 = 0;
+var StylesValidationFactory__sv_instance: i64 = 0;
+fun StylesValidationFactory__sget_instance() i64 {
+    StylesValidationFactory__clinit();
+    ret StylesValidationFactory__sv_instance;
+    ret 0;
+}
+fun StylesValidationFactory__sset_instance(v: i64) i64 {
+    StylesValidationFactory__clinit();
+    StylesValidationFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun StylesValidationFactory__clinit() i64 {
+    if ((StylesValidationFactory__sinit != 0)) {
+        ret 0;
+    }
+    StylesValidationFactory__sinit = 1;
+    Object__clinit();
+    StylesValidationFactory__sv_instance = StylesValidationFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun StylesValidationFactory__initFields(this: i64) i64 {
+    StylesValidationFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StylesValidationFactory__s_getInstance_0() i64 {
+    StylesValidationFactory__clinit();
+    ret StylesValidationFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun StylesValidationFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StylesValidationFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun StylesValidationFactory__new_0() i64 {
+    StylesValidationFactory__clinit();
+    var this: i64 = jnew(jcid_StylesValidationFactory, jsize_StylesValidationFactory);
+    StylesValidationFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun StylesValidationFactory__m_getInstance_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_nodeList: i64 = jm_getElementsByTagName_1__hS(l_document, jgetf_NAME(StylesData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_literal(?jls_c37106b44a42, "Style Present: \0", 15), XmlDocumentHelper__s_toString_1__hO(l_document)), this, jgetf_GET_INSTANCE(l_commonStrings));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_literal(?jls_6811c3524bea, "Styles Present: \0", 16), jr_strOf(jm_getLength_0(l_nodeList))), this, jgetf_GET_INSTANCE(l_commonStrings));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N70095: u1 = jtrue;
+        for {
+            if ((!jfirst_N70095)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N70095 = jfalse;
+            if ((!jt(jb((l_index < jm_getLength_0(l_nodeList)))))) {
+                brk;
+            }
+            var l_stylesNode: i64 = jm_item_1__hI(l_nodeList, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_styleNodeList: i64 = DomSearchHelper__s_getAllNodes_2__hSU(jgetf_NAME(StyleData__s_getInstance_0()), jm_getChildNodes_0(l_stylesNode));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+                jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_literal(?jls_1881e1948e73, "Number Of Style Nodes Present: \0", 31), jr_strOfLong(jm_size_0(l_styleNodeList))), this, jgetf_GET_INSTANCE(l_commonStrings));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            {
+                var l_styleNodesIndex: i64 = 0;
+                var jfirst_N70379: u1 = jtrue;
+                for {
+                    if ((!jfirst_N70379)) {
+                        l_styleNodesIndex = ji((l_styleNodesIndex + 1));
+                    }
+                    jfirst_N70379 = jfalse;
+                    if ((!jt(jb((l_styleNodesIndex < jm_size_0(l_styleNodeList)))))) {
+                        brk;
+                    }
+                    var l_styleNode: i64 = jm_get_1__hI(l_styleNodeList, l_styleNodesIndex);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    var l_cssElementStyleNodeList: i64 = DomSearchHelper__s_getAllNodes_2__hSU(jgetf_NAME(CssElementData__s_getInstance_0()), jm_getChildNodes_0(l_styleNode));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+                        jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_literal(?jls_9205d4e8df6c, "Number Of Element Nodes Present: \0", 33), jr_strOfLong(jm_size_0(l_cssElementStyleNodeList))), this, jgetf_GET_INSTANCE(l_commonStrings));
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                    }
+                    ret CssElementsValidationFactory__s_getInstance_1__hO(l_cssElementStyleNodeList);
+                }
+            }
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_literal(?jls_670d36b74825, "No Style Present\0", 16), this, jgetf_GET_INSTANCE(l_commonStrings));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret BasicArrayListD__new_0();
+    ret 0;
+    ret 0;
+}
+fun StylesValidationFactory__s_getInstance_1__pO(p_hashMap: i64) i64 {
+    StylesValidationFactory__clinit();
+    var l_hashMap: i64 = p_hashMap;
+    var l_stylesDocument: i64 = jm_get_1__hS(l_hashMap, NameSpaceRequestParamData__sget_DOCUMENT());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_getInstance_1__hO(StylesValidationFactory__s_getInstance_0(), l_stylesDocument);
+    ret 0;
+    ret 0;
+}
+var jls_c37106b44a42: i64 = 0;
+var jls_6811c3524bea: i64 = 0;
+var jls_1881e1948e73: i64 = 0;
+var jls_9205d4e8df6c: i64 = 0;
+var jls_670d36b74825: i64 = 0;
+

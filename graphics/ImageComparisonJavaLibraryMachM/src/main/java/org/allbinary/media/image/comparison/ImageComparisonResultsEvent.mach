@@ -1,0 +1,69 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.comparison
+# jclass ImageComparisonResultsEvent extends AllBinaryEventObject
+# jfield ImageComparisonResultsEvent imageComparisonResult
+var ImageComparisonResultsEvent__sinit: i64 = 0;
+fun ImageComparisonResultsEvent__clinit() i64 {
+    if ((ImageComparisonResultsEvent__sinit != 0)) {
+        ret 0;
+    }
+    ImageComparisonResultsEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResultsEvent__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResultsEvent__init_2(this: i64, p_anyType: i64, p_imageComparisonInfo: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    var l_imageComparisonInfo: i64 = p_imageComparisonInfo;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageComparisonResultsEvent__initFields(this);
+    jm_setImageComparisonResult_1__hO(this, l_imageComparisonInfo);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResultsEvent__new_2(p_anyType: i64, p_imageComparisonInfo: i64) i64 {
+    ImageComparisonResultsEvent__clinit();
+    var this: i64 = jnew(jcid_ImageComparisonResultsEvent, jsize_ImageComparisonResultsEvent);
+    ImageComparisonResultsEvent__init_2(this, p_anyType, p_imageComparisonInfo);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ImageComparisonResultsEvent__m_getImageComparisonResult_0(this: i64) i64 {
+    ret ImageComparisonResultsEvent__uget_imageComparisonResult(this);
+    ret 0;
+    ret 0;
+}
+fun ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO(this: i64, p_imageComparisonResult: i64) i64 {
+    var l_imageComparisonResult: i64 = p_imageComparisonResult;
+    ImageComparisonResultsEvent__uset_imageComparisonResult(this, l_imageComparisonResult);
+    ret 0;
+    ret 0;
+}
+

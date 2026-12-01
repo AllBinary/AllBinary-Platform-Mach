@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.paint
+# jclass ProcessPaintableSingletonFactory extends Object
+var ProcessPaintableSingletonFactory__sinit: i64 = 0;
+var ProcessPaintableSingletonFactory__sv_SINGLETON: i64 = 0;
+fun ProcessPaintableSingletonFactory__sget_SINGLETON() i64 {
+    ProcessPaintableSingletonFactory__clinit();
+    ret ProcessPaintableSingletonFactory__sv_SINGLETON;
+    ret 0;
+}
+fun ProcessPaintableSingletonFactory__sset_SINGLETON(v: i64) i64 {
+    ProcessPaintableSingletonFactory__clinit();
+    ProcessPaintableSingletonFactory__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun ProcessPaintableSingletonFactory__clinit() i64 {
+    if ((ProcessPaintableSingletonFactory__sinit != 0)) {
+        ret 0;
+    }
+    ProcessPaintableSingletonFactory__sinit = 1;
+    Object__clinit();
+    ProcessPaintableSingletonFactory__sv_SINGLETON = ProcessPaintable__new_0();
+    ret 0;
+    ret 0;
+}
+fun ProcessPaintableSingletonFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ProcessPaintableSingletonFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ProcessPaintableSingletonFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ProcessPaintableSingletonFactory__new_0() i64 {
+    ProcessPaintableSingletonFactory__clinit();
+    var this: i64 = jnew(jcid_ProcessPaintableSingletonFactory, jsize_ProcessPaintableSingletonFactory);
+    ProcessPaintableSingletonFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ProcessPaintableSingletonFactory__s_getInstance_0() i64 {
+    ProcessPaintableSingletonFactory__clinit();
+    ret ProcessPaintableSingletonFactory__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+

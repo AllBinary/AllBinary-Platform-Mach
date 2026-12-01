@@ -1,0 +1,89 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.font
+# jclass MyFontProcessor extends Object
+var MyFontProcessor__sinit: i64 = 0;
+var MyFontProcessor__sv_instance: i64 = 0;
+fun MyFontProcessor__sget_instance() i64 {
+    MyFontProcessor__clinit();
+    ret MyFontProcessor__sv_instance;
+    ret 0;
+}
+fun MyFontProcessor__sset_instance(v: i64) i64 {
+    MyFontProcessor__clinit();
+    MyFontProcessor__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun MyFontProcessor__clinit() i64 {
+    if ((MyFontProcessor__sinit != 0)) {
+        ret 0;
+    }
+    MyFontProcessor__sinit = 1;
+    Object__clinit();
+    MyFontProcessor__sv_instance = MyFontProcessor__new_0();
+    ret 0;
+    ret 0;
+}
+fun MyFontProcessor__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MyFontProcessor__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret MyFontProcessor__initFields(this);
+    ret 0;
+}
+fun MyFontProcessor__new_0() i64 {
+    MyFontProcessor__clinit();
+    var this: i64 = jnew(jcid_MyFontProcessor, jsize_MyFontProcessor);
+    MyFontProcessor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MyFontProcessor__s_defaultCharWidth_1__pO(p_font: i64) i64 {
+    MyFontProcessor__clinit();
+    var l_font: i64 = p_font;
+    ret jm_charWidth_1__hC(l_font, 67);
+    ret 0;
+    ret 0;
+}
+fun MyFontProcessor__s_defaultStringWidth_2__pOI(p_font: i64, p_size: i64) i64 {
+    MyFontProcessor__clinit();
+    var l_font: i64 = p_font;
+    var l_size: i64 = p_size;
+    ret ji((MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * l_size));
+    ret 0;
+    ret 0;
+}
+fun MyFontProcessor__s_getInstance_0() i64 {
+    MyFontProcessor__clinit();
+    ret MyFontProcessor__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun MyFontProcessor__m_process_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    ret 0;
+    ret 0;
+}
+

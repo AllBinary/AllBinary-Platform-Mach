@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass AllBinaryMediaManagerShutdown extends Object
+var AllBinaryMediaManagerShutdown__sinit: i64 = 0;
+var AllBinaryMediaManagerShutdown__sv_instance: i64 = 0;
+fun AllBinaryMediaManagerShutdown__sget_instance() i64 {
+    AllBinaryMediaManagerShutdown__clinit();
+    ret AllBinaryMediaManagerShutdown__sv_instance;
+    ret 0;
+}
+fun AllBinaryMediaManagerShutdown__sset_instance(v: i64) i64 {
+    AllBinaryMediaManagerShutdown__clinit();
+    AllBinaryMediaManagerShutdown__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AllBinaryMediaManagerShutdown__clinit() i64 {
+    if ((AllBinaryMediaManagerShutdown__sinit != 0)) {
+        ret 0;
+    }
+    AllBinaryMediaManagerShutdown__sinit = 1;
+    Object__clinit();
+    AllBinaryMediaManagerShutdown__sv_instance = AllBinaryMediaManagerShutdown__new_0();
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMediaManagerShutdown__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AllBinaryMediaManagerShutdown__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AllBinaryMediaManagerShutdown__initFields(this);
+    ret 0;
+}
+fun AllBinaryMediaManagerShutdown__new_0() i64 {
+    AllBinaryMediaManagerShutdown__clinit();
+    var this: i64 = jnew(jcid_AllBinaryMediaManagerShutdown, jsize_AllBinaryMediaManagerShutdown);
+    AllBinaryMediaManagerShutdown__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AllBinaryMediaManagerShutdown__s_shutdown_1__pO(p_soundsFactoryInterface: i64) i64 {
+    AllBinaryMediaManagerShutdown__clinit();
+    var l_soundsFactoryInterface: i64 = p_soundsFactoryInterface;
+    var l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_literal(?jls_b7b397a19a62, "shutdown\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_b7b397a19a62: i64 = 0;
+

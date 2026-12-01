@@ -1,0 +1,392 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form
+# jclass ScrollCurrentSelectionForm extends ScrollSelectionForm implements UpdateMyFontInterface
+# jfield ScrollCurrentSelectionForm moveForSmallScreen updateMyFontProcessor myFontProcessor processor preItemIndexDx dx dy maxWidth
+var ScrollCurrentSelectionForm__sinit: i64 = 0;
+fun ScrollCurrentSelectionForm__clinit() i64 {
+    if ((ScrollCurrentSelectionForm__sinit != 0)) {
+        ret 0;
+    }
+    ScrollCurrentSelectionForm__sinit = 1;
+    ScrollSelectionForm__clinit();
+    ret 0;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__initFields(this: i64) i64 {
+    ScrollCurrentSelectionForm__uset_updateMyFontProcessor(this, UpdateMyFontProcessor__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ScrollCurrentSelectionForm__uset_myFontProcessor(this, ScrollCurrentSelectionForm__uget_updateMyFontProcessor(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ScrollCurrentSelectionForm__uset_processor(this, Processor__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ScrollCurrentSelectionForm__uset_preItemIndexDx(this, ItemIndexDx__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ScrollCurrentSelectionForm__uset_maxWidth(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__init_8(this: i64, p_title: i64, p_items: i64, p_formPaintableFactory: i64, p_border: i64, p_adjustedExtraBorder: i64, p_moveForSmallScreen: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) i64 {
+    var l_title: i64 = p_title;
+    var l_items: i64 = p_items;
+    var l_formPaintableFactory: i64 = p_formPaintableFactory;
+    var l_border: i64 = p_border;
+    var l_adjustedExtraBorder: i64 = p_adjustedExtraBorder;
+    var l_moveForSmallScreen: i64 = p_moveForSmallScreen;
+    var l_backgroundBasicColor: i64 = p_backgroundBasicColor;
+    var l_foregroundBasicColor: i64 = p_foregroundBasicColor;
+    ScrollSelectionForm__init_7(this, l_title, l_items, l_formPaintableFactory, l_border, l_adjustedExtraBorder, l_backgroundBasicColor, l_foregroundBasicColor);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ScrollCurrentSelectionForm__initFields(this);
+    ScrollCurrentSelectionForm__uset_moveForSmallScreen(this, l_moveForSmallScreen);
+    ret 0;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__new_8(p_title: i64, p_items: i64, p_formPaintableFactory: i64, p_border: i64, p_adjustedExtraBorder: i64, p_moveForSmallScreen: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) i64 {
+    ScrollCurrentSelectionForm__clinit();
+    var this: i64 = jnew(jcid_ScrollCurrentSelectionForm, jsize_ScrollCurrentSelectionForm);
+    ScrollCurrentSelectionForm__init_8(this, p_title, p_items, p_formPaintableFactory, p_border, p_adjustedExtraBorder, p_moveForSmallScreen, p_backgroundBasicColor, p_foregroundBasicColor);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__m_init_2__pOO(this: i64, p_rectangle: i64, p_formType: i64) i64 {
+    var l_rectangle: i64 = p_rectangle;
+    var l_formType: i64 = p_formType;
+    ScrollSelectionForm__m_init_2__hOO(this, l_rectangle, l_formType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_formTypeFactory: i64 = FormTypeFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_formType == jgetf_TEMP_HORIZONTAL_FORM(l_formTypeFactory))))) {
+        ScrollCurrentSelectionForm__uset_processor(this, TempHorizontalFormProcessor__new_1(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ScrollCurrentSelectionForm__uset_preItemIndexDx(this, TempHorizontalItemIndexDx__new_1(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (jt(jb((l_formType == jgetf_HORIZONTAL_FORM(l_formTypeFactory))))) {
+        ScrollCurrentSelectionForm__uset_processor(this, HorizontalFormProcessor__new_1(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ScrollCurrentSelectionForm__uset_preItemIndexDx(this, HorizontalItemIndexDx__new_1(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (jt(jb((l_formType == jgetf_VERTICAL_CENTER_FORM(l_formTypeFactory))))) {
+        ScrollCurrentSelectionForm__uset_processor(this, VerticalFormProcessor__new_1(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ScrollCurrentSelectionForm__uset_preItemIndexDx(this, VerticalItemIndexDx__new_1(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (jt(jb((l_formType == jgetf_NULL_FORM_TYPE(l_formTypeFactory))))) {
+    } or {
+        jm_putF_3__hSOS(ScrollCurrentSelectionForm__uget_logUtil(this), jgetf_UNK(l_formTypeFactory), this, jgetf_INIT(ScrollCurrentSelectionForm__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ScrollCurrentSelectionForm__uset_myFontProcessor(this, ScrollCurrentSelectionForm__uget_updateMyFontProcessor(this));
+    ret 0;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    ScrollCurrentSelectionForm__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__m_processTempHorizontalForm_0(this: i64) i64 {
+    ScrollCurrentSelectionForm__uset_dx(this, ji((ji((ScrollCurrentSelectionForm__uget_x(this) - 30)) + (jishr(jm_getWidth_0(ScrollCurrentSelectionForm__uget_rectangle(this)), 1)))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ScrollCurrentSelectionForm__uset_dy(this, ScrollCurrentSelectionForm__uget_y(this));
+    ret 0;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__m_processHorizontalForm_0(this: i64) i64 {
+    var l_size: i64 = jm_size_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_totalWidth: i64 = 0;
+    var l_item: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N75084: u1 = jtrue;
+        for {
+            if ((!jfirst_N75084)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N75084 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_item = jm_get_1__hI(this, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            l_totalWidth = ji((l_totalWidth + ji((jm_getMinimumWidth_0(l_item) + ScrollCurrentSelectionForm__uget_border(this)))));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ScrollCurrentSelectionForm__uset_dx(this, ji((ji((ScrollCurrentSelectionForm__uget_x(this) + (jishr(jm_getWidth_0(ScrollCurrentSelectionForm__uget_rectangle(this)), 1)))) - (jishr(l_totalWidth, 1)))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ScrollCurrentSelectionForm__uset_dy(this, ji((ScrollCurrentSelectionForm__uget_y(this) + (jishr(jm_getHeight_0(ScrollCurrentSelectionForm__uget_rectangle(this)), 1)))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(ScrollCurrentSelectionForm__uget_moveForSmallScreen(this))) {
+        var l_maxTitleHeight: i64 = 175;
+        if (jt(jb((ScrollCurrentSelectionForm__uget_dy(this) < l_maxTitleHeight)))) {
+            ScrollCurrentSelectionForm__uset_dy(this, l_maxTitleHeight);
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__m_processVerticalForm_0(this: i64) i64 {
+    var l_totalHeight: i64 = 0;
+    var l_size: i64 = jm_size_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_item2: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N75641: u1 = jtrue;
+        for {
+            if ((!jfirst_N75641)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N75641 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_item2 = jm_get_1__hI(this, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((ScrollCurrentSelectionForm__uget_maxWidth(this) < jm_getMinimumWidth_0(l_item2))))) {
+                ScrollCurrentSelectionForm__uset_maxWidth(this, jm_getMinimumWidth_0(l_item2));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            l_totalHeight = ji((l_totalHeight + ji((jm_getMinimumHeight_0(l_item2) + ScrollCurrentSelectionForm__uget_border(this)))));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ScrollCurrentSelectionForm__uset_dx(this, (jidiv((ji((jm_getWidth_0(ScrollCurrentSelectionForm__uget_rectangle(this)) - ScrollCurrentSelectionForm__uget_maxWidth(this)))), 2)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jm_size_0(this) > 0)))) {
+        ScrollCurrentSelectionForm__uset_dy(this, ji((ScrollCurrentSelectionForm__uget_y(this) + (jidiv((ji((jm_getHeight_0(ScrollCurrentSelectionForm__uget_rectangle(this)) - l_totalHeight))), 2)))));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(ScrollCurrentSelectionForm__uget_moveForSmallScreen(this))) {
+            var l_maxTitleHeight: i64 = 175;
+            if (jt(jb((ScrollCurrentSelectionForm__uget_dy(this) < l_maxTitleHeight)))) {
+                ScrollCurrentSelectionForm__uset_dy(this, l_maxTitleHeight);
+            }
+        }
+    } or {
+        ScrollCurrentSelectionForm__uset_dy(this, ScrollCurrentSelectionForm__uget_y(this));
+    }
+    ret 0;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 {
+    var l_index: i64 = p_index;
+    var l_item: i64 = p_item;
+    var l_dx: i64 = p_dx;
+    var l_dy: i64 = p_dy;
+    ret jm_getDiffX_1__hO(this, l_item);
+    ret 0;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 {
+    var l_index: i64 = p_index;
+    var l_item: i64 = p_item;
+    var l_dx: i64 = p_dx;
+    var l_dy: i64 = p_dy;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 {
+    var l_index: i64 = p_index;
+    var l_item: i64 = p_item;
+    var l_dx: i64 = p_dx;
+    var l_dy: i64 = p_dy;
+    ret ji((jm_getDiffX_1__hO(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)));
+    ret 0;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__m_getDiffX_1__pO(this: i64, p_item: i64) i64 {
+    var l_item: i64 = p_item;
+    ret (jishr((ji((ScrollCurrentSelectionForm__uget_maxWidth(this) - jm_getMinimumWidth_0(l_item)))), 1));
+    ret 0;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__m_getDx_0(this: i64) i64 {
+    ret ScrollCurrentSelectionForm__uget_dx(this);
+    ret 0;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__m_getDy_0(this: i64) i64 {
+    ret ScrollCurrentSelectionForm__uget_dy(this);
+    ret 0;
+    ret 0;
+}
+fun ScrollCurrentSelectionForm__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    for {
+        jm_process_0(ScrollCurrentSelectionForm__uget_processor(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_delta: i64 = 0;
+        var l_deltaX: i64 = jm_getDx_0(this);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_deltaY: i64 = jm_getDy_0(this);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_size: i64 = jm_size_0(this);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_formTypeFactory: i64 = FormTypeFactory__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_item: i64 = 0;
+        {
+            var l_index: i64 = 0;
+            var jfirst_N77097: u1 = jtrue;
+            for {
+                if ((!jfirst_N77097)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N77097 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                l_item = jm_get_1__hI(this, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_diffX: i64 = jm_getDx_4__hIOII(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((l_index == jm_getSelectedIndex_0(this))))) {
+                    l_delta = jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                } or {
+                    l_delta = jm_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+                if (jt(jb((ScrollCurrentSelectionForm__uget_formType(this) == jgetf_TEMP_HORIZONTAL_FORM(l_formTypeFactory))))) {
+                } or (jt(jb((ScrollCurrentSelectionForm__uget_formType(this) == jgetf_HORIZONTAL_FORM(l_formTypeFactory))))) {
+                    l_deltaX = l_delta;
+                } or (jt(jb((ScrollCurrentSelectionForm__uget_formType(this) == jgetf_VERTICAL_CENTER_FORM(l_formTypeFactory))))) {
+                    l_deltaY = l_delta;
+                } or {
+                    jthrow(Exception__new_1(jgetf_UNK(l_formTypeFactory)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(ScrollCurrentSelectionForm__uget_logUtil(this), jgetf_EXCEPTION(ScrollCurrentSelectionForm__uget_commonStrings(this)), this, jgetf_PAINT(ScrollCurrentSelectionForm__uget_canvasStrings(this)), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,98 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2007 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonsListBuilder extends BaseTouchInput
+# jfield TouchButtonsListBuilder baseTouchInputList
+var TouchButtonsListBuilder__sinit: i64 = 0;
+fun TouchButtonsListBuilder__clinit() i64 {
+    if ((TouchButtonsListBuilder__sinit != 0)) {
+        ret 0;
+    }
+    TouchButtonsListBuilder__sinit = 1;
+    BaseTouchInput__clinit();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonsListBuilder__initFields(this: i64) i64 {
+    TouchButtonsListBuilder__uset_baseTouchInputList(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TouchButtonsListBuilder__init_0(this: i64) i64 {
+    BaseTouchInput__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret TouchButtonsListBuilder__initFields(this);
+    ret 0;
+}
+fun TouchButtonsListBuilder__new_0() i64 {
+    TouchButtonsListBuilder__clinit();
+    var this: i64 = jnew(jcid_TouchButtonsListBuilder, jsize_TouchButtonsListBuilder);
+    TouchButtonsListBuilder__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TouchButtonsListBuilder__m_addList_1__pO(this: i64, p_list: i64) i64 {
+    var l_list: i64 = p_list;
+    var l_size: i64 = jm_size_0(TouchButtonsListBuilder__uget_baseTouchInputList(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_baseTouchInput: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N66811: u1 = jtrue;
+        for {
+            if ((!jfirst_N66811)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N66811 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_baseTouchInput = jm_get_1__hI(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_addAllList_1__hU(l_list, jm_getList_0(l_baseTouchInput));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TouchButtonsListBuilder__m_add_1__pO(this: i64, p_baseTouchInput: i64) i64 {
+    var l_baseTouchInput: i64 = p_baseTouchInput;
+    jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

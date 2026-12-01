@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.j2me.workarea.tools
+# jclass GraphicItemBuilder extends Object
+var GraphicItemBuilder__sinit: i64 = 0;
+fun GraphicItemBuilder__clinit() i64 {
+    if ((GraphicItemBuilder__sinit != 0)) {
+        ret 0;
+    }
+    GraphicItemBuilder__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun GraphicItemBuilder__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GraphicItemBuilder__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GraphicItemBuilder__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GraphicItemBuilder__new_0() i64 {
+    GraphicItemBuilder__clinit();
+    var this: i64 = jnew(jcid_GraphicItemBuilder, jsize_GraphicItemBuilder);
+    GraphicItemBuilder__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GraphicItemBuilder__s_getInstance_1__pO(p_node: i64) i64 {
+    GraphicItemBuilder__clinit();
+    var l_node: i64 = p_node;
+    var l_graphicItemName: i64 = jm_getNodeName_0(l_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jm_compareTo_1__hS(l_graphicItemName, jgetf_LINES(PointsDomUtil__s_getInstance_0())) == 0)))) {
+        ret LinesGraphicItem__new_1(l_node);
+    } or {
+        jthrow(Exception__new_1(jr_concat(jr_literal(?jls_0181d16fb26d, "Graphic Item Does Not Exist: \0", 29), l_graphicItemName)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_0181d16fb26d: i64 = 0;
+

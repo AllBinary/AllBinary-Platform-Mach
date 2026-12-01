@@ -1,0 +1,119 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.collision
+# jclass OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer extends LayerProcessor
+var OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit: i64 = 0;
+fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__clinit() i64 {
+    if ((OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit != 0)) {
+        ret 0;
+    }
+    OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit = 1;
+    LayerProcessor__clinit();
+    ret 0;
+    ret 0;
+}
+fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__init_0(this: i64) i64 {
+    LayerProcessor__init_1(this, OptimizedAllBinaryCollisionLayerManager__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0() i64 {
+    OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__clinit();
+    var this: i64 = jnew(jcid_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer, jsize_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer);
+    OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_startIndex: i64) i64 {
+    var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    var l_layerInterface: i64 = p_layerInterface;
+    var l_startIndex: i64 = p_startIndex;
+    var l_collidableInterfaceCompositeInterface: i64 = l_layerInterface;
+    var l_collidableBase: i64 = jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_isCollidable_1__hO(l_collidableBase, l_collidableInterfaceCompositeInterface))) {
+        var l_layerManager: i64 = jm_getLayerManager_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_size: i64 = jm_getSize_0(l_layerManager);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_collidableInterfaceCompositeInterface2: i64 = 0;
+        var l_collidableBase2: i64 = 0;
+        {
+            var l_index: i64 = ji((l_startIndex + 1));
+            var jfirst_N70569: u1 = jtrue;
+            for {
+                if ((!jfirst_N70569)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N70569 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI(l_layerManager, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                l_collidableBase2 = jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface2);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((jt(jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface)) && jt(jm_isCollision_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)))))) {
+                    jm_collide_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_collide_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(this: i64, p_layerInterface: i64) i64 {
+    var l_layerInterface: i64 = p_layerInterface;
+    if (jt(jm_implmentsCollidableInterface_0(l_layerInterface))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

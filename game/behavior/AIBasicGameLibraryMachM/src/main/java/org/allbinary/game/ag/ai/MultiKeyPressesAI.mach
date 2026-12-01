@@ -1,0 +1,179 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai
+# jclass MultiKeyPressesAI extends KeyPressesAI
+# jfield MultiKeyPressesAI toggleTimeHelper gameTickTimeDelayHelper
+var MultiKeyPressesAI__sinit: i64 = 0;
+fun MultiKeyPressesAI__clinit() i64 {
+    if ((MultiKeyPressesAI__sinit != 0)) {
+        ret 0;
+    }
+    MultiKeyPressesAI__sinit = 1;
+    KeyPressesAI__clinit();
+    ret 0;
+    ret 0;
+}
+fun MultiKeyPressesAI__initFields(this: i64) i64 {
+    MultiKeyPressesAI__uset_toggleTimeHelper(this, TimeDelayHelper__new_1(600));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultiKeyPressesAI__uset_gameTickTimeDelayHelper(this, GameTickTimeDelayHelperFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MultiKeyPressesAI__init_3(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) i64 {
+    var l_hashtable: i64 = p_hashtable;
+    var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
+    var l_gameInput: i64 = p_gameInput;
+    KeyPressesAI__init_3(this, l_hashtable, l_ownerLayerInterface, l_gameInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultiKeyPressesAI__initFields(this);
+    jm_update_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MultiKeyPressesAI__new_3(p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) i64 {
+    MultiKeyPressesAI__clinit();
+    var this: i64 = jnew(jcid_MultiKeyPressesAI, jsize_MultiKeyPressesAI);
+    MultiKeyPressesAI__init_3(this, p_hashtable, p_ownerLayerInterface, p_gameInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MultiKeyPressesAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 {
+    var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    ret 0;
+    ret 0;
+}
+fun MultiKeyPressesAI__m_update_0(this: i64) i64 {
+    var l_gameInput: i64 = jm_getGameInput_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_keys: i64 = MultiKeyPressesAI__uget_keys(this);
+    var l_size: i64 = jr_alen(l_keys);
+    if (jt(jm_isOn_0(this))) {
+        {
+            var l_index: i64 = 0;
+            var jfirst_N71785: u1 = jtrue;
+            for {
+                if ((!jfirst_N71785)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N71785 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_key: i64 = jm_intValue_0(jr_aget(l_keys, l_index));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((l_key != ((-1)))))) {
+                    jm_add_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        {
+            var l_index: i64 = 0;
+            var jfirst_N71564: u1 = jtrue;
+            for {
+                if ((!jfirst_N71564)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N71564 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_key: i64 = jm_intValue_0(jr_aget(l_keys, l_index));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((l_key != ((-1)))))) {
+                    jm_addForRemoval_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun MultiKeyPressesAI__m_toggle_0(this: i64) i64 {
+    if (jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this))))) {
+        KeyPressesAI__m_toggle_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_update_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun MultiKeyPressesAI__m_disable_0(this: i64) i64 {
+    if (jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this))))) {
+        KeyPressesAI__m_disable_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_update_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun MultiKeyPressesAI__m_enable_0(this: i64) i64 {
+    if (jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this))))) {
+        KeyPressesAI__m_enable_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_update_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+

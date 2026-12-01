@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.font
+# jclass FontDebugFactory extends Object
+var FontDebugFactory__sinit: i64 = 0;
+var FontDebugFactory__sv_instance: i64 = 0;
+fun FontDebugFactory__sget_instance() i64 {
+    FontDebugFactory__clinit();
+    ret FontDebugFactory__sv_instance;
+    ret 0;
+}
+fun FontDebugFactory__sset_instance(v: i64) i64 {
+    FontDebugFactory__clinit();
+    FontDebugFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun FontDebugFactory__clinit() i64 {
+    if ((FontDebugFactory__sinit != 0)) {
+        ret 0;
+    }
+    FontDebugFactory__sinit = 1;
+    Object__clinit();
+    FontDebugFactory__sv_instance = FontDebugFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun FontDebugFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun FontDebugFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret FontDebugFactory__initFields(this);
+    ret 0;
+}
+fun FontDebugFactory__new_0() i64 {
+    FontDebugFactory__clinit();
+    var this: i64 = jnew(jcid_FontDebugFactory, jsize_FontDebugFactory);
+    FontDebugFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun FontDebugFactory__s_getInstance_0() i64 {
+    FontDebugFactory__clinit();
+    ret FontDebugFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun FontDebugFactory__m_setFont_2__pOO(this: i64, p_font: i64, p_graphics: i64) i64 {
+    var l_font: i64 = p_font;
+    var l_graphics: i64 = p_graphics;
+    jm_setFont_1__hO(l_graphics, l_font);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

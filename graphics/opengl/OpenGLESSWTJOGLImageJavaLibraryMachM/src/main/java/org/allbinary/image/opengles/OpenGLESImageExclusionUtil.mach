@@ -1,0 +1,130 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.opengles
+# jclass OpenGLESImageExclusionUtil extends Object
+# jfield OpenGLESImageExclusionUtil EXCLUSION list
+var OpenGLESImageExclusionUtil__sinit: i64 = 0;
+var OpenGLESImageExclusionUtil__sv_instance: i64 = 0;
+fun OpenGLESImageExclusionUtil__sget_instance() i64 {
+    OpenGLESImageExclusionUtil__clinit();
+    ret OpenGLESImageExclusionUtil__sv_instance;
+    ret 0;
+}
+fun OpenGLESImageExclusionUtil__sset_instance(v: i64) i64 {
+    OpenGLESImageExclusionUtil__clinit();
+    OpenGLESImageExclusionUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun OpenGLESImageExclusionUtil__clinit() i64 {
+    if ((OpenGLESImageExclusionUtil__sinit != 0)) {
+        ret 0;
+    }
+    OpenGLESImageExclusionUtil__sinit = 1;
+    Object__clinit();
+    OpenGLESImageExclusionUtil__sv_instance = OpenGLESImageExclusionUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImageExclusionUtil__initFields(this: i64) i64 {
+    OpenGLESImageExclusionUtil__uset_EXCLUSION(this, jr_literal(?jls_34d8b016101f, "font\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OpenGLESImageExclusionUtil__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImageExclusionUtil__s_getInstance_0() i64 {
+    OpenGLESImageExclusionUtil__clinit();
+    ret OpenGLESImageExclusionUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImageExclusionUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OpenGLESImageExclusionUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun OpenGLESImageExclusionUtil__new_0() i64 {
+    OpenGLESImageExclusionUtil__clinit();
+    var this: i64 = jnew(jcid_OpenGLESImageExclusionUtil, jsize_OpenGLESImageExclusionUtil);
+    OpenGLESImageExclusionUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this: i64, p_image: i64) i64 {
+    var l_image: i64 = p_image;
+    var l_imageName: i64 = jm_getName_0(l_image);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_isNormalScaling: i64 = jb((jt(jb((jm_size_0(OpenGLESImageExclusionUtil__uget_list(this)) == 0))) || jt(jm_startsWith_1__hS(l_imageName, OpenGLESImageExclusionUtil__uget_EXCLUSION(this)))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(l_isNormalScaling)) {
+        ret 0;
+    } or {
+        var l_size: i64 = jm_size_0(OpenGLESImageExclusionUtil__uget_list(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_name: i64 = 0;
+        {
+            var l_index: i64 = 0;
+            var jfirst_N70735: u1 = jtrue;
+            for {
+                if ((!jfirst_N70735)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N70735 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                l_name = jm_get_1__hI(OpenGLESImageExclusionUtil__uget_list(this), l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jm_startsWith_1__hS(l_imageName, l_name))) {
+                    l_isNormalScaling = 1;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(l_isNormalScaling)) {
+        ret 0;
+    } or {
+        ret 1;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_34d8b016101f: i64 = 0;
+

@@ -1,0 +1,122 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map
+# jclass GeographicMapCellTypeFactory extends Object
+# jfield GeographicMapCellTypeFactory logUtil geographicMapCellTypeArray
+var GeographicMapCellTypeFactory__sinit: i64 = 0;
+var GeographicMapCellTypeFactory__sv_instance: i64 = 0;
+fun GeographicMapCellTypeFactory__sget_instance() i64 {
+    GeographicMapCellTypeFactory__clinit();
+    ret GeographicMapCellTypeFactory__sv_instance;
+    ret 0;
+}
+fun GeographicMapCellTypeFactory__sset_instance(v: i64) i64 {
+    GeographicMapCellTypeFactory__clinit();
+    GeographicMapCellTypeFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun GeographicMapCellTypeFactory__clinit() i64 {
+    if ((GeographicMapCellTypeFactory__sinit != 0)) {
+        ret 0;
+    }
+    GeographicMapCellTypeFactory__sinit = 1;
+    Object__clinit();
+    GeographicMapCellTypeFactory__sv_instance = GeographicMapCellTypeFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun GeographicMapCellTypeFactory__initFields(this: i64) i64 {
+    GeographicMapCellTypeFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GeographicMapCellTypeFactory__uset_geographicMapCellTypeArray(this, jr_newArray(512));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GeographicMapCellTypeFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret GeographicMapCellTypeFactory__initFields(this);
+    ret 0;
+}
+fun GeographicMapCellTypeFactory__new_0() i64 {
+    GeographicMapCellTypeFactory__clinit();
+    var this: i64 = jnew(jcid_GeographicMapCellTypeFactory, jsize_GeographicMapCellTypeFactory);
+    GeographicMapCellTypeFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GeographicMapCellTypeFactory__s_getInstance_0() i64 {
+    GeographicMapCellTypeFactory__clinit();
+    ret GeographicMapCellTypeFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun GeographicMapCellTypeFactory__m_get_1__pI(this: i64, p_type: i64) i64 {
+    var l_type: i64 = p_type;
+    ret jr_aget(GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this), l_type);
+    ret 0;
+    ret 0;
+}
+fun GeographicMapCellTypeFactory__m_getGeographicMapCellTypeArray_0(this: i64) i64 {
+    ret GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this);
+    ret 0;
+    ret 0;
+}
+fun GeographicMapCellTypeFactory__m_getStartType_0(this: i64) i64 {
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GeographicMapCellTypeFactory__m_getEndType_0(this: i64) i64 {
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GeographicMapCellTypeFactory__m_getEmptyType_0(this: i64) i64 {
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GeographicMapCellTypeFactory__m_isPath_1__pO(this: i64, p_cellType: i64) i64 {
+    var l_cellType: i64 = p_cellType;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

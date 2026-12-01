@@ -1,0 +1,84 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2026 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic
+# jclass VectorUtil extends Object
+var VectorUtil__sinit: i64 = 0;
+var VectorUtil__sv_instance: i64 = 0;
+fun VectorUtil__sget_instance() i64 {
+    VectorUtil__clinit();
+    ret VectorUtil__sv_instance;
+    ret 0;
+}
+fun VectorUtil__sset_instance(v: i64) i64 {
+    VectorUtil__clinit();
+    VectorUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun VectorUtil__clinit() i64 {
+    if ((VectorUtil__sinit != 0)) {
+        ret 0;
+    }
+    VectorUtil__sinit = 1;
+    Object__clinit();
+    VectorUtil__sv_instance = VectorUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun VectorUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun VectorUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret VectorUtil__initFields(this);
+    ret 0;
+}
+fun VectorUtil__new_0() i64 {
+    VectorUtil__clinit();
+    var this: i64 = jnew(jcid_VectorUtil, jsize_VectorUtil);
+    VectorUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun VectorUtil__s_getInstance_0() i64 {
+    VectorUtil__clinit();
+    ret VectorUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun VectorUtil__m_getSize_1__pO(this: i64, p_anyType: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    var l_vector: i64 = l_anyType;
+    ret jm_size_0(l_vector);
+    ret 0;
+    ret 0;
+}
+fun VectorUtil__m_elementAt_2__pOI(this: i64, p_anyType: i64, p_index: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    var l_index: i64 = p_index;
+    var l_vector: i64 = l_anyType;
+    ret jm_elementAt_1__hI(l_vector, l_index);
+    ret 0;
+    ret 0;
+}
+

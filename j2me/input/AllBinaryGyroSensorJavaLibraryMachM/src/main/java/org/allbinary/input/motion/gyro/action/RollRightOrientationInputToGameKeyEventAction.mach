@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.gyro.action
+# jclass RollRightOrientationInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+var RollRightOrientationInputToGameKeyEventAction__sinit: i64 = 0;
+var RollRightOrientationInputToGameKeyEventAction__sv_instance: i64 = 0;
+fun RollRightOrientationInputToGameKeyEventAction__sget_instance() i64 {
+    RollRightOrientationInputToGameKeyEventAction__clinit();
+    ret RollRightOrientationInputToGameKeyEventAction__sv_instance;
+    ret 0;
+}
+fun RollRightOrientationInputToGameKeyEventAction__sset_instance(v: i64) i64 {
+    RollRightOrientationInputToGameKeyEventAction__clinit();
+    RollRightOrientationInputToGameKeyEventAction__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun RollRightOrientationInputToGameKeyEventAction__clinit() i64 {
+    if ((RollRightOrientationInputToGameKeyEventAction__sinit != 0)) {
+        ret 0;
+    }
+    RollRightOrientationInputToGameKeyEventAction__sinit = 1;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    RollRightOrientationInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun RollRightOrientationInputToGameKeyEventAction__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun RollRightOrientationInputToGameKeyEventAction__s_getInstance_0() i64 {
+    RollRightOrientationInputToGameKeyEventAction__clinit();
+    if (jt(jb((RollRightOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
+        RollRightOrientationInputToGameKeyEventAction__sset_instance(RollRightOrientationInputToGameKeyEventAction__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret RollRightOrientationInputToGameKeyEventAction__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun RollRightOrientationInputToGameKeyEventAction__init_0(this: i64) i64 {
+    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(?jls_36799de8ccd0, "Roll Right Action\0", 17), jgetf_ROLL_RIGHT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RollRightOrientationInputToGameKeyEventAction__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun RollRightOrientationInputToGameKeyEventAction__new_0() i64 {
+    RollRightOrientationInputToGameKeyEventAction__clinit();
+    var this: i64 = jnew(jcid_RollRightOrientationInputToGameKeyEventAction, jsize_RollRightOrientationInputToGameKeyEventAction);
+    RollRightOrientationInputToGameKeyEventAction__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_36799de8ccd0: i64 = 0;
+

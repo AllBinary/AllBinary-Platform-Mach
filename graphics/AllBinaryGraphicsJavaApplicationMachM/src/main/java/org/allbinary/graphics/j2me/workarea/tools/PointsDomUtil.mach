@@ -1,0 +1,244 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.j2me.workarea.tools
+# jclass PointsDomUtil extends Object
+# jfield PointsDomUtil LINES POINTONE POINTTWO ROTATEDPOINTONE ROTATEDPOINTTWO LINE
+var PointsDomUtil__sinit: i64 = 0;
+var PointsDomUtil__sv_instance: i64 = 0;
+fun PointsDomUtil__sget_instance() i64 {
+    PointsDomUtil__clinit();
+    ret PointsDomUtil__sv_instance;
+    ret 0;
+}
+fun PointsDomUtil__sset_instance(v: i64) i64 {
+    PointsDomUtil__clinit();
+    PointsDomUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun PointsDomUtil__clinit() i64 {
+    if ((PointsDomUtil__sinit != 0)) {
+        ret 0;
+    }
+    PointsDomUtil__sinit = 1;
+    Object__clinit();
+    PointsDomUtil__sv_instance = PointsDomUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun PointsDomUtil__initFields(this: i64) i64 {
+    PointsDomUtil__uset_LINES(this, jr_literal(?jls_2c8baa22f573, "lines\0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PointsDomUtil__uset_POINTONE(this, jr_literal(?jls_9708c16270be, "pointOne\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PointsDomUtil__uset_POINTTWO(this, jr_literal(?jls_195309239dc2, "pointTwo\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PointsDomUtil__uset_ROTATEDPOINTONE(this, jr_literal(?jls_1c1b43c53f18, "rotatedPointOne\0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PointsDomUtil__uset_ROTATEDPOINTTWO(this, jr_literal(?jls_4b9e94ee8352, "rotatedPointTwo\0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PointsDomUtil__uset_LINE(this, jr_literal(?jls_7a52a3021d09, "line\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PointsDomUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret PointsDomUtil__initFields(this);
+    ret 0;
+}
+fun PointsDomUtil__new_0() i64 {
+    PointsDomUtil__clinit();
+    var this: i64 = jnew(jcid_PointsDomUtil, jsize_PointsDomUtil);
+    PointsDomUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PointsDomUtil__s_getInstance_0() i64 {
+    PointsDomUtil__clinit();
+    ret PointsDomUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun PointsDomUtil__m_toDom_2__pOO(this: i64, p_canvasDom: i64, p_pointVector: i64) i64 {
+    var l_canvasDom: i64 = p_canvasDom;
+    var l_pointVector: i64 = p_pointVector;
+    var l_tempPointVector: i64 = jm_doTransforms_3__hOOU(PointsUtil__s_getInstance_0(), l_pointVector, Double__new_1(jm_getAngle_0(l_canvasDom)), jm_createXY_2__hUU(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(l_canvasDom)), jm_getHeight_0(jm_getDimension_0(l_canvasDom))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_document: i64 = WorkAreaJPanel__s_getDocument_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_linesNode: i64 = jm_createElement_1__hS(l_document, PointsDomUtil__uget_LINES(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size2: i64 = jm_size_0(l_tempPointVector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_pointVector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_firstPoint: i64 = 0;
+    var l_rotatedFirstPoint: i64 = 0;
+    var l_index: i64 = 0;
+    if (jt(jb((jt(jb((l_index < l_size))) && jt(jb((l_index < l_size2))))))) {
+        l_rotatedFirstPoint = jm_get_1__hI(l_tempPointVector, l_index);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        l_firstPoint = jm_get_1__hI(l_pointVector, l_index);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        l_index = ji((l_index + 1));
+    }
+    for (jt(jb((jt(jb((l_index < l_size))) && jt(jb((l_index < l_size2))))))) {
+        var l_lineNode: i64 = jm_createElement_1__hS(l_document, PointsDomUtil__uget_LINE(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_rotatedSecondPoint: i64 = jm_get_1__hI(l_tempPointVector, l_index);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_secondPoint: i64 = jm_get_1__hI(l_pointVector, l_index);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_pointOneNode: i64 = jm_getPointNode_2__hOS(this, l_firstPoint, PointsDomUtil__uget_POINTONE(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_pointTwoNode: i64 = jm_getPointNode_2__hOS(this, l_secondPoint, PointsDomUtil__uget_POINTTWO(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_rotatedPointOneNode: i64 = jm_getPointNode_2__hOS(this, l_rotatedFirstPoint, PointsDomUtil__uget_ROTATEDPOINTONE(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_rotatedPointTwoNode: i64 = jm_getPointNode_2__hOS(this, l_rotatedSecondPoint, PointsDomUtil__uget_ROTATEDPOINTTWO(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_appendChild_1__hO(l_lineNode, l_pointOneNode);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_appendChild_1__hO(l_lineNode, l_pointTwoNode);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_appendChild_1__hO(l_lineNode, l_rotatedPointOneNode);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_appendChild_1__hO(l_lineNode, l_rotatedPointTwoNode);
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_firstPoint = l_secondPoint;
+        l_rotatedFirstPoint = l_rotatedSecondPoint;
+        jm_appendChild_1__hO(l_linesNode, l_lineNode);
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_index = ji((l_index + 1));
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_linesNode;
+    ret 0;
+    ret 0;
+}
+fun PointsDomUtil__m_getPointNode_2__pOS(this: i64, p_point: i64, p_pointName: i64) i64 {
+    var l_point: i64 = p_point;
+    var l_pointName: i64 = p_pointName;
+    var l_document: i64 = WorkAreaJPanel__s_getDocument_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_pointNode: i64 = jm_createElement_1__hS(l_document, l_pointName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_xNode: i64 = jm_createElement_1__hS(l_document, jgetf_X(PositionStrings__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_xTextNode: i64 = jm_createTextNode_1__hS(l_document, jr_strOfLong(jm_getX_0(l_point)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hO(l_xNode, l_xTextNode);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_yNode: i64 = jm_createElement_1__hS(l_document, jgetf_Y(PositionStrings__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_yTextNode: i64 = jm_createTextNode_1__hS(l_document, jr_strOfLong(jm_getY_0(l_point)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hO(l_yNode, l_yTextNode);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hO(l_pointNode, l_xNode);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hO(l_pointNode, l_yNode);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_pointNode;
+    ret 0;
+    ret 0;
+}
+var jls_2c8baa22f573: i64 = 0;
+var jls_9708c16270be: i64 = 0;
+var jls_195309239dc2: i64 = 0;
+var jls_1c1b43c53f18: i64 = 0;
+var jls_4b9e94ee8352: i64 = 0;
+var jls_7a52a3021d09: i64 = 0;
+

@@ -1,0 +1,225 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.resource
+# jclass BaseResourceAnimationInterfaceFactoryInterfaceFactory extends Object implements FeatureResourceAnimationInterfaceFactoryInterface
+# jfield BaseResourceAnimationInterfaceFactoryInterfaceFactory logUtil commonStrings hashtable rectangleHashtable rectangleArrayOfArraysHashtable name initialized
+var BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit: i64 = 0;
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__clinit() i64 {
+    if ((BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit != 0)) {
+        ret 0;
+    }
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__initFields(this: i64) i64 {
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__init_4(this: i64, p_name: i64, p_hashtable: i64, p_rectangleHashtable: i64, p_rectangleArrayHashtable: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_hashtable: i64 = p_hashtable;
+    var l_rectangleHashtable: i64 = p_rectangleHashtable;
+    var l_rectangleArrayHashtable: i64 = p_rectangleArrayHashtable;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__initFields(this);
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_hashtable(this, l_hashtable);
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_rectangleHashtable(this, l_rectangleHashtable);
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_rectangleArrayOfArraysHashtable(this, l_rectangleArrayHashtable);
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_name(this, l_name);
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__new_4(p_name: i64, p_hashtable: i64, p_rectangleHashtable: i64, p_rectangleArrayHashtable: i64) i64 {
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__clinit();
+    var this: i64 = jnew(jcid_BaseResourceAnimationInterfaceFactoryInterfaceFactory, jsize_BaseResourceAnimationInterfaceFactoryInterfaceFactory);
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__init_4(this, p_name, p_hashtable, p_rectangleHashtable, p_rectangleArrayHashtable);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getName_0(this: i64) i64 {
+    ret BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this);
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this: i64, p_level: i64) i64 {
+    var l_level: i64 = p_level;
+    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_6a1017475105, "Available List of Animations: \0", 30)), jm_toString_0(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)))), this, jgetf_INIT(l_commonStrings));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setInitialized_1__hZ(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this: i64, p_imageCache: i64, p_level: i64) i64 {
+    var l_imageCache: i64 = p_imageCache;
+    var l_level: i64 = p_level;
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(this: i64, p_resource: i64, p_animationInterfaceFactoryInterface: i64) i64 {
+    var l_resource: i64 = p_resource;
+    var l_animationInterfaceFactoryInterface: i64 = p_animationInterfaceFactoryInterface;
+    if (jt(jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource))) {
+        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_164b2e3fe702, "Resource Already Created: \0", 26)), l_resource))));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pS(this: i64, p_resource: i64) i64 {
+    var l_resource: i64 = p_resource;
+    var l_basicAnimationInterfaceFactoryInterfaceCanBeNull: i64 = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_basicAnimationInterfaceFactoryInterfaceCanBeNull == 0)))) {
+        ret NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY();
+    }
+    ret l_basicAnimationInterfaceFactoryInterfaceCanBeNull;
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS(this: i64, p_resource: i64) i64 {
+    var l_resource: i64 = p_resource;
+    var l_rectangleCanBeNull: i64 = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_rectangleCanBeNull == 0)))) {
+        ret RectangleFactory__sget_SINGLETON();
+    }
+    ret l_rectangleCanBeNull;
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(this: i64, p_resource: i64, p_rectangle: i64) i64 {
+    var l_resource: i64 = p_resource;
+    var l_rectangle: i64 = p_rectangle;
+    jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArrays_1__pS(this: i64, p_resource: i64) i64 {
+    var l_resource: i64 = p_resource;
+    var l_valueCanBeNull: i64 = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_valueCanBeNull != 0)))) {
+        var l_rectangleArrayOfArrays: i64 = l_valueCanBeNull;
+        ret l_rectangleArrayOfArrays;
+    } or {
+        ret RectangleFactory__sget_ARRAY_OF_ARRAYS();
+    }
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(this: i64, p_resource: i64, p_rectangleArrayOfArrays: i64) i64 {
+    var l_resource: i64 = p_resource;
+    var l_rectangleArrayOfArrays: i64 = p_rectangleArrayOfArrays;
+    jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isFeature_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI(this: i64, p_level: i64) i64 {
+    var l_level: i64 = p_level;
+    var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0(this: i64) i64 {
+    ret jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)));
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getHashtable_0(this: i64) i64 {
+    ret BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this);
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleHashtable_0(this: i64) i64 {
+    ret BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this);
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArraysHashtable_0(this: i64) i64 {
+    ret BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this);
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_setInitialized_1__pZ(this: i64, p_initialized: i64) i64 {
+    var l_initialized: i64 = p_initialized;
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_initialized(this, l_initialized);
+    ret 0;
+    ret 0;
+}
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isInitialized_0(this: i64) i64 {
+    ret BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_initialized(this);
+    ret 0;
+    ret 0;
+}
+var jls_6a1017475105: i64 = 0;
+var jls_164b2e3fe702: i64 = 0;
+

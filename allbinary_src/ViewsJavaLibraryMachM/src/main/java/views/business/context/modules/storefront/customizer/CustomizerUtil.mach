@@ -1,0 +1,446 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.business.context.modules.storefront.customizer
+# jclass CustomizerUtil extends Object
+# jfield CustomizerUtil logUtil
+var CustomizerUtil__sinit: i64 = 0;
+var CustomizerUtil__sv_instance: i64 = 0;
+fun CustomizerUtil__sget_instance() i64 {
+    CustomizerUtil__clinit();
+    ret CustomizerUtil__sv_instance;
+    ret 0;
+}
+fun CustomizerUtil__sset_instance(v: i64) i64 {
+    CustomizerUtil__clinit();
+    CustomizerUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun CustomizerUtil__clinit() i64 {
+    if ((CustomizerUtil__sinit != 0)) {
+        ret 0;
+    }
+    CustomizerUtil__sinit = 1;
+    Object__clinit();
+    CustomizerUtil__sv_instance = CustomizerUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun CustomizerUtil__initFields(this: i64) i64 {
+    CustomizerUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CustomizerUtil__s_getInstance_0() i64 {
+    CustomizerUtil__clinit();
+    ret CustomizerUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun CustomizerUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CustomizerUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun CustomizerUtil__new_0() i64 {
+    CustomizerUtil__clinit();
+    var this: i64 = jnew(jcid_CustomizerUtil, jsize_CustomizerUtil);
+    CustomizerUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO(this: i64, p_customizerTransformInfoInterface: i64, p_transformInfoInterface: i64) i64 {
+    var l_customizerTransformInfoInterface: i64 = p_customizerTransformInfoInterface;
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jr_concat(jr_literal(?jls_e79cc91b7373, "View Name: \0", 11), jm_getName_0(l_customizerTransformInfoInterface)), this, jr_literal(?jls_adbb74f50197, "getTransformInfoInterfaceToCustomize()\0", 38));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_transformInfoEntityInterface: i64 = TransformInfoEntityBuilder__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_viewName: i64 = jm_getName_0(l_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_httpTransformInfoInterface: i64 = l_customizerTransformInfoInterface;
+    var l_customizedTransformInfoInterface: i64 = jm_get_3__hSUU(l_transformInfoEntityInterface, l_viewName, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_customizedTransformInfoInterface;
+    ret 0;
+    ret 0;
+}
+fun CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO(this: i64, p_customizerTransformInfoInterface: i64, p_transformInfoInterface: i64) i64 {
+    var l_customizerTransformInfoInterface: i64 = p_customizerTransformInfoInterface;
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jr_concat(jr_literal(?jls_e79cc91b7373, "View Name: \0", 11), jm_getName_0(l_customizerTransformInfoInterface)), this, jr_literal(?jls_e383e2c03441, "getTransformInfoObjectConfigComponentNodesToCustomize()\0", 55));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_transformInfoEntityInterface: i64 = TransformInfoEntityBuilder__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_viewName: i64 = jm_getName_0(l_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_httpTransformInfoInterface: i64 = l_customizerTransformInfoInterface;
+    var l_customizedTransformInfoInterface: i64 = jm_get_3__hSUU(l_transformInfoEntityInterface, l_viewName, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_getTransformInfoObjectConfigComponentNodes_1__hO(this, l_customizedTransformInfoInterface);
+    ret 0;
+    ret 0;
+}
+fun CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jr_concat(jr_literal(?jls_e79cc91b7373, "View Name: \0", 11), jm_getName_0(l_transformInfoInterface)), this, jr_literal(?jls_d78d842cfb94, "getTransformInfoObjectConfigComponentNodes()\0", 44));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_transformInfoObjectConfigInterface: i64 = jm_getObjectConfigInterface_0(l_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_getTransforms_0(l_transformInfoObjectConfigInterface);
+    ret 0;
+    ret 0;
+}
+fun CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jr_concat(jr_literal(?jls_e79cc91b7373, "View Name: \0", 11), jm_getName_0(l_transformInfoInterface)), this, jr_literal(?jls_d78d842cfb94, "getTransformInfoObjectConfigComponentNodes()\0", 44));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_transformInfoObjectConfigInterface: i64 = jm_getObjectConfigInterface_0(l_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_getGroupTransforms_0(l_transformInfoObjectConfigInterface);
+    ret 0;
+    ret 0;
+}
+fun CustomizerUtil__m_insert_2__pOO(this: i64, p_transformInfoInterface: i64, p_domNodeInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    var l_domNodeInterface: i64 = p_domNodeInterface;
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jr_concat(jr_literal(?jls_e79cc91b7373, "View Name: \0", 11), jm_getName_0(l_transformInfoInterface)), this, jr_literal(?jls_65b9d3e78670, "insert()\0", 8));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_transformInfoEntityInterface: i64 = TransformInfoEntityBuilder__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_allViewsToBeModified: i64 = jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO(this, l_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_document: i64 = DomDocumentHelper__s_create_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(l_domNodeInterface, l_document));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_documentString: i64 = XmlDocumentHelper__s_toString_1__hO(l_document);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_ab60778e5ec9, "Total Views For Modification: \0", 30));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_allViewsToBeModified));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_6513ad438f5e, " New Xml/Data: \0", 15));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, l_documentString);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(?jls_65b9d3e78670, "insert()\0", 8));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    jm_setData_1__hS(l_transformInfoInterface, l_documentString);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_allViewsToBeModified);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N75553: u1 = jtrue;
+        for {
+            if ((!jfirst_N75553)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N75553 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_transformInfo: i64 = jm_get_1__hI(l_allViewsToBeModified, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_viewNameOfViewToBeModified: i64 = jm_getName_0(l_transformInfo);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+                jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(l_transformInfoInterface));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(?jls_a2913ada3a8d, " is modifying view: \0", 20));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, l_viewNameOfViewToBeModified);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(?jls_65b9d3e78670, "insert()\0", 8));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            var l_httpTransformInfoInterface: i64 = l_transformInfoInterface;
+            var l_specifiedTransformInfoInterface: i64 = jm_get_3__hSUU(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_specifiedTransformInfoInterface == 0)))) {
+                if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+                    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_transformInfoInterface));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_eee1b5cfb496, " is unable to add data to view: \0", 32));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, l_viewNameOfViewToBeModified);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_19542e48a701, " since it does not exist\0", 24));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(?jls_65b9d3e78670, "insert()\0", 8));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            } or {
+                if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+                    jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jr_concat(jr_concat(jm_getName_0(l_transformInfoInterface), jr_literal(?jls_a1104212748d, " is adding data to view: \0", 25)), l_viewNameOfViewToBeModified), this, jr_literal(?jls_65b9d3e78670, "insert()\0", 8));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+                if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+                    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, l_viewNameOfViewToBeModified);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_ee1a88248163, " is changing data in \0", 21));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getDataFilePath_0(l_specifiedTransformInfoInterface)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_b52bbacc0c7e, " to the following data:\x0a\0", 24));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, l_documentString);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(?jls_65b9d3e78670, "insert()\0", 8));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+                jm_write_2__hOS(this, l_specifiedTransformInfoInterface, l_documentString);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CustomizerUtil__m_write_2__pOS(this: i64, p_specifiedTransformInfoInterface: i64, p_documentString: i64) i64 {
+    var l_specifiedTransformInfoInterface: i64 = p_specifiedTransformInfoInterface;
+    var l_documentString: i64 = p_documentString;
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jr_concat(jr_literal(?jls_e79cc91b7373, "View Name: \0", 11), jm_getName_0(l_specifiedTransformInfoInterface)), this, jr_literal(?jls_5bf1754c11db, "write()\0", 7));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_transformInfoEntityInterface: i64 = TransformInfoEntityBuilder__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setData_1__hS(l_specifiedTransformInfoInterface, l_documentString);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_update_1__hU(l_transformInfoEntityInterface, jm_toHashMap_0(l_specifiedTransformInfoInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jr_concat(jr_literal(?jls_e79cc91b7373, "View Name: \0", 11), jm_getName_0(l_transformInfoInterface)), this, jr_literal(?jls_6fecc54cbcc2, "getViewDataForComponentsInObjectConfig()\0", 40));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_transformInfoObjectConfigInterface: i64 = jm_getObjectConfigInterface_0(l_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_allViewsToBeModified: i64 = jm_getGroupTransforms_0(l_transformInfoObjectConfigInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_transformInfoEntityInterface: i64 = TransformInfoEntityBuilder__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_allViewsToBeModified);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N77610: u1 = jtrue;
+        for {
+            if ((!jfirst_N77610)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N77610 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_nextTransformInfoInterface: i64 = jm_get_1__hI(l_allViewsToBeModified, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_viewNameOfViewToBeModified: i64 = jm_getName_0(l_nextTransformInfoInterface);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_httpTransformInfoInterface: i64 = l_transformInfoInterface;
+            var l_specifiedTransformInfoInterface: i64 = jm_get_3__hSUU(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
+            if ((jexc != 0)) {
+                brk;
+            }
+            ret jm_getDataDocument_0(l_specifiedTransformInfoInterface);
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jthrow(Exception__new_1(jr_literal(?jls_03d241dd6e64, "No Components Specified in ObjectConfig\0", 39)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_e79cc91b7373: i64 = 0;
+var jls_adbb74f50197: i64 = 0;
+var jls_e383e2c03441: i64 = 0;
+var jls_d78d842cfb94: i64 = 0;
+var jls_65b9d3e78670: i64 = 0;
+var jls_ab60778e5ec9: i64 = 0;
+var jls_6513ad438f5e: i64 = 0;
+var jls_a2913ada3a8d: i64 = 0;
+var jls_eee1b5cfb496: i64 = 0;
+var jls_19542e48a701: i64 = 0;
+var jls_a1104212748d: i64 = 0;
+var jls_ee1a88248163: i64 = 0;
+var jls_b52bbacc0c7e: i64 = 0;
+var jls_5bf1754c11db: i64 = 0;
+var jls_6fecc54cbcc2: i64 = 0;
+var jls_03d241dd6e64: i64 = 0;
+

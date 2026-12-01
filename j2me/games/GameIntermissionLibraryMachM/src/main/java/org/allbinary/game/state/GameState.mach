@@ -1,0 +1,60 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.state
+# jclass GameState extends Object
+# jfield GameState name
+var GameState__sinit: i64 = 0;
+fun GameState__clinit() i64 {
+    if ((GameState__sinit != 0)) {
+        ret 0;
+    }
+    GameState__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun GameState__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GameState__init_2(this: i64, p_name: i64, p_state: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_state: i64 = p_state;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameState__initFields(this);
+    GameState__uset_name(this, l_name);
+    ret 0;
+    ret 0;
+}
+fun GameState__new_2(p_name: i64, p_state: i64) i64 {
+    GameState__clinit();
+    var this: i64 = jnew(jcid_GameState, jsize_GameState);
+    GameState__init_2(this, p_name, p_state);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GameState__m_toString_0(this: i64) i64 {
+    ret GameState__uget_name(this);
+    ret 0;
+    ret 0;
+}
+

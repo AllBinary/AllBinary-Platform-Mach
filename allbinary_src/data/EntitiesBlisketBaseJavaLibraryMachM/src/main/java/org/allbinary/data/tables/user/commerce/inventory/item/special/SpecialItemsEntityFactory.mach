@@ -1,0 +1,101 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tables.user.commerce.inventory.item.special
+# jclass SpecialItemsEntityFactory extends Object
+# jfield SpecialItemsEntityFactory logUtil
+var SpecialItemsEntityFactory__sinit: i64 = 0;
+var SpecialItemsEntityFactory__sv_instance: i64 = 0;
+fun SpecialItemsEntityFactory__sget_instance() i64 {
+    SpecialItemsEntityFactory__clinit();
+    ret SpecialItemsEntityFactory__sv_instance;
+    ret 0;
+}
+fun SpecialItemsEntityFactory__sset_instance(v: i64) i64 {
+    SpecialItemsEntityFactory__clinit();
+    SpecialItemsEntityFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun SpecialItemsEntityFactory__clinit() i64 {
+    if ((SpecialItemsEntityFactory__sinit != 0)) {
+        ret 0;
+    }
+    SpecialItemsEntityFactory__sinit = 1;
+    Object__clinit();
+    SpecialItemsEntityFactory__sv_instance = SpecialItemsEntityFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun SpecialItemsEntityFactory__initFields(this: i64) i64 {
+    SpecialItemsEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SpecialItemsEntityFactory__s_getInstance_0() i64 {
+    SpecialItemsEntityFactory__clinit();
+    ret SpecialItemsEntityFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun SpecialItemsEntityFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SpecialItemsEntityFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun SpecialItemsEntityFactory__new_0() i64 {
+    SpecialItemsEntityFactory__clinit();
+    var this: i64 = jnew(jcid_SpecialItemsEntityFactory, jsize_SpecialItemsEntityFactory);
+    SpecialItemsEntityFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SpecialItemsEntityFactory__m_getSpecialItemsEntityInstance_0(this: i64) i64 {
+    for {
+        ret SpecialItemsEntity__new_0();
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(SpecialItemsEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

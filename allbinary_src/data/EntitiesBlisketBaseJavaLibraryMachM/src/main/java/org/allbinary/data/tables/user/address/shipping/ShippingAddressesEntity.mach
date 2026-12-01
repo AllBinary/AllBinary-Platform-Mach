@@ -1,0 +1,62 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tables.user.address.shipping
+# jclass ShippingAddressesEntity extends StreetAddressesEntity
+# jfield ShippingAddressesEntity TABLENAME
+var ShippingAddressesEntity__sinit: i64 = 0;
+fun ShippingAddressesEntity__clinit() i64 {
+    if ((ShippingAddressesEntity__sinit != 0)) {
+        ret 0;
+    }
+    ShippingAddressesEntity__sinit = 1;
+    StreetAddressesEntity__clinit();
+    ret 0;
+    ret 0;
+}
+fun ShippingAddressesEntity__initFields(this: i64) i64 {
+    ShippingAddressesEntity__uset_TABLENAME(this, jr_literal(?jls_81f3baf74721, "shipping\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ShippingAddressesEntity__init_1(this: i64, p_userName: i64) i64 {
+    var l_userName: i64 = p_userName;
+    StreetAddressesEntity__init_1(this, l_userName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShippingAddressesEntity__initFields(this);
+    ShippingAddressesEntity__u_setTableName_1__hS(this, ShippingAddressesEntity__uget_TABLENAME(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ShippingAddressesEntity__new_1(p_userName: i64) i64 {
+    ShippingAddressesEntity__clinit();
+    var this: i64 = jnew(jcid_ShippingAddressesEntity, jsize_ShippingAddressesEntity);
+    ShippingAddressesEntity__init_1(this, p_userName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_81f3baf74721: i64 = 0;
+

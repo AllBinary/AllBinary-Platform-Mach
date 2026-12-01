@@ -1,0 +1,110 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.advertisement
+# jclass BottomLimiter extends Object
+# jfield BottomLimiter bottom deltaY lower higher
+var BottomLimiter__sinit: i64 = 0;
+var BottomLimiter__sv_instance: i64 = 0;
+fun BottomLimiter__sget_instance() i64 {
+    BottomLimiter__clinit();
+    ret BottomLimiter__sv_instance;
+    ret 0;
+}
+fun BottomLimiter__sset_instance(v: i64) i64 {
+    BottomLimiter__clinit();
+    BottomLimiter__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun BottomLimiter__clinit() i64 {
+    if ((BottomLimiter__sinit != 0)) {
+        ret 0;
+    }
+    BottomLimiter__sinit = 1;
+    Object__clinit();
+    BottomLimiter__sv_instance = BottomLimiter__new_0();
+    ret 0;
+    ret 0;
+}
+fun BottomLimiter__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun BottomLimiter__s_getInstance_0() i64 {
+    BottomLimiter__clinit();
+    ret BottomLimiter__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun BottomLimiter__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BottomLimiter__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun BottomLimiter__new_0() i64 {
+    BottomLimiter__clinit();
+    var this: i64 = jnew(jcid_BottomLimiter, jsize_BottomLimiter);
+    BottomLimiter__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BottomLimiter__m_init_2__pII(this: i64, p_lower: i64, p_higher: i64) i64 {
+    var l_lower: i64 = p_lower;
+    var l_higher: i64 = p_higher;
+    BottomLimiter__uset_lower(this, l_lower);
+    BottomLimiter__uset_higher(this, l_higher);
+    ret 0;
+    ret 0;
+}
+fun BottomLimiter__m_update_0(this: i64) i64 {
+    var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_gameAdState: i64 = jm_getCurrentInstance_0(GameAdStateFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_isShowingAt_0(l_gameAdState))) {
+        BottomLimiter__uset_deltaY(this, BottomLimiter__uget_higher(this));
+    } or {
+        BottomLimiter__uset_deltaY(this, BottomLimiter__uget_lower(this));
+    }
+    BottomLimiter__uset_bottom(this, ji((jm_getLastHeight_0(l_displayInfo) - BottomLimiter__uget_deltaY(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BottomLimiter__m_getDeltaY_0(this: i64) i64 {
+    ret BottomLimiter__uget_deltaY(this);
+    ret 0;
+    ret 0;
+}
+fun BottomLimiter__m_getBottom_0(this: i64) i64 {
+    ret BottomLimiter__uget_bottom(this);
+    ret 0;
+    ret 0;
+}
+

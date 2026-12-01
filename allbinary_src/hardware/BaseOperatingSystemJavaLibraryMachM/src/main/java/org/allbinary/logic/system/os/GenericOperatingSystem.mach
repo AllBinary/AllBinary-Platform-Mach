@@ -1,0 +1,191 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.os
+# jclass GenericOperatingSystem extends Object implements OperatingSystemInterface
+# jfield GenericOperatingSystem osName osArch osVersion characterSet scalable
+var GenericOperatingSystem__sinit: i64 = 0;
+fun GenericOperatingSystem__clinit() i64 {
+    if ((GenericOperatingSystem__sinit != 0)) {
+        ret 0;
+    }
+    GenericOperatingSystem__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun GenericOperatingSystem__initFields(this: i64) i64 {
+    GenericOperatingSystem__uset_characterSet(this, CharacterSet__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GenericOperatingSystem__uset_scalable(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GenericOperatingSystem__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GenericOperatingSystem__initFields(this);
+    var l_systemProperties: i64 = SystemProperties__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_EMPTY_STRING: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getName_0(l_systemProperties)))) {
+        GenericOperatingSystem__uset_osName(this, l_EMPTY_STRING);
+    } or {
+        GenericOperatingSystem__uset_osName(this, jm_getName_0(l_systemProperties));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties)))) {
+        GenericOperatingSystem__uset_osArch(this, l_EMPTY_STRING);
+    } or {
+        GenericOperatingSystem__uset_osArch(this, jm_getArch_0(l_systemProperties));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties)))) {
+        GenericOperatingSystem__uset_osVersion(this, l_EMPTY_STRING);
+    } or {
+        GenericOperatingSystem__uset_osVersion(this, jm_getVersion_0(l_systemProperties));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun GenericOperatingSystem__new_0() i64 {
+    GenericOperatingSystem__clinit();
+    var this: i64 = jnew(jcid_GenericOperatingSystem, jsize_GenericOperatingSystem);
+    GenericOperatingSystem__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GenericOperatingSystem__m_getName_0(this: i64) i64 {
+    ret GenericOperatingSystem__uget_osName(this);
+    ret 0;
+    ret 0;
+}
+fun GenericOperatingSystem__m_getVersion_0(this: i64) i64 {
+    ret GenericOperatingSystem__uget_osVersion(this);
+    ret 0;
+    ret 0;
+}
+fun GenericOperatingSystem__m_getArch_0(this: i64) i64 {
+    ret GenericOperatingSystem__uget_osArch(this);
+    ret 0;
+    ret 0;
+}
+fun GenericOperatingSystem__m_getCharacterSet_0(this: i64) i64 {
+    ret GenericOperatingSystem__uget_characterSet(this);
+    ret 0;
+    ret 0;
+}
+fun GenericOperatingSystem__m_isOverScan_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun GenericOperatingSystem__m_getOverScanXPercent_0(this: i64) i64 {
+    ret 100;
+    ret 0;
+    ret 0;
+}
+fun GenericOperatingSystem__m_getOverScanYPercent_0(this: i64) i64 {
+    ret 100;
+    ret 0;
+    ret 0;
+}
+fun GenericOperatingSystem__m_isScalable_0(this: i64) i64 {
+    ret GenericOperatingSystem__uget_scalable(this);
+    ret 0;
+    ret 0;
+}
+fun GenericOperatingSystem__m_isAutoHide_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun GenericOperatingSystem__m_toString_0(this: i64) i64 {
+    var l_NEW_LINE: i64 = jgetf_NEW_LINE(CommonSeps__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_osBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_osBuffer, jr_literal(?jls_1b0a8cf9dbd3, "Operating System Info: \x0a\0", 24));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_osBuffer, jm_getName_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_osBuffer, l_NEW_LINE);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_osBuffer, l_NEW_LINE);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_osBuffer, l_NEW_LINE);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_osBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getCharacterSet_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_osBuffer, l_NEW_LINE);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_osBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_1b0a8cf9dbd3: i64 = 0;
+

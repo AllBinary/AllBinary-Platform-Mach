@@ -1,0 +1,80 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary
+# jclass DisposalUtil extends Object
+var DisposalUtil__sinit: i64 = 0;
+var DisposalUtil__sv_instance: i64 = 0;
+fun DisposalUtil__sget_instance() i64 {
+    DisposalUtil__clinit();
+    ret DisposalUtil__sv_instance;
+    ret 0;
+}
+fun DisposalUtil__sset_instance(v: i64) i64 {
+    DisposalUtil__clinit();
+    DisposalUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun DisposalUtil__clinit() i64 {
+    if ((DisposalUtil__sinit != 0)) {
+        ret 0;
+    }
+    DisposalUtil__sinit = 1;
+    Object__clinit();
+    DisposalUtil__sv_instance = DisposalUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun DisposalUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DisposalUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret DisposalUtil__initFields(this);
+    ret 0;
+}
+fun DisposalUtil__new_0() i64 {
+    DisposalUtil__clinit();
+    var this: i64 = jnew(jcid_DisposalUtil, jsize_DisposalUtil);
+    DisposalUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DisposalUtil__s_getInstance_0() i64 {
+    DisposalUtil__clinit();
+    ret DisposalUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun DisposalUtil__m_dispose_1__pO(this: i64, p_resource: i64) i64 {
+    var l_resource: i64 = p_resource;
+    if (jt(jnot(jm_isDisposed_0(l_resource)))) {
+        jm_dispose_0(l_resource);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+

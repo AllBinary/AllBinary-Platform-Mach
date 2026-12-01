@@ -1,0 +1,229 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.sql
+# jclass SqlStrings extends Object
+# jfield SqlStrings CREATE_DATABASE DROP_TABLE CREATE_TABLE START SELECT FROM SELECT_ALL WHERE AND UPDATE SET SELECT_ALL_FROM DELETE LIKE_QUOTE INSERT_INTO VALUES ORDER_BY COUNT ASC DESC PRIMARY_KEY END EQUAL_QUOTE CLOSE_QUOTE EQUAL_QUOTE_NO_SPACE ESCAPE DOUBLE_ESCAPE MORE_THAN_QUOTE LESS_THAN_QUOTE SINGLE_QUOTE_COMMA_SEP ID SQL_STATEMENT_LABEL COLUMN_VALUE CREATE_RETURN FIELD_VALUE
+var SqlStrings__sinit: i64 = 0;
+var SqlStrings__sv_instance: i64 = 0;
+fun SqlStrings__sget_instance() i64 {
+    SqlStrings__clinit();
+    ret SqlStrings__sv_instance;
+    ret 0;
+}
+fun SqlStrings__sset_instance(v: i64) i64 {
+    SqlStrings__clinit();
+    SqlStrings__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun SqlStrings__clinit() i64 {
+    if ((SqlStrings__sinit != 0)) {
+        ret 0;
+    }
+    SqlStrings__sinit = 1;
+    Object__clinit();
+    SqlStrings__sv_instance = SqlStrings__new_0();
+    ret 0;
+    ret 0;
+}
+fun SqlStrings__initFields(this: i64) i64 {
+    SqlStrings__uset_CREATE_DATABASE(this, jr_literal(?jls_18eec96632ad, "CREATE DATABASE \0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_DROP_TABLE(this, jr_literal(?jls_468160677403, "DROP TABLE \0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_CREATE_TABLE(this, jr_literal(?jls_b724bf3d7066, "CREATE TABLE \0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_START(this, jr_literal(?jls_7f2414266a08, " (\0", 2));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_SELECT(this, jr_literal(?jls_de66bcae8b3d, "SELECT \0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_FROM(this, jr_literal(?jls_576718ff3989, " FROM \0", 6));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_SELECT_ALL(this, jr_literal(?jls_9bfd2e6939e8, "SELECT *\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_WHERE(this, jr_literal(?jls_7d2a041ae021, " WHERE \0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_AND(this, jr_literal(?jls_daac46e61540, " AND \0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_UPDATE(this, jr_literal(?jls_20ba9518c6f4, "UPDATE \0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_SET(this, jr_literal(?jls_83f68d9bb508, " SET \0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_SELECT_ALL_FROM(this, jr_concat(SqlStrings__uget_SELECT_ALL(this), SqlStrings__uget_FROM(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_DELETE(this, jr_literal(?jls_1de8c2e92e84, "DELETE\0", 6));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_LIKE_QUOTE(this, jr_literal(?jls_76951f884f8f, " LIKE \"\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_INSERT_INTO(this, jr_literal(?jls_127ba733a696, "INSERT INTO \0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_VALUES(this, jr_literal(?jls_fb4d93dc41f3, " VALUES ('\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_ORDER_BY(this, jr_literal(?jls_500d0f2b6a53, "ORDER BY\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_COUNT(this, jr_literal(?jls_5ad4ebf0cf1c, "COUNT(\0", 6));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_ASC(this, jr_literal(?jls_f097f7392d37, "ASC\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_DESC(this, jr_literal(?jls_06c2fae072dc, "DESC\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_PRIMARY_KEY(this, jr_literal(?jls_137f049b79f6, "PRIMARY KEY(\0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_END(this, jr_literal(?jls_fa47e3d4e0ff, ") )\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_EQUAL_QUOTE(this, jr_literal(?jls_a88c62cb301e, " = \"\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_CLOSE_QUOTE(this, jgetf_QUOTE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_EQUAL_QUOTE_NO_SPACE(this, jr_literal(?jls_8e6a8ddf7255, "=\"\0", 2));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_ESCAPE(this, jr_literal(?jls_b9dc82602c22, "\\\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_DOUBLE_ESCAPE(this, jr_literal(?jls_668a184ef9d4, "\\\\\0", 2));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_MORE_THAN_QUOTE(this, jr_literal(?jls_f101eca842c9, " > \"\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_LESS_THAN_QUOTE(this, jr_literal(?jls_4447bdfd8a16, " < \"\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_SINGLE_QUOTE_COMMA_SEP(this, jr_literal(?jls_e7a1c7c2f0ff, "','\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_ID(this, jr_literal(?jls_978f6862ee9c, "ID\0", 2));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_SQL_STATEMENT_LABEL(this, jr_literal(?jls_dabbc03eacff, "SQL Statement: \0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_COLUMN_VALUE(this, jr_literal(?jls_9d7990e51511, "\x0aColumn Value: \0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_CREATE_RETURN(this, jr_literal(?jls_243e60b46b2f, " Created Successfully\0", 21));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SqlStrings__uset_FIELD_VALUE(this, jr_literal(?jls_157c22372a9c, "\x0aField Value: \0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SqlStrings__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret SqlStrings__initFields(this);
+    ret 0;
+}
+fun SqlStrings__new_0() i64 {
+    SqlStrings__clinit();
+    var this: i64 = jnew(jcid_SqlStrings, jsize_SqlStrings);
+    SqlStrings__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SqlStrings__s_getInstance_0() i64 {
+    SqlStrings__clinit();
+    ret SqlStrings__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_18eec96632ad: i64 = 0;
+var jls_468160677403: i64 = 0;
+var jls_b724bf3d7066: i64 = 0;
+var jls_7f2414266a08: i64 = 0;
+var jls_de66bcae8b3d: i64 = 0;
+var jls_576718ff3989: i64 = 0;
+var jls_9bfd2e6939e8: i64 = 0;
+var jls_7d2a041ae021: i64 = 0;
+var jls_daac46e61540: i64 = 0;
+var jls_20ba9518c6f4: i64 = 0;
+var jls_83f68d9bb508: i64 = 0;
+var jls_1de8c2e92e84: i64 = 0;
+var jls_76951f884f8f: i64 = 0;
+var jls_127ba733a696: i64 = 0;
+var jls_fb4d93dc41f3: i64 = 0;
+var jls_500d0f2b6a53: i64 = 0;
+var jls_5ad4ebf0cf1c: i64 = 0;
+var jls_f097f7392d37: i64 = 0;
+var jls_06c2fae072dc: i64 = 0;
+var jls_137f049b79f6: i64 = 0;
+var jls_fa47e3d4e0ff: i64 = 0;
+var jls_a88c62cb301e: i64 = 0;
+var jls_8e6a8ddf7255: i64 = 0;
+var jls_b9dc82602c22: i64 = 0;
+var jls_668a184ef9d4: i64 = 0;
+var jls_f101eca842c9: i64 = 0;
+var jls_4447bdfd8a16: i64 = 0;
+var jls_e7a1c7c2f0ff: i64 = 0;
+var jls_978f6862ee9c: i64 = 0;
+var jls_dabbc03eacff: i64 = 0;
+var jls_9d7990e51511: i64 = 0;
+var jls_243e60b46b2f: i64 = 0;
+var jls_157c22372a9c: i64 = 0;
+

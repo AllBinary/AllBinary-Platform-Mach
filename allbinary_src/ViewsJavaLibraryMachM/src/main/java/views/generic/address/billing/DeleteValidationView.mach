@@ -1,0 +1,101 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.generic.address.billing
+# jclass DeleteValidationView extends BillingAddressView implements ValidationComponentInterface
+# jfield DeleteValidationView value
+var DeleteValidationView__sinit: i64 = 0;
+fun DeleteValidationView__clinit() i64 {
+    if ((DeleteValidationView__sinit != 0)) {
+        ret 0;
+    }
+    DeleteValidationView__sinit = 1;
+    BillingAddressView__clinit();
+    ret 0;
+    ret 0;
+}
+fun DeleteValidationView__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DeleteValidationView__init_1(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    BillingAddressView__init_1(this, l_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DeleteValidationView__initFields(this);
+    var l_httpTransformInfoInterface: i64 = jm_getTransformInfoInterface_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DeleteValidationView__uset_value(this, jm_getParameter_1__hS(jm_getRequest_0(jm_getPageContext_0(l_httpTransformInfoInterface)), StreetAddressData__sget_ID()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DeleteValidationView__new_1(p_transformInfoInterface: i64) i64 {
+    DeleteValidationView__clinit();
+    var this: i64 = jnew(jcid_DeleteValidationView, jsize_DeleteValidationView);
+    DeleteValidationView__init_1(this, p_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DeleteValidationView__m_isValid_0(this: i64) i64 {
+    if (jt(jb((jm_getUserName_0(jm_getWeblisketSession_0(this)) != 0)))) {
+        ret 0;
+    }
+    var l_billingAddressesEntity: i64 = BillingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DeleteValidationView__uset_streetAddress(this, jm_get_1__hO(l_billingAddressesEntity, Integer__new_1(DeleteValidationView__uget_value(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((DeleteValidationView__uget_streetAddress(this) == 0)))) {
+        ret 0;
+    }
+    ret jm_isValid_0(DeleteValidationView__uget_streetAddress(this));
+    ret 0;
+    ret 0;
+}
+fun DeleteValidationView__m_validationInfo_0(this: i64) i64 {
+    ret jm_validationInfo_0(DeleteValidationView__uget_streetAddress(this));
+    ret 0;
+    ret 0;
+}
+fun DeleteValidationView__m_toValidationInfoDoc_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun DeleteValidationView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun DeleteValidationView__m_getTransformInfoInterface_0(this: i64) i64 {
+    ret BillingAddressView__m_getTransformInfoInterface_0(this);
+    ret 0;
+    ret 0;
+}
+

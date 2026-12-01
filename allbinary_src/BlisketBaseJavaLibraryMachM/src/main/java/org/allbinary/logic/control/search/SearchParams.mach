@@ -1,0 +1,299 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.control.search
+# jclass SearchParams extends Object
+# jfield SearchParams columnsAndSearchValues order sortBy listLength startPage endPage
+var SearchParams__sinit: i64 = 0;
+fun SearchParams__clinit() i64 {
+    if ((SearchParams__sinit != 0)) {
+        ret 0;
+    }
+    SearchParams__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun SearchParams__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SearchParams__init_1(this: i64, p_request: i64) i64 {
+    var l_request: i64 = p_request;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SearchParams__initFields(this);
+    SearchParams__uset_columnsAndSearchValues(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setLength_1__hU(this, jm_getParameter_1__hS(l_request, SearchData__sget_LENGTH()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setOrder_1__hU(this, jm_getParameter_1__hS(l_request, SearchData__sget_ORDER()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_page: i64 = jm_getParameter_1__hS(l_request, SearchData__sget_PAGE());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setStartPage_1__hS(this, l_page);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setEndPage_1__hS(this, l_page);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setSortBy_1__hU(this, jm_getParameter_1__hS(l_request, SearchData__sget_SORTBY()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_index: i64 = 0;
+    var l_columnName: i64 = jm_getParameter_1__hS(l_request, jr_concat(SearchData__sget_COLUMNNAME(), jr_literal(?jls_cf9f70cf7b80, "[0]\0", 3)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_columnValue: i64 = jm_getParameter_1__hS(l_request, jr_concat(SearchData__sget_COLUMNVALUE(), jr_literal(?jls_cf9f70cf7b80, "[0]\0", 3)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    for (jt(jb((l_columnName != 0)))) {
+        jm_add_2__hSS(this, l_columnName, l_columnValue);
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_index = ji((l_index + 1));
+        l_columnName = jm_getParameter_1__hS(l_request, jr_concat(jr_concat(jr_concat(SearchData__sget_COLUMNNAME(), jr_literal(?jls_71c3989a4443, "[\0", 1)), jr_strOfLong(l_index)), jr_literal(?jls_e3f4abae8fef, "]\0", 1)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_columnValue = jm_getParameter_1__hS(l_request, jr_concat(jr_concat(jr_concat(SearchData__sget_COLUMNVALUE(), jr_literal(?jls_71c3989a4443, "[\0", 1)), jr_strOfLong(l_index)), jr_literal(?jls_e3f4abae8fef, "]\0", 1)));
+        if ((jexc != 0)) {
+            brk;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SearchParams__new_1(p_request: i64) i64 {
+    SearchParams__clinit();
+    var this: i64 = jnew(jcid_SearchParams, jsize_SearchParams);
+    SearchParams__init_1(this, p_request);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SearchParams__m_add_2__pSS(this: i64, p_column: i64, p_value: i64) i64 {
+    var l_column: i64 = p_column;
+    var l_value: i64 = p_value;
+    jm_put_2__hSS(SearchParams__uget_columnsAndSearchValues(this), l_column, l_value);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_setOrder_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    SearchParams__uset_order(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_setSortBy_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    SearchParams__uset_sortBy(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_setLength_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    SearchParams__uset_listLength(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_setStartPage_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    SearchParams__uset_startPage(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_setEndPage_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    SearchParams__uset_endPage(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_get_0(this: i64) i64 {
+    ret SearchParams__uget_columnsAndSearchValues(this);
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_getOrder_0(this: i64) i64 {
+    ret SearchParams__uget_order(this);
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_getSortBy_0(this: i64) i64 {
+    ret SearchParams__uget_sortBy(this);
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_getLength_0(this: i64) i64 {
+    ret SearchParams__uget_listLength(this);
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_getLengthInt_0(this: i64) i64 {
+    if (jt(jb((SearchParams__uget_listLength(this) != 0)))) {
+        ret Integer__new_1(SearchParams__uget_listLength(this));
+    } or {
+        ret Integer__new_1(0);
+    }
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_getStartPage_0(this: i64) i64 {
+    ret SearchParams__uget_startPage(this);
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_getEndPage_0(this: i64) i64 {
+    ret SearchParams__uget_endPage(this);
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_getStartPageInt_0(this: i64) i64 {
+    if (jt(jb((SearchParams__uget_startPage(this) != 0)))) {
+        ret Integer__new_1(SearchParams__uget_startPage(this));
+    } or {
+        ret Integer__new_1(0);
+    }
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_getEndPageInt_0(this: i64) i64 {
+    if (jt(jb((SearchParams__uget_endPage(this) != 0)))) {
+        ret Integer__new_1(SearchParams__uget_endPage(this));
+    } or {
+        ret Integer__new_1(0);
+    }
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_getParamsNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    var l_paramsNode: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_PARAMS(), SearchData__sget_PARAMS());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hO(l_paramsNode, jm_getFieldsNode_1__hO(this, l_document));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hO(l_paramsNode, jm_getOrderNode_1__hO(this, l_document));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hO(l_paramsNode, jm_getSortByNode_1__hO(this, l_document));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hO(l_paramsNode, jm_getLengthNode_1__hO(this, l_document));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_paramsNode;
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_getFieldsNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    var l_fieldsNode: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_FIELDS(), jm_toString_0(Integer__new_1(jm_size_0(SearchParams__uget_columnsAndSearchValues(this)))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_set: i64 = jm_keySet_0(SearchParams__uget_columnsAndSearchValues(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_searchValueArray: i64 = jm_toArray_0(l_set);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jr_alen(l_searchValueArray);
+    {
+        var l_index: i64 = 0;
+        var jfirst_N70871: u1 = jtrue;
+        for {
+            if ((!jfirst_N70871)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N70871 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_key: i64 = jr_aget(l_searchValueArray, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_searchValue: i64 = jm_get_1__hS(SearchParams__uget_columnsAndSearchValues(this), l_key);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_appendChild_1__hU(l_fieldsNode, ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, SearchData__sget_FIELD(), l_key, ToDomHelper__s_convertNull_1__hS(l_searchValue)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_fieldsNode;
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_getOrderNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_ORDER(), ToDomHelper__s_convertNull_1__hO(jm_getOrder_0(this)));
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_getSortByNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_SORTBY(), ToDomHelper__s_convertNull_1__hO(jm_getSortBy_0(this)));
+    ret 0;
+    ret 0;
+}
+fun SearchParams__m_getLengthNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_LENGTH(), ToDomHelper__s_convertNull_1__hO(jm_getLength_0(this)));
+    ret 0;
+    ret 0;
+}
+var jls_cf9f70cf7b80: i64 = 0;
+var jls_71c3989a4443: i64 = 0;
+var jls_e3f4abae8fef: i64 = 0;
+

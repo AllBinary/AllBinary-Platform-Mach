@@ -1,0 +1,107 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.comparison.pixel
+# jclass PixelDelta extends Object implements CacheableInterface
+# jfield PixelDelta point colorDelta key
+var PixelDelta__sinit: i64 = 0;
+fun PixelDelta__clinit() i64 {
+    if ((PixelDelta__sinit != 0)) {
+        ret 0;
+    }
+    PixelDelta__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun PixelDelta__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun PixelDelta__init_2(this: i64, p_point: i64, p_colorDelta: i64) i64 {
+    var l_point: i64 = p_point;
+    var l_colorDelta: i64 = p_colorDelta;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PixelDelta__initFields(this);
+    jm_setPoint_1__hO(this, l_point);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setColorDelta_1__hO(this, l_colorDelta);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PixelDelta__uset_key(this, PixelDelta__s_getKey_2__hOO(jm_getPoint_0(this), jm_getColorDelta_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PixelDelta__new_2(p_point: i64, p_colorDelta: i64) i64 {
+    PixelDelta__clinit();
+    var this: i64 = jnew(jcid_PixelDelta, jsize_PixelDelta);
+    PixelDelta__init_2(this, p_point, p_colorDelta);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PixelDelta__m_getKey_0(this: i64) i64 {
+    ret PixelDelta__uget_key(this);
+    ret 0;
+    ret 0;
+}
+fun PixelDelta__s_getKey_2__pOO(p_point: i64, p_colorDelta: i64) i64 {
+    PixelDelta__clinit();
+    var l_point: i64 = p_point;
+    var l_colorDelta: i64 = p_colorDelta;
+    ret jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_point)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_toString_0(jm_getKey_0(l_colorDelta))));
+    ret 0;
+    ret 0;
+}
+fun PixelDelta__m_getPoint_0(this: i64) i64 {
+    ret PixelDelta__uget_point(this);
+    ret 0;
+    ret 0;
+}
+fun PixelDelta__m_setPoint_1__pO(this: i64, p_point: i64) i64 {
+    var l_point: i64 = p_point;
+    PixelDelta__uset_point(this, l_point);
+    ret 0;
+    ret 0;
+}
+fun PixelDelta__m_getColorDelta_0(this: i64) i64 {
+    ret PixelDelta__uget_colorDelta(this);
+    ret 0;
+    ret 0;
+}
+fun PixelDelta__m_setColorDelta_1__pO(this: i64, p_colorDelta: i64) i64 {
+    var l_colorDelta: i64 = p_colorDelta;
+    PixelDelta__uset_colorDelta(this, l_colorDelta);
+    ret 0;
+    ret 0;
+}
+fun PixelDelta__m_toString_0(this: i64) i64 {
+    ret jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_3f278830eed8, "PixelDelta: Point: \0", 19)), jm_toString_0(PixelDelta__uget_point(this))), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_toString_0(PixelDelta__uget_colorDelta(this))));
+    ret 0;
+    ret 0;
+}
+var jls_3f278830eed8: i64 = 0;
+

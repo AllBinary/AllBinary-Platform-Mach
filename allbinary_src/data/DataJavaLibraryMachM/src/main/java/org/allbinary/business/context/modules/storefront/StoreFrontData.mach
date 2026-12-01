@@ -1,0 +1,240 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.modules.storefront
+# jclass StoreFrontData extends Object
+# jfield StoreFrontData CANCEL SELECT INSTALL INSTALL_COMPLETE NAME CURRENTHOSTNAME CURRENTHOSTNAMEPATH CURRENTHOMEHOSTNAME CURRENTHOMEHOSTNAMEPATH HOMEHOSTNAME HOMEHOSTNAMEPATH HOSTNAME HOSTNAMEPATH TESTHOMEHOSTNAME TESTHOMEHOSTNAMEPATH TESTHOSTNAME TESTHOSTNAMEPATH IMAGEPATH STATICPATH CATEGORYPATH INVENTORYCONTROL CONFIGURATION SUBSTORES TAGLOCATION PACKAGELOCATION FTP FTPPATH FTPUSERNAME FTPPASSWORD TESTFTP TESTFTPPATH TESTFTPUSERNAME TESTFTPPASSWORD SELECTSTORENAME
+var StoreFrontData__sinit: i64 = 0;
+var StoreFrontData__sv_instance: i64 = 0;
+fun StoreFrontData__sget_instance() i64 {
+    StoreFrontData__clinit();
+    ret StoreFrontData__sv_instance;
+    ret 0;
+}
+fun StoreFrontData__sset_instance(v: i64) i64 {
+    StoreFrontData__clinit();
+    StoreFrontData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun StoreFrontData__clinit() i64 {
+    if ((StoreFrontData__sinit != 0)) {
+        ret 0;
+    }
+    StoreFrontData__sinit = 1;
+    Object__clinit();
+    StoreFrontData__sv_instance = StoreFrontData__new_0();
+    ret 0;
+    ret 0;
+}
+fun StoreFrontData__initFields(this: i64) i64 {
+    StoreFrontData__uset_CANCEL(this, jr_literal(?jls_9e4d103b9c17, "Cancel Store Front\0", 18));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_SELECT(this, jr_literal(?jls_8e73eb76bbd7, "Select Store Front\0", 18));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_INSTALL(this, jr_literal(?jls_190df16bfca3, "Install Store Front\0", 19));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_INSTALL_COMPLETE(this, jr_literal(?jls_7fa4c65f52cc, "Install Store Front Complete\0", 28));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_NAME(this, jr_literal(?jls_2389afe4434a, "STOREFRONT_NAME\0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_CURRENTHOSTNAME(this, jr_literal(?jls_d1232293d953, "STOREFRONT_CURRENTHOSTNAME\0", 26));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_CURRENTHOSTNAMEPATH(this, jr_literal(?jls_fb14d0176268, "STOREFRONT_CURRENTHOSTNAMEPATH\0", 30));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_CURRENTHOMEHOSTNAME(this, jr_literal(?jls_321160ec39bc, "STOREFRONT_CURRENTHOMEHOSTNAME\0", 30));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_CURRENTHOMEHOSTNAMEPATH(this, jr_literal(?jls_cfd545766965, "STOREFRONT_CURRENTHOMEHOSTNAMEPATH\0", 34));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_HOMEHOSTNAME(this, jr_literal(?jls_ec5eddb52d1f, "STOREFRONT_HOMEHOSTNAME\0", 23));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_HOMEHOSTNAMEPATH(this, jr_literal(?jls_62b019d18a91, "STOREFRONT_HOMEHOSTNAMEPATH\0", 27));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_HOSTNAME(this, jr_literal(?jls_73df742446e0, "STOREFRONT_HOSTNAME\0", 19));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_HOSTNAMEPATH(this, jr_literal(?jls_0f67a4dc16f4, "STOREFRONT_HOSTNAMEPATH\0", 23));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_TESTHOMEHOSTNAME(this, jr_literal(?jls_075bb6988554, "STOREFRONT_TESTHOMEHOSTNAME\0", 27));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_TESTHOMEHOSTNAMEPATH(this, jr_literal(?jls_581fb1015331, "STOREFRONT_TESTHOMEHOSTNAMEPATH\0", 31));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_TESTHOSTNAME(this, jr_literal(?jls_4d91da2093ca, "STOREFRONT_TESTHOSTNAME\0", 23));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_TESTHOSTNAMEPATH(this, jr_literal(?jls_3be01b857704, "STOREFRONT_TESTHOSTNAMEPATH\0", 27));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_IMAGEPATH(this, jr_literal(?jls_90cc05388e4b, "STOREFRONT_IMAGEPATH\0", 20));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_STATICPATH(this, jr_literal(?jls_5c782cf8c1c6, "STOREFRONT_STATICPATH\0", 21));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_CATEGORYPATH(this, jr_literal(?jls_22fafa3b6abf, "STOREFRONT_CATEGORYPATH\0", 23));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_INVENTORYCONTROL(this, jr_literal(?jls_e38771671a22, "STOREFRONT_INVENTORYCONTROL\0", 27));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_CONFIGURATION(this, jr_literal(?jls_be0e6a6281f3, "STOREFRONT_CONFIGURATION\0", 24));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_SUBSTORES(this, jr_literal(?jls_b3dd0c4d1cc2, "STOREFRONT_SUBSTORES\0", 20));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_TAGLOCATION(this, jr_literal(?jls_262eaabf35fd, "STOREFRONT_TAGLOCATION\0", 22));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_PACKAGELOCATION(this, jr_literal(?jls_0b8255890310, "STOREFRONT_PACKAGELOCATION\0", 26));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_FTP(this, jr_literal(?jls_c450f8793a94, "STOREFRONT_FTP\0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_FTPPATH(this, jr_literal(?jls_e6421bdaacb5, "STOREFRONT_FTPPATH\0", 18));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_FTPUSERNAME(this, jr_literal(?jls_b1577a064d66, "STOREFRONT_FTPUSERNAME\0", 22));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_FTPPASSWORD(this, jr_literal(?jls_49a3bc1bbf2d, "STOREFRONT_FTPPASSWORD\0", 22));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_TESTFTP(this, jr_literal(?jls_de6d62052dad, "STOREFRONT_TESTFTP\0", 18));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_TESTFTPPATH(this, jr_literal(?jls_9e87e5afecd6, "STOREFRONT_TESTFTPPATH\0", 22));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_TESTFTPUSERNAME(this, jr_literal(?jls_7cd3fdb335cc, "STOREFRONT_TESTFTPUSERNAME\0", 26));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_TESTFTPPASSWORD(this, jr_literal(?jls_95d243a559b9, "STOREFRONT_TESTFTPPASSWORD\0", 26));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontData__uset_SELECTSTORENAME(this, jr_literal(?jls_588e9debe889, "STOREFRONT_SELECTSTORENAME\0", 26));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StoreFrontData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret StoreFrontData__initFields(this);
+    ret 0;
+}
+fun StoreFrontData__new_0() i64 {
+    StoreFrontData__clinit();
+    var this: i64 = jnew(jcid_StoreFrontData, jsize_StoreFrontData);
+    StoreFrontData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun StoreFrontData__s_getInstance_0() i64 {
+    StoreFrontData__clinit();
+    ret StoreFrontData__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_9e4d103b9c17: i64 = 0;
+var jls_8e73eb76bbd7: i64 = 0;
+var jls_190df16bfca3: i64 = 0;
+var jls_7fa4c65f52cc: i64 = 0;
+var jls_2389afe4434a: i64 = 0;
+var jls_d1232293d953: i64 = 0;
+var jls_fb14d0176268: i64 = 0;
+var jls_321160ec39bc: i64 = 0;
+var jls_cfd545766965: i64 = 0;
+var jls_ec5eddb52d1f: i64 = 0;
+var jls_62b019d18a91: i64 = 0;
+var jls_73df742446e0: i64 = 0;
+var jls_0f67a4dc16f4: i64 = 0;
+var jls_075bb6988554: i64 = 0;
+var jls_581fb1015331: i64 = 0;
+var jls_4d91da2093ca: i64 = 0;
+var jls_3be01b857704: i64 = 0;
+var jls_90cc05388e4b: i64 = 0;
+var jls_5c782cf8c1c6: i64 = 0;
+var jls_22fafa3b6abf: i64 = 0;
+var jls_e38771671a22: i64 = 0;
+var jls_be0e6a6281f3: i64 = 0;
+var jls_b3dd0c4d1cc2: i64 = 0;
+var jls_262eaabf35fd: i64 = 0;
+var jls_0b8255890310: i64 = 0;
+var jls_c450f8793a94: i64 = 0;
+var jls_e6421bdaacb5: i64 = 0;
+var jls_b1577a064d66: i64 = 0;
+var jls_49a3bc1bbf2d: i64 = 0;
+var jls_de6d62052dad: i64 = 0;
+var jls_9e87e5afecd6: i64 = 0;
+var jls_7cd3fdb335cc: i64 = 0;
+var jls_95d243a559b9: i64 = 0;
+var jls_588e9debe889: i64 = 0;
+

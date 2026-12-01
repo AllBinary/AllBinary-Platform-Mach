@@ -1,0 +1,89 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai.scroller
+# jclass TimedFireAI extends BasicAI
+# jfield TimedFireAI maxFireDelayTimeHelper delay
+var TimedFireAI__sinit: i64 = 0;
+var TimedFireAI__sv_TIME: i64 = 0;
+fun TimedFireAI__sget_TIME() i64 {
+    TimedFireAI__clinit();
+    ret TimedFireAI__sv_TIME;
+    ret 0;
+}
+fun TimedFireAI__sset_TIME(v: i64) i64 {
+    TimedFireAI__clinit();
+    TimedFireAI__sv_TIME = v;
+    ret v;
+    ret 0;
+}
+fun TimedFireAI__clinit() i64 {
+    if ((TimedFireAI__sinit != 0)) {
+        ret 0;
+    }
+    TimedFireAI__sinit = 1;
+    BasicAI__clinit();
+    TimedFireAI__sv_TIME = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 1);
+    ret 0;
+    ret 0;
+}
+fun TimedFireAI__initFields(this: i64) i64 {
+    TimedFireAI__uset_maxFireDelayTimeHelper(this, TimeDelayHelper__new_1(0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TimedFireAI__init_3(this: i64, p_delay: i64, p_ownerLayerInterface: i64, p_gameInput: i64) i64 {
+    var l_delay: i64 = p_delay;
+    var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
+    var l_gameInput: i64 = p_gameInput;
+    BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TimedFireAI__initFields(this);
+    TimedFireAI__uset_delay(this, l_delay);
+    ret 0;
+    ret 0;
+}
+fun TimedFireAI__new_3(p_delay: i64, p_ownerLayerInterface: i64, p_gameInput: i64) i64 {
+    TimedFireAI__clinit();
+    var this: i64 = jnew(jcid_TimedFireAI, jsize_TimedFireAI);
+    TimedFireAI__init_3(this, p_delay, p_ownerLayerInterface, p_gameInput);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TimedFireAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 {
+    var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    var l_timeFiredInterface: i64 = jm_getOwnerLayerInterface_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jt(jm_isTime_1__hL(TimedFireAI__uget_maxFireDelayTimeHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && jt(jb((jladd(jm_getLastFireTime_0(l_timeFiredInterface), jgetf_delay(TimedFireAI__uget_maxFireDelayTimeHelper(this))) < jm_getStartTime_0(TimedFireAI__uget_maxFireDelayTimeHelper(this))))))))) {
+        BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jsetf_delay(TimedFireAI__uget_maxFireDelayTimeHelper(this), TimedFireAI__uget_delay(this));
+    }
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,95 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.payment.gateways
+# jclass SelectNewView extends PaymentGatewayViewAbstract
+# jfield SelectNewView logUtil
+var SelectNewView__sinit: i64 = 0;
+fun SelectNewView__clinit() i64 {
+    if ((SelectNewView__sinit != 0)) {
+        ret 0;
+    }
+    SelectNewView__sinit = 1;
+    PaymentGatewayViewAbstract__clinit();
+    ret 0;
+    ret 0;
+}
+fun SelectNewView__initFields(this: i64) i64 {
+    SelectNewView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SelectNewView__init_1(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    PaymentGatewayViewAbstract__init_1(this, l_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SelectNewView__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun SelectNewView__new_1(p_transformInfoInterface: i64) i64 {
+    SelectNewView__clinit();
+    var this: i64 = jnew(jcid_SelectNewView, jsize_SelectNewView);
+    SelectNewView__init_1(this, p_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SelectNewView__m_view_0(this: i64) i64 {
+    for {
+        var l_paymentGatewayEntityInterface: i64 = PaymentGatewayEntityFactory__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_existingGateways: i64 = jm_findPaymentTypeVectorByStore_1__hS(l_paymentGatewayEntityInterface, jm_getStoreName_0(jm_getPaymentGatewayPrimaryKey_0(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_allGatewaysLessExisting: i64 = jm_difference_1__hO(BasicPaymentTypeUtil__s_getInstance_0(), l_existingGateways);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret jm_view_0(PaymentGatewaysView__new_2(jm_getTransformInfoInterface_0(this), l_allGatewaysLessExisting));
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(SelectNewView__uget_logUtil(this), jgetf_EXCEPTION(SelectNewView__uget_commonStrings(this)), this, jr_literal(?jls_8c33d972e828, "view\0", 4), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_8c33d972e828: i64 = 0;
+

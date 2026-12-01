@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2006 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.pathfinding
+# jclass PathFindingNodeCostInfoFactory extends PathFindingNodeCostInfoFactoryBase
+var PathFindingNodeCostInfoFactory__sinit: i64 = 0;
+fun PathFindingNodeCostInfoFactory__clinit() i64 {
+    if ((PathFindingNodeCostInfoFactory__sinit != 0)) {
+        ret 0;
+    }
+    PathFindingNodeCostInfoFactory__sinit = 1;
+    PathFindingNodeCostInfoFactoryBase__clinit();
+    ret 0;
+    ret 0;
+}
+fun PathFindingNodeCostInfoFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun PathFindingNodeCostInfoFactory__init_1(this: i64, p_max: i64) i64 {
+    var l_max: i64 = p_max;
+    PathFindingNodeCostInfoFactoryBase__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PathFindingNodeCostInfoFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun PathFindingNodeCostInfoFactory__new_1(p_max: i64) i64 {
+    PathFindingNodeCostInfoFactory__clinit();
+    var this: i64 = jnew(jcid_PathFindingNodeCostInfoFactory, jsize_PathFindingNodeCostInfoFactory);
+    PathFindingNodeCostInfoFactory__init_1(this, p_max);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(this: i64, p_geographicMapInterface: i64, p_goingToGeographicMapCellPosition: i64, p_geographicMapCellPosition: i64, p_costFromStart: i64, p_costToEnd: i64) i64 {
+    var l_geographicMapInterface: i64 = p_geographicMapInterface;
+    var l_goingToGeographicMapCellPosition: i64 = p_goingToGeographicMapCellPosition;
+    var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    var l_costFromStart: i64 = p_costFromStart;
+    var l_costToEnd: i64 = p_costToEnd;
+    ret 0;
+    ret 0;
+}
+fun PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(this: i64, p_geographicMapInterface: i64, p_comingFromGeographicMapCellPosition: i64, p_geographicMapCellPosition: i64) i64 {
+    var l_geographicMapInterface: i64 = p_geographicMapInterface;
+    var l_comingFromGeographicMapCellPosition: i64 = p_comingFromGeographicMapCellPosition;
+    var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    var l_geographicMapCellType: i64 = jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_comingFromGeographicMapCellPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_geographicMapCellType2: i64 = jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_geographicMapCellPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_raceTrackGeographicMapCellType: i64 = l_geographicMapCellType;
+    var l_raceTrackGeographicMapCellType2: i64 = l_geographicMapCellType2;
+    ret jladd(jm_getTravelCost_0(l_raceTrackGeographicMapCellType), jm_getTravelCost_0(l_raceTrackGeographicMapCellType2));
+    ret 0;
+    ret 0;
+}
+

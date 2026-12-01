@@ -1,0 +1,89 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info
+# jclass TransformInfoHttpComposite extends Object
+# jfield TransformInfoHttpComposite logUtil commonStrings transformInfoInterface
+var TransformInfoHttpComposite__sinit: i64 = 0;
+fun TransformInfoHttpComposite__clinit() i64 {
+    if ((TransformInfoHttpComposite__sinit != 0)) {
+        ret 0;
+    }
+    TransformInfoHttpComposite__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun TransformInfoHttpComposite__initFields(this: i64) i64 {
+    TransformInfoHttpComposite__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfoHttpComposite__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformInfoHttpComposite__init_1(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfoHttpComposite__initFields(this);
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(TransformInfoHttpComposite__uget_logUtil(this), jr_concat(jr_literal(?jls_e79cc91b7373, "View Name: \0", 11), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(TransformInfoHttpComposite__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    TransformInfoHttpComposite__uset_transformInfoInterface(this, l_transformInfoInterface);
+    ret 0;
+    ret 0;
+}
+fun TransformInfoHttpComposite__new_1(p_transformInfoInterface: i64) i64 {
+    TransformInfoHttpComposite__clinit();
+    var this: i64 = jnew(jcid_TransformInfoHttpComposite, jsize_TransformInfoHttpComposite);
+    TransformInfoHttpComposite__init_1(this, p_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TransformInfoHttpComposite__m_getTransformInfoInterface_0(this: i64) i64 {
+    ret TransformInfoHttpComposite__uget_transformInfoInterface(this);
+    ret 0;
+    ret 0;
+}
+fun TransformInfoHttpComposite__m_getWeblisketSession_0(this: i64) i64 {
+    ret WeblisketSession__new_2(jm_getPropertiesHashMap_0(this), jm_getPageContext_0(this));
+    ret 0;
+    ret 0;
+}
+fun TransformInfoHttpComposite__m_getPageContext_0(this: i64) i64 {
+    ret jm_getPageContext_0(TransformInfoHttpComposite__uget_transformInfoInterface(this));
+    ret 0;
+    ret 0;
+}
+fun TransformInfoHttpComposite__m_getPropertiesHashMap_0(this: i64) i64 {
+    ret jm_getPropertiesHashMap_0(TransformInfoHttpComposite__uget_transformInfoInterface(this));
+    ret 0;
+    ret 0;
+}
+var jls_e79cc91b7373: i64 = 0;
+

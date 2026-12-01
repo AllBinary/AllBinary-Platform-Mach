@@ -1,0 +1,82 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.game
+# jclass MagicGameObject extends MeteredGameObject implements MagicGameObjectInterface
+# jfield MagicGameObject MP_LABEL
+var MagicGameObject__sinit: i64 = 0;
+fun MagicGameObject__clinit() i64 {
+    if ((MagicGameObject__sinit != 0)) {
+        ret 0;
+    }
+    MagicGameObject__sinit = 1;
+    MeteredGameObject__clinit();
+    ret 0;
+    ret 0;
+}
+fun MagicGameObject__initFields(this: i64) i64 {
+    MagicGameObject__uset_MP_LABEL(this, jr_literal(?jls_d25aba8d323b, "MP:\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MagicGameObject__init_4(this: i64, p_bufferedImage: i64, p_minX: i64, p_maxX: i64, p_y: i64) i64 {
+    var l_bufferedImage: i64 = p_bufferedImage;
+    var l_minX: i64 = p_minX;
+    var l_maxX: i64 = p_maxX;
+    var l_y: i64 = p_y;
+    MeteredGameObject__init_4(this, l_bufferedImage, l_minX, l_maxX, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MagicGameObject__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun MagicGameObject__new_4(p_bufferedImage: i64, p_minX: i64, p_maxX: i64, p_y: i64) i64 {
+    MagicGameObject__clinit();
+    var this: i64 = jnew(jcid_MagicGameObject, jsize_MagicGameObject);
+    MagicGameObject__init_4(this, p_bufferedImage, p_minX, p_maxX, p_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MagicGameObject__m_toString_0(this: i64) i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, MagicGameObject__uget_MP_LABEL(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, MeteredGameObject__m_toString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_d25aba8d323b: i64 = 0;
+

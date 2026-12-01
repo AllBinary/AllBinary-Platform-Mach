@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.transition.shake
+# jclass ShakeEventFactory extends Object
+# jfield ShakeEventFactory MICRO SMALL MEDIUM LARGE
+var ShakeEventFactory__sinit: i64 = 0;
+var ShakeEventFactory__sv_instance: i64 = 0;
+fun ShakeEventFactory__sget_instance() i64 {
+    ShakeEventFactory__clinit();
+    ret ShakeEventFactory__sv_instance;
+    ret 0;
+}
+fun ShakeEventFactory__sset_instance(v: i64) i64 {
+    ShakeEventFactory__clinit();
+    ShakeEventFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ShakeEventFactory__clinit() i64 {
+    if ((ShakeEventFactory__sinit != 0)) {
+        ret 0;
+    }
+    ShakeEventFactory__sinit = 1;
+    Object__clinit();
+    ShakeEventFactory__sv_instance = ShakeEventFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun ShakeEventFactory__initFields(this: i64) i64 {
+    ShakeEventFactory__uset_MICRO(this, ShakeEvent__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShakeEventFactory__uset_SMALL(this, ShakeEvent__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShakeEventFactory__uset_MEDIUM(this, ShakeEvent__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShakeEventFactory__uset_LARGE(this, ShakeEvent__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ShakeEventFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ShakeEventFactory__initFields(this);
+    ret 0;
+}
+fun ShakeEventFactory__new_0() i64 {
+    ShakeEventFactory__clinit();
+    var this: i64 = jnew(jcid_ShakeEventFactory, jsize_ShakeEventFactory);
+    ShakeEventFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ShakeEventFactory__s_getInstance_0() i64 {
+    ShakeEventFactory__clinit();
+    ret ShakeEventFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ShakeEventFactory__m_init_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+

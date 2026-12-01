@@ -1,0 +1,83 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.http
+# jclass HttpData extends Object
+# jfield HttpData EQUALS PARAM_SEP URL_PARAM_SEP URL_LABEL
+var HttpData__sinit: i64 = 0;
+var HttpData__sv_instance: i64 = 0;
+fun HttpData__sget_instance() i64 {
+    HttpData__clinit();
+    ret HttpData__sv_instance;
+    ret 0;
+}
+fun HttpData__sset_instance(v: i64) i64 {
+    HttpData__clinit();
+    HttpData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun HttpData__clinit() i64 {
+    if ((HttpData__sinit != 0)) {
+        ret 0;
+    }
+    HttpData__sinit = 1;
+    Object__clinit();
+    HttpData__sv_instance = HttpData__new_0();
+    ret 0;
+    ret 0;
+}
+fun HttpData__initFields(this: i64) i64 {
+    HttpData__uset_URL_LABEL(this, jr_literal(?jls_c67a4fb37edd, "Url: \0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HttpData__s_getInstance_0() i64 {
+    HttpData__clinit();
+    ret HttpData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun HttpData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HttpData__initFields(this);
+    var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HttpData__uset_EQUALS(this, jgetf_EQUALS(l_commonSeps));
+    HttpData__uset_PARAM_SEP(this, jgetf_AMPERSAND(l_commonSeps));
+    HttpData__uset_URL_PARAM_SEP(this, jgetf_QUESTION(l_commonSeps));
+    ret 0;
+    ret 0;
+}
+fun HttpData__new_0() i64 {
+    HttpData__clinit();
+    var this: i64 = jnew(jcid_HttpData, jsize_HttpData);
+    HttpData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_c67a4fb37edd: i64 = 0;
+

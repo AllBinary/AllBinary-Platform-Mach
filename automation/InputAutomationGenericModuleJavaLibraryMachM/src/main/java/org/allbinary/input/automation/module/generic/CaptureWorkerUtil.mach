@@ -1,0 +1,108 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic
+# jclass CaptureWorkerUtil extends Object
+# jfield CaptureWorkerUtil logUtil
+var CaptureWorkerUtil__sinit: i64 = 0;
+fun CaptureWorkerUtil__clinit() i64 {
+    if ((CaptureWorkerUtil__sinit != 0)) {
+        ret 0;
+    }
+    CaptureWorkerUtil__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun CaptureWorkerUtil__initFields(this: i64) i64 {
+    CaptureWorkerUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CaptureWorkerUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CaptureWorkerUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun CaptureWorkerUtil__new_0() i64 {
+    CaptureWorkerUtil__clinit();
+    var this: i64 = jnew(jcid_CaptureWorkerUtil, jsize_CaptureWorkerUtil);
+    CaptureWorkerUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CaptureWorkerUtil__s_processProfileActionConditions_2__pOO(p_vector: i64, p_frame: i64) i64 {
+    CaptureWorkerUtil__clinit();
+    var l_vector: i64 = p_vector;
+    var l_frame: i64 = p_frame;
+    var l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), jr_literal(?jls_4452ab9bf6bf, "CaptureWorkerUtil\0", 17), jr_literal(?jls_de145e35bc11, "processProfileActionConditions\0", 30));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_vector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N68287: u1 = jtrue;
+        for {
+            if ((!jfirst_N68287)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N68287 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_profileActionConditionInterface: i64 = jm_get_1__hI(l_vector, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_shouldProcess_1__hO(l_profileActionConditionInterface, l_frame))) {
+                jm_process_1__hO(l_profileActionConditionInterface, l_frame);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or {
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_4452ab9bf6bf: i64 = 0;
+var jls_de145e35bc11: i64 = 0;
+

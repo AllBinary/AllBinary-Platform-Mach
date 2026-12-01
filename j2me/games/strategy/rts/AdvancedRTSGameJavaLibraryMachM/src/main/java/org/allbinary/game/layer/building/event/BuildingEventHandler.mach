@@ -1,0 +1,81 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.building.event
+# jclass BuildingEventHandler extends BasicEventHandler
+var BuildingEventHandler__sinit: i64 = 0;
+var BuildingEventHandler__sv_eventHandler: i64 = 0;
+fun BuildingEventHandler__sget_eventHandler() i64 {
+    BuildingEventHandler__clinit();
+    ret BuildingEventHandler__sv_eventHandler;
+    ret 0;
+}
+fun BuildingEventHandler__sset_eventHandler(v: i64) i64 {
+    BuildingEventHandler__clinit();
+    BuildingEventHandler__sv_eventHandler = v;
+    ret v;
+    ret 0;
+}
+fun BuildingEventHandler__clinit() i64 {
+    if ((BuildingEventHandler__sinit != 0)) {
+        ret 0;
+    }
+    BuildingEventHandler__sinit = 1;
+    BasicEventHandler__clinit();
+    BuildingEventHandler__sv_eventHandler = BuildingEventHandler__new_0();
+    ret 0;
+    ret 0;
+}
+fun BuildingEventHandler__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun BuildingEventHandler__init_0(this: i64) i64 {
+    BasicEventHandler__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BuildingEventHandler__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun BuildingEventHandler__new_0() i64 {
+    BuildingEventHandler__clinit();
+    var this: i64 = jnew(jcid_BuildingEventHandler, jsize_BuildingEventHandler);
+    BuildingEventHandler__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BuildingEventHandler__s_getInstance_0() i64 {
+    BuildingEventHandler__clinit();
+    ret BuildingEventHandler__sget_eventHandler();
+    ret 0;
+    ret 0;
+}
+fun BuildingEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
+    var l_eventObject: i64 = p_eventObject;
+    var l_eventListenerInterface: i64 = p_eventListenerInterface;
+    var l_buildingEventListenerInterface: i64 = (l_eventListenerInterface);
+    jm_onBuildingEvent_1__hO(l_buildingEventListenerInterface, l_eventObject);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,98 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.combat.destroy.event
+# jclass DestroyEventCircularStaticPool extends Object
+# jfield DestroyEventCircularStaticPool EVENT_POOL
+var DestroyEventCircularStaticPool__sinit: i64 = 0;
+var DestroyEventCircularStaticPool__sv_instance: i64 = 0;
+fun DestroyEventCircularStaticPool__sget_instance() i64 {
+    DestroyEventCircularStaticPool__clinit();
+    ret DestroyEventCircularStaticPool__sv_instance;
+    ret 0;
+}
+fun DestroyEventCircularStaticPool__sset_instance(v: i64) i64 {
+    DestroyEventCircularStaticPool__clinit();
+    DestroyEventCircularStaticPool__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun DestroyEventCircularStaticPool__clinit() i64 {
+    if ((DestroyEventCircularStaticPool__sinit != 0)) {
+        ret 0;
+    }
+    DestroyEventCircularStaticPool__sinit = 1;
+    Object__clinit();
+    DestroyEventCircularStaticPool__sv_instance = DestroyEventCircularStaticPool__new_0();
+    ret 0;
+    ret 0;
+}
+fun DestroyEventCircularStaticPool__initFields(this: i64) i64 {
+    DestroyEventCircularStaticPool__uset_EVENT_POOL(this, AllBinaryEventCircularPool__new_1(20));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DestroyEventCircularStaticPool__s_getInstance_0() i64 {
+    DestroyEventCircularStaticPool__clinit();
+    ret DestroyEventCircularStaticPool__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun DestroyEventCircularStaticPool__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DestroyEventCircularStaticPool__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun DestroyEventCircularStaticPool__new_0() i64 {
+    DestroyEventCircularStaticPool__clinit();
+    var this: i64 = jnew(jcid_DestroyEventCircularStaticPool, jsize_DestroyEventCircularStaticPool);
+    DestroyEventCircularStaticPool__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DestroyEventCircularStaticPool__m_init_1__pO(this: i64, p_combatGameCanvas: i64) i64 {
+    var l_combatGameCanvas: i64 = p_combatGameCanvas;
+    jm_initAllBinaryEventCircularPool_1__hO(DestroyEventCircularStaticPool__uget_EVENT_POOL(this), DestroyEventFactory__new_1(l_combatGameCanvas));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO(this: i64, p_layerInterface: i64) i64 {
+    var l_layerInterface: i64 = p_layerInterface;
+    var l_destroyedEvent: i64 = jm_getNextInstance_0(DestroyEventCircularStaticPool__uget_EVENT_POOL(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setLayerInterfaceForCircularStaticPool_1__hO(l_destroyedEvent, l_layerInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_destroyedEvent;
+    ret 0;
+    ret 0;
+}
+

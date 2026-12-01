@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.loader
+# jclass WebappClassLoaderInfo extends Object
+var WebappClassLoaderInfo__sinit: i64 = 0;
+var WebappClassLoaderInfo__sv_classLoader: i64 = 0;
+fun WebappClassLoaderInfo__sget_classLoader() i64 {
+    WebappClassLoaderInfo__clinit();
+    ret WebappClassLoaderInfo__sv_classLoader;
+    ret 0;
+}
+fun WebappClassLoaderInfo__sset_classLoader(v: i64) i64 {
+    WebappClassLoaderInfo__clinit();
+    WebappClassLoaderInfo__sv_classLoader = v;
+    ret v;
+    ret 0;
+}
+fun WebappClassLoaderInfo__clinit() i64 {
+    if ((WebappClassLoaderInfo__sinit != 0)) {
+        ret 0;
+    }
+    WebappClassLoaderInfo__sinit = 1;
+    Object__clinit();
+    WebappClassLoaderInfo__sv_classLoader = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun WebappClassLoaderInfo__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun WebappClassLoaderInfo__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    WebappClassLoaderInfo__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun WebappClassLoaderInfo__new_0() i64 {
+    WebappClassLoaderInfo__clinit();
+    var this: i64 = jnew(jcid_WebappClassLoaderInfo, jsize_WebappClassLoaderInfo);
+    WebappClassLoaderInfo__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun WebappClassLoaderInfo__s_setLoader_1__pO(p_classLoader: i64) i64 {
+    WebappClassLoaderInfo__clinit();
+    var l_classLoader: i64 = p_classLoader;
+    WebappClassLoaderInfo__sset_classLoader(l_classLoader);
+    ret 0;
+    ret 0;
+}
+fun WebappClassLoaderInfo__s_getLoader_0() i64 {
+    WebappClassLoaderInfo__clinit();
+    ret WebappClassLoaderInfo__sget_classLoader();
+    ret 0;
+    ret 0;
+}
+

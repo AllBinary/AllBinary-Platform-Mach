@@ -1,0 +1,116 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.template
+# jclass TransformTemplateFactory extends Object
+# jfield TransformTemplateFactory logUtil
+var TransformTemplateFactory__sinit: i64 = 0;
+var TransformTemplateFactory__sv_instance: i64 = 0;
+fun TransformTemplateFactory__sget_instance() i64 {
+    TransformTemplateFactory__clinit();
+    ret TransformTemplateFactory__sv_instance;
+    ret 0;
+}
+fun TransformTemplateFactory__sset_instance(v: i64) i64 {
+    TransformTemplateFactory__clinit();
+    TransformTemplateFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TransformTemplateFactory__clinit() i64 {
+    if ((TransformTemplateFactory__sinit != 0)) {
+        ret 0;
+    }
+    TransformTemplateFactory__sinit = 1;
+    Object__clinit();
+    TransformTemplateFactory__sv_instance = TransformTemplateFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun TransformTemplateFactory__initFields(this: i64) i64 {
+    TransformTemplateFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformTemplateFactory__s_getInstance_0() i64 {
+    TransformTemplateFactory__clinit();
+    ret TransformTemplateFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TransformTemplateFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformTemplateFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TransformTemplateFactory__new_0() i64 {
+    TransformTemplateFactory__clinit();
+    var this: i64 = jnew(jcid_TransformTemplateFactory, jsize_TransformTemplateFactory);
+    TransformTemplateFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TransformTemplateFactory__m_getInstance_4__pOSOO(this: i64, p_abeClientInformation: i64, p_templateName: i64, p_propertiesHashMap: i64, p_pageContext: i64) i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_templateName: i64 = p_templateName;
+    var l_propertiesHashMap: i64 = p_propertiesHashMap;
+    var l_pageContext: i64 = p_pageContext;
+    for {
+        var l_transformInfoEntity: i64 = TransformInfoEntityBuilder__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_transformInfoInterface: i64 = jm_get_3__hSOO(l_transformInfoEntity, l_templateName, l_propertiesHashMap, l_pageContext);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_a4d2c27938d2, "Failed To Get Instance\0", 22);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(TransformTemplateFactory__uget_logUtil(this), jr_concat(jr_concat(l_error, l_templateName), jr_literal(?jls_49f9964ff56e, "->TemplateFactory\0", 17)), this, jr_literal(?jls_e79e9eee0cbc, "getInstance(viewName, HashMap, PageContext)\0", 43), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_a4d2c27938d2: i64 = 0;
+var jls_49f9964ff56e: i64 = 0;
+var jls_e79e9eee0cbc: i64 = 0;
+

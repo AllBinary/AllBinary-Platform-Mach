@@ -1,0 +1,215 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log
+# jclass GuiLog extends Object
+# jfield GuiLog logFormatUtil commonStrings
+var GuiLog__sinit: i64 = 0;
+var GuiLog__sv_instance: i64 = 0;
+fun GuiLog__sget_instance() i64 {
+    GuiLog__clinit();
+    ret GuiLog__sv_instance;
+    ret 0;
+}
+fun GuiLog__sset_instance(v: i64) i64 {
+    GuiLog__clinit();
+    GuiLog__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun GuiLog__clinit() i64 {
+    if ((GuiLog__sinit != 0)) {
+        ret 0;
+    }
+    GuiLog__sinit = 1;
+    Object__clinit();
+    GuiLog__sv_instance = GuiLog__new_0();
+    ret 0;
+    ret 0;
+}
+fun GuiLog__initFields(this: i64) i64 {
+    GuiLog__uset_logFormatUtil(this, LogFormatUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GuiLog__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GuiLog__s_getInstance_0() i64 {
+    GuiLog__clinit();
+    ret GuiLog__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun GuiLog__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GuiLog__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GuiLog__new_0() i64 {
+    GuiLog__clinit();
+    var this: i64 = jnew(jcid_GuiLog, jsize_GuiLog);
+    GuiLog__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GuiLog__m_showDialog_1__pS(this: i64, p_msg: i64) i64 {
+    var l_msg: i64 = p_msg;
+    var l_error: i64 = JDialog__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = ji((jm_length_0(l_msg) * 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_x: i64 = l_size;
+    if (jt(jb((l_x > 550)))) {
+        l_x = 550;
+    }
+    jm_setLayout_1__hO(jm_getContentPane_0(l_error), GridLayout__new_2(1, 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_size > 255)))) {
+        var l_y: i64 = 550;
+        jm_setSize_2__hII(l_error, l_x, l_y);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(jm_getContentPane_0(l_error), JScrollPane__new_1(JTextArea__new_1(l_msg)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (jt(jb((l_size > 0)))) {
+        var l_y: i64 = 50;
+        jm_setSize_2__hII(l_error, l_x, l_y);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_add_1__hO(jm_getContentPane_0(l_error), JScrollPane__new_1(JLabel__new_1(l_msg)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    jm_show_0(l_error);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GuiLog__m_put_3__pSOS(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64) i64 {
+    var l_specialMessage: i64 = p_specialMessage;
+    var l_anyType: i64 = p_anyType;
+    var l_functionName: i64 = p_functionName;
+    ret jm_put_4__hSOSN(this, l_specialMessage, l_anyType, l_functionName, 0);
+    ret 0;
+    ret 0;
+}
+fun GuiLog__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) i64 {
+    var l_specialMessage: i64 = p_specialMessage;
+    var l_anyType: i64 = p_anyType;
+    var l_functionName: i64 = p_functionName;
+    var l_exception: i64 = p_exception;
+    for {
+        var l_data: i64 = jm_get_4__hSSSO(GuiLog__uget_logFormatUtil(this), l_specialMessage, jr_classNameOf(l_anyType), l_functionName, l_exception);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_showDialog_1__hS(this, l_data);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jr_println(l_data);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_data;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(GuiLog__uget_commonStrings(this)), this, jr_literal(?jls_15c34a8a3383, "put\0", 3), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret jr_literal(?jls_1cc09ca2c8d4, "Logging Error\0", 13);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GuiLog__m_put_3__pSSS(this: i64, p_specialMessage: i64, p_className: i64, p_functionName: i64) i64 {
+    var l_specialMessage: i64 = p_specialMessage;
+    var l_className: i64 = p_className;
+    var l_functionName: i64 = p_functionName;
+    ret jm_put_4__hSSSN(this, l_specialMessage, l_className, l_functionName, 0);
+    ret 0;
+    ret 0;
+}
+fun GuiLog__m_put_4__pSSSO(this: i64, p_specialMessage: i64, p_className: i64, p_functionName: i64, p_exception: i64) i64 {
+    var l_specialMessage: i64 = p_specialMessage;
+    var l_className: i64 = p_className;
+    var l_functionName: i64 = p_functionName;
+    var l_exception: i64 = p_exception;
+    for {
+        var l_data: i64 = jm_get_4__hSSSO(GuiLog__uget_logFormatUtil(this), l_specialMessage, l_className, l_functionName, l_exception);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_showDialog_1__hS(this, l_data);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jr_println(l_data);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_data;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(GuiLog__uget_commonStrings(this)), this, jr_literal(?jls_15c34a8a3383, "put\0", 3), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret jr_literal(?jls_1cc09ca2c8d4, "Logging Error\0", 13);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_15c34a8a3383: i64 = 0;
+var jls_1cc09ca2c8d4: i64 = 0;
+

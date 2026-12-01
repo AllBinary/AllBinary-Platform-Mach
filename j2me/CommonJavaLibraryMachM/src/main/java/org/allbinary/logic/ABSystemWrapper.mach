@@ -1,0 +1,87 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2026 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic
+# jclass ABSystemWrapper extends Object
+var ABSystemWrapper__sinit: i64 = 0;
+var ABSystemWrapper__sv_instance: i64 = 0;
+fun ABSystemWrapper__sget_instance() i64 {
+    ABSystemWrapper__clinit();
+    ret ABSystemWrapper__sv_instance;
+    ret 0;
+}
+fun ABSystemWrapper__sset_instance(v: i64) i64 {
+    ABSystemWrapper__clinit();
+    ABSystemWrapper__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ABSystemWrapper__clinit() i64 {
+    if ((ABSystemWrapper__sinit != 0)) {
+        ret 0;
+    }
+    ABSystemWrapper__sinit = 1;
+    Object__clinit();
+    ABSystemWrapper__sv_instance = ABSystemWrapper__new_0();
+    ret 0;
+    ret 0;
+}
+fun ABSystemWrapper__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ABSystemWrapper__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ABSystemWrapper__initFields(this);
+    ret 0;
+}
+fun ABSystemWrapper__new_0() i64 {
+    ABSystemWrapper__clinit();
+    var this: i64 = jnew(jcid_ABSystemWrapper, jsize_ABSystemWrapper);
+    ABSystemWrapper__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ABSystemWrapper__s_getInstance_0() i64 {
+    ABSystemWrapper__clinit();
+    ret ABSystemWrapper__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ABSystemWrapper__m_arraycopy_5__pOIOII(this: i64, p_src: i64, p_srcPos: i64, p_dest: i64, p_destPos: i64, p_length: i64) i64 {
+    var l_src: i64 = p_src;
+    var l_srcPos: i64 = p_srcPos;
+    var l_dest: i64 = p_dest;
+    var l_destPos: i64 = p_destPos;
+    var l_length: i64 = p_length;
+    jr_arraycopy(l_src, l_srcPos, l_dest, l_destPos, l_length);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ABSystemWrapper__m_currentTimeMillis_0(this: i64) i64 {
+    ret System__s_currentTimeMillis_0();
+    ret 0;
+    ret 0;
+}
+

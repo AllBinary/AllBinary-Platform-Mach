@@ -1,0 +1,116 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# * 
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# * 
+# * Created By: Travis Berthelot 
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security
+# jclass AbCryptUtil extends Object
+# jfield AbCryptUtil streamUtil
+var AbCryptUtil__sinit: i64 = 0;
+var AbCryptUtil__sv_instance: i64 = 0;
+fun AbCryptUtil__sget_instance() i64 {
+    AbCryptUtil__clinit();
+    ret AbCryptUtil__sv_instance;
+    ret 0;
+}
+fun AbCryptUtil__sset_instance(v: i64) i64 {
+    AbCryptUtil__clinit();
+    AbCryptUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AbCryptUtil__clinit() i64 {
+    if ((AbCryptUtil__sinit != 0)) {
+        ret 0;
+    }
+    AbCryptUtil__sinit = 1;
+    Object__clinit();
+    AbCryptUtil__sv_instance = AbCryptUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun AbCryptUtil__initFields(this: i64) i64 {
+    AbCryptUtil__uset_streamUtil(this, StreamUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbCryptUtil__s_getInstance_0() i64 {
+    AbCryptUtil__clinit();
+    ret AbCryptUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun AbCryptUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbCryptUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun AbCryptUtil__new_0() i64 {
+    AbCryptUtil__clinit();
+    var this: i64 = jnew(jcid_AbCryptUtil, jsize_AbCryptUtil);
+    AbCryptUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AbCryptUtil__m_decrypt_2__pOS(this: i64, p_inputStream: i64, p_key: i64) i64 {
+    var l_inputStream: i64 = p_inputStream;
+    var l_key: i64 = p_key;
+    var l_outputStream: i64 = 0;
+    for {
+        l_outputStream = jm_get_3__hOOA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newArray(16384));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_abCrypt: i64 = AbCrypt__new_1(jgetf_DESEDE(KeySpecFactory__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_init_1__hS(l_abCrypt, l_key);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret jm_decrypt_1__hU(l_abCrypt, jm_toByteArray_0(l_outputStream));
+        brk;
+    }
+    {
+        var jsave_N68465: i64 = jexc;
+        jexc = 0;
+        jm_close_1__hO(AbCryptUtil__uget_streamUtil(this), l_outputStream);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_close_1__hO(AbCryptUtil__uget_streamUtil(this), l_inputStream);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if ((jexc == 0)) {
+            jexc = jsave_N68465;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

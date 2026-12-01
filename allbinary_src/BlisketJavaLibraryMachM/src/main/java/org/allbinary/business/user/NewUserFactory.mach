@@ -1,0 +1,109 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user
+# jclass NewUserFactory extends Object
+var NewUserFactory__sinit: i64 = 0;
+fun NewUserFactory__clinit() i64 {
+    if ((NewUserFactory__sinit != 0)) {
+        ret 0;
+    }
+    NewUserFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun NewUserFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun NewUserFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    NewUserFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun NewUserFactory__new_0() i64 {
+    NewUserFactory__clinit();
+    var this: i64 = jnew(jcid_NewUserFactory, jsize_NewUserFactory);
+    NewUserFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun NewUserFactory__s_getInstance_0() i64 {
+    NewUserFactory__clinit();
+    ret User__new_0();
+    ret 0;
+    ret 0;
+}
+fun NewUserFactory__s_getInstance_1__pO(p_transformInfoInterface: i64) i64 {
+    NewUserFactory__clinit();
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    var l_httpTransformInfoInterface: i64 = l_transformInfoInterface;
+    var l_httpServletRequest: i64 = jm_getRequest_0(jm_getPageContext_0(l_httpTransformInfoInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_hashMap: i64 = jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_role: i64 = jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_toString_0(UserRoleData__sget_NAME()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jm_toString_0(UserRoleData__sget_NAME()), l_role);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret CreateUserFactory__s_getInstance_1__hO(l_hashMap);
+    ret 0;
+    ret 0;
+}
+fun NewUserFactory__s_getInstance_2__pOO(p_httpServletRequest: i64, p_propertiesHashMap: i64) i64 {
+    NewUserFactory__clinit();
+    var l_httpServletRequest: i64 = p_httpServletRequest;
+    var l_propertiesHashMap: i64 = p_propertiesHashMap;
+    if (jt(jb((l_propertiesHashMap != 0)))) {
+        var l_requestHashMap: i64 = jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_roleString: i64 = jm_get_1__hS(l_propertiesHashMap, jm_toString_0(UserRoleData__sget_NAME()));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_2__hSS(l_requestHashMap, jm_toString_0(UserRoleData__sget_NAME()), l_roleString);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret CreateUserFactory__s_getInstance_1__hO(l_requestHashMap);
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_ed19d3b389cf, "Null HashMap\0", 12)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_ed19d3b389cf: i64 = 0;
+

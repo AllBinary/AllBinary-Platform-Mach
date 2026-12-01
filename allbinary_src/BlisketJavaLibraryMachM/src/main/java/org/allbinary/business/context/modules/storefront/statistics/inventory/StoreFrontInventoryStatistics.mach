@@ -1,0 +1,143 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.modules.storefront.statistics.inventory
+# jclass StoreFrontInventoryStatistics extends Object implements StoreFrontInventoryStatisticsInterface
+# jfield StoreFrontInventoryStatistics totalNumberOfItems totalInventorySaleValueMoney
+var StoreFrontInventoryStatistics__sinit: i64 = 0;
+fun StoreFrontInventoryStatistics__clinit() i64 {
+    if ((StoreFrontInventoryStatistics__sinit != 0)) {
+        ret 0;
+    }
+    StoreFrontInventoryStatistics__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun StoreFrontInventoryStatistics__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun StoreFrontInventoryStatistics__init_1(this: i64, p_storeFrontInterface: i64) i64 {
+    var l_storeFrontInterface: i64 = p_storeFrontInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontInventoryStatistics__initFields(this);
+    StoreFrontInventoryStatistics__uset_totalInventorySaleValueMoney(this, Money__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_inventoryEntityInterface: i64 = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_itemVector: i64 = jm_getItems_1__hO(l_inventoryEntityInterface, l_storeFrontInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_itemVector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N69906: u1 = jtrue;
+        for {
+            if ((!jfirst_N69906)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N69906 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_itemInterface: i64 = jm_get_1__hI(l_itemVector, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_numberInStock: i64 = jm_intValue_0(Integer__s_valueOf_1__hU(jm_getNumber_0(l_itemInterface)));
+            if ((jexc != 0)) {
+                brk;
+            }
+            StoreFrontInventoryStatistics__uset_totalNumberOfItems(this, jladd(StoreFrontInventoryStatistics__uget_totalNumberOfItems(this), l_numberInStock));
+            var l_itemPriceMoney: i64 = jm_getPrice_0(l_itemInterface);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_multiply_1__hI(l_itemPriceMoney, l_numberInStock);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_add_1__hS(StoreFrontInventoryStatistics__uget_totalInventorySaleValueMoney(this), jm_toString_0(l_itemPriceMoney));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StoreFrontInventoryStatistics__new_1(p_storeFrontInterface: i64) i64 {
+    StoreFrontInventoryStatistics__clinit();
+    var this: i64 = jnew(jcid_StoreFrontInventoryStatistics, jsize_StoreFrontInventoryStatistics);
+    StoreFrontInventoryStatistics__init_1(this, p_storeFrontInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun StoreFrontInventoryStatistics__m_getNumber_0(this: i64) i64 {
+    ret Long__new_1(StoreFrontInventoryStatistics__uget_totalNumberOfItems(this));
+    ret 0;
+    ret 0;
+}
+fun StoreFrontInventoryStatistics__m_getTotal_0(this: i64) i64 {
+    ret StoreFrontInventoryStatistics__uget_totalInventorySaleValueMoney(this);
+    ret 0;
+    ret 0;
+}
+fun StoreFrontInventoryStatistics__m_toHashMap_0(this: i64) i64 {
+    var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_NUMBEROFITEMS(StoreFrontInventoryStatisticsData__s_getInstance_0()), jm_toString_0(jm_getNumber_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_TOTALVALUE(StoreFrontInventoryStatisticsData__s_getInstance_0()), jm_toString_0(jm_getTotal_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_hashMap;
+    ret 0;
+    ret 0;
+}
+fun StoreFrontInventoryStatistics__m_toVector_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun StoreFrontInventoryStatistics__m_getKey_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+

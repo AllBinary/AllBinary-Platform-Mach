@@ -1,0 +1,104 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2026 AllBinary
+# *
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# *
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# *
+# * Created By: Travis Berthelot
+# * 
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary
+# jclass MIDPUtil extends Object
+var MIDPUtil__sinit: i64 = 0;
+var MIDPUtil__sv_instance: i64 = 0;
+fun MIDPUtil__sget_instance() i64 {
+    MIDPUtil__clinit();
+    ret MIDPUtil__sv_instance;
+    ret 0;
+}
+fun MIDPUtil__sset_instance(v: i64) i64 {
+    MIDPUtil__clinit();
+    MIDPUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun MIDPUtil__clinit() i64 {
+    if ((MIDPUtil__sinit != 0)) {
+        ret 0;
+    }
+    MIDPUtil__sinit = 1;
+    Object__clinit();
+    MIDPUtil__sv_instance = MIDPUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun MIDPUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MIDPUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret MIDPUtil__initFields(this);
+    ret 0;
+}
+fun MIDPUtil__new_0() i64 {
+    MIDPUtil__clinit();
+    var this: i64 = jnew(jcid_MIDPUtil, jsize_MIDPUtil);
+    MIDPUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MIDPUtil__s_getInstance_0() i64 {
+    MIDPUtil__clinit();
+    ret MIDPUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun MIDPUtil__m_createImageWH_2__pII(this: i64, p_width: i64, p_height: i64) i64 {
+    var l_width: i64 = p_width;
+    var l_height: i64 = p_height;
+    ret Image__s_createImageWH_2(l_width, l_height);
+    ret 0;
+    ret 0;
+}
+fun MIDPUtil__m_createImageFromByteArray_3__pAII(this: i64, p_imageData: i64, p_imageOffset: i64, p_imageLength: i64) i64 {
+    var l_imageData: i64 = p_imageData;
+    var l_imageOffset: i64 = p_imageOffset;
+    var l_imageLength: i64 = p_imageLength;
+    ret Image__s_createImageFromByteArray_3(l_imageData, l_imageOffset, l_imageLength);
+    ret 0;
+    ret 0;
+}
+fun MIDPUtil__m_createImageFromInputStream_1__pO(this: i64, p_inputStream: i64) i64 {
+    var l_inputStream: i64 = p_inputStream;
+    ret Image__s_createImageFromInputStream_1(l_inputStream);
+    ret 0;
+    ret 0;
+}
+fun MIDPUtil__m_createPlayerFromInputStream_2__pOS(this: i64, p_inputStream: i64, p_type: i64) i64 {
+    var l_inputStream: i64 = p_inputStream;
+    var l_type: i64 = p_type;
+    ret Manager__s_createPlayerFromInputStream_2(l_inputStream, l_type);
+    ret 0;
+    ret 0;
+}
+fun MIDPUtil__m_appendItem_2__pOO(this: i64, p_form: i64, p_item: i64) i64 {
+    var l_form: i64 = p_form;
+    var l_item: i64 = p_item;
+    ret jm_appendItem_1(l_form, l_item);
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,98 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.modules.storefronts
+# jclass BasicStoreFrontsEntity extends InitSql
+# jfield BasicStoreFrontsEntity logUtil tableName
+var BasicStoreFrontsEntity__sinit: i64 = 0;
+fun BasicStoreFrontsEntity__clinit() i64 {
+    if ((BasicStoreFrontsEntity__sinit != 0)) {
+        ret 0;
+    }
+    BasicStoreFrontsEntity__sinit = 1;
+    InitSql__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicStoreFrontsEntity__initFields(this: i64) i64 {
+    BasicStoreFrontsEntity__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicStoreFrontsEntity__uset_tableName(this, jr_literal(?jls_e3af26646cfa, "storefronts\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicStoreFrontsEntity__init_0(this: i64) i64 {
+    InitSql__init_1(this, UserDbInitInfo__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicStoreFrontsEntity__initFields(this);
+    jm_setTable_1__hS(this, BasicStoreFrontsEntity__uget_tableName(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicStoreFrontsEntity__new_0() i64 {
+    BasicStoreFrontsEntity__clinit();
+    var this: i64 = jnew(jcid_BasicStoreFrontsEntity, jsize_BasicStoreFrontsEntity);
+    BasicStoreFrontsEntity__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicStoreFrontsEntity__m_getStoreFrontInterface_1__pS(this: i64, p_name: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_keysAndValues: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_keysAndValues, jgetf_NAME(StoreFrontData__s_getInstance_0()), l_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_storeHashMap: i64 = InitSql__m_getRow_1__hO(this, l_keysAndValues);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_storeHashMap == 0)))) {
+        jthrow(Exception__new_1(jr_concat(jr_literal(?jls_08de400de20b, "No Such Store: \0", 15), l_name)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(BasicStoreFrontsEntity__uget_logUtil(this), jr_concat(jr_literal(?jls_4d6ff23b691a, "StoreFront: \0", 12), jm_toString_0(l_storeHashMap)), this, jr_literal(?jls_924c056d3f3b, "getStore()\0", 10));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret BasicStoreFront__new_1(l_storeHashMap);
+    ret 0;
+    ret 0;
+}
+var jls_e3af26646cfa: i64 = 0;
+var jls_08de400de20b: i64 = 0;
+var jls_4d6ff23b691a: i64 = 0;
+var jls_924c056d3f3b: i64 = 0;
+

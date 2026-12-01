@@ -1,0 +1,894 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.item
+# jclass BasicItem extends Object implements ItemInterface
+# jfield BasicItem logUtil commonStrings basicItemData itemId number inBaskets weight enabled newOrUsed summary distributor idUsedByDistributor producedBy productionDate startProductionDate description keywords category type smallImage mediumImage largeImage price comment customs downloads groups options permissions specials downloadable timeEntered lastModified
+var BasicItem__sinit: i64 = 0;
+fun BasicItem__clinit() i64 {
+    if ((BasicItem__sinit != 0)) {
+        ret 0;
+    }
+    BasicItem__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicItem__initFields(this: i64) i64 {
+    BasicItem__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_basicItemData(this, BasicItemData__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicItem__init_1(this: i64, p_itemHashMap: i64) i64 {
+    var l_itemHashMap: i64 = p_itemHashMap;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__initFields(this);
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_literal(?jls_0ee43ef595a2, "Constructor(HashMap)\0", 20));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    BasicItem__uset_itemId(this, jm_get_1__hS(l_itemHashMap, jgetf_ID(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_number(this, jm_get_1__hS(l_itemHashMap, jgetf_NUMBER(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_inBaskets(this, jm_get_1__hS(l_itemHashMap, jgetf_INBASKETS(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_weight(this, jm_get_1__hS(l_itemHashMap, jgetf_WEIGHT(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_enabled(this, jm_get_1__hS(l_itemHashMap, jgetf_ENABLE(EntryData__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_newOrUsed(this, jm_get_1__hS(l_itemHashMap, jgetf_NEWORUSED(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_summary(this, jm_get_1__hS(l_itemHashMap, jgetf_SUMMARY(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_distributor(this, jm_get_1__hS(l_itemHashMap, jgetf_DISTRIBUTOR(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_idUsedByDistributor(this, jm_get_1__hS(l_itemHashMap, jgetf_IDUSEDBYDISTRIBUTOR(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_producedBy(this, jm_get_1__hS(l_itemHashMap, jgetf_PRODUCEDBY(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_productionDate(this, jm_get_1__hS(l_itemHashMap, jgetf_PRODUCTIONDATE(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_startProductionDate(this, jm_get_1__hS(l_itemHashMap, jgetf_STARTPRODUCTIONDATE(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_description(this, jm_get_1__hS(l_itemHashMap, jgetf_DESCRIPTION(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_keywords(this, jm_get_1__hS(l_itemHashMap, jgetf_KEYWORDS(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_category(this, jm_get_1__hU(l_itemHashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_type(this, jm_get_1__hS(l_itemHashMap, jgetf_TYPE(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_smallImage(this, jm_get_1__hS(l_itemHashMap, jgetf_SMALLIMAGE(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_mediumImage(this, jm_get_1__hS(l_itemHashMap, jgetf_MEDIUMIMAGE(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_largeImage(this, jm_get_1__hS(l_itemHashMap, jgetf_LARGEIMAGE(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_timeEntered(this, jm_get_1__hS(l_itemHashMap, jgetf_TIMECREATED(EntryData__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_lastModified(this, jm_get_1__hS(l_itemHashMap, jgetf_LASTMODIFIED(EntryData__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_price(this, Money__new_1(jm_get_1__hS(l_itemHashMap, jgetf_PRICE(BasicItem__uget_basicItemData(this)))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_comment(this, jm_get_1__hS(l_itemHashMap, jgetf_COMMENT(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_customs(this, jm_get_1__hS(l_itemHashMap, jgetf_CUSTOMS(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setDownloads_1__hO(this, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_groups(this, jm_get_1__hS(l_itemHashMap, jgetf_GROUPS(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_options(this, jm_get_1__hS(l_itemHashMap, jgetf_OPTIONS(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_permissions(this, jm_get_1__hS(l_itemHashMap, jgetf_PERMISSIONS(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_specials(this, jm_get_1__hS(l_itemHashMap, jgetf_SPECIALS(BasicItem__uget_basicItemData(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicItem__new_1(p_itemHashMap: i64) i64 {
+    BasicItem__clinit();
+    var this: i64 = jnew(jcid_BasicItem, jsize_BasicItem);
+    BasicItem__init_1(this, p_itemHashMap);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicItem__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__initFields(this);
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicItem__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_EMPTY: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_itemId(this, jm_getNext_0(ProductIdGenerator__new_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_number(this, jgetf_ZERO(CommonPhoneStrings__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_inBaskets(this, l_EMPTY);
+    BasicItem__uset_weight(this, l_EMPTY);
+    BasicItem__uset_enabled(this, l_EMPTY);
+    BasicItem__uset_newOrUsed(this, l_EMPTY);
+    BasicItem__uset_summary(this, l_EMPTY);
+    BasicItem__uset_distributor(this, l_EMPTY);
+    BasicItem__uset_idUsedByDistributor(this, l_EMPTY);
+    BasicItem__uset_producedBy(this, l_EMPTY);
+    BasicItem__uset_productionDate(this, l_EMPTY);
+    BasicItem__uset_startProductionDate(this, l_EMPTY);
+    BasicItem__uset_description(this, l_EMPTY);
+    BasicItem__uset_keywords(this, l_EMPTY);
+    BasicItem__uset_category(this, l_EMPTY);
+    BasicItem__uset_type(this, l_EMPTY);
+    BasicItem__uset_smallImage(this, l_EMPTY);
+    BasicItem__uset_mediumImage(this, l_EMPTY);
+    BasicItem__uset_largeImage(this, l_EMPTY);
+    BasicItem__uset_timeEntered(this, l_EMPTY);
+    BasicItem__uset_lastModified(this, l_EMPTY);
+    BasicItem__uset_price(this, Money__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_comment(this, l_EMPTY);
+    BasicItem__uset_customs(this, l_EMPTY);
+    jm_setDownloads_1__hS(this, l_EMPTY);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicItem__uset_groups(this, l_EMPTY);
+    BasicItem__uset_options(this, l_EMPTY);
+    BasicItem__uset_permissions(this, l_EMPTY);
+    BasicItem__uset_specials(this, l_EMPTY);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__new_0() i64 {
+    BasicItem__clinit();
+    var this: i64 = jnew(jcid_BasicItem, jsize_BasicItem);
+    BasicItem__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicItem__m_setId_1__pS(this: i64, p_itemId: i64) i64 {
+    var l_itemId: i64 = p_itemId;
+    BasicItem__uset_itemId(this, l_itemId);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setNumber_1__pS(this: i64, p_number: i64) i64 {
+    var l_number: i64 = p_number;
+    BasicItem__uset_number(this, l_number);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setInBaskets_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_inBaskets(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setWeight_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_weight(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setNewOrUsed_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_newOrUsed(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setSummary_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_summary(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setDistributor_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_distributor(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setIdUsedByDistributor_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_idUsedByDistributor(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setProducedBy_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_producedBy(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setProductionDate_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_productionDate(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setStartProductionDate_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_startProductionDate(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setDescription_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_description(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setKeywords_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_keywords(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setCategory_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_category(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setType_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_type(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setSmallImage_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_smallImage(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setMediumImage_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_mediumImage(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setLargeImage_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_largeImage(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setTimeEntered_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_timeEntered(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setLastModified_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_lastModified(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setPrice_1__pO(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_price(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setComment_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_comment(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setCustoms_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_customs(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setDownloads_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_downloads(this, l_value);
+    if (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), BasicItem__uget_downloads(this))))) {
+        var l_downloadInteger: i64 = Integer__s_valueOfString_1(BasicItem__uget_downloads(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jb((jm_intValue_0(l_downloadInteger) != 0)))) {
+            jm_setDownloadable_1__hZ(this, 1);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setGroups_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_groups(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setOptions_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_options(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setPermissions_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_permissions(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setSpecials_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_specials(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setEnabled_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    BasicItem__uset_enabled(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getId_0(this: i64) i64 {
+    ret BasicItem__uget_itemId(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getNumber_0(this: i64) i64 {
+    ret BasicItem__uget_number(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getInBaskets_0(this: i64) i64 {
+    ret BasicItem__uget_inBaskets(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getWeight_0(this: i64) i64 {
+    ret BasicItem__uget_weight(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getNewOrUsed_0(this: i64) i64 {
+    ret BasicItem__uget_newOrUsed(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getSummary_0(this: i64) i64 {
+    ret BasicItem__uget_summary(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getDistributor_0(this: i64) i64 {
+    ret BasicItem__uget_distributor(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getIdUsedByDistributor_0(this: i64) i64 {
+    ret BasicItem__uget_idUsedByDistributor(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getProducedBy_0(this: i64) i64 {
+    ret BasicItem__uget_producedBy(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getProductionDate_0(this: i64) i64 {
+    ret BasicItem__uget_productionDate(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getStartProductionDate_0(this: i64) i64 {
+    ret BasicItem__uget_startProductionDate(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getDescription_0(this: i64) i64 {
+    ret BasicItem__uget_description(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getKeywords_0(this: i64) i64 {
+    ret BasicItem__uget_keywords(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getCategory_0(this: i64) i64 {
+    ret BasicItem__uget_category(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getType_0(this: i64) i64 {
+    ret BasicItem__uget_type(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getSmallImage_0(this: i64) i64 {
+    ret BasicItem__uget_smallImage(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getMediumImage_0(this: i64) i64 {
+    ret BasicItem__uget_mediumImage(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getLargeImage_0(this: i64) i64 {
+    ret BasicItem__uget_largeImage(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getTimeEntered_0(this: i64) i64 {
+    ret BasicItem__uget_timeEntered(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getLastModified_0(this: i64) i64 {
+    ret BasicItem__uget_lastModified(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getPrice_0(this: i64) i64 {
+    ret BasicItem__uget_price(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getComment_0(this: i64) i64 {
+    ret BasicItem__uget_comment(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getCustoms_0(this: i64) i64 {
+    ret BasicItem__uget_customs(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getDownloads_0(this: i64) i64 {
+    ret BasicItem__uget_downloads(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getGroups_0(this: i64) i64 {
+    ret BasicItem__uget_groups(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getOptions_0(this: i64) i64 {
+    ret BasicItem__uget_options(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getPermissions_0(this: i64) i64 {
+    ret BasicItem__uget_permissions(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getSpecials_0(this: i64) i64 {
+    ret BasicItem__uget_specials(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_setDownloadable_1__pZ(this: i64, p_downloadable: i64) i64 {
+    var l_downloadable: i64 = p_downloadable;
+    BasicItem__uset_downloadable(this, l_downloadable);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_isDownloadable_0(this: i64) i64 {
+    ret BasicItem__uget_downloadable(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getEnabled_0(this: i64) i64 {
+    ret BasicItem__uget_enabled(this);
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getTotal_0(this: i64) i64 {
+    var l_itemTotal: i64 = Money__new_1(BasicItem__uget_price(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_multiply_1__hI(l_itemTotal, jm_intValue_0(Integer__new_1(BasicItem__uget_number(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_itemTotal;
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_toHashMap_0(this: i64) i64 {
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_literal(?jls_0400ecc87807, "toHashMap\0", 9));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_ID(BasicItem__uget_basicItemData(this)), BasicItem__uget_itemId(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_NUMBER(BasicItem__uget_basicItemData(this)), BasicItem__uget_number(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_INBASKETS(BasicItem__uget_basicItemData(this)), BasicItem__uget_inBaskets(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_WEIGHT(BasicItem__uget_basicItemData(this)), BasicItem__uget_weight(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_ENABLE(EntryData__s_getInstance_0()), BasicItem__uget_enabled(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_NEWORUSED(BasicItem__uget_basicItemData(this)), BasicItem__uget_newOrUsed(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_SUMMARY(BasicItem__uget_basicItemData(this)), BasicItem__uget_summary(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_DISTRIBUTOR(BasicItem__uget_basicItemData(this)), BasicItem__uget_distributor(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_IDUSEDBYDISTRIBUTOR(BasicItem__uget_basicItemData(this)), BasicItem__uget_idUsedByDistributor(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_PRODUCEDBY(BasicItem__uget_basicItemData(this)), BasicItem__uget_producedBy(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_PRODUCTIONDATE(BasicItem__uget_basicItemData(this)), BasicItem__uget_productionDate(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_STARTPRODUCTIONDATE(BasicItem__uget_basicItemData(this)), BasicItem__uget_startProductionDate(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_DESCRIPTION(BasicItem__uget_basicItemData(this)), BasicItem__uget_description(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_KEYWORDS(BasicItem__uget_basicItemData(this)), BasicItem__uget_keywords(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hUS(l_hashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this)), BasicItem__uget_category(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_TYPE(BasicItem__uget_basicItemData(this)), BasicItem__uget_type(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_SMALLIMAGE(BasicItem__uget_basicItemData(this)), BasicItem__uget_smallImage(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_MEDIUMIMAGE(BasicItem__uget_basicItemData(this)), BasicItem__uget_mediumImage(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_LARGEIMAGE(BasicItem__uget_basicItemData(this)), BasicItem__uget_largeImage(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_calendar: i64 = Calendar__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_time: i64 = jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_time);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_PRICE(BasicItem__uget_basicItemData(this)), jm_toString_0(BasicItem__uget_price(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_COMMENT(BasicItem__uget_basicItemData(this)), BasicItem__uget_comment(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_CUSTOMS(BasicItem__uget_basicItemData(this)), BasicItem__uget_customs(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSO(l_hashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this)), jm_getDownloads_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_GROUPS(BasicItem__uget_basicItemData(this)), BasicItem__uget_groups(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_OPTIONS(BasicItem__uget_basicItemData(this)), BasicItem__uget_options(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_PERMISSIONS(BasicItem__uget_basicItemData(this)), BasicItem__uget_permissions(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_SPECIALS(BasicItem__uget_basicItemData(this)), BasicItem__uget_specials(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_hashMap;
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_toVector_0(this: i64) i64 {
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_literal(?jls_9f7913ebf666, "toVector\0", 8));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_values: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_itemId(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_number(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_inBaskets(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_weight(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_enabled(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_newOrUsed(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_summary(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_distributor(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_idUsedByDistributor(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_producedBy(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_productionDate(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_startProductionDate(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_description(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_keywords(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_category(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_type(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hO(l_values, jm_getSmallImage_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hO(l_values, jm_getMediumImage_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hO(l_values, jm_getLargeImage_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_calendar: i64 = Calendar__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_time: i64 = jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, l_time);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, l_time);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, jm_toString_0(BasicItem__uget_price(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_comment(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_customs(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hO(l_values, jm_getDownloads_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_groups(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_options(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_permissions(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_values, BasicItem__uget_specials(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_values;
+    ret 0;
+    ret 0;
+}
+fun BasicItem__m_getKey_0(this: i64) i64 {
+    ret jm_getId_0(this);
+    ret 0;
+    ret 0;
+}
+var jls_0ee43ef595a2: i64 = 0;
+var jls_0400ecc87807: i64 = 0;
+var jls_9f7913ebf666: i64 = 0;
+

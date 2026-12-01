@@ -1,0 +1,395 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tree.dom
+# jclass ModDomHelper extends Object
+var ModDomHelper__sinit: i64 = 0;
+fun ModDomHelper__clinit() i64 {
+    if ((ModDomHelper__sinit != 0)) {
+        ret 0;
+    }
+    ModDomHelper__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ModDomHelper__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__new_0() i64 {
+    ModDomHelper__clinit();
+    var this: i64 = jnew(jcid_ModDomHelper, jsize_ModDomHelper);
+    ModDomHelper__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ModDomHelper__s_createTextNode_3__pOSS(p_document: i64, p_name: i64, p_text: i64) i64 {
+    ModDomHelper__clinit();
+    var l_document: i64 = p_document;
+    var l_name: i64 = p_name;
+    var l_text: i64 = p_text;
+    var l_newValueNode: i64 = jm_createElement_1__hS(l_document, l_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_newValueTextNode: i64 = jm_createTextNode_1__hS(l_document, l_text);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hO(l_newValueNode, l_newValueTextNode);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_newValueNode;
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__s_createValueNode_2__pOS(p_document: i64, p_text: i64) i64 {
+    ModDomHelper__clinit();
+    var l_document: i64 = p_document;
+    var l_text: i64 = p_text;
+    ret ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_VALUE(), l_text);
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__s_createNameNode_2__pOS(p_document: i64, p_text: i64) i64 {
+    ModDomHelper__clinit();
+    var l_document: i64 = p_document;
+    var l_text: i64 = p_text;
+    ret ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_NAME(), l_text);
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__s_createIndexNode_2__pOI(p_document: i64, p_index: i64) i64 {
+    ModDomHelper__clinit();
+    var l_document: i64 = p_document;
+    var l_index: i64 = p_index;
+    ret ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_INDEX(), jm_toString_0(Integer__new_1(l_index)));
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__s_createNameValueNodes_4__pOSSS(p_document: i64, p_elementName: i64, p_nameText: i64, p_valueText: i64) i64 {
+    ModDomHelper__clinit();
+    var l_document: i64 = p_document;
+    var l_elementName: i64 = p_elementName;
+    var l_nameText: i64 = p_nameText;
+    var l_valueText: i64 = p_valueText;
+    var l_newNode: i64 = jm_createElement_1__hS(l_document, l_elementName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createNameNode_2__hOS(l_document, l_nameText));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createValueNode_2__hOS(l_document, l_valueText));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_newNode;
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__s_createNameValueNodes_3__pOSS(p_document: i64, p_elementNameAndNameText: i64, p_valueText: i64) i64 {
+    ModDomHelper__clinit();
+    var l_document: i64 = p_document;
+    var l_elementNameAndNameText: i64 = p_elementNameAndNameText;
+    var l_valueText: i64 = p_valueText;
+    var l_newNode: i64 = ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, l_elementNameAndNameText, l_elementNameAndNameText, l_valueText);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_newNode;
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__s_createNameValueIndexNodes_4__pOSIS(p_document: i64, p_elementNameAndNameText: i64, p_index: i64, p_valueText: i64) i64 {
+    ModDomHelper__clinit();
+    var l_document: i64 = p_document;
+    var l_elementNameAndNameText: i64 = p_elementNameAndNameText;
+    var l_index: i64 = p_index;
+    var l_valueText: i64 = p_valueText;
+    var l_newNode: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_elementNameAndNameText, l_valueText);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createIndexNode_2__hOI(l_document, l_index));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_newNode;
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__s_createNameValueNodes_3__pOSO(p_document: i64, p_rootNode: i64, p_hashMap: i64) i64 {
+    ModDomHelper__clinit();
+    var l_document: i64 = p_document;
+    var l_rootNode: i64 = p_rootNode;
+    var l_hashMap: i64 = p_hashMap;
+    var l_node: i64 = jm_createElement_1__hS(l_document, l_rootNode);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ModDomHelper__s_createNameValueNodes_3__hOOO(l_document, l_node, l_hashMap);
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__s_createNameValueNodes_3__pOOO(p_document: i64, p_node: i64, p_hashMap: i64) i64 {
+    ModDomHelper__clinit();
+    var l_document: i64 = p_document;
+    var l_node: i64 = p_node;
+    var l_hashMap: i64 = p_hashMap;
+    var l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_keySet: i64 = jm_keySet_0(l_hashMap);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_keyArray: i64 = jm_toArray_0(l_keySet);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jr_alen(l_keyArray);
+    {
+        var l_i: i64 = 0;
+        var jfirst_N69600: u1 = jtrue;
+        for {
+            if ((!jfirst_N69600)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N69600 = jfalse;
+            if ((!jt(jb((l_i < l_size))))) {
+                brk;
+            }
+            var l_objectKey: i64 = jr_aget(l_keyArray, l_i);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_name: i64 = l_objectKey;
+            var l_anyType: i64 = jm_get_1__hO(l_hashMap, l_objectKey);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_anyType == 0)))) {
+                var l_value: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or (jt(jb(jisa(jclass(l_anyType), jcid_String)))) {
+                var l_value: i64 = jm_getNonNull_1__hO(l_stringUtil, l_anyType);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or (jt(jb(jisa(jclass(l_anyType), jcid_HashMap)))) {
+                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, l_name, l_hashMap));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or {
+                jthrow(Exception__new_1(jr_concat(jr_literal(?jls_32ae2353b7be, "HashMap value is the wrong instance and is: \0", 44), ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_node;
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__s_createNameValueNodes_4__pOSSO(p_document: i64, p_rootNodeName: i64, p_duplicateNodeName: i64, p_valueVector: i64) i64 {
+    ModDomHelper__clinit();
+    var l_document: i64 = p_document;
+    var l_rootNodeName: i64 = p_rootNodeName;
+    var l_duplicateNodeName: i64 = p_duplicateNodeName;
+    var l_valueVector: i64 = p_valueVector;
+    var l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_node: i64 = jm_createElement_1__hS(l_document, l_rootNodeName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_valueVector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_i: i64 = 0;
+        var jfirst_N70579: u1 = jtrue;
+        for {
+            if ((!jfirst_N70579)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N70579 = jfalse;
+            if ((!jt(jb((l_i < l_size))))) {
+                brk;
+            }
+            var l_value: i64 = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hI(l_valueVector, l_i));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_duplicateNodeName, l_value));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_node;
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__s_createNameValueIndexNodes_4__pOSSO(p_document: i64, p_rootNodeName: i64, p_duplicateNodeName: i64, p_valueVector: i64) i64 {
+    ModDomHelper__clinit();
+    var l_document: i64 = p_document;
+    var l_rootNodeName: i64 = p_rootNodeName;
+    var l_duplicateNodeName: i64 = p_duplicateNodeName;
+    var l_valueVector: i64 = p_valueVector;
+    var l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_node: i64 = jm_createElement_1__hS(l_document, l_rootNodeName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_valueVector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N71072: u1 = jtrue;
+        for {
+            if ((!jfirst_N71072)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N71072 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_value: i64 = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hI(l_valueVector, l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS(l_document, l_duplicateNodeName, l_index, l_value));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_node;
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__s_createNodeWithValueNodes_3__pOSO(p_document: i64, p_rootNode: i64, p_hashMap: i64) i64 {
+    ModDomHelper__clinit();
+    var l_document: i64 = p_document;
+    var l_rootNode: i64 = p_rootNode;
+    var l_hashMap: i64 = p_hashMap;
+    var l_node: i64 = jm_createElement_1__hS(l_document, l_rootNode);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ModDomHelper__s_createNodeWithValueNodes_3__hOOO(l_document, l_node, l_hashMap);
+    ret 0;
+    ret 0;
+}
+fun ModDomHelper__s_createNodeWithValueNodes_3__pOOO(p_document: i64, p_node: i64, p_hashMap: i64) i64 {
+    ModDomHelper__clinit();
+    var l_document: i64 = p_document;
+    var l_node: i64 = p_node;
+    var l_hashMap: i64 = p_hashMap;
+    var l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_keySet: i64 = jm_keySet_0(l_hashMap);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_keyArray: i64 = jm_toArray_0(l_keySet);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jr_alen(l_keyArray);
+    {
+        var l_i: i64 = 0;
+        var jfirst_N71810: u1 = jtrue;
+        for {
+            if ((!jfirst_N71810)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N71810 = jfalse;
+            if ((!jt(jb((l_i < l_size))))) {
+                brk;
+            }
+            var l_name: i64 = jr_aget(l_keyArray, l_i);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_anyType: i64 = jm_get_1__hS(l_hashMap, l_name);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_value: i64 = jm_getNonNull_1__hO(l_stringUtil, l_anyType);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createTextNode_3__hOSS(l_document, l_name, l_value));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_node;
+    ret 0;
+    ret 0;
+}
+var jls_32ae2353b7be: i64 = 0;
+

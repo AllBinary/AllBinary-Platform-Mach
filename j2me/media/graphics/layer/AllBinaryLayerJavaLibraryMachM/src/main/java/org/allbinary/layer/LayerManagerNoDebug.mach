@@ -1,0 +1,69 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# * 
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.layer
+# jclass LayerManagerNoDebug extends LayerManagerLoggingBase
+var LayerManagerNoDebug__sinit: i64 = 0;
+var LayerManagerNoDebug__sv_instance: i64 = 0;
+fun LayerManagerNoDebug__sget_instance() i64 {
+    LayerManagerNoDebug__clinit();
+    ret LayerManagerNoDebug__sv_instance;
+    ret 0;
+}
+fun LayerManagerNoDebug__sset_instance(v: i64) i64 {
+    LayerManagerNoDebug__clinit();
+    LayerManagerNoDebug__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun LayerManagerNoDebug__clinit() i64 {
+    if ((LayerManagerNoDebug__sinit != 0)) {
+        ret 0;
+    }
+    LayerManagerNoDebug__sinit = 1;
+    LayerManagerLoggingBase__clinit();
+    LayerManagerNoDebug__sv_instance = LayerManagerNoDebug__new_0();
+    ret 0;
+    ret 0;
+}
+fun LayerManagerNoDebug__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun LayerManagerNoDebug__init_0(this: i64) i64 {
+    LayerManagerLoggingBase__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret LayerManagerNoDebug__initFields(this);
+    ret 0;
+}
+fun LayerManagerNoDebug__new_0() i64 {
+    LayerManagerNoDebug__clinit();
+    var this: i64 = jnew(jcid_LayerManagerNoDebug, jsize_LayerManagerNoDebug);
+    LayerManagerNoDebug__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LayerManagerNoDebug__s_getInstance_0() i64 {
+    LayerManagerNoDebug__clinit();
+    ret LayerManagerNoDebug__sget_instance();
+    ret 0;
+    ret 0;
+}
+

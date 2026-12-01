@@ -1,0 +1,92 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass FileUnamedUtil extends Object
+# jfield FileUnamedUtil commonSeps
+var FileUnamedUtil__sinit: i64 = 0;
+var FileUnamedUtil__sv_instance: i64 = 0;
+fun FileUnamedUtil__sget_instance() i64 {
+    FileUnamedUtil__clinit();
+    ret FileUnamedUtil__sv_instance;
+    ret 0;
+}
+fun FileUnamedUtil__sset_instance(v: i64) i64 {
+    FileUnamedUtil__clinit();
+    FileUnamedUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun FileUnamedUtil__clinit() i64 {
+    if ((FileUnamedUtil__sinit != 0)) {
+        ret 0;
+    }
+    FileUnamedUtil__sinit = 1;
+    Object__clinit();
+    FileUnamedUtil__sv_instance = FileUnamedUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun FileUnamedUtil__initFields(this: i64) i64 {
+    FileUnamedUtil__uset_commonSeps(this, CommonSeps__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun FileUnamedUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret FileUnamedUtil__initFields(this);
+    ret 0;
+}
+fun FileUnamedUtil__new_0() i64 {
+    FileUnamedUtil__clinit();
+    var this: i64 = jnew(jcid_FileUnamedUtil, jsize_FileUnamedUtil);
+    FileUnamedUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun FileUnamedUtil__s_getInstance_0() i64 {
+    FileUnamedUtil__clinit();
+    ret FileUnamedUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun FileUnamedUtil__m_process_1__pS(this: i64, p_string: i64) i64 {
+    var l_string: i64 = p_string;
+    var l_simplifiedString: i64 = jm_toLowerCase_0(l_string);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    l_simplifiedString = jm_replace_2__hSS(l_simplifiedString, jgetf_SPACE(FileUnamedUtil__uget_commonSeps(this)), jgetf_UNDERSCORE(FileUnamedUtil__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    l_simplifiedString = jm_replace_2__hSS(l_simplifiedString, jgetf_DASH(FileUnamedUtil__uget_commonSeps(this)), jgetf_UNDERSCORE(FileUnamedUtil__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_simplifiedString;
+    ret 0;
+    ret 0;
+}
+

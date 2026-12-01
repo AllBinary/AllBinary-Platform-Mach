@@ -1,0 +1,142 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.user
+# jclass UsersValidationView extends UsersView implements ValidationComponentInterface
+# jfield UsersValidationView logUtil
+var UsersValidationView__sinit: i64 = 0;
+fun UsersValidationView__clinit() i64 {
+    if ((UsersValidationView__sinit != 0)) {
+        ret 0;
+    }
+    UsersValidationView__sinit = 1;
+    UsersView__clinit();
+    ret 0;
+    ret 0;
+}
+fun UsersValidationView__initFields(this: i64) i64 {
+    UsersValidationView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UsersValidationView__init_1(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    UsersView__init_1(this, l_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UsersValidationView__initFields(this);
+    var l_httpTransformInfoInterface: i64 = jm_getTransformInfoInterface_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_role: i64 = jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_toString_0(UserRoleData__sget_NAME()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_userRole: i64 = UserRoleB__s_getRole_1__hS(l_role);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UsersValidationView__uset_userVector(this, jm_getUsersWithRole_1__hO(UserEntityFactory__s_getInstance_0(), l_userRole));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UsersValidationView__new_1(p_transformInfoInterface: i64) i64 {
+    UsersValidationView__clinit();
+    var this: i64 = jnew(jcid_UsersValidationView, jsize_UsersValidationView);
+    UsersValidationView__init_1(this, p_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UsersValidationView__m_isValid_0(this: i64) i64 {
+    for {
+        if (jt(jb((jm_size_0(UsersValidationView__uget_userVector(this)) > 0)))) {
+            ret 1;
+        } or {
+            ret 0;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UsersValidationView__uget_logUtil(this), jr_literal(?jls_117174a4cbfa, "Failed to validate\0", 18), this, jgetf_IS_VALID(UsersValidationView__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UsersValidationView__m_validationInfo_0(this: i64) i64 {
+    for {
+        ret jr_literal(?jls_963b6674363a, "No Users\0", 8);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UsersValidationView__uget_logUtil(this), jr_literal(?jls_294a13797aa9, "Failed to generate validation error info\0", 40), this, jr_literal(?jls_8f49f401fdce, "validationInfo()\0", 16), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret jr_literal(?jls_5e0c6e5a92db, "Error Getting Validation Info\0", 29);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UsersValidationView__m_toValidationInfoDoc_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun UsersValidationView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun UsersValidationView__m_getTransformInfoInterface_0(this: i64) i64 {
+    ret UsersView__m_getTransformInfoInterface_0(this);
+    ret 0;
+    ret 0;
+}
+var jls_117174a4cbfa: i64 = 0;
+var jls_963b6674363a: i64 = 0;
+var jls_294a13797aa9: i64 = 0;
+var jls_8f49f401fdce: i64 = 0;
+var jls_5e0c6e5a92db: i64 = 0;
+

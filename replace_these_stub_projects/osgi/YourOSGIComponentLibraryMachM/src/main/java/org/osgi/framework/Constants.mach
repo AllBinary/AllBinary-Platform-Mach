@@ -1,0 +1,26 @@
+# Generated Code Do Not Modify
+# jpackage org.osgi.framework
+# jinterface Constants
+var Constants__sinit: i64 = 0;
+var Constants__sv_BUNDLE_SYMBOLICNAME: i64 = 0;
+fun Constants__sget_BUNDLE_SYMBOLICNAME() i64 {
+    Constants__clinit();
+    ret Constants__sv_BUNDLE_SYMBOLICNAME;
+    ret 0;
+}
+fun Constants__sset_BUNDLE_SYMBOLICNAME(v: i64) i64 {
+    Constants__clinit();
+    Constants__sv_BUNDLE_SYMBOLICNAME = v;
+    ret v;
+    ret 0;
+}
+fun Constants__clinit() i64 {
+    if ((Constants__sinit != 0)) {
+        ret 0;
+    }
+    Constants__sinit = 1;
+    Constants__sv_BUNDLE_SYMBOLICNAME = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+

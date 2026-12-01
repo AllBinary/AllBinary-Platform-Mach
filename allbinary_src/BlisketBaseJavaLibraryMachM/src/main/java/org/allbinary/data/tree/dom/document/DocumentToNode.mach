@@ -1,0 +1,193 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tree.dom.document
+# jclass DocumentToNode extends Object
+var DocumentToNode__sinit: i64 = 0;
+var DocumentToNode__sv_XMLROOT: i64 = 0;
+fun DocumentToNode__sget_XMLROOT() i64 {
+    DocumentToNode__clinit();
+    ret DocumentToNode__sv_XMLROOT;
+    ret 0;
+}
+fun DocumentToNode__sset_XMLROOT(v: i64) i64 {
+    DocumentToNode__clinit();
+    DocumentToNode__sv_XMLROOT = v;
+    ret v;
+    ret 0;
+}
+var DocumentToNode__sv_XMLROOTSTART: i64 = 0;
+fun DocumentToNode__sget_XMLROOTSTART() i64 {
+    DocumentToNode__clinit();
+    ret DocumentToNode__sv_XMLROOTSTART;
+    ret 0;
+}
+fun DocumentToNode__sset_XMLROOTSTART(v: i64) i64 {
+    DocumentToNode__clinit();
+    DocumentToNode__sv_XMLROOTSTART = v;
+    ret v;
+    ret 0;
+}
+var DocumentToNode__sv_XMLROOTEND: i64 = 0;
+fun DocumentToNode__sget_XMLROOTEND() i64 {
+    DocumentToNode__clinit();
+    ret DocumentToNode__sv_XMLROOTEND;
+    ret 0;
+}
+fun DocumentToNode__sset_XMLROOTEND(v: i64) i64 {
+    DocumentToNode__clinit();
+    DocumentToNode__sv_XMLROOTEND = v;
+    ret v;
+    ret 0;
+}
+var DocumentToNode__sv_XMLJSPROOTSTART: i64 = 0;
+fun DocumentToNode__sget_XMLJSPROOTSTART() i64 {
+    DocumentToNode__clinit();
+    ret DocumentToNode__sv_XMLJSPROOTSTART;
+    ret 0;
+}
+fun DocumentToNode__sset_XMLJSPROOTSTART(v: i64) i64 {
+    DocumentToNode__clinit();
+    DocumentToNode__sv_XMLJSPROOTSTART = v;
+    ret v;
+    ret 0;
+}
+var DocumentToNode__sv_XMLEND: i64 = 0;
+fun DocumentToNode__sget_XMLEND() i64 {
+    DocumentToNode__clinit();
+    ret DocumentToNode__sv_XMLEND;
+    ret 0;
+}
+fun DocumentToNode__sset_XMLEND(v: i64) i64 {
+    DocumentToNode__clinit();
+    DocumentToNode__sv_XMLEND = v;
+    ret v;
+    ret 0;
+}
+var DocumentToNode__sv_XMLJSPROOTENDSTART: i64 = 0;
+fun DocumentToNode__sget_XMLJSPROOTENDSTART() i64 {
+    DocumentToNode__clinit();
+    ret DocumentToNode__sv_XMLJSPROOTENDSTART;
+    ret 0;
+}
+fun DocumentToNode__sset_XMLJSPROOTENDSTART(v: i64) i64 {
+    DocumentToNode__clinit();
+    DocumentToNode__sv_XMLJSPROOTENDSTART = v;
+    ret v;
+    ret 0;
+}
+fun DocumentToNode__clinit() i64 {
+    if ((DocumentToNode__sinit != 0)) {
+        ret 0;
+    }
+    DocumentToNode__sinit = 1;
+    Object__clinit();
+    DocumentToNode__sv_XMLROOT = jr_literal(?jls_65b6125784d9, "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\0", 38);
+    DocumentToNode__sv_XMLROOTSTART = jr_literal(?jls_75e4ea334d3c, "<?xml\0", 5);
+    DocumentToNode__sv_XMLROOTEND = jr_literal(?jls_4d74f54e94c3, "?>\0", 2);
+    DocumentToNode__sv_XMLJSPROOTSTART = jr_literal(?jls_03df7b08f72f, "<jsp:root\0", 9);
+    DocumentToNode__sv_XMLEND = jr_literal(?jls_2943b8a7f6d0, ">\0", 1);
+    DocumentToNode__sv_XMLJSPROOTENDSTART = jr_literal(?jls_13f773ebb75c, "</jsp:root\0", 10);
+    ret 0;
+    ret 0;
+}
+fun DocumentToNode__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DocumentToNode__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DocumentToNode__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun DocumentToNode__new_0() i64 {
+    DocumentToNode__clinit();
+    var this: i64 = jnew(jcid_DocumentToNode, jsize_DocumentToNode);
+    DocumentToNode__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DocumentToNode__s_convertDocumentToNodeString_1__pS(p_documentString: i64) i64 {
+    DocumentToNode__clinit();
+    var l_documentString: i64 = p_documentString;
+    l_documentString = DocumentToNode__s_remove_3__hSSS(l_documentString, DocumentToNode__sget_XMLJSPROOTSTART(), DocumentToNode__sget_XMLEND());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    l_documentString = DocumentToNode__s_remove_3__hSSS(l_documentString, DocumentToNode__sget_XMLJSPROOTENDSTART(), DocumentToNode__sget_XMLEND());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_replaceXmlRoot: i64 = Replace__new_2(DocumentToNode__uget_XMLROOT(0), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_all_1__hS(l_replaceXmlRoot, l_documentString);
+    ret 0;
+    ret 0;
+}
+fun DocumentToNode__s_removeXmlDefinitionFromDocumentString_1__pS(p_documentString: i64) i64 {
+    DocumentToNode__clinit();
+    var l_documentString: i64 = p_documentString;
+    ret DocumentToNode__s_remove_3__hSSS(l_documentString, DocumentToNode__uget_XMLROOTSTART(0), DocumentToNode__uget_XMLROOTEND(0));
+    ret 0;
+    ret 0;
+}
+fun DocumentToNode__s_remove_3__pSSS(p_documentString: i64, p_start: i64, p_end: i64) i64 {
+    DocumentToNode__clinit();
+    var l_documentString: i64 = p_documentString;
+    var l_start: i64 = p_start;
+    var l_end: i64 = p_end;
+    var l_startIndex: i64 = 0;
+    for (jt(jb(((jasg(?l_startIndex, jm_indexOf_1__hS(l_documentString, l_start))) != ((-1)))))) {
+        if (jt(jb((l_startIndex >= 0)))) {
+            var l_endIndex: i64 = jm_indexOf_2__hSI(l_documentString, l_end, l_startIndex);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_endIndex >= 0)))) {
+                var l_startString: i64 = jm_substring_2__hII(l_documentString, 0, l_startIndex);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_resultString: i64 = jm_substring_1__hI(l_documentString, ji((l_endIndex + 1)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                ret jr_concat(l_startString, l_resultString);
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_documentString;
+    ret 0;
+    ret 0;
+}
+var jls_65b6125784d9: i64 = 0;
+var jls_75e4ea334d3c: i64 = 0;
+var jls_4d74f54e94c3: i64 = 0;
+var jls_03df7b08f72f: i64 = 0;
+var jls_2943b8a7f6d0: i64 = 0;
+var jls_13f773ebb75c: i64 = 0;
+

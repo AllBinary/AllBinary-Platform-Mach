@@ -1,0 +1,82 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.midlet
+# jclass GameMidletStateFactory extends Object
+# jfield GameMidletStateFactory logUtil currentGameState
+var GameMidletStateFactory__sinit: i64 = 0;
+var GameMidletStateFactory__sv_INSTANCE: i64 = 0;
+fun GameMidletStateFactory__sget_INSTANCE() i64 {
+    GameMidletStateFactory__clinit();
+    ret GameMidletStateFactory__sv_INSTANCE;
+    ret 0;
+}
+fun GameMidletStateFactory__sset_INSTANCE(v: i64) i64 {
+    GameMidletStateFactory__clinit();
+    GameMidletStateFactory__sv_INSTANCE = v;
+    ret v;
+    ret 0;
+}
+fun GameMidletStateFactory__clinit() i64 {
+    if ((GameMidletStateFactory__sinit != 0)) {
+        ret 0;
+    }
+    GameMidletStateFactory__sinit = 1;
+    Object__clinit();
+    GameMidletStateFactory__sv_INSTANCE = GameMidletStateFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun GameMidletStateFactory__initFields(this: i64) i64 {
+    GameMidletStateFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameMidletStateFactory__uset_currentGameState(this, jgetf_NO_GAME_STATE(GameStateFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GameMidletStateFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameMidletStateFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GameMidletStateFactory__new_0() i64 {
+    GameMidletStateFactory__clinit();
+    var this: i64 = jnew(jcid_GameMidletStateFactory, jsize_GameMidletStateFactory);
+    GameMidletStateFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GameMidletStateFactory__s_getInstance_0() i64 {
+    GameMidletStateFactory__clinit();
+    ret GameMidletStateFactory__sget_INSTANCE();
+    ret 0;
+    ret 0;
+}
+fun GameMidletStateFactory__m_getCurrentGameState_0(this: i64) i64 {
+    ret GameMidletStateFactory__uget_currentGameState(this);
+    ret 0;
+    ret 0;
+}
+fun GameMidletStateFactory__m_setCurrentGameState_1__pO(this: i64, p_currentGameState: i64) i64 {
+    var l_currentGameState: i64 = p_currentGameState;
+    jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_literal(?jls_83f79cab9a30, " GameState: \0", 12)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_currentGameState))), this, jr_literal(?jls_7251260a3f0c, "setCurrentGameState\0", 19));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameMidletStateFactory__uset_currentGameState(this, l_currentGameState);
+    ret 0;
+    ret 0;
+}
+var jls_83f79cab9a30: i64 = 0;
+var jls_7251260a3f0c: i64 = 0;
+

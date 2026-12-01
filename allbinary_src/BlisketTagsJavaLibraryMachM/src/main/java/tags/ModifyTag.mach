@@ -1,0 +1,283 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage tags
+# jclass ModifyTag extends HelperTag
+# jfield ModifyTag logUtil
+var ModifyTag__sinit: i64 = 0;
+fun ModifyTag__clinit() i64 {
+    if ((ModifyTag__sinit != 0)) {
+        ret 0;
+    }
+    ModifyTag__sinit = 1;
+    HelperTag__clinit();
+    ret 0;
+    ret 0;
+}
+fun ModifyTag__initFields(this: i64) i64 {
+    ModifyTag__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ModifyTag__init_1(this: i64, p_tagHelperFactoryInterface: i64) i64 {
+    var l_tagHelperFactoryInterface: i64 = p_tagHelperFactoryInterface;
+    HelperTag__init_1(this, l_tagHelperFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ModifyTag__initFields(this);
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(ModifyTag__uget_logUtil(this), jgetf_START(ModifyTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ModifyTag__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun ModifyTag__new_1(p_tagHelperFactoryInterface: i64) i64 {
+    ModifyTag__clinit();
+    var this: i64 = jnew(jcid_ModifyTag, jsize_ModifyTag);
+    ModifyTag__init_1(this, p_tagHelperFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ModifyTag__m_insert_0(this: i64) i64 {
+    for {
+        var l_helperClass: i64 = jr_classNameOf(jm_getHelper_0(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jr_literal(?jls_2370d54df31b, "insert\0", 6), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_result: i64 = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_f0b540dde4af, "Failed to insert\0", 16);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(ModifyTag__uget_logUtil(this), jgetf_EXCEPTION(ModifyTag__uget_commonStrings(this)), this, jr_literal(?jls_65b9d3e78670, "insert()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ModifyTag__m_delete_0(this: i64) i64 {
+    for {
+        var l_helperClass: i64 = jr_classNameOf(jm_getHelper_0(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jgetf_delete(ModifyTag__uget_commonStrings(this)), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_result: i64 = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_b5d21b6f8e3d, "Failed to delete\0", 16);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(ModifyTag__uget_logUtil(this), jgetf_EXCEPTION(ModifyTag__uget_commonStrings(this)), this, jr_literal(?jls_3b9fd71c209e, "delete()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ModifyTag__m_update_0(this: i64) i64 {
+    for {
+        var l_helperClass: i64 = jr_classNameOf(jm_getHelper_0(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jr_literal(?jls_d107bc07b839, "update\0", 6), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_result: i64 = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_7fa4bddea11f, "Failed to update\0", 16);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(ModifyTag__uget_logUtil(this), jgetf_EXCEPTION(ModifyTag__uget_commonStrings(this)), this, jr_literal(?jls_9d7e32d7d148, "update()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ModifyTag__m_doStartTag_0(this: i64) i64 {
+    for {
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())))) {
+            var l_request: i64 = jm_getRequest_0(ModifyTag__uget_pageContext(this));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_stringBuffer: i64 = StringMaker__new_0();
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_be5d2772d583, "Command: \0", 9));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hU(l_stringBuffer, jm_getCommand_0(this));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_c6ce7b060b58, " Request URI: \0", 14));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hU(l_stringBuffer, jm_getRequestURI_0(l_request));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_putF_3__hSOS(ModifyTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(ModifyTag__uget_tagStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())))) {
+        }
+        if (jt(jb((jm_getCommand_0(this) != 0)))) {
+            jm_setHelper_0(this);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(l_commonStrings)) == 0)))) {
+                var l_output: i64 = jm_insert_0(this);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())))) {
+                    jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_literal(?jls_a7bacff9f13d, "<br />\0", 6)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            } or (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(l_commonStrings)) == 0)))) {
+                var l_output: i64 = jm_delete_0(this);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())))) {
+                    jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_literal(?jls_a7bacff9f13d, "<br />\0", 6)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            } or (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(l_commonStrings)) == 0)))) {
+                var l_output: i64 = jm_update_0(this);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())))) {
+                    jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_literal(?jls_a7bacff9f13d, "<br />\0", 6)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+        ret ModifyTag__uget_EVAL_BODY_INCLUDE(this);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(ModifyTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret ModifyTag__uget_SKIP_BODY(this);
+    } or (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(ModifyTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret ModifyTag__uget_SKIP_BODY(this);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_2370d54df31b: i64 = 0;
+var jls_f0b540dde4af: i64 = 0;
+var jls_65b9d3e78670: i64 = 0;
+var jls_b5d21b6f8e3d: i64 = 0;
+var jls_3b9fd71c209e: i64 = 0;
+var jls_d107bc07b839: i64 = 0;
+var jls_7fa4bddea11f: i64 = 0;
+var jls_9d7e32d7d148: i64 = 0;
+var jls_be5d2772d583: i64 = 0;
+var jls_c6ce7b060b58: i64 = 0;
+var jls_a7bacff9f13d: i64 = 0;
+

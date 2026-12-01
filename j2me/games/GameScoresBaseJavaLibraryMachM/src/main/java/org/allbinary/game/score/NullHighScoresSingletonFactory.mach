@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score
+# jclass NullHighScoresSingletonFactory extends Object
+var NullHighScoresSingletonFactory__sinit: i64 = 0;
+var NullHighScoresSingletonFactory__sv_SINGLETON: i64 = 0;
+fun NullHighScoresSingletonFactory__sget_SINGLETON() i64 {
+    NullHighScoresSingletonFactory__clinit();
+    ret NullHighScoresSingletonFactory__sv_SINGLETON;
+    ret 0;
+}
+fun NullHighScoresSingletonFactory__sset_SINGLETON(v: i64) i64 {
+    NullHighScoresSingletonFactory__clinit();
+    NullHighScoresSingletonFactory__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun NullHighScoresSingletonFactory__clinit() i64 {
+    if ((NullHighScoresSingletonFactory__sinit != 0)) {
+        ret 0;
+    }
+    NullHighScoresSingletonFactory__sinit = 1;
+    Object__clinit();
+    NullHighScoresSingletonFactory__sv_SINGLETON = HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_literal(?jls_9bd74923288e, "High Scores Not Loaded\0", 22), jgetf_PERIODS(CommonStrings__s_getInstance_0()));
+    ret 0;
+    ret 0;
+}
+fun NullHighScoresSingletonFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun NullHighScoresSingletonFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret NullHighScoresSingletonFactory__initFields(this);
+    ret 0;
+}
+fun NullHighScoresSingletonFactory__new_0() i64 {
+    NullHighScoresSingletonFactory__clinit();
+    var this: i64 = jnew(jcid_NullHighScoresSingletonFactory, jsize_NullHighScoresSingletonFactory);
+    NullHighScoresSingletonFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun NullHighScoresSingletonFactory__s_getInstance_0() i64 {
+    NullHighScoresSingletonFactory__clinit();
+    ret NullHighScoresSingletonFactory__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+var jls_9bd74923288e: i64 = 0;
+

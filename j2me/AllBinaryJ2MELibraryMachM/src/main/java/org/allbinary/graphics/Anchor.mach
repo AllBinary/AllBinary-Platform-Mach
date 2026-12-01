@@ -1,0 +1,63 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics
+# jclass Anchor extends Object
+var Anchor__sinit: i64 = 0;
+var Anchor__sv_TOP_LEFT: i64 = 0;
+fun Anchor__sget_TOP_LEFT() i64 {
+    Anchor__clinit();
+    ret Anchor__sv_TOP_LEFT;
+    ret 0;
+}
+fun Anchor__sset_TOP_LEFT(v: i64) i64 {
+    Anchor__clinit();
+    Anchor__sv_TOP_LEFT = v;
+    ret v;
+    ret 0;
+}
+fun Anchor__clinit() i64 {
+    if ((Anchor__sinit != 0)) {
+        ret 0;
+    }
+    Anchor__sinit = 1;
+    Object__clinit();
+    Anchor__sv_TOP_LEFT = ((Graphics__sget_TOP() & Graphics__sget_LEFT()));
+    ret 0;
+    ret 0;
+}
+fun Anchor__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun Anchor__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret Anchor__initFields(this);
+    ret 0;
+}
+fun Anchor__new_0() i64 {
+    Anchor__clinit();
+    var this: i64 = jnew(jcid_Anchor, jsize_Anchor);
+    Anchor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+

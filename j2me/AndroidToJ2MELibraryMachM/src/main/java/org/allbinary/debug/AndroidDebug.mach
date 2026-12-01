@@ -1,0 +1,120 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.debug
+# jclass AndroidDebug extends Object implements DebugInterface
+# jfield AndroidDebug startTime running bufferSize
+var AndroidDebug__sinit: i64 = 0;
+fun AndroidDebug__clinit() i64 {
+    if ((AndroidDebug__sinit != 0)) {
+        ret 0;
+    }
+    AndroidDebug__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun AndroidDebug__initFields(this: i64) i64 {
+    AndroidDebug__uset_startTime(this, Long__sget_MAX_VALUE());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AndroidDebug__uset_running(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AndroidDebug__uset_bufferSize(this, ji((ji((32 * 1024)) * 1024)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AndroidDebug__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AndroidDebug__initFields(this);
+    ret 0;
+}
+fun AndroidDebug__new_0() i64 {
+    AndroidDebug__clinit();
+    var this: i64 = jnew(jcid_AndroidDebug, jsize_AndroidDebug);
+    AndroidDebug__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AndroidDebug__m_start_0(this: i64) i64 {
+    jm_setStartTime_1__hL(this, System__s_currentTimeMillis_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Debug__s_startMethodTracing_2__hSI(jr_literal(?jls_5217b999d2ae, "trace\0", 5), AndroidDebug__uget_bufferSize(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setRunning_1__hZ(this, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AndroidDebug__m_stop_0(this: i64) i64 {
+    AndroidDebug__uset_startTime(this, Long__sget_MAX_VALUE());
+    Debug__s_stopMethodTracing_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setRunning_1__hZ(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AndroidDebug__m_getMaxTime_0(this: i64) i64 {
+    ret 120000;
+    ret 0;
+    ret 0;
+}
+fun AndroidDebug__m_setStartTime_1__pL(this: i64, p_startTime: i64) i64 {
+    var l_startTime: i64 = p_startTime;
+    AndroidDebug__uset_startTime(this, l_startTime);
+    ret 0;
+    ret 0;
+}
+fun AndroidDebug__m_getStartTime_0(this: i64) i64 {
+    ret AndroidDebug__uget_startTime(this);
+    ret 0;
+    ret 0;
+}
+fun AndroidDebug__m_setRunning_1__pZ(this: i64, p_running: i64) i64 {
+    var l_running: i64 = p_running;
+    AndroidDebug__uset_running(this, l_running);
+    ret 0;
+    ret 0;
+}
+fun AndroidDebug__m_isRunning_0(this: i64) i64 {
+    ret AndroidDebug__uget_running(this);
+    ret 0;
+    ret 0;
+}
+var jls_5217b999d2ae: i64 = 0;
+

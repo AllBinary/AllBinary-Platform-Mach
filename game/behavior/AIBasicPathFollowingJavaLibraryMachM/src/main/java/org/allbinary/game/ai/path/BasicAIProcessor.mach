@@ -1,0 +1,210 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ai.path
+# jclass BasicAIProcessor extends Object
+# jfield BasicAIProcessor name geographicMapCellHistory geographicMapCellPositionBasicArrayList geographicMapCellPathHistoryInfo basicAI geographicMapDirectionUtil
+var BasicAIProcessor__sinit: i64 = 0;
+fun BasicAIProcessor__clinit() i64 {
+    if ((BasicAIProcessor__sinit != 0)) {
+        ret 0;
+    }
+    BasicAIProcessor__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicAIProcessor__initFields(this: i64) i64 {
+    BasicAIProcessor__uset_geographicMapDirectionUtil(this, GeographicMapDirectionUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicAIProcessor__init_6(this: i64, p_name: i64, p_geographicMapCellHistory: i64, p_geographicMapCellPathHistoryInfo: i64, p_chosenPathList: i64, p_angleInfo: i64, p_seed: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_geographicMapCellHistory: i64 = p_geographicMapCellHistory;
+    var l_geographicMapCellPathHistoryInfo: i64 = p_geographicMapCellPathHistoryInfo;
+    var l_chosenPathList: i64 = p_chosenPathList;
+    var l_angleInfo: i64 = p_angleInfo;
+    var l_seed: i64 = p_seed;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicAIProcessor__initFields(this);
+    BasicAIProcessor__uset_name(this, l_name);
+    BasicAIProcessor__uset_geographicMapCellHistory(this, l_geographicMapCellHistory);
+    BasicAIProcessor__uset_geographicMapCellPositionBasicArrayList(this, l_chosenPathList);
+    BasicAIProcessor__uset_geographicMapCellPathHistoryInfo(this, l_geographicMapCellPathHistoryInfo);
+    jm_setName_1__hS(this, l_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setNewPath_2__hOO(this, l_geographicMapCellHistory, l_chosenPathList);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicAIProcessor__uset_basicAI(this, BasicDirectionAIHelper__new_2(jm_getName_0(this), l_angleInfo));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicAIProcessor__new_6(p_name: i64, p_geographicMapCellHistory: i64, p_geographicMapCellPathHistoryInfo: i64, p_chosenPathList: i64, p_angleInfo: i64, p_seed: i64) i64 {
+    BasicAIProcessor__clinit();
+    var this: i64 = jnew(jcid_BasicAIProcessor, jsize_BasicAIProcessor);
+    BasicAIProcessor__init_6(this, p_name, p_geographicMapCellHistory, p_geographicMapCellPathHistoryInfo, p_chosenPathList, p_angleInfo, p_seed);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicAIProcessor__m_setNewPath_2__pOO(this: i64, p_geographicMapCellHistory: i64, p_chosenPathList: i64) i64 {
+    var l_geographicMapCellHistory: i64 = p_geographicMapCellHistory;
+    var l_chosenPathList: i64 = p_chosenPathList;
+    jm_setGeographicMapCellHistory_1__hO(this, l_geographicMapCellHistory);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicAIProcessor__uset_geographicMapCellPositionBasicArrayList(this, l_chosenPathList);
+    jm_init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicAIProcessor__m_init_0(this: i64) i64 {
+    BasicAIProcessor__uset_geographicMapCellPathHistoryInfo(this, GeographicMapCellPathHistoryInfo__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setPreviousOnPathGeographicMapCellPosition_1__hO(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_get_1__hI(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this), ji((jm_size_0(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this)) - 1))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setNextOnPathGeographicMapCellPosition_1__hO(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_get_1__hI(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this), ji((jm_size_0(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this)) - 1))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_update_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO(this: i64, p_currentGeographicMapCellPosition: i64) i64 {
+    var l_currentGeographicMapCellPosition: i64 = p_currentGeographicMapCellPosition;
+    var l_keyDirection: i64 = ((-1));
+    var l_goToGeographicMapCellPosition: i64 = jm_getNextChosenOnPathGeographicMapCellPosition_0(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_geographicMapDirectionData: i64 = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(BasicAIProcessor__uget_geographicMapDirectionUtil(this), l_currentGeographicMapCellPosition, l_goToGeographicMapCellPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_geographicMapDirectionData == jgetf_NOT_BORDERED_WITH(DirectionFactory__s_getInstance_0()))))) {
+        l_geographicMapDirectionData = jm_getDirectionFromCellPositionToCellPosition_2__hOO(BasicAIProcessor__uget_geographicMapDirectionUtil(this), l_currentGeographicMapCellPosition, l_goToGeographicMapCellPosition);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    l_keyDirection = jm_getAIKeyPressedFromDirection_1__hO(BasicAIProcessor__uget_basicAI(this), l_geographicMapDirectionData);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_keyDirection;
+    ret 0;
+    ret 0;
+}
+fun BasicAIProcessor__m_update_0(this: i64) i64 {
+    jm_setNextUnvisitedOnPathGeographicMapCellPosition_1__hU(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_getFirstUnvisited_0(jm_getGeographicMapCellHistory_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setNextChosenOnPathGeographicMapCellPosition_1__hU(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_getNextUnvisitedOnPathGeographicMapCellPosition_0(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicAIProcessor__m_processAI_2__pOO(this: i64, p_myManager: i64, p_currentGeographicMapCellPosition: i64) i64 {
+    var l_myManager: i64 = p_myManager;
+    var l_currentGeographicMapCellPosition: i64 = p_currentGeographicMapCellPosition;
+    var l_keyDirection: i64 = ((-1));
+    if (jt(jm_contains_1__hO(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this), l_currentGeographicMapCellPosition))) {
+        jm_update_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        l_keyDirection = jm_goTowardNextChosenOnPathPosition_1__hO(this, l_currentGeographicMapCellPosition);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_setPreviousOnPathGeographicMapCellPosition_1__hO(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), l_currentGeographicMapCellPosition);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        l_keyDirection = jm_goTowardNextChosenOnPathPosition_1__hO(this, l_currentGeographicMapCellPosition);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret l_keyDirection;
+    ret 0;
+    ret 0;
+}
+fun BasicAIProcessor__m_getName_0(this: i64) i64 {
+    ret BasicAIProcessor__uget_name(this);
+    ret 0;
+    ret 0;
+}
+fun BasicAIProcessor__m_setName_1__pS(this: i64, p_name: i64) i64 {
+    var l_name: i64 = p_name;
+    BasicAIProcessor__uset_name(this, l_name);
+    ret 0;
+    ret 0;
+}
+fun BasicAIProcessor__m_getGeographicMapCellPathHistoryInfo_0(this: i64) i64 {
+    ret BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this);
+    ret 0;
+    ret 0;
+}
+fun BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO(this: i64, p_geographicMapCellPathHistoryInfo: i64) i64 {
+    var l_geographicMapCellPathHistoryInfo: i64 = p_geographicMapCellPathHistoryInfo;
+    BasicAIProcessor__uset_geographicMapCellPathHistoryInfo(this, l_geographicMapCellPathHistoryInfo);
+    ret 0;
+    ret 0;
+}
+fun BasicAIProcessor__m_getGeographicMapCellHistory_0(this: i64) i64 {
+    ret BasicAIProcessor__uget_geographicMapCellHistory(this);
+    ret 0;
+    ret 0;
+}
+fun BasicAIProcessor__m_setGeographicMapCellHistory_1__pO(this: i64, p_geographicMapCellHistory: i64) i64 {
+    var l_geographicMapCellHistory: i64 = p_geographicMapCellHistory;
+    BasicAIProcessor__uset_geographicMapCellHistory(this, l_geographicMapCellHistory);
+    ret 0;
+    ret 0;
+}
+

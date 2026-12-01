@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.gyro
+# jclass GyroSensorFactory extends Object
+var GyroSensorFactory__sinit: i64 = 0;
+var GyroSensorFactory__sv_allBinaryGyroSensor: i64 = 0;
+fun GyroSensorFactory__sget_allBinaryGyroSensor() i64 {
+    GyroSensorFactory__clinit();
+    ret GyroSensorFactory__sv_allBinaryGyroSensor;
+    ret 0;
+}
+fun GyroSensorFactory__sset_allBinaryGyroSensor(v: i64) i64 {
+    GyroSensorFactory__clinit();
+    GyroSensorFactory__sv_allBinaryGyroSensor = v;
+    ret v;
+    ret 0;
+}
+fun GyroSensorFactory__clinit() i64 {
+    if ((GyroSensorFactory__sinit != 0)) {
+        ret 0;
+    }
+    GyroSensorFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun GyroSensorFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GyroSensorFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret GyroSensorFactory__initFields(this);
+    ret 0;
+}
+fun GyroSensorFactory__new_0() i64 {
+    GyroSensorFactory__clinit();
+    var this: i64 = jnew(jcid_GyroSensorFactory, jsize_GyroSensorFactory);
+    GyroSensorFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GyroSensorFactory__s_init_0() i64 {
+    GyroSensorFactory__clinit();
+    GyroSensorFactory__sset_allBinaryGyroSensor(NoGyroSensor__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GyroSensorFactory__s_getInstance_0() i64 {
+    GyroSensorFactory__clinit();
+    ret GyroSensorFactory__sget_allBinaryGyroSensor();
+    ret 0;
+    ret 0;
+}
+

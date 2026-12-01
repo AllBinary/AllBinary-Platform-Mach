@@ -1,0 +1,152 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass TweenedImageAnimation extends IndexedAnimation
+# jfield TweenedImageAnimation image dx dy totalFrames circularIndexUtil anchor
+var TweenedImageAnimation__sinit: i64 = 0;
+fun TweenedImageAnimation__clinit() i64 {
+    if ((TweenedImageAnimation__sinit != 0)) {
+        ret 0;
+    }
+    TweenedImageAnimation__sinit = 1;
+    IndexedAnimation__clinit();
+    ret 0;
+    ret 0;
+}
+fun TweenedImageAnimation__initFields(this: i64) i64 {
+    TweenedImageAnimation__uset_anchor(this, Anchor__sget_TOP_LEFT());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TweenedImageAnimation__init_5(this: i64, p_image: i64, p_dx: i64, p_dy: i64, p_totalFrames: i64, p_animationBehavior: i64) i64 {
+    var l_image: i64 = p_image;
+    var l_dx: i64 = p_dx;
+    var l_dy: i64 = p_dy;
+    var l_totalFrames: i64 = p_totalFrames;
+    var l_animationBehavior: i64 = p_animationBehavior;
+    IndexedAnimation__init_1(this, l_animationBehavior);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TweenedImageAnimation__initFields(this);
+    TweenedImageAnimation__uset_image(this, l_image);
+    TweenedImageAnimation__uset_dx(this, l_dx);
+    TweenedImageAnimation__uset_dy(this, l_dy);
+    TweenedImageAnimation__uset_totalFrames(this, l_totalFrames);
+    TweenedImageAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(TweenedImageAnimation__uget_totalFrames(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TweenedImageAnimation__new_5(p_image: i64, p_dx: i64, p_dy: i64, p_totalFrames: i64, p_animationBehavior: i64) i64 {
+    TweenedImageAnimation__clinit();
+    var this: i64 = jnew(jcid_TweenedImageAnimation, jsize_TweenedImageAnimation);
+    TweenedImageAnimation__init_5(this, p_image, p_dx, p_dy, p_totalFrames, p_animationBehavior);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TweenedImageAnimation__m_getAnimationSize_0(this: i64) i64 {
+    ret jm_getSize_0(this);
+    ret 0;
+    ret 0;
+}
+fun TweenedImageAnimation__m_nextFrame_0(this: i64) i64 {
+    jm_next_0(TweenedImageAnimation__uget_circularIndexUtil(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TweenedImageAnimation__m_previousFrame_0(this: i64) i64 {
+    jm_previous_0(TweenedImageAnimation__uget_circularIndexUtil(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TweenedImageAnimation__m_setFrame_1__pI(this: i64, p_index: i64) i64 {
+    var l_index: i64 = p_index;
+    jm_setIndex_1__hI(TweenedImageAnimation__uget_circularIndexUtil(this), l_index);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TweenedImageAnimation__m_getFrame_0(this: i64) i64 {
+    ret jm_getIndex_0(TweenedImageAnimation__uget_circularIndexUtil(this));
+    ret 0;
+    ret 0;
+}
+fun TweenedImageAnimation__m_getSize_0(this: i64) i64 {
+    ret TweenedImageAnimation__uget_totalFrames(this);
+    ret 0;
+    ret 0;
+}
+fun TweenedImageAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) i64 {
+    var l_sequence: i64 = p_sequence;
+    ret 0;
+    ret 0;
+}
+fun TweenedImageAnimation__m_getSequence_0(this: i64) i64 {
+    ret PrimitiveIntUtil__s_getArrayInstance_0();
+    ret 0;
+    ret 0;
+}
+fun TweenedImageAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    var l_frame: i64 = jm_getFrame_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_currentX: i64 = ji((TweenedImageAnimation__uget_dx(this) * l_frame));
+    var l_currentY: i64 = ji((TweenedImageAnimation__uget_dy(this) * l_frame));
+    jm_drawImage_4__hOIII(l_graphics, TweenedImageAnimation__uget_image(this), ji((l_x + l_currentX)), ji((l_y + l_currentY)), TweenedImageAnimation__uget_anchor(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TweenedImageAnimation__m_close_0(this: i64) i64 {
+    jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), TweenedImageAnimation__uget_image(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TweenedImageAnimation__m_finalize_0(this: i64) i64 {
+    jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), TweenedImageAnimation__uget_image(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

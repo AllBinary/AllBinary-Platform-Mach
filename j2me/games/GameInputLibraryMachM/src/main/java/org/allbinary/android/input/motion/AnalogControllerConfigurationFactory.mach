@@ -1,0 +1,98 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android.input.motion
+# jclass AnalogControllerConfigurationFactory extends Object
+# jfield AnalogControllerConfigurationFactory SCALE_FACTOR SCALE_VALUE available analogControllerConfigurationEvent
+var AnalogControllerConfigurationFactory__sinit: i64 = 0;
+var AnalogControllerConfigurationFactory__sv_instance: i64 = 0;
+fun AnalogControllerConfigurationFactory__sget_instance() i64 {
+    AnalogControllerConfigurationFactory__clinit();
+    ret AnalogControllerConfigurationFactory__sv_instance;
+    ret 0;
+}
+fun AnalogControllerConfigurationFactory__sset_instance(v: i64) i64 {
+    AnalogControllerConfigurationFactory__clinit();
+    AnalogControllerConfigurationFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AnalogControllerConfigurationFactory__clinit() i64 {
+    if ((AnalogControllerConfigurationFactory__sinit != 0)) {
+        ret 0;
+    }
+    AnalogControllerConfigurationFactory__sinit = 1;
+    Object__clinit();
+    AnalogControllerConfigurationFactory__sv_instance = AnalogControllerConfigurationFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun AnalogControllerConfigurationFactory__initFields(this: i64) i64 {
+    AnalogControllerConfigurationFactory__uset_SCALE_FACTOR(this, jgetf_DEFAULT_SCALE_FACTOR(ScaleFactorFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AnalogControllerConfigurationFactory__uset_SCALE_VALUE(this, jgetf_DEFAULT_SCALE_VALUE(ScaleFactorFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AnalogControllerConfigurationFactory__uset_analogControllerConfigurationEvent(this, AnalogControllerConfigurationEvent__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AnalogControllerConfigurationFactory__s_getInstance_0() i64 {
+    AnalogControllerConfigurationFactory__clinit();
+    ret AnalogControllerConfigurationFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun AnalogControllerConfigurationFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AnalogControllerConfigurationFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun AnalogControllerConfigurationFactory__new_0() i64 {
+    AnalogControllerConfigurationFactory__clinit();
+    var this: i64 = jnew(jcid_AnalogControllerConfigurationFactory, jsize_AnalogControllerConfigurationFactory);
+    AnalogControllerConfigurationFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AnalogControllerConfigurationFactory__m_isAvailable_0(this: i64) i64 {
+    ret AnalogControllerConfigurationFactory__uget_available(this);
+    ret 0;
+    ret 0;
+}
+fun AnalogControllerConfigurationFactory__m_setAvailable_1__pZ(this: i64, p_available: i64) i64 {
+    var l_available: i64 = p_available;
+    AnalogControllerConfigurationFactory__uset_available(this, l_available);
+    jm_fireEvent_1__hO(AnalogControllerConfigurationEventHandler__s_getInstance_0(), AnalogControllerConfigurationFactory__uget_analogControllerConfigurationEvent(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

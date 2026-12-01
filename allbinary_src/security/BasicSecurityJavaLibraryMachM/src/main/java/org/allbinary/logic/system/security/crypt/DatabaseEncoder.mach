@@ -1,0 +1,177 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.crypt
+# jclass DatabaseEncoder extends Object
+var DatabaseEncoder__sinit: i64 = 0;
+fun DatabaseEncoder__clinit() i64 {
+    if ((DatabaseEncoder__sinit != 0)) {
+        ret 0;
+    }
+    DatabaseEncoder__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun DatabaseEncoder__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DatabaseEncoder__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DatabaseEncoder__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun DatabaseEncoder__new_0() i64 {
+    DatabaseEncoder__clinit();
+    var this: i64 = jnew(jcid_DatabaseEncoder, jsize_DatabaseEncoder);
+    DatabaseEncoder__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DatabaseEncoder__s_encode_1__pA(p_value: i64) i64 {
+    DatabaseEncoder__clinit();
+    var l_value: i64 = p_value;
+    for {
+        var l_array: i64 = l_value;
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N67942: u1 = jtrue;
+            for {
+                if ((!jfirst_N67942)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N67942 = jfalse;
+                if ((!jt(jb((l_index < jr_alen(l_array)))))) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_toString_0(Byte__new_1(jr_aget(l_array, l_index))));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((l_index < ji((jr_alen(l_array) - 1)))))) {
+                    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret jm_toString_0(l_stringBuffer);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(l_commonStrings), jr_literal(?jls_571a21471bbe, "DatabaseEncoder\0", 15), jr_literal(?jls_1d69df1efa1d, "decode\0", 6), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DatabaseEncoder__s_decode_1__pS(p_value: i64) i64 {
+    DatabaseEncoder__clinit();
+    var l_value: i64 = p_value;
+    for {
+        var l_tokenizer: i64 = Tokenizer__new_1(jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_vector: i64 = jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_size: i64 = jm_size_0(l_vector);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_decode: i64 = jr_newArray(l_size);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_byteOfData: i64 = 0;
+        {
+            var l_index: i64 = 0;
+            var jfirst_N68725: u1 = jtrue;
+            for {
+                if ((!jfirst_N68725)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N68725 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                l_byteOfData = jr_aget(jgetf_objectArray(l_vector), l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jr_aset(l_decode, l_index, Byte__s_parseByte_1__hS(l_byteOfData));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_decode;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        PreLogUtil__s_putSE_4__hSSSU(jgetf_EXCEPTION(l_commonStrings), jr_literal(?jls_571a21471bbe, "DatabaseEncoder\0", 15), jr_literal(?jls_1d69df1efa1d, "decode\0", 6), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_571a21471bbe: i64 = 0;
+var jls_1d69df1efa1d: i64 = 0;
+

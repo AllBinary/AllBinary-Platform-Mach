@@ -1,0 +1,140 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.j2me.workarea.tools
+# jclass ToolFactory extends Object
+# jfield ToolFactory logUtil commonStrings selectedTool tool SELECTED_LABEL
+var ToolFactory__sinit: i64 = 0;
+var ToolFactory__sv_instance: i64 = 0;
+fun ToolFactory__sget_instance() i64 {
+    ToolFactory__clinit();
+    ret ToolFactory__sv_instance;
+    ret 0;
+}
+fun ToolFactory__sset_instance(v: i64) i64 {
+    ToolFactory__clinit();
+    ToolFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ToolFactory__clinit() i64 {
+    if ((ToolFactory__sinit != 0)) {
+        ret 0;
+    }
+    ToolFactory__sinit = 1;
+    Object__clinit();
+    ToolFactory__sv_instance = ToolFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun ToolFactory__initFields(this: i64) i64 {
+    ToolFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ToolFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ToolFactory__uset_selectedTool(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ToolFactory__uset_tool(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ToolFactory__uset_SELECTED_LABEL(this, jr_literal(?jls_3391c0f2586d, "Selected: \0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ToolFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ToolFactory__initFields(this);
+    ret 0;
+}
+fun ToolFactory__new_0() i64 {
+    ToolFactory__clinit();
+    var this: i64 = jnew(jcid_ToolFactory, jsize_ToolFactory);
+    ToolFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ToolFactory__s_getInstance_0() i64 {
+    ToolFactory__clinit();
+    ret ToolFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ToolFactory__m_setSelectedTool_1__pS(this: i64, p_tool: i64) i64 {
+    var l_tool: i64 = p_tool;
+    for {
+        jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_concat(ToolFactory__uget_SELECTED_LABEL(this), l_tool));
+        if ((jexc != 0)) {
+            brk;
+        }
+        ToolFactory__uset_tool(this, l_tool);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(ToolFactory__uget_logUtil(this), jgetf_EXCEPTION(ToolFactory__uget_commonStrings(this)), this, jr_literal(?jls_85e5a55e4212, "setSelectionTool\0", 16), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ToolFactory__m_getSelectedToolFactory_0(this: i64) i64 {
+    jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jr_literal(?jls_4a56de9786cd, "Tool In Use: \0", 13), ToolFactory__uget_tool(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((ToolFactory__uget_tool(this) != 0)))) {
+        ToolFactory__uset_selectedTool(this, jm_getInstance_1__hS(GraphicItemFactory__s_getInstance_0(), ToolFactory__uget_tool(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_putF_3__hSOS(ToolFactory__uget_logUtil(this), jr_concat(jr_literal(?jls_1967d1063f68, "New Tool: \0", 10), jr_strOf(ToolFactory__uget_selectedTool(this))), this, jr_literal(?jls_351d6ef72755, "getSelectedToolFactory\0", 22));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret ToolFactory__uget_selectedTool(this);
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_3391c0f2586d: i64 = 0;
+var jls_85e5a55e4212: i64 = 0;
+var jls_4a56de9786cd: i64 = 0;
+var jls_1967d1063f68: i64 = 0;
+var jls_351d6ef72755: i64 = 0;
+

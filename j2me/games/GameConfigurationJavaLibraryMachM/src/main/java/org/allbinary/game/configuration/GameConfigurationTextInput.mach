@@ -1,0 +1,163 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration
+# jclass GameConfigurationTextInput extends Object
+# jfield GameConfigurationTextInput label text
+var GameConfigurationTextInput__sinit: i64 = 0;
+var GameConfigurationTextInput__sv_hashtable: i64 = 0;
+fun GameConfigurationTextInput__sget_hashtable() i64 {
+    GameConfigurationTextInput__clinit();
+    ret GameConfigurationTextInput__sv_hashtable;
+    ret 0;
+}
+fun GameConfigurationTextInput__sset_hashtable(v: i64) i64 {
+    GameConfigurationTextInput__clinit();
+    GameConfigurationTextInput__sv_hashtable = v;
+    ret v;
+    ret 0;
+}
+var GameConfigurationTextInput__sv_SIMULATOR_IP: i64 = 0;
+fun GameConfigurationTextInput__sget_SIMULATOR_IP() i64 {
+    GameConfigurationTextInput__clinit();
+    ret GameConfigurationTextInput__sv_SIMULATOR_IP;
+    ret 0;
+}
+fun GameConfigurationTextInput__sset_SIMULATOR_IP(v: i64) i64 {
+    GameConfigurationTextInput__clinit();
+    GameConfigurationTextInput__sv_SIMULATOR_IP = v;
+    ret v;
+    ret 0;
+}
+var GameConfigurationTextInput__sv_SIMULATOR_PORT: i64 = 0;
+fun GameConfigurationTextInput__sget_SIMULATOR_PORT() i64 {
+    GameConfigurationTextInput__clinit();
+    ret GameConfigurationTextInput__sv_SIMULATOR_PORT;
+    ret 0;
+}
+fun GameConfigurationTextInput__sset_SIMULATOR_PORT(v: i64) i64 {
+    GameConfigurationTextInput__clinit();
+    GameConfigurationTextInput__sv_SIMULATOR_PORT = v;
+    ret v;
+    ret 0;
+}
+fun GameConfigurationTextInput__clinit() i64 {
+    if ((GameConfigurationTextInput__sinit != 0)) {
+        ret 0;
+    }
+    GameConfigurationTextInput__sinit = 1;
+    Object__clinit();
+    GameConfigurationTextInput__sv_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0());
+    GameConfigurationTextInput__sv_SIMULATOR_IP = GameConfigurationTextInput__new_2(jr_literal(?jls_4aa9c7146829, "IP: \0", 4), jr_literal(?jls_5c91848c6214, "192.168.1.3\0", 11));
+    GameConfigurationTextInput__sv_SIMULATOR_PORT = GameConfigurationTextInput__new_2(jr_literal(?jls_3423a032503e, "Port: \0", 6), jr_literal(?jls_cb9def1cf4e2, "8010\0", 4));
+    ret 0;
+    ret 0;
+}
+fun GameConfigurationTextInput__initFields(this: i64) i64 {
+    GameConfigurationTextInput__uset_label(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameConfigurationTextInput__uset_text(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GameConfigurationTextInput__init_2(this: i64, p_label: i64, p_text: i64) i64 {
+    var l_label: i64 = p_label;
+    var l_text: i64 = p_text;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameConfigurationTextInput__initFields(this);
+    jm_setText_1__hS(this, l_text);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setLabel_1__hS(this, l_label);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hOO(GameConfigurationTextInput__sget_hashtable(), jm_getLabel_0(this), this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GameConfigurationTextInput__new_2(p_label: i64, p_text: i64) i64 {
+    GameConfigurationTextInput__clinit();
+    var this: i64 = jnew(jcid_GameConfigurationTextInput, jsize_GameConfigurationTextInput);
+    GameConfigurationTextInput__init_2(this, p_label, p_text);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GameConfigurationTextInput__s_update_1__pO(p_textField: i64) i64 {
+    GameConfigurationTextInput__clinit();
+    var l_textField: i64 = p_textField;
+    var l_anyType: i64 = jm_getLabel_0(l_textField);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_gameConfigurationTextInput: i64 = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setText_1__hS(l_gameConfigurationTextInput, jm_getString_0(l_textField));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GameConfigurationTextInput__m_setText_1__pS(this: i64, p_text: i64) i64 {
+    var l_text: i64 = p_text;
+    GameConfigurationTextInput__uset_text(this, l_text);
+    ret 0;
+    ret 0;
+}
+fun GameConfigurationTextInput__m_getText_0(this: i64) i64 {
+    ret GameConfigurationTextInput__uget_text(this);
+    ret 0;
+    ret 0;
+}
+fun GameConfigurationTextInput__m_setLabel_1__pS(this: i64, p_label: i64) i64 {
+    var l_label: i64 = p_label;
+    GameConfigurationTextInput__uset_label(this, l_label);
+    ret 0;
+    ret 0;
+}
+fun GameConfigurationTextInput__m_getLabel_0(this: i64) i64 {
+    ret GameConfigurationTextInput__uget_label(this);
+    ret 0;
+    ret 0;
+}
+fun GameConfigurationTextInput__s_getHashtable_0() i64 {
+    GameConfigurationTextInput__clinit();
+    ret GameConfigurationTextInput__sget_hashtable();
+    ret 0;
+    ret 0;
+}
+var jls_4aa9c7146829: i64 = 0;
+var jls_5c91848c6214: i64 = 0;
+var jls_3423a032503e: i64 = 0;
+var jls_cb9def1cf4e2: i64 = 0;
+

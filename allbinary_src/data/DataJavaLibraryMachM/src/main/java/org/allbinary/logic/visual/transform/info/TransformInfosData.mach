@@ -1,0 +1,96 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info
+# jclass TransformInfosData extends Object
+# jfield TransformInfosData NAME GROUP ALL PREVIEW SMALL_PREVIEW
+var TransformInfosData__sinit: i64 = 0;
+var TransformInfosData__sv_instance: i64 = 0;
+fun TransformInfosData__sget_instance() i64 {
+    TransformInfosData__clinit();
+    ret TransformInfosData__sv_instance;
+    ret 0;
+}
+fun TransformInfosData__sset_instance(v: i64) i64 {
+    TransformInfosData__clinit();
+    TransformInfosData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TransformInfosData__clinit() i64 {
+    if ((TransformInfosData__sinit != 0)) {
+        ret 0;
+    }
+    TransformInfosData__sinit = 1;
+    Object__clinit();
+    TransformInfosData__sv_instance = TransformInfosData__new_0();
+    ret 0;
+    ret 0;
+}
+fun TransformInfosData__initFields(this: i64) i64 {
+    TransformInfosData__uset_NAME(this, jr_literal(?jls_4c3f61abee94, "TRANSFORM_INFOS_NAME\0", 20));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfosData__uset_GROUP(this, jr_literal(?jls_2d6939b7eb0b, "TRANSFORM_INFOS_GROUP\0", 21));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfosData__uset_ALL(this, jr_literal(?jls_24b193042f50, "TRANSFORM_INFOS_ALL\0", 19));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfosData__uset_PREVIEW(this, jr_literal(?jls_61c4c022b1cb, "TRANSFORM_INFOS_PREVIEW\0", 23));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfosData__uset_SMALL_PREVIEW(this, jr_literal(?jls_cbbdbb0b7fe7, "TRANSFORM_INFOS_SMALL_PREVIEW\0", 29));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformInfosData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfosData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TransformInfosData__new_0() i64 {
+    TransformInfosData__clinit();
+    var this: i64 = jnew(jcid_TransformInfosData, jsize_TransformInfosData);
+    TransformInfosData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TransformInfosData__s_getInstance_0() i64 {
+    TransformInfosData__clinit();
+    ret TransformInfosData__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_4c3f61abee94: i64 = 0;
+var jls_2d6939b7eb0b: i64 = 0;
+var jls_24b193042f50: i64 = 0;
+var jls_61c4c022b1cb: i64 = 0;
+var jls_cbbdbb0b7fe7: i64 = 0;
+

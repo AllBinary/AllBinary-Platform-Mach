@@ -1,0 +1,173 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.feature
+# jclass GameFeatureItemStateListener extends Object implements ItemStateListener
+# jfield GameFeatureItemStateListener logUtil gameOptionsForm
+var GameFeatureItemStateListener__sinit: i64 = 0;
+var GameFeatureItemStateListener__sv_toggleList: i64 = 0;
+fun GameFeatureItemStateListener__sget_toggleList() i64 {
+    GameFeatureItemStateListener__clinit();
+    ret GameFeatureItemStateListener__sv_toggleList;
+    ret 0;
+}
+fun GameFeatureItemStateListener__sset_toggleList(v: i64) i64 {
+    GameFeatureItemStateListener__clinit();
+    GameFeatureItemStateListener__sv_toggleList = v;
+    ret v;
+    ret 0;
+}
+fun GameFeatureItemStateListener__clinit() i64 {
+    if ((GameFeatureItemStateListener__sinit != 0)) {
+        ret 0;
+    }
+    GameFeatureItemStateListener__sinit = 1;
+    Object__clinit();
+    GameFeatureItemStateListener__sv_toggleList = BasicArrayListD__new_0();
+    ret 0;
+    ret 0;
+}
+fun GameFeatureItemStateListener__initFields(this: i64) i64 {
+    GameFeatureItemStateListener__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GameFeatureItemStateListener__init_1(this: i64, p_gameOptionsForm: i64) i64 {
+    var l_gameOptionsForm: i64 = p_gameOptionsForm;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameFeatureItemStateListener__initFields(this);
+    GameFeatureItemStateListener__uset_gameOptionsForm(this, l_gameOptionsForm);
+    var l_gameFeatureFactory: i64 = GameFeatureFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameFeatureItemStateListener__s_add_1__hU(jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR(l_gameFeatureFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameFeatureItemStateListener__s_add_1__hU(jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(l_gameFeatureFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameFeatureItemStateListener__s_add_1__hU(jgetf_DAMAGE_FLOATERS(l_gameFeatureFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameFeatureItemStateListener__s_add_1__hU(jgetf_DROPPED_ITEMS(l_gameFeatureFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameFeatureItemStateListener__s_add_1__hU(jgetf_GAME_INPUT_LAYER_PROCESSOR(l_gameFeatureFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameFeatureItemStateListener__s_add_1__hU(jgetf_HEALTH_BARS(l_gameFeatureFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameFeatureItemStateListener__s_add_1__hU(jgetf_SOUND(l_gameFeatureFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameFeatureItemStateListener__s_add_1__hU(jgetf_TICKABLE_LAYER_PROCESSOR(l_gameFeatureFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GameFeatureItemStateListener__new_1(p_gameOptionsForm: i64) i64 {
+    GameFeatureItemStateListener__clinit();
+    var this: i64 = jnew(jcid_GameFeatureItemStateListener, jsize_GameFeatureItemStateListener);
+    GameFeatureItemStateListener__init_1(this, p_gameOptionsForm);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GameFeatureItemStateListener__s_add_1__pO(p_gameFeature: i64) i64 {
+    GameFeatureItemStateListener__clinit();
+    var l_gameFeature: i64 = p_gameFeature;
+    if (jt(jnot(jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature)))) {
+        jm_add_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun GameFeatureItemStateListener__m_itemStateChanged_1__pO(this: i64, p_item: i64) i64 {
+    var l_item: i64 = p_item;
+    for {
+        var l_itemLabel: i64 = jm_getLabel_0(l_item);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_putF_3__hSOS(GameFeatureItemStateListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jr_literal(?jls_e9e32b4a3dec, "itemStateChanged\0", 16));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge)))) {
+            jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemStateListener__uget_gameOptionsForm(this), l_item);
+            if ((jexc != 0)) {
+                brk;
+            }
+        } or (jt(jb(jisa(jclass(l_item), jcid_ChoiceGroup)))) {
+            var l_gameFeatureUtil: i64 = GameFeatureUtil__s_getInstance_0();
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel))) {
+                jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or {
+                jm_updateMultiple_1__hO(l_gameFeatureUtil, l_item);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(GameFeatureItemStateListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(?jls_e9e32b4a3dec, "itemStateChanged\0", 16), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_e9e32b4a3dec: i64 = 0;
+

@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.role
+# jclass UserRole extends Object implements Serializable
+# jfield UserRole basicUserRole userFactoryInterface
+var UserRole__sinit: i64 = 0;
+fun UserRole__clinit() i64 {
+    if ((UserRole__sinit != 0)) {
+        ret 0;
+    }
+    UserRole__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun UserRole__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun UserRole__init_2(this: i64, p_aBasicUserRole: i64, p_aUserFactoryInterface: i64) i64 {
+    var l_aBasicUserRole: i64 = p_aBasicUserRole;
+    var l_aUserFactoryInterface: i64 = p_aUserFactoryInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserRole__initFields(this);
+    UserRole__uset_basicUserRole(this, l_aBasicUserRole);
+    UserRole__uset_userFactoryInterface(this, l_aUserFactoryInterface);
+    ret 0;
+    ret 0;
+}
+fun UserRole__new_2(p_aBasicUserRole: i64, p_aUserFactoryInterface: i64) i64 {
+    UserRole__clinit();
+    var this: i64 = jnew(jcid_UserRole, jsize_UserRole);
+    UserRole__init_2(this, p_aBasicUserRole, p_aUserFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UserRole__m_toString_0(this: i64) i64 {
+    ret jm_toString_0(UserRole__uget_basicUserRole(this));
+    ret 0;
+    ret 0;
+}
+fun UserRole__m_getBasicUserRole_0(this: i64) i64 {
+    ret UserRole__uget_basicUserRole(this);
+    ret 0;
+    ret 0;
+}
+fun UserRole__m_getUserFactory_0(this: i64) i64 {
+    ret UserRole__uget_userFactoryInterface(this);
+    ret 0;
+    ret 0;
+}
+fun UserRole__m_getSessionTimeout_0(this: i64) i64 {
+    ret jm_getSessionTimeout_0(UserRole__uget_basicUserRole(this));
+    ret 0;
+    ret 0;
+}
+fun UserRole__m_getSessionInactivityTimeout_0(this: i64) i64 {
+    ret jm_getSessionInactivityTimeout_0(UserRole__uget_basicUserRole(this));
+    ret 0;
+    ret 0;
+}
+

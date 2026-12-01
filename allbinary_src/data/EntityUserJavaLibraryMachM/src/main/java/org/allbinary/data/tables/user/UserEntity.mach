@@ -1,0 +1,523 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tables.user
+# jclass UserEntity extends AbSqlBean implements UserEntityInterface
+# jfield UserEntity logUtil tableName COMMAND_SUCCESS_FOR_USER PASSWORD_LABEL EQUALS COMMAND_SUCCESS_BUT_LOGIN_FAILED INVALID_PASSWORD_LABEL NOT_EQUAL END_QUOTES
+var UserEntity__sinit: i64 = 0;
+fun UserEntity__clinit() i64 {
+    if ((UserEntity__sinit != 0)) {
+        ret 0;
+    }
+    UserEntity__sinit = 1;
+    AbSqlBean__clinit();
+    ret 0;
+    ret 0;
+}
+fun UserEntity__initFields(this: i64) i64 {
+    UserEntity__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserEntity__uset_tableName(this, jr_literal(?jls_4edf4357a218, "user\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserEntity__uset_COMMAND_SUCCESS_FOR_USER(this, jr_literal(?jls_fa67e283272b, "Command Success for user: \0", 26));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserEntity__uset_PASSWORD_LABEL(this, jr_literal(?jls_33c513bf897a, " Password: \0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserEntity__uset_EQUALS(this, jr_literal(?jls_96dae2467b1a, "==\0", 2));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserEntity__uset_COMMAND_SUCCESS_BUT_LOGIN_FAILED(this, jr_literal(?jls_5295adf96f58, "Command Success but login failed for user: \0", 43));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserEntity__uset_INVALID_PASSWORD_LABEL(this, jr_literal(?jls_b2c85ca3c39d, " Password: \x0a\"\0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserEntity__uset_NOT_EQUAL(this, jr_literal(?jls_41ebcd70d4b8, "\"!=\"\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserEntity__uset_END_QUOTES(this, jgetf_QUOTE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserEntity__init_0(this: i64) i64 {
+    AbSqlBean__init_1(this, UserDbInitInfo__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserEntity__initFields(this);
+    jm_setTableName_1__hS(this, UserEntity__uget_tableName(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserEntity__new_0() i64 {
+    UserEntity__clinit();
+    var this: i64 = jnew(jcid_UserEntity, jsize_UserEntity);
+    UserEntity__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UserEntity__m_insert_1__pO(this: i64, p_values: i64) i64 {
+    var l_values: i64 = p_values;
+    for {
+        AbSqlBean__m_insert_1__hO(this, l_values);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOU(UserEntity__uget_logUtil(this), jgetf_SUCCESS(UserEntity__uget_commonStrings(this)), this, UserEntity__uget_INSERT(this));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOUU(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, UserEntity__uget_INSERT(this), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserEntity__m_getAdministrators_0(this: i64) i64 {
+    ret jm_getUsersWithRole_1__hU(this, jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0()));
+    ret 0;
+    ret 0;
+}
+fun UserEntity__m_getStoreManagers_1__pO(this: i64, p_storeFrontInterface: i64) i64 {
+    var l_storeFrontInterface: i64 = p_storeFrontInterface;
+    var l_keysAndValues: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_usersVector: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_keysAndValues, jm_toString_0(UserRoleData__sget_NAME()), jm_toString_0(jgetf_STOREMANAGER(UserRoleFactory__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_keysAndValues, UserData__sget_PERMISSIONS(), jm_getName_0(l_storeFrontInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_usersHashMapVector: i64 = AbSqlBean__m_getRows_1__hO(this, l_keysAndValues);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_usersHashMapVector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_i: i64 = 0;
+        var jfirst_N79182: u1 = jtrue;
+        for {
+            if ((!jfirst_N79182)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N79182 = jfalse;
+            if ((!jt(jb((l_i < l_size))))) {
+                brk;
+            }
+            var l_userHashMap: i64 = jm_get_1__hI(l_usersHashMapVector, l_i);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_userHashMap != 0)))) {
+                jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_usersVector;
+    ret 0;
+    ret 0;
+}
+fun UserEntity__m_getCustomers_0(this: i64) i64 {
+    ret jm_getUsersWithRole_1__hU(this, jgetf_CUSTOMER(UserRoleFactory__s_getInstance_0()));
+    ret 0;
+    ret 0;
+}
+fun UserEntity__m_getUsersWithRole_1__pO(this: i64, p_userRole: i64) i64 {
+    var l_userRole: i64 = p_userRole;
+    var l_keysAndValues: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_usersVector: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_keysAndValues, jm_toString_0(UserRoleData__sget_NAME()), jm_toString_0(l_userRole));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_usersHashMapVector: i64 = AbSqlBean__m_getRows_1__hO(this, l_keysAndValues);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_usersHashMapVector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N79792: u1 = jtrue;
+        for {
+            if ((!jfirst_N79792)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N79792 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_userHashMap: i64 = jm_get_1__hI(l_usersHashMapVector, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_userHashMap != 0)))) {
+                jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_usersVector;
+    ret 0;
+    ret 0;
+}
+fun UserEntity__m_getUsers_1__pO(this: i64, p_storeFrontInterface: i64) i64 {
+    var l_storeFrontInterface: i64 = p_storeFrontInterface;
+    var l_keysAndValues: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_usersVector: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_keysAndValues, jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_getName_0(l_storeFrontInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_usersHashMapVector: i64 = AbSqlBean__m_getRows_1__hO(this, l_keysAndValues);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_usersHashMapVector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N80319: u1 = jtrue;
+        for {
+            if ((!jfirst_N80319)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N80319 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_userHashMap: i64 = jm_get_1__hI(l_usersHashMapVector, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_userHashMap != 0)))) {
+                jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_usersVector;
+    ret 0;
+    ret 0;
+}
+fun UserEntity__m_getUser_1__pS(this: i64, p_userName: i64) i64 {
+    var l_userName: i64 = p_userName;
+    var l_row: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_row, UserData__sget_USERNAME(), l_userName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_userHashMap: i64 = AbSqlBean__m_getRow_1__hO(this, l_row);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_userHashMap != 0)))) {
+        ret CreateUserFactory__s_getInstance_1__hO(l_userHashMap);
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserEntity__m_deleteWhere_2__pSS(this: i64, p_key: i64, p_value: i64) i64 {
+    var l_key: i64 = p_key;
+    var l_value: i64 = p_value;
+    for {
+        AbSqlBean__m_deleteWhere_2__hSS(this, l_key, l_value);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jgetf_SUCCESS(UserEntity__uget_commonStrings(this)), this, jr_literal(?jls_8f659b52659a, "deleteWhere\0", 11));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, jr_literal(?jls_8f659b52659a, "deleteWhere\0", 11), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserEntity__m_login_2__pSS(this: i64, p_userName: i64, p_password: i64) i64 {
+    var l_userName: i64 = p_userName;
+    var l_password: i64 = p_password;
+    for {
+        var l_isUserNameAndPasswordCorrect: i64 = 0;
+        var l_result: i64 = AbSqlBean__m_getField_3__hSSS(this, UserData__sget_USERNAME(), l_userName, UserData__sget_PASSWORD());
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_encryption: i64 = AbSqlBean__m_getField_3__hSSS(this, UserData__sget_USERNAME(), l_userName, jgetf_ENCRYPTION(EntryData__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((jt(jb((l_encryption != 0))) && jt(jb((jm_compareTo_1__hS(l_encryption, jgetf_EMPTY_STRING(UserEntity__uget_stringUtil(this))) != 0))))))) {
+            l_isUserNameAndPasswordCorrect = jm_compareTo_1__hU(l_result, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password));
+            if ((jexc != 0)) {
+                brk;
+            }
+        } or {
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+                jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jr_concat(jr_concat(jr_literal(?jls_5295adf96f58, "Command Success but login failed for user: \0", 43), l_userName), jr_literal(?jls_4a1f95921fab, " because user did not exist\0", 27)), this, jr_literal(?jls_7ac15f1708c5, "login\0", 5));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            ret GLOBALS2__sget_LOGINFAILED();
+        }
+        if (jt(jb((l_isUserNameAndPasswordCorrect == 0)))) {
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+                var l_stringBuffer: i64 = StringMaker__new_0();
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, UserEntity__uget_COMMAND_SUCCESS_FOR_USER(this));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, l_userName);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, UserEntity__uget_PASSWORD_LABEL(this));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, l_password);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, UserEntity__uget_EQUALS(this));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, l_result);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(?jls_7ac15f1708c5, "login\0", 5));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            ret GLOBALS2__sget_LOGINSUCCESS();
+        } or {
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+                var l_stringBuffer: i64 = StringMaker__new_0();
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, UserEntity__uget_COMMAND_SUCCESS_BUT_LOGIN_FAILED(this));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, l_userName);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, UserEntity__uget_INVALID_PASSWORD_LABEL(this));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hU(l_stringBuffer, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, UserEntity__uget_NOT_EQUAL(this));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, l_result);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, UserEntity__uget_END_QUOTES(this));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(?jls_7ac15f1708c5, "login\0", 5));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            ret GLOBALS2__sget_LOGINFAILED();
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, jr_literal(?jls_7ac15f1708c5, "login\0", 5), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret jr_literal(?jls_13bc3d4ff27e, "Error\0", 5);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserEntity__m_update_2__pSO(this: i64, p_userName: i64, p_updatedValues: i64) i64 {
+    var l_userName: i64 = p_userName;
+    var l_updatedValues: i64 = p_updatedValues;
+    AbSqlBean__m_updateWhere_3__hSSO(this, UserData__sget_USERNAME(), l_userName, l_updatedValues);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserEntity__m_dropTables_0(this: i64) i64 {
+    ret AbSqlBean__m_dropTable_0(this);
+    ret 0;
+    ret 0;
+}
+fun UserEntity__m_createTableStatement_0(this: i64) i64 {
+    var l_entryData: i64 = EntryData__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_CREATE_TABLE(UserEntity__uget_sqlStrings(this))), UserEntity__uget_tableName(this)), jgetf_START(UserEntity__uget_sqlStrings(this))), UserData__sget_USERNAME()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_PREFIXNAME()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_FIRSTNAME()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_LASTNAME()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_MIDDLENAME()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_SUFFIXNAME()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_COMPANY()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_POSITIONATCOMPANY()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_MAINEMAIL()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_SECONDARYEMAIL()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_HOMEPHONE()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_CELLPHONE()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_WORKPHONE()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_OTHERCONTACT()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_ELECTRONICDEVICE()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_FAX()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), jm_toString_0(UserRoleData__sget_NAME())), jgetf_MAX_CHAR_COLUMN_NOT_NULL(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_CONFIGURATION()), jgetf_BLOB_NOT_NULL(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_PERMISSIONS()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), jgetf_ENCRYPTION(l_entryData)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_SECRET()), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), UserData__sget_PASSWORD()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(UserEntity__uget_sqlTypeStrings(this))), jgetf_ENABLE(l_entryData)), jgetf_MAX_CHAR_COLUMN(UserEntity__uget_sqlTypeStrings(this))), jgetf_TIMECREATED(l_entryData)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(UserEntity__uget_sqlTypeStrings(this))), jgetf_LASTMODIFIED(l_entryData)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(UserEntity__uget_sqlTypeStrings(this))), jgetf_PRIMARY_KEY(UserEntity__uget_sqlStrings(this))), UserData__sget_USERNAME()), jgetf_END(UserEntity__uget_sqlStrings(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+fun UserEntity__m_createTable_0(this: i64) i64 {
+    ret AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
+    ret 0;
+    ret 0;
+}
+fun UserEntity__m_dropTable_0(this: i64) i64 {
+    ret AbSqlBean__m_dropTable_0(this);
+    ret 0;
+    ret 0;
+}
+var jls_4edf4357a218: i64 = 0;
+var jls_fa67e283272b: i64 = 0;
+var jls_33c513bf897a: i64 = 0;
+var jls_96dae2467b1a: i64 = 0;
+var jls_5295adf96f58: i64 = 0;
+var jls_b2c85ca3c39d: i64 = 0;
+var jls_41ebcd70d4b8: i64 = 0;
+var jls_8f659b52659a: i64 = 0;
+var jls_4a1f95921fab: i64 = 0;
+var jls_7ac15f1708c5: i64 = 0;
+var jls_13bc3d4ff27e: i64 = 0;
+

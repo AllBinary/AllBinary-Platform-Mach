@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.modules.configuration
+# jclass UserConfigurationDomDocumentMapping extends Object implements DomDocumentMappingInterface
+# jfield UserConfigurationDomDocumentMapping userConfigurationInterface
+var UserConfigurationDomDocumentMapping__sinit: i64 = 0;
+fun UserConfigurationDomDocumentMapping__clinit() i64 {
+    if ((UserConfigurationDomDocumentMapping__sinit != 0)) {
+        ret 0;
+    }
+    UserConfigurationDomDocumentMapping__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun UserConfigurationDomDocumentMapping__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun UserConfigurationDomDocumentMapping__init_1(this: i64, p_userConfigurationInterface: i64) i64 {
+    var l_userConfigurationInterface: i64 = p_userConfigurationInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserConfigurationDomDocumentMapping__initFields(this);
+    UserConfigurationDomDocumentMapping__uset_userConfigurationInterface(this, l_userConfigurationInterface);
+    ret 0;
+    ret 0;
+}
+fun UserConfigurationDomDocumentMapping__new_1(p_userConfigurationInterface: i64) i64 {
+    UserConfigurationDomDocumentMapping__clinit();
+    var this: i64 = jnew(jcid_UserConfigurationDomDocumentMapping, jsize_UserConfigurationDomDocumentMapping);
+    UserConfigurationDomDocumentMapping__init_1(this, p_userConfigurationInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UserConfigurationDomDocumentMapping__m_toXmlDoc_0(this: i64) i64 {
+    var l_document: i64 = DomDocumentHelper__s_create_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_node: i64 = jm_toXmlNode_1__hO(UserConfigurationView__new_1(UserConfigurationDomDocumentMapping__uget_userConfigurationInterface(this)), l_document);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hO(l_document, l_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_document;
+    ret 0;
+    ret 0;
+}
+fun UserConfigurationDomDocumentMapping__m_toDomDocumentString_0(this: i64) i64 {
+    ret XmlDocumentHelper__s_toString_1__hO(jm_toXmlDoc_0(this));
+    ret 0;
+    ret 0;
+}
+

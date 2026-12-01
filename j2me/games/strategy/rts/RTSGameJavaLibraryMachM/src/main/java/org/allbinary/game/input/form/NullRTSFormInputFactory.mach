@@ -1,0 +1,69 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2003 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.form
+# jclass NullRTSFormInputFactory extends Object
+var NullRTSFormInputFactory__sinit: i64 = 0;
+var NullRTSFormInputFactory__sv_SINGLETON: i64 = 0;
+fun NullRTSFormInputFactory__sget_SINGLETON() i64 {
+    NullRTSFormInputFactory__clinit();
+    ret NullRTSFormInputFactory__sv_SINGLETON;
+    ret 0;
+}
+fun NullRTSFormInputFactory__sset_SINGLETON(v: i64) i64 {
+    NullRTSFormInputFactory__clinit();
+    NullRTSFormInputFactory__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun NullRTSFormInputFactory__clinit() i64 {
+    if ((NullRTSFormInputFactory__sinit != 0)) {
+        ret 0;
+    }
+    NullRTSFormInputFactory__sinit = 1;
+    Object__clinit();
+    NullRTSFormInputFactory__sv_SINGLETON = RTSFormInput__new_1(jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()));
+    ret 0;
+    ret 0;
+}
+fun NullRTSFormInputFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun NullRTSFormInputFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret NullRTSFormInputFactory__initFields(this);
+    ret 0;
+}
+fun NullRTSFormInputFactory__new_0() i64 {
+    NullRTSFormInputFactory__clinit();
+    var this: i64 = jnew(jcid_NullRTSFormInputFactory, jsize_NullRTSFormInputFactory);
+    NullRTSFormInputFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun NullRTSFormInputFactory__s_getInstance_0() i64 {
+    NullRTSFormInputFactory__clinit();
+    ret NullRTSFormInputFactory__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+

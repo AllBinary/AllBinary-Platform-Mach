@@ -1,0 +1,277 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.orderhistory
+# jclass UserNameOrderHistoryView extends HttpStoreComponentView implements ValidationComponentInterface DomNodeInterface
+# jfield UserNameOrderHistoryView logUtil request userName shipped partiallyShipped processing preprocessing cancelled ON
+var UserNameOrderHistoryView__sinit: i64 = 0;
+fun UserNameOrderHistoryView__clinit() i64 {
+    if ((UserNameOrderHistoryView__sinit != 0)) {
+        ret 0;
+    }
+    UserNameOrderHistoryView__sinit = 1;
+    HttpStoreComponentView__clinit();
+    ret 0;
+    ret 0;
+}
+fun UserNameOrderHistoryView__initFields(this: i64) i64 {
+    UserNameOrderHistoryView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserNameOrderHistoryView__uset_ON(this, jr_literal(?jls_204a56f6aa34, "on\0", 2));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserNameOrderHistoryView__init_1(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserNameOrderHistoryView__initFields(this);
+    UserNameOrderHistoryView__uset_request(this, jm_getRequest_0(jm_getPageContext_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserNameOrderHistoryView__uset_userName(this, jm_getParameter_1__hS(UserNameOrderHistoryView__uget_request(this), UserData__sget_USERNAME()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserNameOrderHistoryView__uset_preprocessing(this, jm_getParameter_1__hS(UserNameOrderHistoryView__uget_request(this), OrderHistoryData__sget_PREPROCESSINGNAME()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserNameOrderHistoryView__uset_shipped(this, jm_getParameter_1__hS(UserNameOrderHistoryView__uget_request(this), OrderHistoryData__sget_SHIPPEDNAME()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserNameOrderHistoryView__uset_partiallyShipped(this, jm_getParameter_1__hS(UserNameOrderHistoryView__uget_request(this), OrderHistoryData__sget_PARTIALLYSHIPPEDNAME()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserNameOrderHistoryView__uset_processing(this, jm_getParameter_1__hS(UserNameOrderHistoryView__uget_request(this), OrderHistoryData__sget_PROCESSINGNAME()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserNameOrderHistoryView__uset_cancelled(this, jm_getParameter_1__hS(UserNameOrderHistoryView__uget_request(this), OrderHistoryData__sget_CANCELLEDNAME()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserNameOrderHistoryView__new_1(p_transformInfoInterface: i64) i64 {
+    UserNameOrderHistoryView__clinit();
+    var this: i64 = jnew(jcid_UserNameOrderHistoryView, jsize_UserNameOrderHistoryView);
+    UserNameOrderHistoryView__init_1(this, p_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UserNameOrderHistoryView__m_addDomNodeInterfaces_0(this: i64) i64 {
+    jm_addDomNodeInterface_1__hO(this, this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserNameOrderHistoryView__m_view_0(this: i64) i64 {
+    for {
+        jm_addDomNodeInterfaces_0(this);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret HttpStoreComponentView__m_view_0(this);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UserNameOrderHistoryView__uget_logUtil(this), jgetf_EXCEPTION(UserNameOrderHistoryView__uget_commonStrings(this)), this, jr_literal(?jls_ec378f1e691a, "view()\0", 6), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserNameOrderHistoryView__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    for {
+        var l_node: i64 = jm_createElement_1__hS(l_document, OrderData__sget_ORDERS());
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_orderHistoryEntity: i64 = OrderHistoryEntity__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_orderReviewVector: i64 = jm_getOrders_1__hS(l_orderHistoryEntity, UserNameOrderHistoryView__uget_userName(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_size: i64 = jm_size_0(l_orderReviewVector);
+        if ((jexc != 0)) {
+            brk;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N77180: u1 = jtrue;
+            for {
+                if ((!jfirst_N77180)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N77180 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_orderHistory: i64 = jm_get_1__hI(l_orderReviewVector, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_orderHistoryNode: i64 = jm_toXmlNode_1__hO(l_orderHistory, l_document);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                var l_orderNode: i64 = jm_createElement_1__hS(l_document, jm_getPaymentMethod_0(l_orderHistory));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(UserNameOrderHistoryView__uget_logUtil(this), jr_literal(?jls_b0d4f7c4eeaf, "Attempt to View a users order history\0", 37), this, jr_literal(?jls_8c33d972e828, "view\0", 4));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_node;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UserNameOrderHistoryView__uget_logUtil(this), jgetf_FAILURE(UserNameOrderHistoryView__uget_commonStrings(this)), this, jr_literal(?jls_35ebb3bcf06b, "toXmlNode\0", 9), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserNameOrderHistoryView__m_isValid_0(this: i64) i64 {
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(UserNameOrderHistoryView__uget_logUtil(this), jr_literal(?jls_b156e5b96941, "Started\0", 7), this, jgetf_IS_VALID(UserNameOrderHistoryView__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if (jt(jb((jm_isValid_1__hS(UserName__s_getInstance_0(), UserNameOrderHistoryView__uget_userName(this)) == 1)))) {
+        ret 1;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun UserNameOrderHistoryView__m_toValidationInfoDoc_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun UserNameOrderHistoryView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun UserNameOrderHistoryView__m_validationInfo_0(this: i64) i64 {
+    if (jt(jb((UserNameOrderHistoryView__uget_userName(this) == 0)))) {
+        ret jr_literal(?jls_eedb4cd7c170, "No User Name Specified<br />\0", 28);
+    }
+    if (jt(jb((jm_isValid_1__hS(UserName__s_getInstance_0(), UserNameOrderHistoryView__uget_userName(this)) == 0)))) {
+        ret jr_literal(?jls_f16d3daefb6b, "Invalid User Name<br />\0", 23);
+    }
+    ret jr_literal(?jls_11329fb08d3d, "Unknown Error<br />\0", 19);
+    ret 0;
+    ret 0;
+}
+fun UserNameOrderHistoryView__m_getTransformInfoInterface_0(this: i64) i64 {
+    ret HttpStoreComponentView__m_getTransformInfoInterface_0(this);
+    ret 0;
+    ret 0;
+}
+var jls_204a56f6aa34: i64 = 0;
+var jls_ec378f1e691a: i64 = 0;
+var jls_b0d4f7c4eeaf: i64 = 0;
+var jls_8c33d972e828: i64 = 0;
+var jls_35ebb3bcf06b: i64 = 0;
+var jls_b156e5b96941: i64 = 0;
+var jls_eedb4cd7c170: i64 = 0;
+var jls_f16d3daefb6b: i64 = 0;
+var jls_11329fb08d3d: i64 = 0;
+

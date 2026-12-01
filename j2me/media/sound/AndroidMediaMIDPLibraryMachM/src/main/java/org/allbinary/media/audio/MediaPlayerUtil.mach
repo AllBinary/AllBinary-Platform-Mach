@@ -1,0 +1,98 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass MediaPlayerUtil extends Object
+# jfield MediaPlayerUtil logUtil
+var MediaPlayerUtil__sinit: i64 = 0;
+var MediaPlayerUtil__sv_instance: i64 = 0;
+fun MediaPlayerUtil__sget_instance() i64 {
+    MediaPlayerUtil__clinit();
+    ret MediaPlayerUtil__sv_instance;
+    ret 0;
+}
+fun MediaPlayerUtil__sset_instance(v: i64) i64 {
+    MediaPlayerUtil__clinit();
+    MediaPlayerUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun MediaPlayerUtil__clinit() i64 {
+    if ((MediaPlayerUtil__sinit != 0)) {
+        ret 0;
+    }
+    MediaPlayerUtil__sinit = 1;
+    Object__clinit();
+    MediaPlayerUtil__sv_instance = MediaPlayerUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun MediaPlayerUtil__initFields(this: i64) i64 {
+    MediaPlayerUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MediaPlayerUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret MediaPlayerUtil__initFields(this);
+    ret 0;
+}
+fun MediaPlayerUtil__new_0() i64 {
+    MediaPlayerUtil__clinit();
+    var this: i64 = jnew(jcid_MediaPlayerUtil, jsize_MediaPlayerUtil);
+    MediaPlayerUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MediaPlayerUtil__s_getInstance_0() i64 {
+    MediaPlayerUtil__clinit();
+    ret MediaPlayerUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun MediaPlayerUtil__m_waitForMediaPlayer_1__pO(this: i64, p_mediaPlayer: i64) i64 {
+    var l_mediaPlayer: i64 = p_mediaPlayer;
+    var l_MESSAGE: i64 = jr_literal(?jls_ac1b7c63557e, "Not Stopped Waiting\0", 19);
+    var l_METHOD_NAME: i64 = jr_literal(?jls_a42d5fb3cbd0, "wait\0", 4);
+    var l_index: i64 = 0;
+    for (jt(jb((jt(jm_isPlaying_0(l_mediaPlayer)) && jt(jb((l_index < 50))))))) {
+        jm_putF_3__hSOS(MediaPlayerUtil__uget_logUtil(this), l_MESSAGE, this, l_METHOD_NAME);
+        if ((jexc != 0)) {
+            brk;
+        }
+        Thread__s_sleep_1__hI(100);
+        if ((jexc != 0)) {
+            brk;
+        }
+        l_index = ji((l_index + 1));
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_ac1b7c63557e: i64 = 0;
+var jls_a42d5fb3cbd0: i64 = 0;
+

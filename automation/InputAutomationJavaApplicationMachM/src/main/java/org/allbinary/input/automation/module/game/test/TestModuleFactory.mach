@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.game.test
+# jclass TestModuleFactory extends AbstractInputAutomationFactory
+# jfield TestModuleFactory blankModuleConfigurationJPanel
+var TestModuleFactory__sinit: i64 = 0;
+var TestModuleFactory__sv_NAME: i64 = 0;
+fun TestModuleFactory__sget_NAME() i64 {
+    TestModuleFactory__clinit();
+    ret TestModuleFactory__sv_NAME;
+    ret 0;
+}
+fun TestModuleFactory__sset_NAME(v: i64) i64 {
+    TestModuleFactory__clinit();
+    TestModuleFactory__sv_NAME = v;
+    ret v;
+    ret 0;
+}
+fun TestModuleFactory__clinit() i64 {
+    if ((TestModuleFactory__sinit != 0)) {
+        ret 0;
+    }
+    TestModuleFactory__sinit = 1;
+    AbstractInputAutomationFactory__clinit();
+    TestModuleFactory__sv_NAME = jr_concat(jr_literal(?jls_c431a7747e71, "Test New Game\0", 13), InputAutomationModuleData__sget_MODULE_NAME_END());
+    ret 0;
+    ret 0;
+}
+fun TestModuleFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TestModuleFactory__init_0(this: i64) i64 {
+    AbstractInputAutomationFactory__init_2(this, TestModuleFactory__uget_NAME(this), BlankModuleConfigurationJPanel__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TestModuleFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TestModuleFactory__new_0() i64 {
+    TestModuleFactory__clinit();
+    var this: i64 = jnew(jcid_TestModuleFactory, jsize_TestModuleFactory);
+    TestModuleFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TestModuleFactory__m_getName_0(this: i64) i64 {
+    ret TestModuleFactory__sget_NAME();
+    ret 0;
+    ret 0;
+}
+fun TestModuleFactory__m_getConfigurationJPanel_0(this: i64) i64 {
+    ret TestModuleFactory__uget_blankModuleConfigurationJPanel(this);
+    ret 0;
+    ret 0;
+}
+fun TestModuleFactory__m_getInstance_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+var jls_c431a7747e71: i64 = 0;
+

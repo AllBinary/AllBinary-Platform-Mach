@@ -1,0 +1,282 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.pipeline
+# jclass BasicGraphicsPipeline extends Object
+# jfield BasicGraphicsPipeline pointBasicArrayList noDecimalTrigTable
+var BasicGraphicsPipeline__sinit: i64 = 0;
+fun BasicGraphicsPipeline__clinit() i64 {
+    if ((BasicGraphicsPipeline__sinit != 0)) {
+        ret 0;
+    }
+    BasicGraphicsPipeline__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicGraphicsPipeline__initFields(this: i64) i64 {
+    BasicGraphicsPipeline__uset_noDecimalTrigTable(this, NoDecimalTrigTable__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicGraphicsPipeline__init_1(this: i64, p_points: i64) i64 {
+    var l_points: i64 = p_points;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicGraphicsPipeline__initFields(this);
+    BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_points);
+    ret 0;
+    ret 0;
+}
+fun BasicGraphicsPipeline__new_1(p_points: i64) i64 {
+    BasicGraphicsPipeline__clinit();
+    var this: i64 = jnew(jcid_BasicGraphicsPipeline, jsize_BasicGraphicsPipeline);
+    BasicGraphicsPipeline__init_1(this, p_points);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicGraphicsPipeline__m_setInitMatrix_1__pO(this: i64, p_points: i64) i64 {
+    var l_points: i64 = p_points;
+    BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_points);
+    ret 0;
+    ret 0;
+}
+fun BasicGraphicsPipeline__m_createMatrix_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun BasicGraphicsPipeline__m_translate_2__pII(this: i64, p_x: i64, p_y: i64) i64 {
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    var l_newBasicArrayList: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(BasicGraphicsPipeline__uget_pointBasicArrayList(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_pointFactory: i64 = PointFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_secondPoint: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N67185: u1 = jtrue;
+        for {
+            if ((!jfirst_N67185)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N67185 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jm_getX_0(l_secondPoint) != 1000)))) {
+                jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji((jm_getX_0(l_secondPoint) + l_x)), ji((jm_getY_0(l_secondPoint) + l_y))));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or {
+                jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_newBasicArrayList);
+    ret 0;
+    ret 0;
+}
+fun BasicGraphicsPipeline__m_rotateToAngle_1__pO(this: i64, p_angle: i64) i64 {
+    var l_angle: i64 = p_angle;
+    jm_rotate_1__hI(this, jm_getValue_0(l_angle));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicGraphicsPipeline__m_rotate_1__pI(this: i64, p_angle: i64) i64 {
+    var l_angle: i64 = p_angle;
+    var l_newBasicArrayList: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_secondPoint: i64 = 0;
+    var l_y: i64 = 0;
+    var l_secondX: i64 = 0;
+    var l_secondY: i64 = 0;
+    var l_point: i64 = 0;
+    var l_pointFactory: i64 = PointFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(BasicGraphicsPipeline__uget_pointBasicArrayList(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_sin: i64 = 0;
+    var l_cos: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N68031: u1 = jtrue;
+        for {
+            if ((!jfirst_N68031)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N68031 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jm_getX_0(l_secondPoint) != 1000)))) {
+                l_sin = jm_sin_1__hI(BasicGraphicsPipeline__uget_noDecimalTrigTable(this), l_angle);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                l_cos = jm_cos_1__hI(BasicGraphicsPipeline__uget_noDecimalTrigTable(this), l_angle);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                l_y = jlmul(jm_getY_0(l_secondPoint), l_sin);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                l_secondX = jlsub((jlmul(jm_getX_0(l_secondPoint), l_cos)), l_y);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                l_secondY = jladd((jlmul(jm_getX_0(l_secondPoint), l_sin)), (jlmul(jm_getY_0(l_secondPoint), l_cos)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                l_point = jm_createXY_2__hII(l_pointFactory, jidiv(ji(l_secondX), 10000), jidiv(ji(l_secondY), 10000));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_add_1__hO(l_newBasicArrayList, l_point);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or {
+                jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_newBasicArrayList);
+    ret 0;
+    ret 0;
+}
+fun BasicGraphicsPipeline__m_mirror_1__pI(this: i64, p_width: i64) i64 {
+    var l_width: i64 = p_width;
+    var l_pointFactory: i64 = PointFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_halfWidth: i64 = (jishr(l_width, 1));
+    var l_newBasicArrayList: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_secondPoint: i64 = 0;
+    var l_newX: i64 = 0;
+    var l_point: i64 = 0;
+    var l_size: i64 = jm_size_0(BasicGraphicsPipeline__uget_pointBasicArrayList(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N69012: u1 = jtrue;
+        for {
+            if ((!jfirst_N69012)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N69012 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jm_getX_0(l_secondPoint) != 1000)))) {
+                l_newX = 0;
+                if (jt(jb((jm_getX_0(l_secondPoint) > l_halfWidth)))) {
+                    l_newX = ji((l_halfWidth - (ji((jm_getX_0(l_secondPoint) - l_halfWidth)))));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                } or {
+                    l_newX = ji((l_halfWidth + (ji((l_halfWidth - jm_getX_0(l_secondPoint))))));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+                l_point = jm_createXY_2__hII(l_pointFactory, l_newX, jm_getY_0(l_secondPoint));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_add_1__hO(l_newBasicArrayList, l_point);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or {
+                jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_newBasicArrayList);
+    ret 0;
+    ret 0;
+}
+fun BasicGraphicsPipeline__m_getMatrix_0(this: i64) i64 {
+    ret BasicGraphicsPipeline__uget_pointBasicArrayList(this);
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,362 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation
+# jclass FeaturedAnimationInterfaceFactoryInterfaceFactory extends FeaturedResourceFactory
+var FeaturedAnimationInterfaceFactoryInterfaceFactory__sinit: i64 = 0;
+var FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE: i64 = 0;
+fun FeaturedAnimationInterfaceFactoryInterfaceFactory__sget_INSTANCE() i64 {
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit();
+    ret FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE;
+    ret 0;
+}
+fun FeaturedAnimationInterfaceFactoryInterfaceFactory__sset_INSTANCE(v: i64) i64 {
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit();
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE = v;
+    ret v;
+    ret 0;
+}
+fun FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit() i64 {
+    if ((FeaturedAnimationInterfaceFactoryInterfaceFactory__sinit != 0)) {
+        ret 0;
+    }
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__sinit = 1;
+    FeaturedResourceFactory__clinit();
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE = FeaturedAnimationInterfaceFactoryInterfaceFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun FeaturedAnimationInterfaceFactoryInterfaceFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun FeaturedAnimationInterfaceFactoryInterfaceFactory__init_0(this: i64) i64 {
+    FeaturedResourceFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun FeaturedAnimationInterfaceFactoryInterfaceFactory__new_0() i64 {
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit();
+    var this: i64 = jnew(jcid_FeaturedAnimationInterfaceFactoryInterfaceFactory, jsize_FeaturedAnimationInterfaceFactoryInterfaceFactory);
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0() i64 {
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit();
+    ret FeaturedAnimationInterfaceFactoryInterfaceFactory__sget_INSTANCE();
+    ret 0;
+    ret 0;
+}
+fun FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS(this: i64, p_resource: i64) i64 {
+    var l_resource: i64 = p_resource;
+    ret jm_getRectangleXY_3__hSII(this, l_resource, 0, 0);
+    ret 0;
+    ret 0;
+}
+fun FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII(this: i64, p_resource: i64, p_x: i64, p_y: i64) i64 {
+    var l_resource: i64 = p_resource;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    var l_pointFactory: i64 = PointFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_list: i64 = jm_getList_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_scale: i64 = jm_intValue_0(jm_getValue_0(jgetf_SCALE(GameConfigurationCentral__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(jm_getList_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N69182: u1 = jtrue;
+        for {
+            if ((!jfirst_N69182)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N69182 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_featureInterface: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_isFeature_0(l_featureInterface))) {
+                var l_rectangle: i64 = jm_getRectangle_1__hS(l_featureInterface, l_resource);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((l_rectangle != RectangleFactory__sget_SINGLETON())))) {
+                    ret Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, l_x, l_y), (jishr((ji((jm_getWidth_0(l_rectangle) * l_scale))), 1)), (jishr((ji((jm_getHeight_0(l_rectangle) * l_scale))), 1)));
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_6d7b5e26530e, "No rectangle available for current feature selection or Resource: \0", 66)), l_resource))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getProcedural_1__pS(this: i64, p_resource: i64) i64 {
+    var l_resource: i64 = p_resource;
+    ret jm_getBasicAnimationInterfaceFactoryInstance_1__hS(this, l_resource);
+    ret 0;
+    ret 0;
+}
+fun FeaturedAnimationInterfaceFactoryInterfaceFactory__m_get_1__pS(this: i64, p_resource: i64) i64 {
+    var l_resource: i64 = p_resource;
+    ret jm_getBasicAnimationInterfaceFactoryInstance_1__hS(this, l_resource);
+    ret 0;
+    ret 0;
+}
+fun FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pS(this: i64, p_resource: i64) i64 {
+    var l_resource: i64 = p_resource;
+    var l_list: i64 = jm_getList_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_resourceTypeAvailableList: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(jm_getList_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_featureInterface: i64 = 0;
+    var l_animationInterfaceFactoryInterface: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N70174: u1 = jtrue;
+        for {
+            if ((!jfirst_N70174)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N70174 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_isFeature_0(l_featureInterface))) {
+                jm_add_1__hO(l_resourceTypeAvailableList, l_featureInterface);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                l_animationInterfaceFactoryInterface = jm_getBasicAnimationInterfaceFactoryInstance_1__hS(l_featureInterface, l_resource);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((l_animationInterfaceFactoryInterface != NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY())))) {
+                    ret l_animationInterfaceFactoryInterface;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jm_size_0(l_resourceTypeAvailableList) > 0)))) {
+        var l_NO_ANIMATION_AVAILABLE_FROM: i64 = jr_literal(?jls_0e17ea3ec5ae, "No animation available from: \0", 29);
+        var l_FOR_FACTORIES: i64 = jr_literal(?jls_e8e69a2b165d, " factories: \0", 12);
+        var l_FOR_RESOURCE: i64 = jr_literal(?jls_3fe5b93e5822, " for Resource: \0", 15);
+        var l_HAS_KEY: i64 = jr_literal(?jls_0c12dec212da, " has: \0", 6);
+        var l_RESOURCES_LABEL: i64 = jr_literal(?jls_8e7068d03162, " resources \0", 11);
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, l_NO_ANIMATION_AVAILABLE_FROM);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_resourceTypeAvailableList));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0()));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, l_size);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, l_FOR_FACTORIES);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_size2: i64 = jm_size_0(l_resourceTypeAvailableList);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N71419: u1 = jtrue;
+            for {
+                if ((!jfirst_N71419)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N71419 = jfalse;
+                if ((!jt(jb((l_index < l_size2))))) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_get_1__hI(l_resourceTypeAvailableList, l_index)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(CommonSeps__s_getInstance_0()));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, l_FOR_RESOURCE);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, l_resource);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N71660: u1 = jtrue;
+            for {
+                if ((!jfirst_N71660)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N71660 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jm_isFeature_0(l_featureInterface))) {
+                    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, l_HAS_KEY);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_appendint_1__hI(l_stringBuffer, jm_size_0(jm_getHashtable_0(l_featureInterface)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_append_1__hS(l_stringBuffer, l_RESOURCES_LABEL);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N70538: u1 = jtrue;
+            for {
+                if ((!jfirst_N70538)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N70538 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_toString_0(l_featureInterface));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_result: i64 = jm_toString_0(l_stringBuffer);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jr_literal(?jls_abebf6b155c6, "No feature resource type available for Resource: \0", 49)), l_resource), jr_literal(?jls_e618e64df9fb, " Resource Factories Available: \0", 31)), l_result))));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_6d7b5e26530e: i64 = 0;
+var jls_0e17ea3ec5ae: i64 = 0;
+var jls_e8e69a2b165d: i64 = 0;
+var jls_3fe5b93e5822: i64 = 0;
+var jls_0c12dec212da: i64 = 0;
+var jls_8e7068d03162: i64 = 0;
+var jls_abebf6b155c6: i64 = 0;
+var jls_e618e64df9fb: i64 = 0;
+

@@ -1,0 +1,100 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass SoundStrings extends Object
+# jfield SoundStrings STOP_ALL CLOSE_ALL SOUND INIT_SOUND STOPPING_SOUND CLOSING_SOUND
+var SoundStrings__sinit: i64 = 0;
+var SoundStrings__sv_instance: i64 = 0;
+fun SoundStrings__sget_instance() i64 {
+    SoundStrings__clinit();
+    ret SoundStrings__sv_instance;
+    ret 0;
+}
+fun SoundStrings__sset_instance(v: i64) i64 {
+    SoundStrings__clinit();
+    SoundStrings__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun SoundStrings__clinit() i64 {
+    if ((SoundStrings__sinit != 0)) {
+        ret 0;
+    }
+    SoundStrings__sinit = 1;
+    Object__clinit();
+    SoundStrings__sv_instance = SoundStrings__new_0();
+    ret 0;
+    ret 0;
+}
+fun SoundStrings__initFields(this: i64) i64 {
+    SoundStrings__uset_STOP_ALL(this, jr_literal(?jls_139e653e9730, "stopAll\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SoundStrings__uset_CLOSE_ALL(this, jr_literal(?jls_ea520a54c298, "closeAll\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SoundStrings__uset_SOUND(this, jr_literal(?jls_78d5eea5a9fb, " Sound: \0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SoundStrings__uset_INIT_SOUND(this, jr_literal(?jls_1baeac0e301f, "Initializing Sound: \0", 20));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SoundStrings__uset_STOPPING_SOUND(this, jr_literal(?jls_9709f5aaf844, "Stopping Sound: \0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SoundStrings__uset_CLOSING_SOUND(this, jr_literal(?jls_9f69b7821eb8, "Closing Sound: \0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SoundStrings__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret SoundStrings__initFields(this);
+    ret 0;
+}
+fun SoundStrings__new_0() i64 {
+    SoundStrings__clinit();
+    var this: i64 = jnew(jcid_SoundStrings, jsize_SoundStrings);
+    SoundStrings__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SoundStrings__s_getInstance_0() i64 {
+    SoundStrings__clinit();
+    ret SoundStrings__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_139e653e9730: i64 = 0;
+var jls_ea520a54c298: i64 = 0;
+var jls_78d5eea5a9fb: i64 = 0;
+var jls_1baeac0e301f: i64 = 0;
+var jls_9709f5aaf844: i64 = 0;
+var jls_9f69b7821eb8: i64 = 0;
+

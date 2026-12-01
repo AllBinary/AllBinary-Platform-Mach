@@ -1,0 +1,161 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.tags
+# jclass ShippingTag extends CustomTagSupport
+# jfield ShippingTag logUtil command storeName propertiesHashMap
+var ShippingTag__sinit: i64 = 0;
+fun ShippingTag__clinit() i64 {
+    if ((ShippingTag__sinit != 0)) {
+        ret 0;
+    }
+    ShippingTag__sinit = 1;
+    CustomTagSupport__clinit();
+    ret 0;
+    ret 0;
+}
+fun ShippingTag__initFields(this: i64) i64 {
+    ShippingTag__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ShippingTag__init_0(this: i64) i64 {
+    CustomTagSupport__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShippingTag__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ShippingTag__new_0() i64 {
+    ShippingTag__clinit();
+    var this: i64 = jnew(jcid_ShippingTag, jsize_ShippingTag);
+    ShippingTag__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ShippingTag__m_setCommand_1__pS(this: i64, p_command: i64) i64 {
+    var l_command: i64 = p_command;
+    ShippingTag__uset_command(this, l_command);
+    ret 0;
+    ret 0;
+}
+fun ShippingTag__m_setStoreName_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    ShippingTag__uset_storeName(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun ShippingTag__m_setShippingType_0(this: i64) i64 {
+    for {
+        var l_anyType: i64 = jm_getInstance_2__hOU(ShippingHelperFactory__new_0(), ShippingTag__uget_propertiesHashMap(this), ShippingTag__uget_pageContext(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_addressHelperClass: i64 = jr_classNameOf(l_anyType);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_method: i64 = jm_getMethod_2__hSN(l_addressHelperClass, jr_literal(?jls_77f2511f9be5, "setShippingType\0", 15), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_result: i64 = jm_invoke_2__hON(l_method, l_anyType, 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_dc7fd960101d, "Failed to view Shipping Type\0", 28);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(ShippingTag__uget_logUtil(this), jgetf_EXCEPTION(ShippingTag__uget_commonStrings(this)), this, jr_literal(?jls_6a09fb78d65f, "setShippingType()\0", 17), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ShippingTag__m_doStartTag_0(this: i64) i64 {
+    for {
+        if (jt(jb((ShippingTag__uget_command(this) != 0)))) {
+            ShippingTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_put_2__hSS(ShippingTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), ShippingTag__uget_storeName(this));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jm_compareTo_1__hS(ShippingTag__uget_command(this), GLOBALS2__sget_SETSHIPPINGTYPE()) == 0)))) {
+                jm_setShippingType_0(this);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        ret ShippingTag__uget_SKIP_BODY(this);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(ShippingTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret ShippingTag__uget_SKIP_BODY(this);
+    } or (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(ShippingTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret ShippingTag__uget_SKIP_BODY(this);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_77f2511f9be5: i64 = 0;
+var jls_dc7fd960101d: i64 = 0;
+var jls_6a09fb78d65f: i64 = 0;
+

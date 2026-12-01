@@ -1,0 +1,166 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.resource
+# jclass FeaturedResourceRelativeRelationshipFactory extends FeaturedResourceFactory
+# jfield FeaturedResourceRelativeRelationshipFactory basicArrayListUtil
+var FeaturedResourceRelativeRelationshipFactory__sinit: i64 = 0;
+var FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE: i64 = 0;
+fun FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE() i64 {
+    FeaturedResourceRelativeRelationshipFactory__clinit();
+    ret FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE;
+    ret 0;
+}
+fun FeaturedResourceRelativeRelationshipFactory__sset_INSTANCE(v: i64) i64 {
+    FeaturedResourceRelativeRelationshipFactory__clinit();
+    FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE = v;
+    ret v;
+    ret 0;
+}
+fun FeaturedResourceRelativeRelationshipFactory__clinit() i64 {
+    if ((FeaturedResourceRelativeRelationshipFactory__sinit != 0)) {
+        ret 0;
+    }
+    FeaturedResourceRelativeRelationshipFactory__sinit = 1;
+    FeaturedResourceFactory__clinit();
+    FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE = FeaturedResourceRelativeRelationshipFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun FeaturedResourceRelativeRelationshipFactory__initFields(this: i64) i64 {
+    FeaturedResourceRelativeRelationshipFactory__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun FeaturedResourceRelativeRelationshipFactory__init_0(this: i64) i64 {
+    FeaturedResourceFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FeaturedResourceRelativeRelationshipFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun FeaturedResourceRelativeRelationshipFactory__new_0() i64 {
+    FeaturedResourceRelativeRelationshipFactory__clinit();
+    var this: i64 = jnew(jcid_FeaturedResourceRelativeRelationshipFactory, jsize_FeaturedResourceRelativeRelationshipFactory);
+    FeaturedResourceRelativeRelationshipFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun FeaturedResourceRelativeRelationshipFactory__s_getInstance_0() i64 {
+    FeaturedResourceRelativeRelationshipFactory__clinit();
+    ret FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE();
+    ret 0;
+    ret 0;
+}
+fun FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO(this: i64, p_resource: i64, p_layer: i64) i64 {
+    var l_resource: i64 = p_resource;
+    var l_layer: i64 = p_layer;
+    var l_featureReleaseList: i64 = jm_getList_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(jm_getList_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N69844: u1 = jtrue;
+        for {
+            if ((!jfirst_N69844)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N69844 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_featureInterface: i64 = jr_aget(jgetf_objectArray(l_featureReleaseList), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_isFeature_0(l_featureInterface))) {
+                var l_list: i64 = jm_getResourceRelativeRelationshipList_1__hS(l_featureInterface, l_resource);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((l_list != jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this)))))) {
+                    ret jm_duplicate_2__hOO(this, l_list, l_layer);
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_98812dd1ce35, "Not available for current feature selection or Resource: \0", 57)), l_resource))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this: i64, p_list: i64, p_layer: i64) i64 {
+    var l_list: i64 = p_list;
+    var l_layer: i64 = p_layer;
+    var l_pointFactory: i64 = PointFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_newList: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N70436: u1 = jtrue;
+        for {
+            if ((!jfirst_N70436)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N70436 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_relativeRelationship: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_add_1__hO(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_newList;
+    ret 0;
+    ret 0;
+}
+var jls_98812dd1ce35: i64 = 0;
+

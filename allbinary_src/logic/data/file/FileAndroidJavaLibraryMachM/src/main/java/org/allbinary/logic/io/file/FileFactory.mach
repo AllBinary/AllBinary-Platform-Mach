@@ -1,0 +1,112 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass FileFactory extends Object
+# jfield FileFactory context
+var FileFactory__sinit: i64 = 0;
+var FileFactory__sv_SINGLETON: i64 = 0;
+fun FileFactory__sget_SINGLETON() i64 {
+    FileFactory__clinit();
+    ret FileFactory__sv_SINGLETON;
+    ret 0;
+}
+fun FileFactory__sset_SINGLETON(v: i64) i64 {
+    FileFactory__clinit();
+    FileFactory__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun FileFactory__clinit() i64 {
+    if ((FileFactory__sinit != 0)) {
+        ret 0;
+    }
+    FileFactory__sinit = 1;
+    Object__clinit();
+    FileFactory__sv_SINGLETON = FileFactory__new_1(jm_getContext_0(ResourceUtil__s_getInstance_0()));
+    ret 0;
+    ret 0;
+}
+fun FileFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun FileFactory__init_1(this: i64, p_context: i64) i64 {
+    var l_context: i64 = p_context;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileFactory__initFields(this);
+    FileFactory__uset_context(this, l_context);
+    ret 0;
+    ret 0;
+}
+fun FileFactory__new_1(p_context: i64) i64 {
+    FileFactory__clinit();
+    var this: i64 = jnew(jcid_FileFactory, jsize_FileFactory);
+    FileFactory__init_1(this, p_context);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun FileFactory__s_getInstance_0() i64 {
+    FileFactory__clinit();
+    ret FileFactory__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+fun FileFactory__m_isFile_1__pS(this: i64, p_path: i64) i64 {
+    var l_path: i64 = p_path;
+    for {
+        jm_openFileInput_1__hS(FileFactory__uget_context(this), l_path);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret 1;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_FileNotFoundException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun FileFactory__m_getContext_0(this: i64) i64 {
+    ret FileFactory__uget_context(this);
+    ret 0;
+    ret 0;
+}
+fun FileFactory__m_getFile_1__pS(this: i64, p_filePath: i64) i64 {
+    var l_filePath: i64 = p_filePath;
+    ret AbFile__s_createAbFileFromRawPath_1__hS(l_filePath);
+    ret 0;
+    ret 0;
+}
+fun FileFactory__m_getInstance_2__pOS(this: i64, p_file: i64, p_childFilePath: i64) i64 {
+    var l_file: i64 = p_file;
+    var l_childFilePath: i64 = p_childFilePath;
+    ret AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath);
+    ret 0;
+    ret 0;
+}
+

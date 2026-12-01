@@ -1,0 +1,186 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.control.workflow
+# jclass WorkFlowWrapper extends Object implements WorkFlowInterface
+# jfield WorkFlowWrapper logUtil commonStrings anyType
+var WorkFlowWrapper__sinit: i64 = 0;
+fun WorkFlowWrapper__clinit() i64 {
+    if ((WorkFlowWrapper__sinit != 0)) {
+        ret 0;
+    }
+    WorkFlowWrapper__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun WorkFlowWrapper__initFields(this: i64) i64 {
+    WorkFlowWrapper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    WorkFlowWrapper__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun WorkFlowWrapper__init_1(this: i64, p_anyType: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    WorkFlowWrapper__initFields(this);
+    WorkFlowWrapper__uset_anyType(this, l_anyType);
+    ret 0;
+    ret 0;
+}
+fun WorkFlowWrapper__new_1(p_anyType: i64) i64 {
+    WorkFlowWrapper__clinit();
+    var this: i64 = jnew(jcid_WorkFlowWrapper, jsize_WorkFlowWrapper);
+    WorkFlowWrapper__init_1(this, p_anyType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun WorkFlowWrapper__m_getWorkFlowObject_0(this: i64) i64 {
+    ret WorkFlowWrapper__uget_anyType(this);
+    ret 0;
+    ret 0;
+}
+fun WorkFlowWrapper__m_getName_0(this: i64) i64 {
+    for {
+        var l_helperClass: i64 = jr_classNameOf(WorkFlowWrapper__uget_anyType(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jr_literal(?jls_13f2c23be168, "getName\0", 7), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_result: i64 = jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_5732f3ab7328, "Reflection Exception\0", 20);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(WorkFlowWrapper__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowWrapper__uget_commonStrings(this)), this, jr_literal(?jls_fd4a98902ca3, "getName()\0", 9), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(Exception__new_1(l_error));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun WorkFlowWrapper__m_getStoreName_0(this: i64) i64 {
+    for {
+        var l_helperClass: i64 = jr_classNameOf(WorkFlowWrapper__uget_anyType(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jr_literal(?jls_28f4c6c1d3aa, "getStoreName\0", 12), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_result: i64 = jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_5732f3ab7328, "Reflection Exception\0", 20);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(WorkFlowWrapper__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowWrapper__uget_commonStrings(this)), this, jr_literal(?jls_2cdd2d3c38fe, "getStoreName()\0", 14), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(Exception__new_1(l_error));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun WorkFlowWrapper__m_process_0(this: i64) i64 {
+    for {
+        var l_helperClass: i64 = jr_classNameOf(WorkFlowWrapper__uget_anyType(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jgetf_PROCESS(WorkFlowWrapper__uget_commonStrings(this)), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_result: i64 = jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_result;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_5732f3ab7328, "Reflection Exception\0", 20);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(WorkFlowWrapper__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowWrapper__uget_commonStrings(this)), this, jgetf_PROCESS(WorkFlowWrapper__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(Exception__new_1(l_error));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_13f2c23be168: i64 = 0;
+var jls_5732f3ab7328: i64 = 0;
+var jls_fd4a98902ca3: i64 = 0;
+var jls_28f4c6c1d3aa: i64 = 0;
+var jls_2cdd2d3c38fe: i64 = 0;
+

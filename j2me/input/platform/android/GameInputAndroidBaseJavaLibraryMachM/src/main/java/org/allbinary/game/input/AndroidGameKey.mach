@@ -1,0 +1,68 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass AndroidGameKey extends Input
+var AndroidGameKey__sinit: i64 = 0;
+fun AndroidGameKey__clinit() i64 {
+    if ((AndroidGameKey__sinit != 0)) {
+        ret 0;
+    }
+    AndroidGameKey__sinit = 1;
+    Input__clinit();
+    ret 0;
+    ret 0;
+}
+fun AndroidGameKey__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AndroidGameKey__init_2(this: i64, p_keyCode: i64, p_name: i64) i64 {
+    var l_keyCode: i64 = p_keyCode;
+    var l_name: i64 = p_name;
+    Input__init_2(this, l_keyCode, l_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AndroidGameKey__initFields(this);
+    var l_inputFactory: i64 = InputFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(jgetf_inputIntegerArray(l_inputFactory), jm_getId_0(this), this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AndroidGameKey__new_2(p_keyCode: i64, p_name: i64) i64 {
+    AndroidGameKey__clinit();
+    var this: i64 = jnew(jcid_AndroidGameKey, jsize_AndroidGameKey);
+    AndroidGameKey__init_2(this, p_keyCode, p_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AndroidGameKey__m_toString_0(this: i64) i64 {
+    ret jr_concat(jr_literal(?jls_b3b4a9017f2e, "AndroidGameKey: \0", 16), Input__m_toString_0(this));
+    ret 0;
+    ret 0;
+}
+fun AndroidGameKey__s_getString_1__pI(p_keyCode: i64) i64 {
+    AndroidGameKey__clinit();
+    var l_keyCode: i64 = p_keyCode;
+    var l_input: i64 = jm_getInstanceById_1__hI(InputFactory__s_getInstance_0(), l_keyCode);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_input != 0)))) {
+        ret jm_getName_0(l_input);
+    } or {
+        ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    }
+    ret 0;
+    ret 0;
+}
+var jls_b3b4a9017f2e: i64 = 0;
+

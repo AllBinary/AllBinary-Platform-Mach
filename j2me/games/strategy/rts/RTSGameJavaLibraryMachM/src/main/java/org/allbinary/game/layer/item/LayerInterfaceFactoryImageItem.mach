@@ -1,0 +1,94 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2003 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.item
+# jclass LayerInterfaceFactoryImageItem extends ABCustomImageItem
+# jfield LayerInterfaceFactoryImageItem animationArray layerInterfaceFactoryInterface
+var LayerInterfaceFactoryImageItem__sinit: i64 = 0;
+fun LayerInterfaceFactoryImageItem__clinit() i64 {
+    if ((LayerInterfaceFactoryImageItem__sinit != 0)) {
+        ret 0;
+    }
+    LayerInterfaceFactoryImageItem__sinit = 1;
+    ABCustomImageItem__clinit();
+    ret 0;
+    ret 0;
+}
+fun LayerInterfaceFactoryImageItem__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun LayerInterfaceFactoryImageItem__init_7(this: i64, p_label: i64, p_img: i64, p_layout: i64, p_altText: i64, p_basicColor: i64, p_animationArray: i64, p_layerInterfaceFactoryInterface: i64) i64 {
+    var l_label: i64 = p_label;
+    var l_img: i64 = p_img;
+    var l_layout: i64 = p_layout;
+    var l_altText: i64 = p_altText;
+    var l_basicColor: i64 = p_basicColor;
+    var l_animationArray: i64 = p_animationArray;
+    var l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
+    ABCustomImageItem__init_6(this, l_label, l_img, l_layout, l_altText, l_basicColor, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LayerInterfaceFactoryImageItem__initFields(this);
+    LayerInterfaceFactoryImageItem__uset_animationArray(this, l_animationArray);
+    LayerInterfaceFactoryImageItem__uset_layerInterfaceFactoryInterface(this, l_layerInterfaceFactoryInterface);
+    ret 0;
+    ret 0;
+}
+fun LayerInterfaceFactoryImageItem__new_7(p_label: i64, p_img: i64, p_layout: i64, p_altText: i64, p_basicColor: i64, p_animationArray: i64, p_layerInterfaceFactoryInterface: i64) i64 {
+    LayerInterfaceFactoryImageItem__clinit();
+    var this: i64 = jnew(jcid_LayerInterfaceFactoryImageItem, jsize_LayerInterfaceFactoryImageItem);
+    LayerInterfaceFactoryImageItem__init_7(this, p_label, p_img, p_layout, p_altText, p_basicColor, p_animationArray, p_layerInterfaceFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0(this: i64) i64 {
+    ret LayerInterfaceFactoryImageItem__uget_layerInterfaceFactoryInterface(this);
+    ret 0;
+    ret 0;
+}
+fun LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this));
+        var jfirst_N75991: u1 = jtrue;
+        for {
+            jfirst_N75991 = jfalse;
+            if ((!jt(jb((jr_predec(?l_index) >= 0))))) {
+                brk;
+            }
+            jm_paintXY_3__hOII(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

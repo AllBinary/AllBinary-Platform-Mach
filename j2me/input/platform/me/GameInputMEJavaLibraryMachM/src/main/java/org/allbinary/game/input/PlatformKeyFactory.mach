@@ -1,0 +1,129 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass PlatformKeyFactory extends Object
+var PlatformKeyFactory__sinit: i64 = 0;
+var PlatformKeyFactory__sv_instance: i64 = 0;
+fun PlatformKeyFactory__sget_instance() i64 {
+    PlatformKeyFactory__clinit();
+    ret PlatformKeyFactory__sv_instance;
+    ret 0;
+}
+fun PlatformKeyFactory__sset_instance(v: i64) i64 {
+    PlatformKeyFactory__clinit();
+    PlatformKeyFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun PlatformKeyFactory__clinit() i64 {
+    if ((PlatformKeyFactory__sinit != 0)) {
+        ret 0;
+    }
+    PlatformKeyFactory__sinit = 1;
+    Object__clinit();
+    PlatformKeyFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun PlatformKeyFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun PlatformKeyFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret PlatformKeyFactory__initFields(this);
+    ret 0;
+}
+fun PlatformKeyFactory__new_0() i64 {
+    PlatformKeyFactory__clinit();
+    var this: i64 = jnew(jcid_PlatformKeyFactory, jsize_PlatformKeyFactory);
+    PlatformKeyFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PlatformKeyFactory__s_getInstance_0() i64 {
+    PlatformKeyFactory__clinit();
+    if (jt(jb((PlatformKeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
+        PlatformKeyFactory__sset_instance(PlatformKeyFactory__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret PlatformKeyFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun PlatformKeyFactory__m_getString_1__pI(this: i64, p_keyCode: i64) i64 {
+    var l_keyCode: i64 = p_keyCode;
+    ret J2MEGameKey__s_getString_1__hI(l_keyCode);
+    ret 0;
+    ret 0;
+}
+fun PlatformKeyFactory__m_isSubmission_1__pO(this: i64, p_input: i64) i64 {
+    var l_input: i64 = p_input;
+    ret jm_isSubmission_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    ret 0;
+    ret 0;
+}
+fun PlatformKeyFactory__m_isDelete_1__pO(this: i64, p_input: i64) i64 {
+    var l_input: i64 = p_input;
+    ret jm_isDelete_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    ret 0;
+    ret 0;
+}
+fun PlatformKeyFactory__m_isBackSpace_1__pO(this: i64, p_input: i64) i64 {
+    var l_input: i64 = p_input;
+    ret jm_isBackSpace_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    ret 0;
+    ret 0;
+}
+fun PlatformKeyFactory__m_isLeft_1__pO(this: i64, p_input: i64) i64 {
+    var l_input: i64 = p_input;
+    ret jm_isLeft_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    ret 0;
+    ret 0;
+}
+fun PlatformKeyFactory__m_isRight_1__pO(this: i64, p_input: i64) i64 {
+    var l_input: i64 = p_input;
+    ret jm_isRight_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    ret 0;
+    ret 0;
+}
+fun PlatformKeyFactory__m_isUp_1__pO(this: i64, p_input: i64) i64 {
+    var l_input: i64 = p_input;
+    ret jm_isUp_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    ret 0;
+    ret 0;
+}
+fun PlatformKeyFactory__m_isDown_1__pO(this: i64, p_input: i64) i64 {
+    var l_input: i64 = p_input;
+    ret jm_isDown_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    ret 0;
+    ret 0;
+}
+fun PlatformKeyFactory__m_isEnter_1__pO(this: i64, p_input: i64) i64 {
+    var l_input: i64 = p_input;
+    ret jm_isEnter_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    ret 0;
+    ret 0;
+}
+

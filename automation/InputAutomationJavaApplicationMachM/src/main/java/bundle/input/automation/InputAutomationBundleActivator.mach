@@ -1,0 +1,177 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage bundle.input.automation
+# jclass InputAutomationBundleActivator extends Object implements BundleActivator InputAutomationBundleActivatorListenerInterface
+# jfield InputAutomationBundleActivator logUtil commonStrings
+var InputAutomationBundleActivator__sinit: i64 = 0;
+var InputAutomationBundleActivator__sv_moduleManagementThread: i64 = 0;
+fun InputAutomationBundleActivator__sget_moduleManagementThread() i64 {
+    InputAutomationBundleActivator__clinit();
+    ret InputAutomationBundleActivator__sv_moduleManagementThread;
+    ret 0;
+}
+fun InputAutomationBundleActivator__sset_moduleManagementThread(v: i64) i64 {
+    InputAutomationBundleActivator__clinit();
+    InputAutomationBundleActivator__sv_moduleManagementThread = v;
+    ret v;
+    ret 0;
+}
+var InputAutomationBundleActivator__sv_bundleContext: i64 = 0;
+fun InputAutomationBundleActivator__sget_bundleContext() i64 {
+    InputAutomationBundleActivator__clinit();
+    ret InputAutomationBundleActivator__sv_bundleContext;
+    ret 0;
+}
+fun InputAutomationBundleActivator__sset_bundleContext(v: i64) i64 {
+    InputAutomationBundleActivator__clinit();
+    InputAutomationBundleActivator__sv_bundleContext = v;
+    ret v;
+    ret 0;
+}
+fun InputAutomationBundleActivator__clinit() i64 {
+    if ((InputAutomationBundleActivator__sinit != 0)) {
+        ret 0;
+    }
+    InputAutomationBundleActivator__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun InputAutomationBundleActivator__initFields(this: i64) i64 {
+    InputAutomationBundleActivator__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InputAutomationBundleActivator__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputAutomationBundleActivator__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret InputAutomationBundleActivator__initFields(this);
+    ret 0;
+}
+fun InputAutomationBundleActivator__new_0() i64 {
+    InputAutomationBundleActivator__clinit();
+    var this: i64 = jnew(jcid_InputAutomationBundleActivator, jsize_InputAutomationBundleActivator);
+    InputAutomationBundleActivator__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InputAutomationBundleActivator__s_getBundleContext_0() i64 {
+    InputAutomationBundleActivator__clinit();
+    ret InputAutomationBundleActivator__sget_bundleContext();
+    ret 0;
+    ret 0;
+}
+fun InputAutomationBundleActivator__m_start_1__pO(this: i64, p_bundleContext: i64) i64 {
+    var l_bundleContext: i64 = p_bundleContext;
+    for {
+        jm_putF_3__hSOS(InputAutomationBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationBundleActivator__uget_commonStrings(this)), this, jgetf_START(InputAutomationBundleActivator__uget_commonStrings(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        InputAutomationBundleActivator__uset_bundleContext(this, l_bundleContext);
+        InputAutomationBundleActivator__sset_moduleManagementThread(Thread__new_1(InputAutomationNewBundleRunnable__new_1(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_start_0(InputAutomationBundleActivator__sget_moduleManagementThread());
+        if ((jexc != 0)) {
+            brk;
+        }
+        InputAutomationJFrame__s_create_1__hO(this);
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(InputAutomationBundleActivator__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationBundleActivator__uget_commonStrings(this)), this, jgetf_START(InputAutomationBundleActivator__uget_commonStrings(this)), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputAutomationBundleActivator__m_registerAsService_0(this: i64) i64 {
+    OSGIActivatorUtil__s_registerAsService_3__hOUS(jm_getBundleContext_0(this), InputAutomationServiceFactory__s_getInstance_0(), jm_getName_0(jr_literal(?jls_986fbd5d2ee1, "InputAutomationConfigurationModuleChangeListener\0", 48)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OSGIActivatorUtil__s_registerAsService_3__hOUS(jm_getBundleContext_0(this), InputAutomationServiceFactory__s_getInstance_0(), jm_getName_0(jr_literal(?jls_914d60276d07, "InputAutomationRobotChangeListener\0", 34)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputAutomationBundleActivator__m_useServices_0(this: i64) i64 {
+    jm_process_0(InputAutomationRobotServiceConsumer__new_1(jm_getBundleContext_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_process_0(InputAutomationModuleServiceConsumer__new_1(jm_getBundleContext_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputAutomationBundleActivator__m_stop_1__pO(this: i64, p_context: i64) i64 {
+    var l_context: i64 = p_context;
+    jm_putF_3__hSOS(InputAutomationBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationBundleActivator__uget_commonStrings(this)), this, jr_literal(?jls_186b7b6f3433, "stop\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((InputAutomationJFrame__s_getInstance_0() != 0)))) {
+        InputAutomationJFrame__s_destroy_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        jm_putF_3__hSOS(InputAutomationBundleActivator__uget_logUtil(this), jr_literal(?jls_e125e9927cdd, "Nothing to stop\0", 15), this, jr_literal(?jls_186b7b6f3433, "stop\0", 4));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_986fbd5d2ee1: i64 = 0;
+var jls_914d60276d07: i64 = 0;
+var jls_186b7b6f3433: i64 = 0;
+var jls_e125e9927cdd: i64 = 0;
+

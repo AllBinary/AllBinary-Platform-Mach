@@ -1,0 +1,196 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation
+# jclass VectorRotationGenerator extends Object
+# jfield VectorRotationGenerator logUtil vectorAnimationUtil angleFactory
+var VectorRotationGenerator__sinit: i64 = 0;
+var VectorRotationGenerator__sv_instance: i64 = 0;
+fun VectorRotationGenerator__sget_instance() i64 {
+    VectorRotationGenerator__clinit();
+    ret VectorRotationGenerator__sv_instance;
+    ret 0;
+}
+fun VectorRotationGenerator__sset_instance(v: i64) i64 {
+    VectorRotationGenerator__clinit();
+    VectorRotationGenerator__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun VectorRotationGenerator__clinit() i64 {
+    if ((VectorRotationGenerator__sinit != 0)) {
+        ret 0;
+    }
+    VectorRotationGenerator__sinit = 1;
+    Object__clinit();
+    VectorRotationGenerator__sv_instance = VectorRotationGenerator__new_0();
+    ret 0;
+    ret 0;
+}
+fun VectorRotationGenerator__initFields(this: i64) i64 {
+    VectorRotationGenerator__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VectorRotationGenerator__uset_vectorAnimationUtil(this, VectorAnimationUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VectorRotationGenerator__uset_angleFactory(this, AngleFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun VectorRotationGenerator__s_getInstance_0() i64 {
+    VectorRotationGenerator__clinit();
+    ret VectorRotationGenerator__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun VectorRotationGenerator__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VectorRotationGenerator__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun VectorRotationGenerator__new_0() i64 {
+    VectorRotationGenerator__clinit();
+    var this: i64 = jnew(jcid_VectorRotationGenerator, jsize_VectorRotationGenerator);
+    VectorRotationGenerator__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun VectorRotationGenerator__m_getInstance_1__pO(this: i64, p_vectorRotationInfo: i64) i64 {
+    var l_vectorRotationInfo: i64 = p_vectorRotationInfo;
+    ret jm_getInstanceFrames_4__hIIUI(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo));
+    ret 0;
+    ret 0;
+}
+fun VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: i64, p_width: i64, p_height: i64, p_points: i64, p_frames: i64) i64 {
+    var l_width: i64 = p_width;
+    var l_height: i64 = p_height;
+    var l_points: i64 = p_points;
+    var l_frames: i64 = p_frames;
+    for {
+        var l_totalAngle: i64 = jgetf_TOTAL_ANGLE(VectorRotationGenerator__uget_angleFactory(this));
+        var l_angleIncrement: i64 = jidiv(l_totalAngle, l_frames);
+        var l_pointsBasicArrayList: i64 = BasicArrayListS__new_1(jidiv(l_totalAngle, l_angleIncrement));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_pointBasicArrayList: i64 = BasicArrayListS__new_1(jr_alen(l_points));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_pointFactory: i64 = PointFactory__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_size: i64 = jr_alen(l_points);
+        {
+            var l_index: i64 = 0;
+            var jfirst_N69311: u1 = jtrue;
+            for {
+                if ((!jfirst_N69311)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N69311 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_index: i64 = 0;
+        for (jt(jb((l_index < l_totalAngle)))) {
+            jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOU(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index)));
+            if ((jexc != 0)) {
+                brk;
+            }
+            l_index = ji((l_index + l_angleIncrement));
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_newPoints: i64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList));
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_newPoints;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(VectorRotationGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret jgetf_NULL_INT_ARRAY_ARRAY_ARRAY(NullUtil__s_getInstance_0());
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun VectorRotationGenerator__m_getListAtAngle_4__pIIOO(this: i64, p_width: i64, p_height: i64, p_pointBasicArrayList: i64, p_angle: i64) i64 {
+    var l_width: i64 = p_width;
+    var l_height: i64 = p_height;
+    var l_pointBasicArrayList: i64 = p_pointBasicArrayList;
+    var l_angle: i64 = p_angle;
+    var l_graphicsPipe: i64 = BasicGraphicsPipeline__new_1(l_pointBasicArrayList);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_createMatrix_0(l_graphicsPipe);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_translate_2__hII(l_graphicsPipe, ji((0 - (jishr(l_width, 1)))), ji((0 - (jishr(l_height, 1)))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_rotateToAngle_1__hO(l_graphicsPipe, l_angle);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_translate_2__hII(l_graphicsPipe, (jishr(l_width, 1)), (jishr(l_height, 1)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_getMatrix_0(l_graphicsPipe);
+    ret 0;
+    ret 0;
+}
+

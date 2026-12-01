@@ -1,0 +1,177 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.color
+# jclass BasicColor extends Object
+# jfield BasicColor name value redComponent greenComponent blueComponent alphaComponent red green blue alpha
+var BasicColor__sinit: i64 = 0;
+fun BasicColor__clinit() i64 {
+    if ((BasicColor__sinit != 0)) {
+        ret 0;
+    }
+    BasicColor__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicColor__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun BasicColor__init_3(this: i64, p_alphaValue: i64, p_value: i64, p_name: i64) i64 {
+    var l_alphaValue: i64 = p_alphaValue;
+    var l_value: i64 = p_value;
+    var l_name: i64 = p_name;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicColor__initFields(this);
+    BasicColor__uset_name(this, l_name);
+    var l_tempValue: i64 = 0;
+    var l_basicColorUtil: i64 = BasicColorUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jgetf_isAlpha(l_basicColorUtil))) {
+        if (jt(jgetf_ffOpaque(l_basicColorUtil))) {
+            l_tempValue = ((l_alphaValue | l_value));
+        } or {
+            l_tempValue = ((0 | l_value));
+        }
+    } or {
+        l_tempValue = l_value;
+    }
+    var l_alphaInt: i64 = ((((jishr(l_tempValue, 24)) & 255)));
+    BasicColor__uset_alpha(this, jr_i16(l_alphaInt));
+    BasicColor__uset_alphaComponent(this, jd2f(jd((jf((jd2f(jl2d(l_alphaInt)))) / jf(jd(255.0))))));
+    var l_redInt: i64 = ((((jishr(l_tempValue, 16)) & 255)));
+    BasicColor__uset_red(this, jr_i16(l_redInt));
+    BasicColor__uset_redComponent(this, jd2f(jd((jf((jd2f(jl2d(l_redInt)))) / jf(jd(255.0))))));
+    var l_greenInt: i64 = ((((jishr(l_tempValue, 8)) & 255)));
+    BasicColor__uset_green(this, jr_i16(l_greenInt));
+    BasicColor__uset_greenComponent(this, jd2f(jd((jf((jd2f(jl2d(l_greenInt)))) / jf(jd(255.0))))));
+    var l_blueInt: i64 = ((((l_tempValue) & 255)));
+    BasicColor__uset_blue(this, jr_i16(l_blueInt));
+    BasicColor__uset_blueComponent(this, jd2f(jd((jf((jd2f(jl2d(l_blueInt)))) / jf(jd(255.0))))));
+    BasicColor__uset_value(this, l_tempValue);
+    ret 0;
+    ret 0;
+}
+fun BasicColor__new_3(p_alphaValue: i64, p_value: i64, p_name: i64) i64 {
+    BasicColor__clinit();
+    var this: i64 = jnew(jcid_BasicColor, jsize_BasicColor);
+    BasicColor__init_3(this, p_alphaValue, p_value, p_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicColor__m_intValue_0(this: i64) i64 {
+    ret BasicColor__uget_value(this);
+    ret 0;
+    ret 0;
+}
+fun BasicColor__m_toInt_0(this: i64) i64 {
+    ret BasicColor__uget_value(this);
+    ret 0;
+    ret 0;
+}
+fun BasicColor__m_toString_0(this: i64) i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_8b6a8c438aaa, "BasicColor: \0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_7f5c212b1d5c, "Alpha: \0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_alpha(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_e9413d92e800, " Red: \0", 6));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_red(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_0a2e11a2ac6a, " Green: \0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_green(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_4d5329bf1b97, " Blue: \0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_blue(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_c2445330de00, " Value: \0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, BasicColor__uget_value(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+fun BasicColor__m_getName_0(this: i64) i64 {
+    ret BasicColor__uget_name(this);
+    ret 0;
+    ret 0;
+}
+fun BasicColor__m_getRedComponent_0(this: i64) i64 {
+    ret BasicColor__uget_redComponent(this);
+    ret 0;
+    ret 0;
+}
+fun BasicColor__m_getGreenComponent_0(this: i64) i64 {
+    ret BasicColor__uget_greenComponent(this);
+    ret 0;
+    ret 0;
+}
+fun BasicColor__m_getBlueComponent_0(this: i64) i64 {
+    ret BasicColor__uget_blueComponent(this);
+    ret 0;
+    ret 0;
+}
+fun BasicColor__m_getAlphaComponent_0(this: i64) i64 {
+    ret BasicColor__uget_alphaComponent(this);
+    ret 0;
+    ret 0;
+}
+var jls_8b6a8c438aaa: i64 = 0;
+var jls_7f5c212b1d5c: i64 = 0;
+var jls_e9413d92e800: i64 = 0;
+var jls_0a2e11a2ac6a: i64 = 0;
+var jls_4d5329bf1b97: i64 = 0;
+var jls_c2445330de00: i64 = 0;
+

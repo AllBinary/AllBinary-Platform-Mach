@@ -1,0 +1,105 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.modules.storefront
+# jclass StoreFrontsData extends Object
+# jfield StoreFrontsData TYPE RETAIL SUBSCRIPTION AUCTION NEWS BLOG FORUM
+var StoreFrontsData__sinit: i64 = 0;
+var StoreFrontsData__sv_instance: i64 = 0;
+fun StoreFrontsData__sget_instance() i64 {
+    StoreFrontsData__clinit();
+    ret StoreFrontsData__sv_instance;
+    ret 0;
+}
+fun StoreFrontsData__sset_instance(v: i64) i64 {
+    StoreFrontsData__clinit();
+    StoreFrontsData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun StoreFrontsData__clinit() i64 {
+    if ((StoreFrontsData__sinit != 0)) {
+        ret 0;
+    }
+    StoreFrontsData__sinit = 1;
+    Object__clinit();
+    StoreFrontsData__sv_instance = StoreFrontsData__new_0();
+    ret 0;
+    ret 0;
+}
+fun StoreFrontsData__initFields(this: i64) i64 {
+    StoreFrontsData__uset_TYPE(this, jr_literal(?jls_579e56c2d3f4, "STOREFRONTS_TYPE\0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontsData__uset_RETAIL(this, jr_literal(?jls_9959c54ebd42, "STOREFRONTS_RETAIL\0", 18));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontsData__uset_SUBSCRIPTION(this, jr_literal(?jls_04c5eee97f12, "STOREFRONTS_SUBSCRIPTION\0", 24));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontsData__uset_AUCTION(this, jr_literal(?jls_a437f8f60c07, "STOREFRONTS_AUCTION\0", 19));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontsData__uset_NEWS(this, jr_literal(?jls_80323e0a2932, "STOREFRONTS_NEWS\0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontsData__uset_BLOG(this, jr_literal(?jls_3f34c4b8a20e, "STOREFRONTS_BLOG\0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontsData__uset_FORUM(this, jr_literal(?jls_a91e06c61b58, "STOREFRONTS_FORUM\0", 17));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StoreFrontsData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret StoreFrontsData__initFields(this);
+    ret 0;
+}
+fun StoreFrontsData__new_0() i64 {
+    StoreFrontsData__clinit();
+    var this: i64 = jnew(jcid_StoreFrontsData, jsize_StoreFrontsData);
+    StoreFrontsData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun StoreFrontsData__s_getInstance_0() i64 {
+    StoreFrontsData__clinit();
+    ret StoreFrontsData__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_579e56c2d3f4: i64 = 0;
+var jls_9959c54ebd42: i64 = 0;
+var jls_04c5eee97f12: i64 = 0;
+var jls_a437f8f60c07: i64 = 0;
+var jls_80323e0a2932: i64 = 0;
+var jls_3f34c4b8a20e: i64 = 0;
+var jls_a91e06c61b58: i64 = 0;
+

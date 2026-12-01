@@ -1,0 +1,224 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic.configuration.profile
+# jclass GenericProfile extends Object
+# jfield GenericProfile logUtil name vector genericProfileActions
+var GenericProfile__sinit: i64 = 0;
+fun GenericProfile__clinit() i64 {
+    if ((GenericProfile__sinit != 0)) {
+        ret 0;
+    }
+    GenericProfile__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun GenericProfile__initFields(this: i64) i64 {
+    GenericProfile__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GenericProfile__init_1(this: i64, p_node: i64) i64 {
+    var l_node: i64 = p_node;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GenericProfile__initFields(this);
+    jm_setName_1__hS(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_node));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GenericProfile__uset_vector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_nodeList: i64 = jm_getChildNodes_0(l_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(GenericProfile__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_literal(?jls_9d80805123f2, "Name: \0", 6), jm_getName_0(this)), jr_literal(?jls_41ad49231d1d, " Child Nodes: \0", 14)), jr_strOf(jm_getLength_0(l_nodeList))), this, jr_literal(?jls_111e8e253cf1, "Contructor\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N71119: u1 = jtrue;
+        for {
+            if ((!jfirst_N71119)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N71119 = jfalse;
+            if ((!jt(jb((l_index < jm_getLength_0(l_nodeList)))))) {
+                brk;
+            }
+            var l_profileNode: i64 = jm_item_1__hI(l_nodeList, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_profileNode), GenericProfileDataWorkerData__sget_NAME()) == 0)))) {
+                var l_genericProfileDataWorkerType: i64 = GenericProfileDataWorkerType__s_getInstance_1__hO(l_profileNode);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_putF_3__hSOS(GenericProfile__uget_logUtil(this), jr_concat(jr_literal(?jls_49cc26d59869, "Adding GenericProfileDataWorkerType: \0", 37), jm_toString_0(l_genericProfileDataWorkerType)), this, jr_literal(?jls_111e8e253cf1, "Contructor\0", 10));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_add_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GenericProfile__new_1(p_node: i64) i64 {
+    GenericProfile__clinit();
+    var this: i64 = jnew(jcid_GenericProfile, jsize_GenericProfile);
+    GenericProfile__init_1(this, p_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GenericProfile__init_b_1(this: i64, p_name: i64) i64 {
+    var l_name: i64 = p_name;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GenericProfile__initFields(this);
+    jm_setName_1__hS(this, l_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GenericProfile__uset_vector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GenericProfile__new_b_1(p_name: i64) i64 {
+    GenericProfile__clinit();
+    var this: i64 = jnew(jcid_GenericProfile, jsize_GenericProfile);
+    GenericProfile__init_b_1(this, p_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GenericProfile__m_getGenericProfileDataWorkerTypeVector_0(this: i64) i64 {
+    ret GenericProfile__uget_vector(this);
+    ret 0;
+    ret 0;
+}
+fun GenericProfile__m_add_1__pO(this: i64, p_genericProfileDataWorkerType: i64) i64 {
+    var l_genericProfileDataWorkerType: i64 = p_genericProfileDataWorkerType;
+    if (jt(jnot(jm_contains_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType)))) {
+        jm_add_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun GenericProfile__m_remove_1__pO(this: i64, p_genericProfileDataWorkerType: i64) i64 {
+    var l_genericProfileDataWorkerType: i64 = p_genericProfileDataWorkerType;
+    jm_remove_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GenericProfile__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    var l_node: i64 = ModDomHelper__s_createTextNode_3__hOSS(l_document, GenericProfileData__sget_NAME(), GenericProfile__uget_name(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(GenericProfile__uget_vector(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N71978: u1 = jtrue;
+        for {
+            if ((!jfirst_N71978)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N71978 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_genericProfileDataWorkerType: i64 = jm_get_1__hI(GenericProfile__uget_vector(this), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_genericProfileDataWorkerType, l_document));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_node;
+    ret 0;
+    ret 0;
+}
+fun GenericProfile__m_getName_0(this: i64) i64 {
+    ret GenericProfile__uget_name(this);
+    ret 0;
+    ret 0;
+}
+fun GenericProfile__m_setName_1__pS(this: i64, p_name: i64) i64 {
+    var l_name: i64 = p_name;
+    GenericProfile__uset_name(this, l_name);
+    ret 0;
+    ret 0;
+}
+fun GenericProfile__m_getGenericProfileActions_0(this: i64) i64 {
+    ret GenericProfile__uget_genericProfileActions(this);
+    ret 0;
+    ret 0;
+}
+fun GenericProfile__m_setGenericProfileActions_1__pO(this: i64, p_genericProfileActions: i64) i64 {
+    var l_genericProfileActions: i64 = p_genericProfileActions;
+    GenericProfile__uset_genericProfileActions(this, l_genericProfileActions);
+    ret 0;
+    ret 0;
+}
+var jls_9d80805123f2: i64 = 0;
+var jls_41ad49231d1d: i64 = 0;
+var jls_111e8e253cf1: i64 = 0;
+var jls_49cc26d59869: i64 = 0;
+

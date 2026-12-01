@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.configuration.user
+# jclass UserEmailConfigurationData extends Object
+var UserEmailConfigurationData__sinit: i64 = 0;
+var UserEmailConfigurationData__sv_NAME: i64 = 0;
+fun UserEmailConfigurationData__sget_NAME() i64 {
+    UserEmailConfigurationData__clinit();
+    ret UserEmailConfigurationData__sv_NAME;
+    ret 0;
+}
+fun UserEmailConfigurationData__sset_NAME(v: i64) i64 {
+    UserEmailConfigurationData__clinit();
+    UserEmailConfigurationData__sv_NAME = v;
+    ret v;
+    ret 0;
+}
+fun UserEmailConfigurationData__clinit() i64 {
+    if ((UserEmailConfigurationData__sinit != 0)) {
+        ret 0;
+    }
+    UserEmailConfigurationData__sinit = 1;
+    Object__clinit();
+    UserEmailConfigurationData__sv_NAME = jr_literal(?jls_9af3e50b0523, "USER_EMAIL_CONFIGURATION_NAME\0", 29);
+    ret 0;
+    ret 0;
+}
+fun UserEmailConfigurationData__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun UserEmailConfigurationData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserEmailConfigurationData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun UserEmailConfigurationData__new_0() i64 {
+    UserEmailConfigurationData__clinit();
+    var this: i64 = jnew(jcid_UserEmailConfigurationData, jsize_UserEmailConfigurationData);
+    UserEmailConfigurationData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_9af3e50b0523: i64 = 0;
+

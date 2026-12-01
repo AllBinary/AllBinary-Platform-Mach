@@ -1,0 +1,69 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.paint
+# jclass NullLocationPaintable extends LocationPaintable
+var NullLocationPaintable__sinit: i64 = 0;
+var NullLocationPaintable__sv_instanceC: i64 = 0;
+fun NullLocationPaintable__sget_instanceC() i64 {
+    NullLocationPaintable__clinit();
+    ret NullLocationPaintable__sv_instanceC;
+    ret 0;
+}
+fun NullLocationPaintable__sset_instanceC(v: i64) i64 {
+    NullLocationPaintable__clinit();
+    NullLocationPaintable__sv_instanceC = v;
+    ret v;
+    ret 0;
+}
+fun NullLocationPaintable__clinit() i64 {
+    if ((NullLocationPaintable__sinit != 0)) {
+        ret 0;
+    }
+    NullLocationPaintable__sinit = 1;
+    LocationPaintable__clinit();
+    NullLocationPaintable__sv_instanceC = NullLocationPaintable__new_0();
+    ret 0;
+    ret 0;
+}
+fun NullLocationPaintable__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun NullLocationPaintable__init_0(this: i64) i64 {
+    LocationPaintable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret NullLocationPaintable__initFields(this);
+    ret 0;
+}
+fun NullLocationPaintable__new_0() i64 {
+    NullLocationPaintable__clinit();
+    var this: i64 = jnew(jcid_NullLocationPaintable, jsize_NullLocationPaintable);
+    NullLocationPaintable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun NullLocationPaintable__s_getInstance_0() i64 {
+    NullLocationPaintable__clinit();
+    ret NullLocationPaintable__sget_instanceC();
+    ret 0;
+    ret 0;
+}
+

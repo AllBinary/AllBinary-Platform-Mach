@@ -1,0 +1,434 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.gateway.transaction
+# jclass PaymentTransactionInterfaceRequestFactory extends Object
+# jfield PaymentTransactionInterfaceRequestFactory logUtil commonStrings
+var PaymentTransactionInterfaceRequestFactory__sinit: i64 = 0;
+var PaymentTransactionInterfaceRequestFactory__sv_instance: i64 = 0;
+fun PaymentTransactionInterfaceRequestFactory__sget_instance() i64 {
+    PaymentTransactionInterfaceRequestFactory__clinit();
+    ret PaymentTransactionInterfaceRequestFactory__sv_instance;
+    ret 0;
+}
+fun PaymentTransactionInterfaceRequestFactory__sset_instance(v: i64) i64 {
+    PaymentTransactionInterfaceRequestFactory__clinit();
+    PaymentTransactionInterfaceRequestFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun PaymentTransactionInterfaceRequestFactory__clinit() i64 {
+    if ((PaymentTransactionInterfaceRequestFactory__sinit != 0)) {
+        ret 0;
+    }
+    PaymentTransactionInterfaceRequestFactory__sinit = 1;
+    Object__clinit();
+    PaymentTransactionInterfaceRequestFactory__sv_instance = PaymentTransactionInterfaceRequestFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun PaymentTransactionInterfaceRequestFactory__initFields(this: i64) i64 {
+    PaymentTransactionInterfaceRequestFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PaymentTransactionInterfaceRequestFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PaymentTransactionInterfaceRequestFactory__s_getInstance_0() i64 {
+    PaymentTransactionInterfaceRequestFactory__clinit();
+    ret PaymentTransactionInterfaceRequestFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun PaymentTransactionInterfaceRequestFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PaymentTransactionInterfaceRequestFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun PaymentTransactionInterfaceRequestFactory__new_0() i64 {
+    PaymentTransactionInterfaceRequestFactory__clinit();
+    var this: i64 = jnew(jcid_PaymentTransactionInterfaceRequestFactory, jsize_PaymentTransactionInterfaceRequestFactory);
+    PaymentTransactionInterfaceRequestFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    for {
+        var l_httpTransformInfoInterface: i64 = l_transformInfoInterface;
+        var l_pageContext: i64 = jm_getPageContext_0(l_httpTransformInfoInterface);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_httpServletRequest: i64 = jm_getRequest_0(l_pageContext);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_command: i64 = jm_getParameter_1__hS(l_httpServletRequest, GLOBALS2__sget_ADMINCOMMAND());
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((jt(jb((l_command != 0))) && jt(jb((jm_compareTo_1__hS(l_command, GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0))))))) {
+            ret jm_generateFromTestData_1__hO(this, l_transformInfoInterface);
+        } or {
+            var l_propertiesHashMap: i64 = jm_getPropertiesHashMap_0(l_httpTransformInfoInterface);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_weblisketSession: i64 = WeblisketSession__new_2(l_propertiesHashMap, l_pageContext);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_storeFrontInterface: i64 = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(l_weblisketSession));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_order: i64 = jm_getOrder_0(l_weblisketSession);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_orderId: i64 = jm_getId_0(l_order);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_orderHistoryEntityInterface: i64 = OrderHistoryEntityFactory__s_getInstance_0();
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_orderReview: i64 = jm_getOrder_1__hS(l_orderHistoryEntityInterface, l_orderId);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_orderPaymentInfo: i64 = jm_getPaymentInfo_0(l_orderReview);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setTransactionType_1__hS(l_orderPaymentInfo, jm_toString_0(jgetf_SALE(TransactionTypeFactory__s_getInstance_0())));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setTenderType_1__hS(l_orderPaymentInfo, jm_toString_0(jgetf_CREDITCARD(TenderTypeFactory__s_getInstance_0())));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setPaymentInfo_1__hO(l_orderReview, l_orderPaymentInfo);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0())))) {
+                jm_putF_3__hSOS(PaymentTransactionInterfaceRequestFactory__uget_logUtil(this), jm_getId_0(l_orderReview), this, jr_literal(?jls_be8d38f7aa6c, "getPaymentTransactionInterface()\0", 32));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            var l_paymentTransactionInterface: i64 = jm_getInstance_1__hO(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview);
+            if ((jexc != 0)) {
+                brk;
+            }
+            ret l_paymentTransactionInterface;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(PaymentTransactionInterfaceRequestFactory__uget_logUtil(this), jgetf_EXCEPTION(PaymentTransactionInterfaceRequestFactory__uget_commonStrings(this)), this, jr_literal(?jls_be8d38f7aa6c, "getPaymentTransactionInterface()\0", 32), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    for {
+        var l_httpTransformInfoInterface: i64 = l_transformInfoInterface;
+        var l_propertiesHashMap: i64 = jm_getPropertiesHashMap_0(l_httpTransformInfoInterface);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_pageContext: i64 = jm_getPageContext_0(l_httpTransformInfoInterface);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_weblisketSession: i64 = WeblisketSession__new_2(l_propertiesHashMap, l_pageContext);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_storeFrontInterface: i64 = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(l_weblisketSession));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_httpServletRequest: i64 = jm_getRequest_0(l_pageContext);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_gatewayName: i64 = jm_getPaymentMethod_0(l_weblisketSession);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_gatewayName))) {
+            l_gatewayName = jm_getParameter_1__hS(l_httpServletRequest, jm_toString_0(PaymentGatewayData__sget_NAME()));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        var l_transactionType: i64 = jm_getParameter_1__hS(l_httpServletRequest, PaymentData__sget_TRANSACTIONTYPE());
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_tenderType: i64 = jm_getParameter_1__hS(l_httpServletRequest, PaymentData__sget_TENDERTYPE());
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_payment: i64 = Payment__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_setTransactionType_1__hS(l_payment, l_transactionType);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_setTenderType_1__hS(l_payment, l_tenderType);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_orderReview: i64 = OrderHistory__new_1(Basket__new_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_setStoreName_1__hS(l_orderReview, jm_getName_0(l_storeFrontInterface));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_setPaymentMethod_1__hS(l_orderReview, l_gatewayName);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_setUserName_1__hS(l_orderReview, jr_literal(?jls_83bfd29eeecc, "testing\0", 7));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_orderId: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_97e39dbe48dc, "orderNumber\0", 11));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((jt(jb((l_orderId == 0))) || jt(jb((jm_compareTo_1__hS(l_orderId, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0))))))) {
+            l_orderId = jm_getNext_0(OrderIdGenerator__new_0());
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setId_1__hS(l_orderReview, l_orderId);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_account: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_a42872116a67, "account\0", 7));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_expirationDate: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_7362cd53c5cf, "expirationDate\0", 14));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_checkNumber: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_f35473a903ba, "checkNumber\0", 11));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_driversLicense: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_81a45c3a0c0d, "driversLicense\0", 14));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_magneticInkCheckReader: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_c08993426f43, "magneticInkCheckReader\0", 22));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_aba: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_85c81b5a1ca8, "aba\0", 3));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_accountType: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_e835299381c4, "accountType\0", 11));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_name: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_7709b4d3b6c8, "name\0", 4));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setName_1__hS(l_payment, l_name);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setNumber_1__hS(l_payment, l_account);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setExpiration_1__hS(l_payment, l_expirationDate);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setCheckNumber_1__hS(l_payment, l_checkNumber);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setDriversLicense_1__hS(l_payment, l_driversLicense);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setMagneticInkCheckReader_1__hS(l_payment, l_magneticInkCheckReader);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setAba_1__hS(l_payment, l_aba);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setAccountType_1__hS(l_payment, l_accountType);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_street: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_941205871f43, "street\0", 6));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_city: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_521455ec9083, "city\0", 4));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_state: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_0d749ded00f6, "state\0", 5));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_zip: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_cedad3ae553c, "zip\0", 3));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_streetAddress: i64 = StreetAddress__new_0();
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setName_1__hS(l_streetAddress, l_name);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setStreet_1__hS(l_streetAddress, l_street);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setCity_1__hS(l_streetAddress, l_city);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setState_1__hS(l_streetAddress, l_state);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setCode_1__hS(l_streetAddress, l_zip);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_email: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_4309b455f6f6, "email\0", 5));
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_amount: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_literal(?jls_2fc5c2b4d7b8, "amount\0", 6));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setTotal_1__hO(l_orderReview, Money__new_1(l_amount));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_setBillingAddress_1__hO(l_orderReview, l_streetAddress);
+            if ((jexc != 0)) {
+                brk;
+            }
+        } or {
+            jm_setId_1__hS(l_orderReview, l_orderId);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        jm_setPaymentInfo_1__hO(l_orderReview, l_payment);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_paymentTransactionInterface: i64 = jm_getInstance_1__hO(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_paymentTransactionInterface;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(PaymentTransactionInterfaceRequestFactory__uget_logUtil(this), jgetf_EXCEPTION(PaymentTransactionInterfaceRequestFactory__uget_commonStrings(this)), this, jr_literal(?jls_59c091e392a7, "generatePaymentTransactionInterfaceFromTestData()\0", 49), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_be8d38f7aa6c: i64 = 0;
+var jls_83bfd29eeecc: i64 = 0;
+var jls_97e39dbe48dc: i64 = 0;
+var jls_a42872116a67: i64 = 0;
+var jls_7362cd53c5cf: i64 = 0;
+var jls_f35473a903ba: i64 = 0;
+var jls_81a45c3a0c0d: i64 = 0;
+var jls_c08993426f43: i64 = 0;
+var jls_85c81b5a1ca8: i64 = 0;
+var jls_e835299381c4: i64 = 0;
+var jls_7709b4d3b6c8: i64 = 0;
+var jls_941205871f43: i64 = 0;
+var jls_521455ec9083: i64 = 0;
+var jls_0d749ded00f6: i64 = 0;
+var jls_cedad3ae553c: i64 = 0;
+var jls_4309b455f6f6: i64 = 0;
+var jls_2fc5c2b4d7b8: i64 = 0;
+var jls_59c091e392a7: i64 = 0;
+

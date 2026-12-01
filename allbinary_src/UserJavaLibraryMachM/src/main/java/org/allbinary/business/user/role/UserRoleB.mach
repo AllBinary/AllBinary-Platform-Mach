@@ -1,0 +1,128 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.role
+# jclass UserRoleB extends UserRole
+var UserRoleB__sinit: i64 = 0;
+var UserRoleB__sv_roleVector: i64 = 0;
+fun UserRoleB__sget_roleVector() i64 {
+    UserRoleB__clinit();
+    ret UserRoleB__sv_roleVector;
+    ret 0;
+}
+fun UserRoleB__sset_roleVector(v: i64) i64 {
+    UserRoleB__clinit();
+    UserRoleB__sv_roleVector = v;
+    ret v;
+    ret 0;
+}
+fun UserRoleB__clinit() i64 {
+    if ((UserRoleB__sinit != 0)) {
+        ret 0;
+    }
+    UserRoleB__sinit = 1;
+    UserRole__clinit();
+    UserRoleB__sv_roleVector = BasicArrayListD__new_0();
+    ret 0;
+    ret 0;
+}
+fun UserRoleB__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun UserRoleB__init_2(this: i64, p_aBasicUserRole: i64, p_aUserFactoryInterface: i64) i64 {
+    var l_aBasicUserRole: i64 = p_aBasicUserRole;
+    var l_aUserFactoryInterface: i64 = p_aUserFactoryInterface;
+    UserRole__init_2(this, l_aBasicUserRole, l_aUserFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserRoleB__initFields(this);
+    jm_add_1__hO(UserRoleB__sget_roleVector(), this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserRoleB__new_2(p_aBasicUserRole: i64, p_aUserFactoryInterface: i64) i64 {
+    UserRoleB__clinit();
+    var this: i64 = jnew(jcid_UserRoleB, jsize_UserRoleB);
+    UserRoleB__init_2(this, p_aBasicUserRole, p_aUserFactoryInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UserRoleB__s_getRole_1__pS(p_role: i64) i64 {
+    UserRoleB__clinit();
+    var l_role: i64 = p_role;
+    UserRoleFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_role)))) {
+        var l_roleVector: i64 = UserRoleB__s_getAll_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_size: i64 = jm_size_0(l_roleVector);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N68735: u1 = jtrue;
+            for {
+                if ((!jfirst_N68735)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N68735 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_userRole: i64 = jm_get_1__hI(l_roleVector, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((jm_compareTo_1__hS(l_role, jm_toString_0(l_userRole)) == 0)))) {
+                    ret l_userRole;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    jthrow(Exception__new_1(jr_concat(jr_literal(?jls_fde84674e526, "Unable to get role - Unknown Role = \0", 36), l_role)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UserRoleB__s_getAll_0() i64 {
+    UserRoleB__clinit();
+    UserRoleFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret UserRoleB__sget_roleVector();
+    ret 0;
+    ret 0;
+}
+var jls_fde84674e526: i64 = 0;
+

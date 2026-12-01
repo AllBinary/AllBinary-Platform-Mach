@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.configuration.user.event
+# jclass UserEmailEventListenerFactory extends Object
+var UserEmailEventListenerFactory__sinit: i64 = 0;
+fun UserEmailEventListenerFactory__clinit() i64 {
+    if ((UserEmailEventListenerFactory__sinit != 0)) {
+        ret 0;
+    }
+    UserEmailEventListenerFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun UserEmailEventListenerFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun UserEmailEventListenerFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UserEmailEventListenerFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun UserEmailEventListenerFactory__new_0() i64 {
+    UserEmailEventListenerFactory__clinit();
+    var this: i64 = jnew(jcid_UserEmailEventListenerFactory, jsize_UserEmailEventListenerFactory);
+    UserEmailEventListenerFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UserEmailEventListenerFactory__s_getInstance_3__pOOO(p_abeClientInformation: i64, p_userEmailEventConfigurationInterface: i64, p_userInterface: i64) i64 {
+    UserEmailEventListenerFactory__clinit();
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_userEmailEventConfigurationInterface: i64 = p_userEmailEventConfigurationInterface;
+    var l_userInterface: i64 = p_userInterface;
+    var l_params: i64 = jr_newArray(1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_classes: i64 = jr_newArray(1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_classes, 0, jr_literal(?jls_56d73a1cd733, "UserInterface\0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_params, 0, l_userInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getEventListenerClassPath_0(l_userEmailEventConfigurationInterface), l_classes, l_params);
+    ret 0;
+    ret 0;
+}
+var jls_56d73a1cd733: i64 = 0;
+

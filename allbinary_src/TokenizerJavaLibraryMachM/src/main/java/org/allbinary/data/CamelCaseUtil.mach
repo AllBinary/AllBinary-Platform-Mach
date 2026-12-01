@@ -1,0 +1,140 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data
+# jclass CamelCaseUtil extends Object
+# jfield CamelCaseUtil commonSeps
+var CamelCaseUtil__sinit: i64 = 0;
+var CamelCaseUtil__sv_instance: i64 = 0;
+fun CamelCaseUtil__sget_instance() i64 {
+    CamelCaseUtil__clinit();
+    ret CamelCaseUtil__sv_instance;
+    ret 0;
+}
+fun CamelCaseUtil__sset_instance(v: i64) i64 {
+    CamelCaseUtil__clinit();
+    CamelCaseUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun CamelCaseUtil__clinit() i64 {
+    if ((CamelCaseUtil__sinit != 0)) {
+        ret 0;
+    }
+    CamelCaseUtil__sinit = 1;
+    Object__clinit();
+    CamelCaseUtil__sv_instance = CamelCaseUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun CamelCaseUtil__initFields(this: i64) i64 {
+    CamelCaseUtil__uset_commonSeps(this, CommonSeps__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CamelCaseUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret CamelCaseUtil__initFields(this);
+    ret 0;
+}
+fun CamelCaseUtil__new_0() i64 {
+    CamelCaseUtil__clinit();
+    var this: i64 = jnew(jcid_CamelCaseUtil, jsize_CamelCaseUtil);
+    CamelCaseUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CamelCaseUtil__s_getInstance_0() i64 {
+    CamelCaseUtil__clinit();
+    ret CamelCaseUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun CamelCaseUtil__m_getAsCamelCase_2__pSO(this: i64, p_string: i64, p_stringBuilder: i64) i64 {
+    var l_string: i64 = p_string;
+    var l_stringBuilder: i64 = p_stringBuilder;
+    var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_list: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_tokenizer: i64 = Tokenizer__new_1(jgetf_UNDERSCORE(CamelCaseUtil__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_list);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_word: i64 = 0;
+    {
+        var l_i: i64 = 0;
+        var jfirst_N68086: u1 = jtrue;
+        for {
+            if ((!jfirst_N68086)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N68086 = jfalse;
+            if ((!jt(jb((l_i < l_size))))) {
+                brk;
+            }
+            l_word = jm_get_1__hI(l_list, l_i);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var jif1: i64 = 0;
+            if (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word))) {
+                jif1 = l_word;
+            } or {
+                jif1 = jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1))));
+            }
+            l_word = jif1;
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuilder, l_word);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuilder);
+    ret 0;
+    ret 0;
+}
+

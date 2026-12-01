@@ -1,0 +1,127 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form.item.validation
+# jclass TextFieldItemValidator extends ValidatorBase
+# jfield TextFieldItemValidator textFieldItem min max allowOnEmpty
+var TextFieldItemValidator__sinit: i64 = 0;
+fun TextFieldItemValidator__clinit() i64 {
+    if ((TextFieldItemValidator__sinit != 0)) {
+        ret 0;
+    }
+    TextFieldItemValidator__sinit = 1;
+    ValidatorBase__clinit();
+    ret 0;
+    ret 0;
+}
+fun TextFieldItemValidator__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TextFieldItemValidator__init_4(this: i64, p_textFieldItem: i64, p_min: i64, p_max: i64, p_allowOnEmpty: i64) i64 {
+    var l_textFieldItem: i64 = p_textFieldItem;
+    var l_min: i64 = p_min;
+    var l_max: i64 = p_max;
+    var l_allowOnEmpty: i64 = p_allowOnEmpty;
+    ValidatorBase__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TextFieldItemValidator__initFields(this);
+    TextFieldItemValidator__uset_textFieldItem(this, l_textFieldItem);
+    TextFieldItemValidator__uset_min(this, l_min);
+    TextFieldItemValidator__uset_max(this, l_max);
+    TextFieldItemValidator__uset_allowOnEmpty(this, l_allowOnEmpty);
+    ret 0;
+    ret 0;
+}
+fun TextFieldItemValidator__new_4(p_textFieldItem: i64, p_min: i64, p_max: i64, p_allowOnEmpty: i64) i64 {
+    TextFieldItemValidator__clinit();
+    var this: i64 = jnew(jcid_TextFieldItemValidator, jsize_TextFieldItemValidator);
+    TextFieldItemValidator__init_4(this, p_textFieldItem, p_min, p_max, p_allowOnEmpty);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TextFieldItemValidator__m_isValid_0(this: i64) i64 {
+    var l_booleanFactory: i64 = BooleanFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_result: i64 = jgetf_TRUE(l_booleanFactory);
+    var l_string: i64 = jm_getString_0(TextFieldItemValidator__uget_textFieldItem(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_textLength: i64 = jm_length_0(l_string);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jt((jb((jt(jb((l_textLength == 0))) && jt(TextFieldItemValidator__uget_allowOnEmpty(this)))))) || jt(jb((jt(jb((l_textLength > TextFieldItemValidator__uget_min(this)))) && jt(jb((l_textLength < TextFieldItemValidator__uget_max(this))))))))))) {
+    } or {
+        if (jt(jb((l_textLength < TextFieldItemValidator__uget_min(this))))) {
+            l_result = jgetf_FALSE(l_booleanFactory);
+        } or (jt(jb((l_textLength > TextFieldItemValidator__uget_max(this))))) {
+            l_result = jgetf_FALSE(l_booleanFactory);
+        }
+    }
+    ret l_result;
+    ret 0;
+    ret 0;
+}
+fun TextFieldItemValidator__m_toList_0(this: i64) i64 {
+    var l_list: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_string: i64 = jm_getString_0(TextFieldItemValidator__uget_textFieldItem(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_textLength: i64 = jm_length_0(l_string);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jt(jb((l_textLength > TextFieldItemValidator__uget_min(this)))) && jt(jb((l_textLength < TextFieldItemValidator__uget_max(this)))))))) {
+    } or {
+        var l_label: i64 = jm_getLabel_0(TextFieldItemValidator__uget_textFieldItem(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_name: i64 = jm_substring_2__hII(l_label, 0, ji((jm_length_0(l_label) - 2)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jb((l_textLength < TextFieldItemValidator__uget_min(this))))) {
+            jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jr_literal(?jls_1a0d923bb1d7, " is to short\0", 12))));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        } or (jt(jb((l_textLength > TextFieldItemValidator__uget_max(this))))) {
+            jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jr_literal(?jls_f0858dde96f1, " is to long\0", 11))));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    }
+    ret l_list;
+    ret 0;
+    ret 0;
+}
+var jls_1a0d923bb1d7: i64 = 0;
+var jls_f0858dde96f1: i64 = 0;
+

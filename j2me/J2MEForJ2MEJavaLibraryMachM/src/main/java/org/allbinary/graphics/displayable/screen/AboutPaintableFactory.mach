@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2022 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# * 
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.displayable.screen
+# jclass AboutPaintableFactory extends Object
+# jfield AboutPaintableFactory paintableArray
+var AboutPaintableFactory__sinit: i64 = 0;
+var AboutPaintableFactory__sv_instance: i64 = 0;
+fun AboutPaintableFactory__sget_instance() i64 {
+    AboutPaintableFactory__clinit();
+    ret AboutPaintableFactory__sv_instance;
+    ret 0;
+}
+fun AboutPaintableFactory__sset_instance(v: i64) i64 {
+    AboutPaintableFactory__clinit();
+    AboutPaintableFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AboutPaintableFactory__clinit() i64 {
+    if ((AboutPaintableFactory__sinit != 0)) {
+        ret 0;
+    }
+    AboutPaintableFactory__sinit = 1;
+    Object__clinit();
+    AboutPaintableFactory__sv_instance = AboutPaintableFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun AboutPaintableFactory__initFields(this: i64) i64 {
+    AboutPaintableFactory__uset_paintableArray(this, jr_aput(jr_newArray(1), 0, NullPaintable__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AboutPaintableFactory__s_getInstance_0() i64 {
+    AboutPaintableFactory__clinit();
+    ret AboutPaintableFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun AboutPaintableFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AboutPaintableFactory__initFields(this);
+    var l_INFO: i64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(5), 0, jr_literal(?jls_648da5baa54a, "Built with the\0", 14)), 1, jr_literal(?jls_ade08bc57e29, "AllBinary Platform\0", 18)), 2, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), 3, jr_literal(?jls_a712dae96bb4, "Comments or Questions:\0", 22)), 4, jr_literal(?jls_0fb059cca462, "support@allbinary.com\0", 21));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_DEVELOPERS: i64 = jr_aput(jr_aput(jr_newArray(2), 0, jr_literal(?jls_05925be98896, "Developed By:\0", 13)), 1, jr_literal(?jls_75a674afa052, "Travis Berthelot\0", 16));
+    AboutPaintableFactory__uset_paintableArray(this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AboutPaintableFactory__new_0() i64 {
+    AboutPaintableFactory__clinit();
+    var this: i64 = jnew(jcid_AboutPaintableFactory, jsize_AboutPaintableFactory);
+    AboutPaintableFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_648da5baa54a: i64 = 0;
+var jls_ade08bc57e29: i64 = 0;
+var jls_a712dae96bb4: i64 = 0;
+var jls_0fb059cca462: i64 = 0;
+var jls_05925be98896: i64 = 0;
+var jls_75a674afa052: i64 = 0;
+

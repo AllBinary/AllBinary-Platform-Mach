@@ -1,0 +1,149 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.string
+# jclass StringUtil extends Object
+# jfield StringUtil INIT_STRING NULL_STRING EMPTY_STRING ONE_EMPTY_STRING_ARRAY ONE_EMPTY_STRING_ARRAY_OF_ARRAYS stringArray
+var StringUtil__sinit: i64 = 0;
+var StringUtil__sv_instance: i64 = 0;
+fun StringUtil__sget_instance() i64 {
+    StringUtil__clinit();
+    ret StringUtil__sv_instance;
+    ret 0;
+}
+fun StringUtil__sset_instance(v: i64) i64 {
+    StringUtil__clinit();
+    StringUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun StringUtil__clinit() i64 {
+    if ((StringUtil__sinit != 0)) {
+        ret 0;
+    }
+    StringUtil__sinit = 1;
+    Object__clinit();
+    StringUtil__sv_instance = StringUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun StringUtil__initFields(this: i64) i64 {
+    StringUtil__uset_INIT_STRING(this, jr_newString1(jr_literal(?jls_a65a41ecd92c, "\0", 0)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StringUtil__uset_NULL_STRING(this, jr_literal(?jls_79b7ccf2b5c3, "null\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StringUtil__uset_EMPTY_STRING(this, jr_literal(?jls_a65a41ecd92c, "\0", 0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StringUtil__uset_ONE_EMPTY_STRING_ARRAY(this, jr_aput(jr_newArray(1), 0, StringUtil__uget_EMPTY_STRING(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StringUtil__uset_ONE_EMPTY_STRING_ARRAY_OF_ARRAYS(this, jr_newArray2(0, 0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StringUtil__uset_stringArray(this, jr_newArray(0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StringUtil__s_getInstance_0() i64 {
+    StringUtil__clinit();
+    ret StringUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun StringUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StringUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun StringUtil__new_0() i64 {
+    StringUtil__clinit();
+    var this: i64 = jnew(jcid_StringUtil, jsize_StringUtil);
+    StringUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun StringUtil__m_getNonNull_1__pS(this: i64, p_string: i64) i64 {
+    var l_string: i64 = p_string;
+    ret l_string;
+    ret 0;
+    ret 0;
+}
+fun StringUtil__m_getArrayInstance_0(this: i64) i64 {
+    ret StringUtil__uget_stringArray(this);
+    ret 0;
+    ret 0;
+}
+fun StringUtil__m_count_2__pSC(this: i64, p_string: i64, p_aChar: i64) i64 {
+    var l_string: i64 = p_string;
+    var l_aChar: i64 = p_aChar;
+    var l_count: i64 = 0;
+    var l_size: i64 = jm_length_0(l_string);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N66891: u1 = jtrue;
+        for {
+            if ((!jfirst_N66891)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N66891 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            if (jt(jb((jm_charAt_1__hI(l_string, l_index) == l_aChar)))) {
+                l_count = ji((l_count + 1));
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_count;
+    ret 0;
+    ret 0;
+}
+fun StringUtil__m_toString_1__pO(this: i64, p_anyType: i64) i64 {
+    var l_anyType: i64 = p_anyType;
+    if (jt(jb((l_anyType != 0)))) {
+        ret jm_toString_0(l_anyType);
+    } or {
+        ret StringUtil__uget_NULL_STRING(this);
+    }
+    ret 0;
+    ret 0;
+}
+var jls_a65a41ecd92c: i64 = 0;
+var jls_79b7ccf2b5c3: i64 = 0;
+

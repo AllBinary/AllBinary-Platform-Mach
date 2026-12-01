@@ -1,0 +1,74 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.osgi.framework
+# jclass NullServiceReferenceFactory extends Object
+# jfield NullServiceReferenceFactory NULL_SERVICE_REFERENCE
+var NullServiceReferenceFactory__sinit: i64 = 0;
+var NullServiceReferenceFactory__sv_instance: i64 = 0;
+fun NullServiceReferenceFactory__sget_instance() i64 {
+    NullServiceReferenceFactory__clinit();
+    ret NullServiceReferenceFactory__sv_instance;
+    ret 0;
+}
+fun NullServiceReferenceFactory__sset_instance(v: i64) i64 {
+    NullServiceReferenceFactory__clinit();
+    NullServiceReferenceFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun NullServiceReferenceFactory__clinit() i64 {
+    if ((NullServiceReferenceFactory__sinit != 0)) {
+        ret 0;
+    }
+    NullServiceReferenceFactory__sinit = 1;
+    Object__clinit();
+    NullServiceReferenceFactory__sv_instance = NullServiceReferenceFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun NullServiceReferenceFactory__initFields(this: i64) i64 {
+    NullServiceReferenceFactory__uset_NULL_SERVICE_REFERENCE(this, NullServiceReference__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun NullServiceReferenceFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret NullServiceReferenceFactory__initFields(this);
+    ret 0;
+}
+fun NullServiceReferenceFactory__new_0() i64 {
+    NullServiceReferenceFactory__clinit();
+    var this: i64 = jnew(jcid_NullServiceReferenceFactory, jsize_NullServiceReferenceFactory);
+    NullServiceReferenceFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun NullServiceReferenceFactory__s_getInstance_0() i64 {
+    NullServiceReferenceFactory__clinit();
+    ret NullServiceReferenceFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+

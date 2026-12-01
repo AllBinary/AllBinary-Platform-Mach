@@ -1,0 +1,172 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.cache
+# jclass KeylessBasicArrayListCache extends IndexedBasicArrayListCache
+# jfield KeylessBasicArrayListCache logUtil basicArrayListUtil
+var KeylessBasicArrayListCache__sinit: i64 = 0;
+fun KeylessBasicArrayListCache__clinit() i64 {
+    if ((KeylessBasicArrayListCache__sinit != 0)) {
+        ret 0;
+    }
+    KeylessBasicArrayListCache__sinit = 1;
+    IndexedBasicArrayListCache__clinit();
+    ret 0;
+    ret 0;
+}
+fun KeylessBasicArrayListCache__initFields(this: i64) i64 {
+    KeylessBasicArrayListCache__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    KeylessBasicArrayListCache__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun KeylessBasicArrayListCache__init_0(this: i64) i64 {
+    IndexedBasicArrayListCache__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    KeylessBasicArrayListCache__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun KeylessBasicArrayListCache__new_0() i64 {
+    KeylessBasicArrayListCache__clinit();
+    var this: i64 = jnew(jcid_KeylessBasicArrayListCache, jsize_KeylessBasicArrayListCache);
+    KeylessBasicArrayListCache__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun KeylessBasicArrayListCache__m_get_0(this: i64) i64 {
+    for {
+        if (jt(jb((KeylessBasicArrayListCache__uget_index(this) >= jm_size_0(KeylessBasicArrayListCache__uget_list(this)))))) {
+            jm_addDefault_0(this);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        var l_list: i64 = jm_getAt_1__hU(this, ji((KeylessBasicArrayListCache__uset_index(this, ji((KeylessBasicArrayListCache__uget_index(this) + 1))) - 1)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_list;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(KeylessBasicArrayListCache__uget_logUtil(this), jgetf_EXCEPTION(KeylessBasicArrayListCache__uget_commonStrings(this)), this, jgetf_GET(KeylessBasicArrayListCache__uget_commonStrings(this)), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret jm_getImmutableInstance_0(KeylessBasicArrayListCache__uget_basicArrayListUtil(this));
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun KeylessBasicArrayListCache__m_clear_0(this: i64) i64 {
+    IndexedBasicArrayListCache__m_clear_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_basicArrayList: i64 = 0;
+    {
+        var l_index: i64 = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1));
+        var jfirst_N68422: u1 = jtrue;
+        for {
+            if ((!jfirst_N68422)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N68422 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_clear_0(l_basicArrayList);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun KeylessBasicArrayListCache__m_log_0(this: i64) i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_29ed3ffb5f5b, "S: \0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_size_0(KeylessBasicArrayListCache__uget_list(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_S_LABEL: i64 = jr_literal(?jls_d68fedb9084a, " s: \0", 4);
+    var l_basicArrayList: i64 = 0;
+    {
+        var l_index: i64 = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1));
+        var jfirst_N68816: u1 = jtrue;
+        for {
+            if ((!jfirst_N68816)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N68816 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, l_S_LABEL);
+            if ((jexc != 0)) {
+                brk;
+            }
+            l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_basicArrayList));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_29ed3ffb5f5b: i64 = 0;
+var jls_d68fedb9084a: i64 = 0;
+

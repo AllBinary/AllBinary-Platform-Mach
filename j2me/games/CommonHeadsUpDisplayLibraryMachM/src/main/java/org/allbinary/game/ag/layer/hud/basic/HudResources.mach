@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.layer.hud.basic
+# jclass HudResources extends Object
+# jfield HudResources RESOURCE_LIFE RESOURCE_HEALTH
+var HudResources__sinit: i64 = 0;
+var HudResources__sv_instance: i64 = 0;
+fun HudResources__sget_instance() i64 {
+    HudResources__clinit();
+    ret HudResources__sv_instance;
+    ret 0;
+}
+fun HudResources__sset_instance(v: i64) i64 {
+    HudResources__clinit();
+    HudResources__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun HudResources__clinit() i64 {
+    if ((HudResources__sinit != 0)) {
+        ret 0;
+    }
+    HudResources__sinit = 1;
+    Object__clinit();
+    HudResources__sv_instance = HudResources__new_0();
+    ret 0;
+    ret 0;
+}
+fun HudResources__initFields(this: i64) i64 {
+    HudResources__uset_RESOURCE_LIFE(this, jr_literal(?jls_6089fc1e2820, "/hud_life_10_by_10.png\0", 22));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HudResources__uset_RESOURCE_HEALTH(this, jr_literal(?jls_8128b88cde06, "/hud_health_10_by_10.png\0", 24));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun HudResources__s_getInstance_0() i64 {
+    HudResources__clinit();
+    ret HudResources__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun HudResources__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    HudResources__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun HudResources__new_0() i64 {
+    HudResources__clinit();
+    var this: i64 = jnew(jcid_HudResources, jsize_HudResources);
+    HudResources__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_6089fc1e2820: i64 = 0;
+var jls_8128b88cde06: i64 = 0;
+

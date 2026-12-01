@@ -1,0 +1,76 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass SelectAdvancedRTSLayerVisitorFactory extends Object implements SelectRTSLayerVisitorFactoryInterface
+var SelectAdvancedRTSLayerVisitorFactory__sinit: i64 = 0;
+var SelectAdvancedRTSLayerVisitorFactory__sv_instance: i64 = 0;
+fun SelectAdvancedRTSLayerVisitorFactory__sget_instance() i64 {
+    SelectAdvancedRTSLayerVisitorFactory__clinit();
+    ret SelectAdvancedRTSLayerVisitorFactory__sv_instance;
+    ret 0;
+}
+fun SelectAdvancedRTSLayerVisitorFactory__sset_instance(v: i64) i64 {
+    SelectAdvancedRTSLayerVisitorFactory__clinit();
+    SelectAdvancedRTSLayerVisitorFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun SelectAdvancedRTSLayerVisitorFactory__clinit() i64 {
+    if ((SelectAdvancedRTSLayerVisitorFactory__sinit != 0)) {
+        ret 0;
+    }
+    SelectAdvancedRTSLayerVisitorFactory__sinit = 1;
+    Object__clinit();
+    SelectAdvancedRTSLayerVisitorFactory__sv_instance = SelectAdvancedRTSLayerVisitorFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun SelectAdvancedRTSLayerVisitorFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SelectAdvancedRTSLayerVisitorFactory__s_getInstance_0() i64 {
+    SelectAdvancedRTSLayerVisitorFactory__clinit();
+    ret SelectAdvancedRTSLayerVisitorFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun SelectAdvancedRTSLayerVisitorFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SelectAdvancedRTSLayerVisitorFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun SelectAdvancedRTSLayerVisitorFactory__new_0() i64 {
+    SelectAdvancedRTSLayerVisitorFactory__clinit();
+    var this: i64 = jnew(jcid_SelectAdvancedRTSLayerVisitorFactory, jsize_SelectAdvancedRTSLayerVisitorFactory);
+    SelectAdvancedRTSLayerVisitorFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO(this: i64, p_selectedRTSLayersPlayerGameInput: i64) i64 {
+    var l_selectedRTSLayersPlayerGameInput: i64 = p_selectedRTSLayersPlayerGameInput;
+    ret SelectAdvancedRTSLayerVisitor__new_1(l_selectedRTSLayersPlayerGameInput);
+    ret 0;
+    ret 0;
+}
+

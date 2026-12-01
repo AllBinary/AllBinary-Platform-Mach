@@ -1,0 +1,109 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.os
+# jclass SystemProperties extends Object
+# jfield SystemProperties OS_NAME OS_ARCH OS_VERSION
+var SystemProperties__sinit: i64 = 0;
+var SystemProperties__sv_instance: i64 = 0;
+fun SystemProperties__sget_instance() i64 {
+    SystemProperties__clinit();
+    ret SystemProperties__sv_instance;
+    ret 0;
+}
+fun SystemProperties__sset_instance(v: i64) i64 {
+    SystemProperties__clinit();
+    SystemProperties__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun SystemProperties__clinit() i64 {
+    if ((SystemProperties__sinit != 0)) {
+        ret 0;
+    }
+    SystemProperties__sinit = 1;
+    Object__clinit();
+    SystemProperties__sv_instance = SystemProperties__new_0();
+    ret 0;
+    ret 0;
+}
+fun SystemProperties__initFields(this: i64) i64 {
+    SystemProperties__uset_OS_NAME(this, jr_literal(?jls_245b4318c09a, "os.name\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SystemProperties__uset_OS_ARCH(this, jr_literal(?jls_08218ed26b1c, "os.arch\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SystemProperties__uset_OS_VERSION(this, jr_literal(?jls_0e99e9d3656f, "os.version\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SystemProperties__s_getInstance_0() i64 {
+    SystemProperties__clinit();
+    ret SystemProperties__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun SystemProperties__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SystemProperties__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun SystemProperties__new_0() i64 {
+    SystemProperties__clinit();
+    var this: i64 = jnew(jcid_SystemProperties, jsize_SystemProperties);
+    SystemProperties__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SystemProperties__m_getName_0(this: i64) i64 {
+    ret System__s_getProperty_1__hS(SystemProperties__uget_OS_NAME(this));
+    ret 0;
+    ret 0;
+}
+fun SystemProperties__m_getArch_0(this: i64) i64 {
+    ret System__s_getProperty_1__hS(SystemProperties__uget_OS_ARCH(this));
+    ret 0;
+    ret 0;
+}
+fun SystemProperties__m_getVersion_0(this: i64) i64 {
+    ret System__s_getProperty_1__hS(SystemProperties__uget_OS_VERSION(this));
+    ret 0;
+    ret 0;
+}
+fun SystemProperties__m_getUserHomePath_0(this: i64) i64 {
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_245b4318c09a: i64 = 0;
+var jls_08218ed26b1c: i64 = 0;
+var jls_0e99e9d3656f: i64 = 0;
+

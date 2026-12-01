@@ -1,0 +1,115 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.geographic.map
+# jclass LayerCoveringCellPositionsUtil extends Object
+# jfield LayerCoveringCellPositionsUtil cellPositionsUtil
+var LayerCoveringCellPositionsUtil__sinit: i64 = 0;
+var LayerCoveringCellPositionsUtil__sv_instance: i64 = 0;
+fun LayerCoveringCellPositionsUtil__sget_instance() i64 {
+    LayerCoveringCellPositionsUtil__clinit();
+    ret LayerCoveringCellPositionsUtil__sv_instance;
+    ret 0;
+}
+fun LayerCoveringCellPositionsUtil__sset_instance(v: i64) i64 {
+    LayerCoveringCellPositionsUtil__clinit();
+    LayerCoveringCellPositionsUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun LayerCoveringCellPositionsUtil__clinit() i64 {
+    if ((LayerCoveringCellPositionsUtil__sinit != 0)) {
+        ret 0;
+    }
+    LayerCoveringCellPositionsUtil__sinit = 1;
+    Object__clinit();
+    LayerCoveringCellPositionsUtil__sv_instance = LayerCoveringCellPositionsUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun LayerCoveringCellPositionsUtil__initFields(this: i64) i64 {
+    LayerCoveringCellPositionsUtil__uset_cellPositionsUtil(this, CellPositionsUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LayerCoveringCellPositionsUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret LayerCoveringCellPositionsUtil__initFields(this);
+    ret 0;
+}
+fun LayerCoveringCellPositionsUtil__new_0() i64 {
+    LayerCoveringCellPositionsUtil__clinit();
+    var this: i64 = jnew(jcid_LayerCoveringCellPositionsUtil, jsize_LayerCoveringCellPositionsUtil);
+    LayerCoveringCellPositionsUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LayerCoveringCellPositionsUtil__s_getInstance_0() i64 {
+    LayerCoveringCellPositionsUtil__clinit();
+    ret LayerCoveringCellPositionsUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(this: i64, p_geographicMapInterface: i64, p_layerInterface: i64, p_x: i64, p_y: i64, p_reusableList: i64) i64 {
+    var l_geographicMapInterface: i64 = p_geographicMapInterface;
+    var l_layerInterface: i64 = p_layerInterface;
+    var l_x: i64 = p_x;
+    var l_y: i64 = p_y;
+    var l_reusableList: i64 = p_reusableList;
+    var l_topLeftGeographicMapCellPosition: i64 = jm_getCellPositionAtXY_2__hII(l_geographicMapInterface, l_x, l_y);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_getAll_4__hOOOO(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList);
+    ret 0;
+    ret 0;
+}
+fun LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(this: i64, p_geographicMapInterface: i64, p_topLeftGeographicMapCellPosition: i64, p_layerInterface: i64, p_reusableList: i64) i64 {
+    var l_geographicMapInterface: i64 = p_geographicMapInterface;
+    var l_topLeftGeographicMapCellPosition: i64 = p_topLeftGeographicMapCellPosition;
+    var l_layerInterface: i64 = p_layerInterface;
+    var l_reusableList: i64 = p_reusableList;
+    jm_clear_0(l_reusableList);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_columns: i64 = jidiv(jm_getWidth_0(l_layerInterface), jm_getCellWidth_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_rows: i64 = jidiv(jm_getHeight_0(l_layerInterface), jm_getCellHeight_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_columns == 0)))) {
+        l_columns = 1;
+    }
+    if (jt(jb((l_rows == 0)))) {
+        l_rows = 1;
+    }
+    ret jm_getAll_5__hOOIIO(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList);
+    ret 0;
+    ret 0;
+}
+

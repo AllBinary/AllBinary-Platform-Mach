@@ -1,0 +1,90 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.persistance
+# jclass GamePersistanceStrings extends Object
+# jfield GamePersistanceStrings SAVED_GAME_RECORD_ID SAVED_GAME_CONFIGURATION_RECORD_ID DEFAULT_INPUT_MAPPING_RECORD_ID SAVED_INPUT_CONFIGURATION_RECORD_ID
+var GamePersistanceStrings__sinit: i64 = 0;
+var GamePersistanceStrings__sv_instance: i64 = 0;
+fun GamePersistanceStrings__sget_instance() i64 {
+    GamePersistanceStrings__clinit();
+    ret GamePersistanceStrings__sv_instance;
+    ret 0;
+}
+fun GamePersistanceStrings__sset_instance(v: i64) i64 {
+    GamePersistanceStrings__clinit();
+    GamePersistanceStrings__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun GamePersistanceStrings__clinit() i64 {
+    if ((GamePersistanceStrings__sinit != 0)) {
+        ret 0;
+    }
+    GamePersistanceStrings__sinit = 1;
+    Object__clinit();
+    GamePersistanceStrings__sv_instance = GamePersistanceStrings__new_0();
+    ret 0;
+    ret 0;
+}
+fun GamePersistanceStrings__initFields(this: i64) i64 {
+    GamePersistanceStrings__uset_SAVED_GAME_RECORD_ID(this, jr_literal(?jls_9dbf9b2dcb39, "_SG\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GamePersistanceStrings__uset_SAVED_GAME_CONFIGURATION_RECORD_ID(this, jr_literal(?jls_7278ed5c6d13, "_SGC\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GamePersistanceStrings__uset_DEFAULT_INPUT_MAPPING_RECORD_ID(this, jr_literal(?jls_819ce9bbbf93, "_DIM\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GamePersistanceStrings__uset_SAVED_INPUT_CONFIGURATION_RECORD_ID(this, jr_literal(?jls_76dbe3c79689, "_SIC\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GamePersistanceStrings__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret GamePersistanceStrings__initFields(this);
+    ret 0;
+}
+fun GamePersistanceStrings__new_0() i64 {
+    GamePersistanceStrings__clinit();
+    var this: i64 = jnew(jcid_GamePersistanceStrings, jsize_GamePersistanceStrings);
+    GamePersistanceStrings__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GamePersistanceStrings__s_getInstance_0() i64 {
+    GamePersistanceStrings__clinit();
+    ret GamePersistanceStrings__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_9dbf9b2dcb39: i64 = 0;
+var jls_7278ed5c6d13: i64 = 0;
+var jls_819ce9bbbf93: i64 = 0;
+var jls_76dbe3c79689: i64 = 0;
+

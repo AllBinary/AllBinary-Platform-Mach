@@ -1,0 +1,91 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.theme
+# jclass ThemeData extends Object
+# jfield ThemeData NAME PATH PREVIEW_IMAGE_NAME PREVIEW_IMAGE_PATH
+var ThemeData__sinit: i64 = 0;
+var ThemeData__sv_instance: i64 = 0;
+fun ThemeData__sget_instance() i64 {
+    ThemeData__clinit();
+    ret ThemeData__sv_instance;
+    ret 0;
+}
+fun ThemeData__sset_instance(v: i64) i64 {
+    ThemeData__clinit();
+    ThemeData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ThemeData__clinit() i64 {
+    if ((ThemeData__sinit != 0)) {
+        ret 0;
+    }
+    ThemeData__sinit = 1;
+    Object__clinit();
+    ThemeData__sv_instance = ThemeData__new_0();
+    ret 0;
+    ret 0;
+}
+fun ThemeData__initFields(this: i64) i64 {
+    ThemeData__uset_NAME(this, jr_literal(?jls_adebe4385b3e, "THEME_NAME\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ThemeData__uset_PATH(this, jr_literal(?jls_9e40fa0632e6, "THEME_PATH\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ThemeData__uset_PREVIEW_IMAGE_NAME(this, jr_literal(?jls_9c0c0e300c3d, "THEME_PREVIEW_IMAGE_NAME\0", 24));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ThemeData__uset_PREVIEW_IMAGE_PATH(this, jr_literal(?jls_3e9b53e659aa, "THEME_PREVIEW_IMAGE_PATH\0", 24));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ThemeData__s_getInstance_0() i64 {
+    ThemeData__clinit();
+    ret ThemeData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ThemeData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ThemeData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ThemeData__new_0() i64 {
+    ThemeData__clinit();
+    var this: i64 = jnew(jcid_ThemeData, jsize_ThemeData);
+    ThemeData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_adebe4385b3e: i64 = 0;
+var jls_9e40fa0632e6: i64 = 0;
+var jls_9c0c0e300c3d: i64 = 0;
+var jls_3e9b53e659aa: i64 = 0;
+

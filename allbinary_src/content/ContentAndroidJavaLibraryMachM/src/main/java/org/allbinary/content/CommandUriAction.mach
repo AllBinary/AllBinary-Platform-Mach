@@ -1,0 +1,137 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.content
+# jclass CommandUriAction extends Object
+# jfield CommandUriAction logUtil hashtable
+var CommandUriAction__sinit: i64 = 0;
+var CommandUriAction__sv_instance: i64 = 0;
+fun CommandUriAction__sget_instance() i64 {
+    CommandUriAction__clinit();
+    ret CommandUriAction__sv_instance;
+    ret 0;
+}
+fun CommandUriAction__sset_instance(v: i64) i64 {
+    CommandUriAction__clinit();
+    CommandUriAction__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun CommandUriAction__clinit() i64 {
+    if ((CommandUriAction__sinit != 0)) {
+        ret 0;
+    }
+    CommandUriAction__sinit = 1;
+    Object__clinit();
+    CommandUriAction__sv_instance = CommandUriAction__new_0();
+    ret 0;
+    ret 0;
+}
+fun CommandUriAction__initFields(this: i64) i64 {
+    CommandUriAction__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommandUriAction__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CommandUriAction__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret CommandUriAction__initFields(this);
+    ret 0;
+}
+fun CommandUriAction__new_0() i64 {
+    CommandUriAction__clinit();
+    var this: i64 = jnew(jcid_CommandUriAction, jsize_CommandUriAction);
+    CommandUriAction__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CommandUriAction__s_getInstance_0() i64 {
+    CommandUriAction__clinit();
+    ret CommandUriAction__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun CommandUriAction__m_add_2__pOS(this: i64, p_command: i64, p_url: i64) i64 {
+    var l_command: i64 = p_command;
+    var l_url: i64 = p_url;
+    jm_put_2__hOS(CommandUriAction__uget_hashtable(this), l_command, l_url);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CommandUriAction__m_process_1__pO(this: i64, p_command: i64) i64 {
+    var l_command: i64 = p_command;
+    for {
+        var l_intent: i64 = jm_getIntent_1__hO(this, l_command);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_startActivity_1__hO(jm_getContext_0(ResourceUtil__s_getInstance_0()), l_intent);
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(CommandUriAction__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CommandUriAction__m_getIntent_1__pO(this: i64, p_command: i64) i64 {
+    var l_command: i64 = p_command;
+    var l_url: i64 = jm_get_1__hO(CommandUriAction__uget_hashtable(this), l_command);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_uri: i64 = Uri__s_parse_1__hS(l_url);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_intent: i64 = Intent__new_2(Intent__sget_ACTION_VIEW(), l_uri);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_intent;
+    ret 0;
+    ret 0;
+}
+

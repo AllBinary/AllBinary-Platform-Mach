@@ -1,0 +1,219 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.waypoint
+# jclass WaypointCellPositionHistory extends Object
+# jfield WaypointCellPositionHistory positionList layerList
+var WaypointCellPositionHistory__sinit: i64 = 0;
+var WaypointCellPositionHistory__sv_SINGLETON: i64 = 0;
+fun WaypointCellPositionHistory__sget_SINGLETON() i64 {
+    WaypointCellPositionHistory__clinit();
+    ret WaypointCellPositionHistory__sv_SINGLETON;
+    ret 0;
+}
+fun WaypointCellPositionHistory__sset_SINGLETON(v: i64) i64 {
+    WaypointCellPositionHistory__clinit();
+    WaypointCellPositionHistory__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun WaypointCellPositionHistory__clinit() i64 {
+    if ((WaypointCellPositionHistory__sinit != 0)) {
+        ret 0;
+    }
+    WaypointCellPositionHistory__sinit = 1;
+    Object__clinit();
+    WaypointCellPositionHistory__sv_SINGLETON = WaypointCellPositionHistory__new_0();
+    ret 0;
+    ret 0;
+}
+fun WaypointCellPositionHistory__initFields(this: i64) i64 {
+    WaypointCellPositionHistory__uset_positionList(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    WaypointCellPositionHistory__uset_layerList(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun WaypointCellPositionHistory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret WaypointCellPositionHistory__initFields(this);
+    ret 0;
+}
+fun WaypointCellPositionHistory__new_0() i64 {
+    WaypointCellPositionHistory__clinit();
+    var this: i64 = jnew(jcid_WaypointCellPositionHistory, jsize_WaypointCellPositionHistory);
+    WaypointCellPositionHistory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun WaypointCellPositionHistory__s_getInstance_0() i64 {
+    WaypointCellPositionHistory__clinit();
+    ret WaypointCellPositionHistory__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+fun WaypointCellPositionHistory__m_add_2__pOO(this: i64, p_cellPosition: i64, p_layerInterface: i64) i64 {
+    var l_cellPosition: i64 = p_cellPosition;
+    var l_layerInterface: i64 = p_layerInterface;
+    jm_add_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hO(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun WaypointCellPositionHistory__m_addList_2__pOO(this: i64, p_list: i64, p_layerInterface: i64) i64 {
+    var l_list: i64 = p_list;
+    var l_layerInterface: i64 = p_layerInterface;
+    {
+        var l_index: i64 = ji((jm_size_0(l_list) - 1));
+        var jfirst_N68961: u1 = jtrue;
+        for {
+            if ((!jfirst_N68961)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N68961 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun WaypointCellPositionHistory__m_remove_1__pO(this: i64, p_cellPosition: i64) i64 {
+    var l_cellPosition: i64 = p_cellPosition;
+    var l_index: i64 = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_index >= 0)))) {
+        jm_removeAt_1__hI(WaypointCellPositionHistory__uget_positionList(this), l_index);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_removeAt_1__hI(WaypointCellPositionHistory__uget_layerList(this), l_index);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun WaypointCellPositionHistory__m_removeLayer_1__pO(this: i64, p_layerInterface: i64) i64 {
+    var l_layerInterface: i64 = p_layerInterface;
+    var l_index: i64 = 0;
+    for (jt(jb((l_index != ((-1)))))) {
+        l_index = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((l_index >= 0)))) {
+            jm_removeAt_1__hI(WaypointCellPositionHistory__uget_positionList(this), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_removeAt_1__hI(WaypointCellPositionHistory__uget_layerList(this), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun WaypointCellPositionHistory__m_clear_0(this: i64) i64 {
+    jm_clear_0(WaypointCellPositionHistory__uget_positionList(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_clear_0(WaypointCellPositionHistory__uget_layerList(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO(this: i64, p_cellPosition: i64) i64 {
+    var l_cellPosition: i64 = p_cellPosition;
+    ret jm_contains_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
+    ret 0;
+    ret 0;
+}
+fun WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this: i64, p_list: i64) i64 {
+    var l_list: i64 = p_list;
+    {
+        var l_index: i64 = ji((jm_size_0(l_list) - 1));
+        var jfirst_N69772: u1 = jtrue;
+        for {
+            if ((!jfirst_N69772)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N69772 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            if (jt(jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index)))) {
+                ret 1;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun WaypointCellPositionHistory__m_getLayerInterface_1__pO(this: i64, p_cellPosition: i64) i64 {
+    var l_cellPosition: i64 = p_cellPosition;
+    var l_index: i64 = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_index >= 0)))) {
+        ret jm_get_1__hI(WaypointCellPositionHistory__uget_layerList(this), l_index);
+    } or {
+        ret AllBinaryLayer__sget_NULL_ALLBINARY_LAYER();
+    }
+    ret 0;
+    ret 0;
+}
+

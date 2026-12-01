@@ -1,0 +1,289 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.servlet.file
+# jclass UploadFileServlet extends HttpServlet
+# jfield UploadFileServlet logUtil commonStrings requestHashMap fileName
+var UploadFileServlet__sinit: i64 = 0;
+fun UploadFileServlet__clinit() i64 {
+    if ((UploadFileServlet__sinit != 0)) {
+        ret 0;
+    }
+    UploadFileServlet__sinit = 1;
+    HttpServlet__clinit();
+    ret 0;
+    ret 0;
+}
+fun UploadFileServlet__initFields(this: i64) i64 {
+    UploadFileServlet__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UploadFileServlet__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UploadFileServlet__init_0(this: i64) i64 {
+    HttpServlet__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret UploadFileServlet__initFields(this);
+    ret 0;
+}
+fun UploadFileServlet__new_0() i64 {
+    UploadFileServlet__clinit();
+    var this: i64 = jnew(jcid_UploadFileServlet, jsize_UploadFileServlet);
+    UploadFileServlet__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UploadFileServlet__m_processRequest_2__pOO(this: i64, p_request: i64, p_response: i64) i64 {
+    var l_request: i64 = p_request;
+    var l_response: i64 = p_response;
+    var l_isError: i64 = 0;
+    var l_inputStream: i64 = 0;
+    for {
+        jm_init_1__hO(BlisketServletUtil__s_getInstance_0(), l_request);
+        if ((jexc != 0)) {
+            brk;
+        }
+        UploadFileServlet__uset_requestHashMap(this, jm_toHashMap_0(MultipartRequestParams__new_1(l_request)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_filePath: i64 = jm_get_1__hS(UploadFileServlet__uget_requestHashMap(this), jgetf_UPLOAD_TO_FILE_PATH(FileUploadData__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((l_filePath == 0)))) {
+            l_isError = 1;
+            jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND());
+            if ((jexc != 0)) {
+                brk;
+            }
+            ret 0;
+        }
+        var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_authenticationHelper: i64 = jm_getInstance_2__hOO(AuthenticationHelperFactory__new_0(), l_hashMap, l_request);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_isAuthenticated_0(l_authenticationHelper))) {
+            if (jt(jm_isAuthorized_2__hOS(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath))) {
+                jm_saveFile_1__hS(this, l_filePath);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_setContentType_1__hS(l_response, jr_literal(?jls_cdc438f10cb1, "text/plain\0", 10));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_write_1__hU(jm_getOutputStream_0(l_response), jm_getBytes_0(jr_literal(?jls_648a13d9aa0a, "OK!\0", 3)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or {
+                l_isError = 1;
+                jm_sendError_2__hUS(l_response, HttpServletResponse__sget_SC_UNAUTHORIZED(), jr_literal(?jls_43e4617f5786, "You are not Authorized\0", 22));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        } or {
+            l_isError = 1;
+            jm_sendError_2__hUS(l_response, HttpServletResponse__sget_SC_UNAUTHORIZED(), jr_literal(?jls_9d60dd35f9b8, "Please Login\0", 12));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(UploadFileServlet__uget_logUtil(this), jgetf_EXCEPTION(UploadFileServlet__uget_commonStrings(this)), this, jr_literal(?jls_fcadb73b3610, "processRequest()\0", 16), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        l_isError = 1;
+        jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    {
+        var jsave_N73397: i64 = jexc;
+        jexc = 0;
+        if (jt(jnot(l_isError))) {
+            jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        if (jt(jnot(jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream)))) {
+        }
+        if ((jexc == 0)) {
+            jexc = jsave_N73397;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UploadFileServlet__m_saveFile_1__pS(this: i64, p_filePath: i64) i64 {
+    var l_filePath: i64 = p_filePath;
+    var l_fileOutputStream: i64 = 0;
+    for {
+        var l_fileItem: i64 = jm_get_1__hS(UploadFileServlet__uget_requestHashMap(this), jgetf_FILE_DATA(FileUploadData__s_getInstance_0()));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((jt(jb((l_fileItem != 0))) && jt(jb((jm_getSize_0(l_fileItem) > 1))))))) {
+            UploadFileServlet__uset_fileName(this, jm_generateFileName_1__hS(HttpRequestUtil__s_getInstance_0(), jm_getName_0(l_fileItem)));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jt(jm_endsWith_1__hS(l_filePath, jr_literal(?jls_11d3bb138d05, "/\0", 1))) || jt(jm_endsWith_1__hS(l_filePath, jr_literal(?jls_b9dc82602c22, "\\\0", 1))))))) {
+                l_filePath = jr_concat(l_filePath, UploadFileServlet__uget_fileName(this));
+            }
+            var l_file: i64 = AbFile__s_createAbFile_1__hS(jr_concat(URLGLOBALS__s_getWebappPath_0(), l_filePath));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())))) {
+                var l_stringBuffer: i64 = StringMaker__new_0();
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(?jls_acd2b143d8f6, "Uploaded File: \0", 15));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, UploadFileServlet__uget_fileName(this));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(?jls_b8ce7cba0a77, " New File: \0", 11));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_putF_3__hSOS(UploadFileServlet__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(?jls_12e6defe4d49, "saveFile()\0", 10));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            HttpFileUploadUtil__s_log_1__hO(l_fileItem);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_byteArray: i64 = jm_get_0(l_fileItem);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_isFile_0(l_file))) {
+                jm_delete_0(l_file);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_createNewFile_0(l_file);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            l_fileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_write_1__hA(l_fileOutputStream, l_byteArray);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        brk;
+    }
+    {
+        var jsave_N74590: i64 = jexc;
+        jexc = 0;
+        if (jt(jb((l_fileOutputStream != 0)))) {
+            jm_close_0(l_fileOutputStream);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        if ((jexc == 0)) {
+            jexc = jsave_N74590;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UploadFileServlet__m_doGet_2__pOO(this: i64, p_request: i64, p_response: i64) i64 {
+    var l_request: i64 = p_request;
+    var l_response: i64 = p_response;
+    jm_processRequest_2__hOO(this, l_request, l_response);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UploadFileServlet__m_doPost_2__pOO(this: i64, p_request: i64, p_response: i64) i64 {
+    var l_request: i64 = p_request;
+    var l_response: i64 = p_response;
+    jm_processRequest_2__hOO(this, l_request, l_response);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UploadFileServlet__m_getServletInfo_0(this: i64) i64 {
+    ret jr_literal(?jls_920558258023, "Upload Cloud Files\0", 18);
+    ret 0;
+    ret 0;
+}
+var jls_cdc438f10cb1: i64 = 0;
+var jls_648a13d9aa0a: i64 = 0;
+var jls_43e4617f5786: i64 = 0;
+var jls_9d60dd35f9b8: i64 = 0;
+var jls_fcadb73b3610: i64 = 0;
+var jls_11d3bb138d05: i64 = 0;
+var jls_b9dc82602c22: i64 = 0;
+var jls_acd2b143d8f6: i64 = 0;
+var jls_b8ce7cba0a77: i64 = 0;
+var jls_12e6defe4d49: i64 = 0;
+var jls_920558258023: i64 = 0;
+

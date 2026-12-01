@@ -1,0 +1,190 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.terrain
+# jclass TerrainEventHandler extends BasicEventHandler
+# jfield TerrainEventHandler list
+var TerrainEventHandler__sinit: i64 = 0;
+var TerrainEventHandler__sv_hashtable: i64 = 0;
+fun TerrainEventHandler__sget_hashtable() i64 {
+    TerrainEventHandler__clinit();
+    ret TerrainEventHandler__sv_hashtable;
+    ret 0;
+}
+fun TerrainEventHandler__sset_hashtable(v: i64) i64 {
+    TerrainEventHandler__clinit();
+    TerrainEventHandler__sv_hashtable = v;
+    ret v;
+    ret 0;
+}
+fun TerrainEventHandler__clinit() i64 {
+    if ((TerrainEventHandler__sinit != 0)) {
+        ret 0;
+    }
+    TerrainEventHandler__sinit = 1;
+    BasicEventHandler__clinit();
+    TerrainEventHandler__sv_hashtable = jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun TerrainEventHandler__initFields(this: i64) i64 {
+    TerrainEventHandler__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TerrainEventHandler__s_init_0() i64 {
+    TerrainEventHandler__clinit();
+    TerrainEventHandler__sset_hashtable(jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TerrainEventHandler__s_getInstance_1__pO(p_anyType: i64) i64 {
+    TerrainEventHandler__clinit();
+    var l_anyType: i64 = p_anyType;
+    var l_eventHandlerCanBeNull: i64 = jm_get_1__hO(TerrainEventHandler__sget_hashtable(), l_anyType);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_eventHandlerCanBeNull == 0)))) {
+        l_eventHandlerCanBeNull = TerrainEventHandler__new_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_2__hOO(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret l_eventHandlerCanBeNull;
+    ret 0;
+    ret 0;
+}
+fun TerrainEventHandler__init_0(this: i64) i64 {
+    BasicEventHandler__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TerrainEventHandler__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TerrainEventHandler__new_0() i64 {
+    TerrainEventHandler__clinit();
+    var this: i64 = jnew(jcid_TerrainEventHandler, jsize_TerrainEventHandler);
+    TerrainEventHandler__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TerrainEventHandler__m_addListener_1__pO(this: i64, p_terrainEventListener: i64) i64 {
+    var l_terrainEventListener: i64 = p_terrainEventListener;
+    if (jt(jnot(jm_contains_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener)))) {
+        jm_add_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun TerrainEventHandler__m_removeAllListeners_0(this: i64) i64 {
+    jm_clear_0(TerrainEventHandler__uget_list(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicEventHandler__m_removeAllListeners_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TerrainEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) i64 {
+    var l_eventListenerInterface: i64 = p_eventListenerInterface;
+    jm_remove_1__hO(TerrainEventHandler__uget_list(this), l_eventListenerInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TerrainEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) i64 {
+    var l_eventObject: i64 = p_eventObject;
+    {
+        var l_index: i64 = jm_size_0(TerrainEventHandler__uget_list(this));
+        var jfirst_N69420: u1 = jtrue;
+        for {
+            jfirst_N69420 = jfalse;
+            if ((!jt(jb((jr_predec(?l_index) >= 0))))) {
+                brk;
+            }
+            for {
+                var l_terrainEventListener: i64 = jm_get_1__hI(TerrainEventHandler__uget_list(this), l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_onTerrainEvent_1__hO(l_terrainEventListener, l_eventObject);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                brk;
+            }
+            if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+                var l_e: i64 = jexc;
+                jexc = 0;
+                jm_put_4__hSOSU(TerrainEventHandler__uget_logUtil(this), jgetf_EXCEPTION(TerrainEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TerrainEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
+    var l_eventObject: i64 = p_eventObject;
+    var l_eventListenerInterface: i64 = p_eventListenerInterface;
+    var l_terrainEventListenerInterface: i64 = l_eventListenerInterface;
+    jm_onTerrainEvent_1__hO(l_terrainEventListenerInterface, l_eventObject);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

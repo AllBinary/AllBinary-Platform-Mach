@@ -1,0 +1,106 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp
+# jclass AbEmail extends Object implements EmailInterface
+# jfield AbEmail email
+var AbEmail__sinit: i64 = 0;
+fun AbEmail__clinit() i64 {
+    if ((AbEmail__sinit != 0)) {
+        ret 0;
+    }
+    AbEmail__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun AbEmail__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AbEmail__init_7(this: i64, p_server: i64, p_from: i64, p_to: i64, p_subject: i64, p_textBody: i64, p_htmlAttachment: i64, p_contentBase: i64) i64 {
+    var l_server: i64 = p_server;
+    var l_from: i64 = p_from;
+    var l_to: i64 = p_to;
+    var l_subject: i64 = p_subject;
+    var l_textBody: i64 = p_textBody;
+    var l_htmlAttachment: i64 = p_htmlAttachment;
+    var l_contentBase: i64 = p_contentBase;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbEmail__initFields(this);
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+        AbEmail__uset_email(this, Email__new_8(l_from, l_to, l_subject, l_server, l_textBody, l_htmlAttachment, l_contentBase, 1));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        AbEmail__uset_email(this, Email__new_7(l_from, l_to, l_subject, l_server, l_textBody, l_htmlAttachment, l_contentBase));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun AbEmail__new_7(p_server: i64, p_from: i64, p_to: i64, p_subject: i64, p_textBody: i64, p_htmlAttachment: i64, p_contentBase: i64) i64 {
+    AbEmail__clinit();
+    var this: i64 = jnew(jcid_AbEmail, jsize_AbEmail);
+    AbEmail__init_7(this, p_server, p_from, p_to, p_subject, p_textBody, p_htmlAttachment, p_contentBase);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AbEmail__m_getMimeMessage_0(this: i64) i64 {
+    ret jm_getMimeMessage_0(AbEmail__uget_email(this));
+    ret 0;
+    ret 0;
+}
+fun AbEmail__m_getDebugInfo_0(this: i64) i64 {
+    ret jm_getDebugInfo_0(AbEmail__uget_email(this));
+    ret 0;
+    ret 0;
+}
+fun AbEmail__m_log_0(this: i64) i64 {
+    ret jm_log_0(AbEmail__uget_email(this));
+    ret 0;
+    ret 0;
+}
+fun AbEmail__m_toHashMap_0(this: i64) i64 {
+    ret jm_toHashMap_0(AbEmail__uget_email(this));
+    ret 0;
+    ret 0;
+}
+fun AbEmail__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret jm_toXmlNode_1__hO(AbEmail__uget_email(this), l_document);
+    ret 0;
+    ret 0;
+}
+fun AbEmail__m_getEmail_0(this: i64) i64 {
+    ret AbEmail__uget_email(this);
+    ret 0;
+    ret 0;
+}
+fun AbEmail__m_toXmlDoc_0(this: i64) i64 {
+    ret jm_toXmlDoc_0(AbEmail__uget_email(this));
+    ret 0;
+    ret 0;
+}
+

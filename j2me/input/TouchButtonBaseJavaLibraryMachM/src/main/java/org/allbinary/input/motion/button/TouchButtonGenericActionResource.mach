@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonGenericActionResource extends TouchButtonResource
+var TouchButtonGenericActionResource__sinit: i64 = 0;
+var TouchButtonGenericActionResource__sv_instance: i64 = 0;
+fun TouchButtonGenericActionResource__sget_instance() i64 {
+    TouchButtonGenericActionResource__clinit();
+    ret TouchButtonGenericActionResource__sv_instance;
+    ret 0;
+}
+fun TouchButtonGenericActionResource__sset_instance(v: i64) i64 {
+    TouchButtonGenericActionResource__clinit();
+    TouchButtonGenericActionResource__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TouchButtonGenericActionResource__clinit() i64 {
+    if ((TouchButtonGenericActionResource__sinit != 0)) {
+        ret 0;
+    }
+    TouchButtonGenericActionResource__sinit = 1;
+    TouchButtonResource__clinit();
+    TouchButtonGenericActionResource__sv_instance = TouchButtonGenericActionResource__new_0();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonGenericActionResource__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TouchButtonGenericActionResource__s_getInstance_0() i64 {
+    TouchButtonGenericActionResource__clinit();
+    ret TouchButtonGenericActionResource__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonGenericActionResource__init_0(this: i64) i64 {
+    TouchButtonResource__init_2(this, jr_literal(?jls_8a7fb6a68462, "/touch_button_generic_action_64_by_64.png\0", 41), jr_literal(?jls_90703ce2b8a2, "/touch_button_generic_action_hint_64_by_64.png\0", 46));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonGenericActionResource__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TouchButtonGenericActionResource__new_0() i64 {
+    TouchButtonGenericActionResource__clinit();
+    var this: i64 = jnew(jcid_TouchButtonGenericActionResource, jsize_TouchButtonGenericActionResource);
+    TouchButtonGenericActionResource__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_8a7fb6a68462: i64 = 0;
+var jls_90703ce2b8a2: i64 = 0;
+

@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass BasicTextEmailHelper extends TagHelper
+# jfield BasicTextEmailHelper abeClientInformation hashMap pageContext
+var BasicTextEmailHelper__sinit: i64 = 0;
+fun BasicTextEmailHelper__clinit() i64 {
+    if ((BasicTextEmailHelper__sinit != 0)) {
+        ret 0;
+    }
+    BasicTextEmailHelper__sinit = 1;
+    TagHelper__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicTextEmailHelper__initFields(this: i64) i64 {
+    BasicTextEmailHelper__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicTextEmailHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    var l_pageContext: i64 = p_pageContext;
+    TagHelper__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicTextEmailHelper__initFields(this);
+    BasicTextEmailHelper__uset_pageContext(this, l_pageContext);
+    BasicTextEmailHelper__uset_hashMap(this, l_hashMap);
+    ret 0;
+    ret 0;
+}
+fun BasicTextEmailHelper__new_2(p_hashMap: i64, p_pageContext: i64) i64 {
+    BasicTextEmailHelper__clinit();
+    var this: i64 = jnew(jcid_BasicTextEmailHelper, jsize_BasicTextEmailHelper);
+    BasicTextEmailHelper__init_2(this, p_hashMap, p_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicTextEmailHelper__m_send_0(this: i64) i64 {
+    var l_adminEmailSubject: i64 = jm_get_1__hS(BasicTextEmailHelper__uget_hashMap(this), jr_literal(?jls_44df1c8538b3, "Subject\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_adminEmailTextBody: i64 = jm_get_1__hS(BasicTextEmailHelper__uget_hashMap(this), jr_literal(?jls_b000ccbfdebb, "Body\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_adminBasicEmailInfo: i64 = AdminEmailInfo__new_2(l_adminEmailSubject, l_adminEmailTextBody);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_adminEmailInfo: i64 = EmailInfo__new_1(l_adminBasicEmailInfo);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_adminUserEmailEventHandler: i64 = jm_getInstance_2__hOU(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), BasicTextEmailHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_INSTALLER());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_INSTALLER(), l_adminEmailInfo);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_44df1c8538b3: i64 = 0;
+var jls_b000ccbfdebb: i64 = 0;
+

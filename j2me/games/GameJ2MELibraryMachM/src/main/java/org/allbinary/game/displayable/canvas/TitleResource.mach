@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass TitleResource extends Object
+var TitleResource__sinit: i64 = 0;
+var TitleResource__sv_RESOURCE_TITLE: i64 = 0;
+fun TitleResource__sget_RESOURCE_TITLE() i64 {
+    TitleResource__clinit();
+    ret TitleResource__sv_RESOURCE_TITLE;
+    ret 0;
+}
+fun TitleResource__sset_RESOURCE_TITLE(v: i64) i64 {
+    TitleResource__clinit();
+    TitleResource__sv_RESOURCE_TITLE = v;
+    ret v;
+    ret 0;
+}
+fun TitleResource__clinit() i64 {
+    if ((TitleResource__sinit != 0)) {
+        ret 0;
+    }
+    TitleResource__sinit = 1;
+    Object__clinit();
+    TitleResource__sv_RESOURCE_TITLE = jr_literal(?jls_2a0d200bf539, "/title_sprite_100_by_100.png\0", 28);
+    ret 0;
+    ret 0;
+}
+fun TitleResource__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TitleResource__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret TitleResource__initFields(this);
+    ret 0;
+}
+fun TitleResource__new_0() i64 {
+    TitleResource__clinit();
+    var this: i64 = jnew(jcid_TitleResource, jsize_TitleResource);
+    TitleResource__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_2a0d200bf539: i64 = 0;
+

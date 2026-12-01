@@ -1,0 +1,82 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.canvas
+# jclass GameStatisticsFactory extends BaseGameStatistics
+var GameStatisticsFactory__sinit: i64 = 0;
+var GameStatisticsFactory__sv_instance: i64 = 0;
+fun GameStatisticsFactory__sget_instance() i64 {
+    GameStatisticsFactory__clinit();
+    ret GameStatisticsFactory__sv_instance;
+    ret 0;
+}
+fun GameStatisticsFactory__sset_instance(v: i64) i64 {
+    GameStatisticsFactory__clinit();
+    GameStatisticsFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun GameStatisticsFactory__clinit() i64 {
+    if ((GameStatisticsFactory__sinit != 0)) {
+        ret 0;
+    }
+    GameStatisticsFactory__sinit = 1;
+    BaseGameStatistics__clinit();
+    GameStatisticsFactory__sv_instance = GameStatisticsFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun GameStatisticsFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GameStatisticsFactory__init_0(this: i64) i64 {
+    BaseGameStatistics__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret GameStatisticsFactory__initFields(this);
+    ret 0;
+}
+fun GameStatisticsFactory__new_0() i64 {
+    GameStatisticsFactory__clinit();
+    var this: i64 = jnew(jcid_GameStatisticsFactory, jsize_GameStatisticsFactory);
+    GameStatisticsFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GameStatisticsFactory__s_getInstance_0() i64 {
+    GameStatisticsFactory__clinit();
+    ret GameStatisticsFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun GameStatisticsFactory__m_add_1__pS(this: i64, p_string: i64) i64 {
+    var l_string: i64 = p_string;
+    ret 0;
+    ret 0;
+}
+fun GameStatisticsFactory__m_toString_0(this: i64) i64 {
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

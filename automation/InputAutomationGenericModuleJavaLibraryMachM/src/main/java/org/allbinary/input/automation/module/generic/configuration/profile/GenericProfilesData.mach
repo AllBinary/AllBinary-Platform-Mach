@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic.configuration.profile
+# jclass GenericProfilesData extends Object
+var GenericProfilesData__sinit: i64 = 0;
+var GenericProfilesData__sv_NAME: i64 = 0;
+fun GenericProfilesData__sget_NAME() i64 {
+    GenericProfilesData__clinit();
+    ret GenericProfilesData__sv_NAME;
+    ret 0;
+}
+fun GenericProfilesData__sset_NAME(v: i64) i64 {
+    GenericProfilesData__clinit();
+    GenericProfilesData__sv_NAME = v;
+    ret v;
+    ret 0;
+}
+fun GenericProfilesData__clinit() i64 {
+    if ((GenericProfilesData__sinit != 0)) {
+        ret 0;
+    }
+    GenericProfilesData__sinit = 1;
+    Object__clinit();
+    GenericProfilesData__sv_NAME = jr_literal(?jls_ea24d93d5071, "GENERIC_PROFILES_NAME\0", 21);
+    ret 0;
+    ret 0;
+}
+fun GenericProfilesData__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GenericProfilesData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GenericProfilesData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GenericProfilesData__new_0() i64 {
+    GenericProfilesData__clinit();
+    var this: i64 = jnew(jcid_GenericProfilesData, jsize_GenericProfilesData);
+    GenericProfilesData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_ea24d93d5071: i64 = 0;
+

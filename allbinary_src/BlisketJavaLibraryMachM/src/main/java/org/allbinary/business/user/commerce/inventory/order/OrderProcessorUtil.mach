@@ -1,0 +1,102 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.order
+# jclass OrderProcessorUtil extends Object
+# jfield OrderProcessorUtil ORDER_PROCESSED
+var OrderProcessorUtil__sinit: i64 = 0;
+var OrderProcessorUtil__sv_instance: i64 = 0;
+fun OrderProcessorUtil__sget_instance() i64 {
+    OrderProcessorUtil__clinit();
+    ret OrderProcessorUtil__sv_instance;
+    ret 0;
+}
+fun OrderProcessorUtil__sset_instance(v: i64) i64 {
+    OrderProcessorUtil__clinit();
+    OrderProcessorUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun OrderProcessorUtil__clinit() i64 {
+    if ((OrderProcessorUtil__sinit != 0)) {
+        ret 0;
+    }
+    OrderProcessorUtil__sinit = 1;
+    Object__clinit();
+    OrderProcessorUtil__sv_instance = OrderProcessorUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun OrderProcessorUtil__initFields(this: i64) i64 {
+    OrderProcessorUtil__uset_ORDER_PROCESSED(this, jr_literal(?jls_ac70488ae04b, "Order Processed\0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OrderProcessorUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret OrderProcessorUtil__initFields(this);
+    ret 0;
+}
+fun OrderProcessorUtil__new_0() i64 {
+    OrderProcessorUtil__clinit();
+    var this: i64 = jnew(jcid_OrderProcessorUtil, jsize_OrderProcessorUtil);
+    OrderProcessorUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OrderProcessorUtil__s_getInstance_0() i64 {
+    OrderProcessorUtil__clinit();
+    ret OrderProcessorUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun OrderProcessorUtil__m_process_2__pSO(this: i64, p_userName: i64, p_order: i64) i64 {
+    var l_userName: i64 = p_userName;
+    var l_order: i64 = p_order;
+    var l_orderItems: i64 = OrderItemsEntity__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_orderHistory: i64 = OrderHistoryEntity__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setId_1__hS(l_order, jm_getNext_0(OrderIdGenerator__new_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_insert_2(l_orderItems, l_userName, jr_strOf(l_order));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_insert_2(l_orderHistory, l_userName, jr_strOf(l_order));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret OrderProcessorUtil__uget_ORDER_PROCESSED(this);
+    ret 0;
+    ret 0;
+}
+var jls_ac70488ae04b: i64 = 0;
+

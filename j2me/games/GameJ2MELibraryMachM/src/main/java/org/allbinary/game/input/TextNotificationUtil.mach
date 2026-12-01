@@ -1,0 +1,134 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass TextNotificationUtil extends Object
+# jfield TextNotificationUtil TWO FALSE gameNotificationEventHandler
+var TextNotificationUtil__sinit: i64 = 0;
+var TextNotificationUtil__sv_instance: i64 = 0;
+fun TextNotificationUtil__sget_instance() i64 {
+    TextNotificationUtil__clinit();
+    ret TextNotificationUtil__sv_instance;
+    ret 0;
+}
+fun TextNotificationUtil__sset_instance(v: i64) i64 {
+    TextNotificationUtil__clinit();
+    TextNotificationUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TextNotificationUtil__clinit() i64 {
+    if ((TextNotificationUtil__sinit != 0)) {
+        ret 0;
+    }
+    TextNotificationUtil__sinit = 1;
+    Object__clinit();
+    TextNotificationUtil__sv_instance = TextNotificationUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun TextNotificationUtil__initFields(this: i64) i64 {
+    TextNotificationUtil__uset_TWO(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TextNotificationUtil__uset_FALSE(this, jgetf_FALSE(BooleanFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TextNotificationUtil__uset_gameNotificationEventHandler(this, GameNotificationEventHandler__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TextNotificationUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret TextNotificationUtil__initFields(this);
+    ret 0;
+}
+fun TextNotificationUtil__new_0() i64 {
+    TextNotificationUtil__clinit();
+    var this: i64 = jnew(jcid_TextNotificationUtil, jsize_TextNotificationUtil);
+    TextNotificationUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TextNotificationUtil__s_getInstance_0() i64 {
+    TextNotificationUtil__clinit();
+    ret TextNotificationUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TextNotificationUtil__m_fireError_1__pS(this: i64, p_message: i64) i64 {
+    var l_message: i64 = p_message;
+    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_fire_1__hS(this, l_message);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TextNotificationUtil__m_fireNew_1__pS(this: i64, p_message: i64) i64 {
+    var l_message: i64 = p_message;
+    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_fire_1__hS(this, l_message);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TextNotificationUtil__m_fireSuccess_1__pS(this: i64, p_message: i64) i64 {
+    var l_message: i64 = p_message;
+    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_fire_1__hS(this, l_message);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TextNotificationUtil__m_fire_1__pS(this: i64, p_message: i64) i64 {
+    var l_message: i64 = p_message;
+    var l_gameNotificationEvent: i64 = GameNotificationEvent__new_5(this, l_message, TextNotificationUtil__uget_TWO(this), jgetf_RED(BasicColorFactory__s_getInstance_0()), TextNotificationUtil__uget_FALSE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_fireEvent_1__hO(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

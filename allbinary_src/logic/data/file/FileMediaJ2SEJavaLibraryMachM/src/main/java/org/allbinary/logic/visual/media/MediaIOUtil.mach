@@ -1,0 +1,65 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.media
+# jclass MediaIOUtil extends Object
+var MediaIOUtil__sinit: i64 = 0;
+var MediaIOUtil__sv_instance: i64 = 0;
+fun MediaIOUtil__sget_instance() i64 {
+    MediaIOUtil__clinit();
+    ret MediaIOUtil__sv_instance;
+    ret 0;
+}
+fun MediaIOUtil__sset_instance(v: i64) i64 {
+    MediaIOUtil__clinit();
+    MediaIOUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun MediaIOUtil__clinit() i64 {
+    if ((MediaIOUtil__sinit != 0)) {
+        ret 0;
+    }
+    MediaIOUtil__sinit = 1;
+    Object__clinit();
+    MediaIOUtil__sv_instance = MediaIOUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun MediaIOUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MediaIOUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret MediaIOUtil__initFields(this);
+    ret 0;
+}
+fun MediaIOUtil__new_0() i64 {
+    MediaIOUtil__clinit();
+    var this: i64 = jnew(jcid_MediaIOUtil, jsize_MediaIOUtil);
+    MediaIOUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MediaIOUtil__s_getInstance_0() i64 {
+    MediaIOUtil__clinit();
+    ret MediaIOUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun MediaIOUtil__m_getReaderFormatNames_0(this: i64) i64 {
+    ret ImageIO__s_getReaderFormatNames_0();
+    ret 0;
+    ret 0;
+}
+fun MediaIOUtil__m_getWriterFormatNames_0(this: i64) i64 {
+    ret ImageIO__s_getWriterFormatNames_0();
+    ret 0;
+    ret 0;
+}
+

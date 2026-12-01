@@ -1,0 +1,196 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.combat.damage
+# jclass PtsDamageFloaters extends DamageFloaters
+# jfield PtsDamageFloaters basicSetColorUtil layerInterface lastDamage lastDamageString lastDamageStringSizeArray circularIndexUtil primitiveLongUtil myRandomFactory
+var PtsDamageFloaters__sinit: i64 = 0;
+var PtsDamageFloaters__sv_basicColorArrayIndexer: i64 = 0;
+fun PtsDamageFloaters__sget_basicColorArrayIndexer() i64 {
+    PtsDamageFloaters__clinit();
+    ret PtsDamageFloaters__sv_basicColorArrayIndexer;
+    ret 0;
+}
+fun PtsDamageFloaters__sset_basicColorArrayIndexer(v: i64) i64 {
+    PtsDamageFloaters__clinit();
+    PtsDamageFloaters__sv_basicColorArrayIndexer = v;
+    ret v;
+    ret 0;
+}
+fun PtsDamageFloaters__clinit() i64 {
+    if ((PtsDamageFloaters__sinit != 0)) {
+        ret 0;
+    }
+    PtsDamageFloaters__sinit = 1;
+    DamageFloaters__clinit();
+    PtsDamageFloaters__sv_basicColorArrayIndexer = BasicColorArrayIndexer__new_1(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(4), 0, jgetf_WHITE(BasicColorFactory__s_getInstance_0())), 1, jgetf_RED(BasicColorFactory__s_getInstance_0())), 2, jgetf_YELLOW(BasicColorFactory__s_getInstance_0())), 3, jgetf_BLUE(BasicColorFactory__s_getInstance_0())));
+    ret 0;
+    ret 0;
+}
+fun PtsDamageFloaters__initFields(this: i64) i64 {
+    PtsDamageFloaters__uset_basicSetColorUtil(this, BasicColorSetUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PtsDamageFloaters__uset_lastDamage(this, jr_newArray(5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PtsDamageFloaters__uset_lastDamageString(this, jr_newArray2(5, 0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PtsDamageFloaters__uset_lastDamageStringSizeArray(this, jr_newArray(5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PtsDamageFloaters__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PtsDamageFloaters__uset_myRandomFactory(this, MyRandomFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PtsDamageFloaters__init_1(this: i64, p_layerInterface: i64) i64 {
+    var l_layerInterface: i64 = p_layerInterface;
+    DamageFloaters__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PtsDamageFloaters__initFields(this);
+    PtsDamageFloaters__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(100000));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PtsDamageFloaters__uset_layerInterface(this, l_layerInterface);
+    var l_CHAR_ARRAY: i64 = jm_getZeroCharArray_0(CharArrayFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = ji((jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1));
+        var jfirst_N70656: u1 = jtrue;
+        for {
+            if ((!jfirst_N70656)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N70656 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            jr_aset(PtsDamageFloaters__uget_lastDamageString(this), l_index, l_CHAR_ARRAY);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PtsDamageFloaters__new_1(p_layerInterface: i64) i64 {
+    PtsDamageFloaters__clinit();
+    var this: i64 = jnew(jcid_PtsDamageFloaters, jsize_PtsDamageFloaters);
+    PtsDamageFloaters__init_1(this, p_layerInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun PtsDamageFloaters__m_add_1__pI(this: i64, p_damage: i64) i64 {
+    var l_damage: i64 = p_damage;
+    var l_index: i64 = jm_getIndex_0(PtsDamageFloaters__uget_circularIndexUtil(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(PtsDamageFloaters__uget_lastDamage(this), l_index, l_damage);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(PtsDamageFloaters__uget_lastDamageString(this), l_index, jm_getCharArray_1__hI(PtsDamageFloaters__uget_primitiveLongUtil(this), jr_aget(PtsDamageFloaters__uget_lastDamage(this), l_index)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(PtsDamageFloaters__uget_lastDamageStringSizeArray(this), l_index, jm_getCurrentTotalDigits_0(PtsDamageFloaters__uget_primitiveLongUtil(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_next_0(PtsDamageFloaters__uget_circularIndexUtil(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun PtsDamageFloaters__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    var l_viewPosition: i64 = jm_getViewPosition_0(PtsDamageFloaters__uget_layerInterface(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_x: i64 = jm_getX_0(l_viewPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_y: i64 = jm_getY_0(l_viewPosition);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = ji((jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1));
+        var jfirst_N71316: u1 = jtrue;
+        for {
+            if ((!jfirst_N71316)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N71316 = jfalse;
+            if ((!jt(jb((l_index >= 0))))) {
+                brk;
+            }
+            if (jt(jb((jr_aget(PtsDamageFloaters__uget_lastDamage(this), l_index) != 0)))) {
+                var l_delta: i64 = ji((10 * (ji((l_index + 2)))));
+                jm_setBasicColorP_2__hOU(PtsDamageFloaters__uget_basicSetColorUtil(this), l_graphics, jm_get_0(PtsDamageFloaters__sget_basicColorArrayIndexer()));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_drawChars_6__hAIIIII(l_graphics, jr_aget(PtsDamageFloaters__uget_lastDamageString(this), l_index), 0, jr_aget(PtsDamageFloaters__uget_lastDamageStringSizeArray(this), l_index), ji((l_x - jm_getNextInt_1__hI(PtsDamageFloaters__uget_myRandomFactory(this), l_delta))), ji((l_y - l_delta)), 0);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_next_0(PtsDamageFloaters__sget_basicColorArrayIndexer());
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            jr_aset(PtsDamageFloaters__uget_lastDamage(this), l_index, 0);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

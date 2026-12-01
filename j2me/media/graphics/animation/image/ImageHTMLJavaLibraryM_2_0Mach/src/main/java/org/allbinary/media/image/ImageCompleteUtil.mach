@@ -1,0 +1,136 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageCompleteUtil extends Object
+# jfield ImageCompleteUtil ISREADY COMPLETE
+var ImageCompleteUtil__sinit: i64 = 0;
+var ImageCompleteUtil__sv_instance: i64 = 0;
+fun ImageCompleteUtil__sget_instance() i64 {
+    ImageCompleteUtil__clinit();
+    ret ImageCompleteUtil__sv_instance;
+    ret 0;
+}
+fun ImageCompleteUtil__sset_instance(v: i64) i64 {
+    ImageCompleteUtil__clinit();
+    ImageCompleteUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ImageCompleteUtil__clinit() i64 {
+    if ((ImageCompleteUtil__sinit != 0)) {
+        ret 0;
+    }
+    ImageCompleteUtil__sinit = 1;
+    Object__clinit();
+    ImageCompleteUtil__sv_instance = ImageCompleteUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun ImageCompleteUtil__initFields(this: i64) i64 {
+    ImageCompleteUtil__uset_ISREADY(this, jr_literal(?jls_8b39a1b2e8bc, "isReady\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageCompleteUtil__uset_COMPLETE(this, jr_literal(?jls_aec307c5c8b1, "Image loading complete for: \0", 28));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ImageCompleteUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ImageCompleteUtil__initFields(this);
+    ret 0;
+}
+fun ImageCompleteUtil__new_0() i64 {
+    ImageCompleteUtil__clinit();
+    var this: i64 = jnew(jcid_ImageCompleteUtil, jsize_ImageCompleteUtil);
+    ImageCompleteUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ImageCompleteUtil__s_getInstance_0() i64 {
+    ImageCompleteUtil__clinit();
+    ret ImageCompleteUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ImageCompleteUtil__m_waitForImage_2__pOS(this: i64, p_image: i64, p_name: i64) i64 {
+    var l_image: i64 = p_image;
+    var l_name: i64 = p_name;
+    ret 0;
+    ret 0;
+}
+fun ImageCompleteUtil__m_isReady_3__pOSO(this: i64, p_image: i64, p_name: i64, p_timeDelayHelper: i64) i64 {
+    var l_image: i64 = p_image;
+    var l_name: i64 = p_name;
+    var l_timeDelayHelper: i64 = p_timeDelayHelper;
+    var l_playnImage: i64 = l_image;
+    var l_playnCoreImage: i64 = jm_getImage_0(l_playnImage);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jt(jnot(jm_isReady_0(l_playnCoreImage))) || jt(jb((jladd(jm_width_0(l_playnCoreImage), jm_height_0(l_playnCoreImage)) <= 0))))))) {
+        jm_handleTimeout_1__hS(this, l_name);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret 0;
+    }
+    if (jt(jnot(jm_isReady_0(l_image)))) {
+        jm_init_1__hU(l_image, jm_getImage_0(l_image));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jnot(jm_isReady_0(l_image)))) {
+            PreLogUtil__s_put_3__hSOS(jr_concat(jr_literal(?jls_502ca66ec9c3, "Waiting for Not Ready Image: \0", 29), jm_getName_0(l_image)), this, ImageCompleteUtil__uget_ISREADY(this));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    }
+    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    PreLogUtil__s_put_3__hSOS(jr_concat(ImageCompleteUtil__uget_COMPLETE(this), jm_getName_0(l_image)), this, jgetf_SUCCESS(l_commonStrings));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 1;
+    ret 0;
+    ret 0;
+}
+fun ImageCompleteUtil__m_handleTimeout_1__pS(this: i64, p_name: i64) i64 {
+    var l_name: i64 = p_name;
+    ret 0;
+    ret 0;
+}
+fun ImageCompleteUtil__m_waitForAll_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+var jls_8b39a1b2e8bc: i64 = 0;
+var jls_aec307c5c8b1: i64 = 0;
+var jls_502ca66ec9c3: i64 = 0;
+

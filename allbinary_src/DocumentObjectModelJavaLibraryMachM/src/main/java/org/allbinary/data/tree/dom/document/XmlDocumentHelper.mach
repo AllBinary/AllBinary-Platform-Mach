@@ -1,0 +1,220 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tree.dom.document
+# jclass XmlDocumentHelper extends Object
+# jfield XmlDocumentHelper logUtil INDENT_NUMBER indent ignoreDeclaration
+var XmlDocumentHelper__sinit: i64 = 0;
+var XmlDocumentHelper__sv_instance: i64 = 0;
+fun XmlDocumentHelper__sget_instance() i64 {
+    XmlDocumentHelper__clinit();
+    ret XmlDocumentHelper__sv_instance;
+    ret 0;
+}
+fun XmlDocumentHelper__sset_instance(v: i64) i64 {
+    XmlDocumentHelper__clinit();
+    XmlDocumentHelper__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun XmlDocumentHelper__clinit() i64 {
+    if ((XmlDocumentHelper__sinit != 0)) {
+        ret 0;
+    }
+    XmlDocumentHelper__sinit = 1;
+    Object__clinit();
+    XmlDocumentHelper__sv_instance = XmlDocumentHelper__new_0();
+    ret 0;
+    ret 0;
+}
+fun XmlDocumentHelper__initFields(this: i64) i64 {
+    XmlDocumentHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    XmlDocumentHelper__uset_INDENT_NUMBER(this, jr_literal(?jls_57d8f033a0e6, "indent-number\0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun XmlDocumentHelper__s_getInstance_0() i64 {
+    XmlDocumentHelper__clinit();
+    ret XmlDocumentHelper__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun XmlDocumentHelper__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    XmlDocumentHelper__initFields(this);
+    jm_init_2__hIZ(this, 4, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun XmlDocumentHelper__new_0() i64 {
+    XmlDocumentHelper__clinit();
+    var this: i64 = jnew(jcid_XmlDocumentHelper, jsize_XmlDocumentHelper);
+    XmlDocumentHelper__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun XmlDocumentHelper__m_init_2__pIZ(this: i64, p_indent: i64, p_ignoreDeclaration: i64) i64 {
+    var l_indent: i64 = p_indent;
+    var l_ignoreDeclaration: i64 = p_ignoreDeclaration;
+    XmlDocumentHelper__uset_indent(this, l_indent);
+    XmlDocumentHelper__uset_ignoreDeclaration(this, l_ignoreDeclaration);
+    ret 0;
+    ret 0;
+}
+fun XmlDocumentHelper__m_createTransformer_2__pIZ(this: i64, p_indent: i64, p_ignoreDeclaration: i64) i64 {
+    var l_indent: i64 = p_indent;
+    var l_ignoreDeclaration: i64 = p_ignoreDeclaration;
+    var l_booleanFactory: i64 = BooleanFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_transformerFactory: i64 = TransformerFactory__s_newInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setAttribute_2__hSI(l_transformerFactory, XmlDocumentHelper__uget_INDENT_NUMBER(this), l_indent);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_transformer: i64 = jm_newTransformer_0(l_transformerFactory);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setOutputProperty_2__hUS(l_transformer, OutputKeys__sget_ENCODING(), jgetf_UTF_8(CharacterSetData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    val jtmp3: i64 = OutputKeys__sget_OMIT_XML_DECLARATION();
+    val jtmp2: i64 = l_transformer;
+    var jif1: i64 = 0;
+    if (jt(l_ignoreDeclaration)) {
+        jif1 = jgetf_YES(l_booleanFactory);
+    } or {
+        jif1 = jgetf_NO(l_booleanFactory);
+    }
+    jm_setOutputProperty_2__hUU(jtmp2, jtmp3, jif1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setOutputProperty_2__hSS(l_transformer, OutputKeys__sget_INDENT(), jgetf_YES(l_booleanFactory));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_transformer;
+    ret 0;
+    ret 0;
+}
+fun XmlDocumentHelper__m_createTransformer_0(this: i64) i64 {
+    var l_currentIndent: i64 = 0;
+    var l_currentIgnoreDeclaration: i64 = 0;
+    {
+        l_currentIndent = XmlDocumentHelper__uget_indent(this);
+        l_currentIgnoreDeclaration = XmlDocumentHelper__uget_ignoreDeclaration(this);
+    }
+    ret jm_createTransformer_2__hIZ(this, l_currentIndent, l_currentIgnoreDeclaration);
+    ret 0;
+    ret 0;
+}
+fun XmlDocumentHelper__m_format_1__pS(this: i64, p_xmlString: i64) i64 {
+    var l_xmlString: i64 = p_xmlString;
+    ret jm_formatWithTransformer_2__hSO(this, l_xmlString, jm_createTransformer_0(this));
+    ret 0;
+    ret 0;
+}
+fun XmlDocumentHelper__m_formatWithTransformer_2__pSO(this: i64, p_xmlString: i64, p_transformer: i64) i64 {
+    var l_xmlString: i64 = p_xmlString;
+    var l_transformer: i64 = p_transformer;
+    var l_src: i64 = InputSource__new_1(StringReader__new_1(l_xmlString));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_document: i64 = jm_parse_1__hO(jm_newDocumentBuilder_0(DocumentBuilderFactory__s_newInstance_0()), l_src);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_out: i64 = StringWriter__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_transform_2__hOO(l_transformer, DOMSource__new_1(l_document), StreamResult__new_1(l_out));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_out);
+    ret 0;
+    ret 0;
+}
+fun XmlDocumentHelper__s_toString_1__pO(p_document: i64) i64 {
+    XmlDocumentHelper__clinit();
+    var l_document: i64 = p_document;
+    for {
+        var l_domSource: i64 = DOMSource__new_1(l_document);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_byteArrayOutputStream: i64 = ByteArrayOutputStream__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_streamResult: i64 = StreamResult__new_1(l_byteArrayOutputStream);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_copyTransformerFactory: i64 = TransformerFactory__s_newInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_copyTransformer: i64 = jm_newTransformer_0(l_copyTransformerFactory);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret jm_toString_0(l_byteArrayOutputStream);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_57d8f033a0e6: i64 = 0;
+

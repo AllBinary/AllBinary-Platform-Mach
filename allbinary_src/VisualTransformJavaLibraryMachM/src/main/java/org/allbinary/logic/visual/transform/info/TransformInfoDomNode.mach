@@ -1,0 +1,328 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info
+# jclass TransformInfoDomNode extends Object
+# jfield TransformInfoDomNode logUtil transformInfoInterface mappedName
+var TransformInfoDomNode__sinit: i64 = 0;
+fun TransformInfoDomNode__clinit() i64 {
+    if ((TransformInfoDomNode__sinit != 0)) {
+        ret 0;
+    }
+    TransformInfoDomNode__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun TransformInfoDomNode__initFields(this: i64) i64 {
+    TransformInfoDomNode__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformInfoDomNode__init_1(this: i64, p_node: i64) i64 {
+    var l_node: i64 = p_node;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfoDomNode__initFields(this);
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(TransformInfoDomNode__uget_logUtil(this), jr_concat(jr_literal(?jls_21cff99d56f9, "Constructing TransformInfo From TransformInfoDomNode: \0", 54), jr_strOf(jm_getNodeName_0(l_node))), this, jr_literal(?jls_80666e7389b0, "TransformInfoDomNode(Node node)\0", 31));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_transformInfoData: i64 = TransformInfoData__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_attributes: i64 = jm_getAttributes_0(l_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_attrNode: i64 = jm_getNamedItem_1__hS(l_attributes, jgetf_NAME(l_transformInfoData));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_name: i64 = jm_getValue_0(l_attrNode);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_nodeList: i64 = jm_getChildNodes_0(l_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jm_getLength_0(l_nodeList) > 1)))) {
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+            var l_stringBuffer: i64 = StringMaker__new_0();
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_fd4b0df929d9, "Constructing Complete TransformInfo Node For: \0", 46));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, l_name);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_3e05ef78f1a8, " with \0", 6));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_appendint_1__hU(l_stringBuffer, ji(jm_getLength_0(l_nodeList)));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_ebf535c6cf72, " children\0", 9));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_putF_3__hSOS(TransformInfoDomNode__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(?jls_bb77189755ab, "TransformInfoObjectConfigComponent(Node node)\0", 45));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        var l_objectFileNameNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_OBJECTFILENAME(l_transformInfoData), l_nodeList);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_objectFileName: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_objectFileNameNode);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_objectConfigFileNameNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_OBJECTCONFIGFILENAME(l_transformInfoData), l_nodeList);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_objectConfigFileName: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_objectConfigFileNameNode);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_templateFileNameNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_TEMPLATEFILENAME(l_transformInfoData), l_nodeList);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_templateFileName: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_templateFileNameNode);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_dataFileNameNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_DATAFILENAME(l_transformInfoData), l_nodeList);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_dataFileName: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_dataFileNameNode);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        TransformInfoDomNode__uset_transformInfoInterface(this, TransformInfo__new_5(l_name, l_objectFileName, l_objectConfigFileName, l_templateFileName, l_dataFileName));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+            var l_stringBuffer: i64 = StringMaker__new_0();
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_a2a353bbbd84, "Constructing Partial TransformInfo Node For: \0", 45));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, l_name);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_3e05ef78f1a8, " with \0", 6));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_appendint_1__hU(l_stringBuffer, ji(jm_getLength_0(l_nodeList)));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_ebf535c6cf72, " children\0", 9));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_putF_3__hSOS(TransformInfoDomNode__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(?jls_bb77189755ab, "TransformInfoObjectConfigComponent(Node node)\0", 45));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        TransformInfoDomNode__uset_transformInfoInterface(this, TransformInfo__new_1(l_name));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    var l_templateAttrNode: i64 = jm_getNamedItem_1__hS(l_attributes, jgetf_MAPPED(l_transformInfoData));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_templateAttrNode != 0)))) {
+        TransformInfoDomNode__uset_mappedName(this, jm_getValue_0(l_templateAttrNode));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        TransformInfoDomNode__uset_mappedName(this, jm_getName_0(jm_getTransformInfoInterface_0(this)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformInfoDomNode__new_1(p_node: i64) i64 {
+    TransformInfoDomNode__clinit();
+    var this: i64 = jnew(jcid_TransformInfoDomNode, jsize_TransformInfoDomNode);
+    TransformInfoDomNode__init_1(this, p_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TransformInfoDomNode__init_b_1(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfoDomNode__initFields(this);
+    TransformInfoDomNode__uset_transformInfoInterface(this, l_transformInfoInterface);
+    TransformInfoDomNode__uset_mappedName(this, jm_getName_0(l_transformInfoInterface));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformInfoDomNode__new_b_1(p_transformInfoInterface: i64) i64 {
+    TransformInfoDomNode__clinit();
+    var this: i64 = jnew(jcid_TransformInfoDomNode, jsize_TransformInfoDomNode);
+    TransformInfoDomNode__init_b_1(this, p_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TransformInfoDomNode__init_2(this: i64, p_transformInfoInterface: i64, p_mappedName: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    var l_mappedName: i64 = p_mappedName;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfoDomNode__initFields(this);
+    TransformInfoDomNode__uset_transformInfoInterface(this, l_transformInfoInterface);
+    TransformInfoDomNode__uset_mappedName(this, l_mappedName);
+    ret 0;
+    ret 0;
+}
+fun TransformInfoDomNode__new_2(p_transformInfoInterface: i64, p_mappedName: i64) i64 {
+    TransformInfoDomNode__clinit();
+    var this: i64 = jnew(jcid_TransformInfoDomNode, jsize_TransformInfoDomNode);
+    TransformInfoDomNode__init_2(this, p_transformInfoInterface, p_mappedName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TransformInfoDomNode__init_b_2(this: i64, p_name: i64, p_mappedName: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_mappedName: i64 = p_mappedName;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfoDomNode__initFields(this);
+    TransformInfoDomNode__uset_transformInfoInterface(this, TransformInfo__new_1(l_name));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformInfoDomNode__uset_mappedName(this, l_mappedName);
+    ret 0;
+    ret 0;
+}
+fun TransformInfoDomNode__new_b_2(p_name: i64, p_mappedName: i64) i64 {
+    TransformInfoDomNode__clinit();
+    var this: i64 = jnew(jcid_TransformInfoDomNode, jsize_TransformInfoDomNode);
+    TransformInfoDomNode__init_b_2(this, p_name, p_mappedName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TransformInfoDomNode__m_getTransformInfoInterface_0(this: i64) i64 {
+    ret TransformInfoDomNode__uget_transformInfoInterface(this);
+    ret 0;
+    ret 0;
+}
+fun TransformInfoDomNode__m_getMappedName_0(this: i64) i64 {
+    ret TransformInfoDomNode__uget_mappedName(this);
+    ret 0;
+    ret 0;
+}
+fun TransformInfoDomNode__m_getReplaceKey_0(this: i64) i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_70dccc68ecf0, "<transform:component name=\"\0", 27));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_35e68936ac06, "body\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_1e9b18142269, "\"/>\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_key: i64 = jm_toString_0(l_stringBuffer);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+        jm_putF_3__hSOS(TransformInfoDomNode__uget_logUtil(this), jr_concat(jr_literal(?jls_ec90c3e383af, "Component Key: \0", 15), l_key), this, jr_literal(?jls_11d019a87540, "getReplaceKey()\0", 15));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret l_key;
+    ret 0;
+    ret 0;
+}
+var jls_21cff99d56f9: i64 = 0;
+var jls_80666e7389b0: i64 = 0;
+var jls_fd4b0df929d9: i64 = 0;
+var jls_3e05ef78f1a8: i64 = 0;
+var jls_ebf535c6cf72: i64 = 0;
+var jls_bb77189755ab: i64 = 0;
+var jls_a2a353bbbd84: i64 = 0;
+var jls_70dccc68ecf0: i64 = 0;
+var jls_35e68936ac06: i64 = 0;
+var jls_1e9b18142269: i64 = 0;
+var jls_ec90c3e383af: i64 = 0;
+var jls_11d019a87540: i64 = 0;
+

@@ -1,0 +1,113 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.comparison.motion
+# jclass ConsolidatedMotionRectanglesResultsCacheSingleton extends Object
+# jfield ConsolidatedMotionRectanglesResultsCacheSingleton logUtil
+var ConsolidatedMotionRectanglesResultsCacheSingleton__sinit: i64 = 0;
+var ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface: i64 = 0;
+fun ConsolidatedMotionRectanglesResultsCacheSingleton__sget_cacheInterface() i64 {
+    ConsolidatedMotionRectanglesResultsCacheSingleton__clinit();
+    ret ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface;
+    ret 0;
+}
+fun ConsolidatedMotionRectanglesResultsCacheSingleton__sset_cacheInterface(v: i64) i64 {
+    ConsolidatedMotionRectanglesResultsCacheSingleton__clinit();
+    ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface = v;
+    ret v;
+    ret 0;
+}
+fun ConsolidatedMotionRectanglesResultsCacheSingleton__clinit() i64 {
+    if ((ConsolidatedMotionRectanglesResultsCacheSingleton__sinit != 0)) {
+        ret 0;
+    }
+    ConsolidatedMotionRectanglesResultsCacheSingleton__sinit = 1;
+    Object__clinit();
+    ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface = 0;
+    var l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_STATIC_BLOCK: i64 = jr_literal(?jls_c44652ad22b4, "Static Block\0", 12);
+    var l_instance: i64 = jr_literal(?jls_65d15b74fdaa, "MotionRectanglesResultsCacheSingleton\0", 37);
+    for {
+        jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ConsolidatedMotionRectanglesResultsCacheSingleton__sset_cacheInterface(CacheInterfaceFactory__s_getInstance_2__hUU(jgetf_CACHE(CacheTypeFactory__s_getInstance_0()), jgetf_ONE_MINUTE_FIVE_MAX(CachePolicyFactory__s_getInstance_0())));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK);
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ConsolidatedMotionRectanglesResultsCacheSingleton__initFields(this: i64) i64 {
+    ConsolidatedMotionRectanglesResultsCacheSingleton__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ConsolidatedMotionRectanglesResultsCacheSingleton__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ConsolidatedMotionRectanglesResultsCacheSingleton__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ConsolidatedMotionRectanglesResultsCacheSingleton__new_0() i64 {
+    ConsolidatedMotionRectanglesResultsCacheSingleton__clinit();
+    var this: i64 = jnew(jcid_ConsolidatedMotionRectanglesResultsCacheSingleton, jsize_ConsolidatedMotionRectanglesResultsCacheSingleton);
+    ConsolidatedMotionRectanglesResultsCacheSingleton__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0() i64 {
+    ConsolidatedMotionRectanglesResultsCacheSingleton__clinit();
+    ret ConsolidatedMotionRectanglesResultsCacheSingleton__sget_cacheInterface();
+    ret 0;
+    ret 0;
+}
+var jls_c44652ad22b4: i64 = 0;
+var jls_65d15b74fdaa: i64 = 0;
+

@@ -1,0 +1,95 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.math.vector
+# jclass AxisMathVectorUtil extends Object
+# jfield AxisMathVectorUtil noDecimalTrigTable
+var AxisMathVectorUtil__sinit: i64 = 0;
+var AxisMathVectorUtil__sv_instance: i64 = 0;
+fun AxisMathVectorUtil__sget_instance() i64 {
+    AxisMathVectorUtil__clinit();
+    ret AxisMathVectorUtil__sv_instance;
+    ret 0;
+}
+fun AxisMathVectorUtil__sset_instance(v: i64) i64 {
+    AxisMathVectorUtil__clinit();
+    AxisMathVectorUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AxisMathVectorUtil__clinit() i64 {
+    if ((AxisMathVectorUtil__sinit != 0)) {
+        ret 0;
+    }
+    AxisMathVectorUtil__sinit = 1;
+    Object__clinit();
+    AxisMathVectorUtil__sv_instance = AxisMathVectorUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun AxisMathVectorUtil__initFields(this: i64) i64 {
+    AxisMathVectorUtil__uset_noDecimalTrigTable(this, NoDecimalTrigTable__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AxisMathVectorUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AxisMathVectorUtil__initFields(this);
+    ret 0;
+}
+fun AxisMathVectorUtil__new_0() i64 {
+    AxisMathVectorUtil__clinit();
+    var this: i64 = jnew(jcid_AxisMathVectorUtil, jsize_AxisMathVectorUtil);
+    AxisMathVectorUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AxisMathVectorUtil__s_getInstance_0() i64 {
+    AxisMathVectorUtil__clinit();
+    ret AxisMathVectorUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun AxisMathVectorUtil__m_calculateX_2__pLI(this: i64, p_magnitude: i64, p_angle: i64) i64 {
+    var l_magnitude: i64 = p_magnitude;
+    var l_angle: i64 = p_angle;
+    ret jldiv(jlmul(l_magnitude, jm_cos_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_angle)), 10);
+    ret 0;
+    ret 0;
+}
+fun AxisMathVectorUtil__m_calculateY_2__pLI(this: i64, p_magnitude: i64, p_angle: i64) i64 {
+    var l_magnitude: i64 = p_magnitude;
+    var l_angle: i64 = p_angle;
+    ret jldiv(jlmul(l_magnitude, jm_sin_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_angle)), 10);
+    ret 0;
+    ret 0;
+}
+fun AxisMathVectorUtil__m_calculateZ_2__pLI(this: i64, p_magnitude: i64, p_otherAngle: i64) i64 {
+    var l_magnitude: i64 = p_magnitude;
+    var l_otherAngle: i64 = p_otherAngle;
+    ret jldiv(jlmul(l_magnitude, jm_sin_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_otherAngle)), 10);
+    ret 0;
+    ret 0;
+}
+

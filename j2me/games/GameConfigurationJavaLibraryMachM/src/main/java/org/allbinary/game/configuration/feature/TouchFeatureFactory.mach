@@ -1,0 +1,91 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.feature
+# jclass TouchFeatureFactory extends Object
+# jfield TouchFeatureFactory TOUCH_ENABLED SHOW_SCREEN_BUTTONS AUTO_HIDE_SHOW_SCREEN_BUTTONS HIDE_SCREEN_BUTTONS
+var TouchFeatureFactory__sinit: i64 = 0;
+var TouchFeatureFactory__sv_instance: i64 = 0;
+fun TouchFeatureFactory__sget_instance() i64 {
+    TouchFeatureFactory__clinit();
+    ret TouchFeatureFactory__sv_instance;
+    ret 0;
+}
+fun TouchFeatureFactory__sset_instance(v: i64) i64 {
+    TouchFeatureFactory__clinit();
+    TouchFeatureFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TouchFeatureFactory__clinit() i64 {
+    if ((TouchFeatureFactory__sinit != 0)) {
+        ret 0;
+    }
+    TouchFeatureFactory__sinit = 1;
+    Object__clinit();
+    TouchFeatureFactory__sv_instance = TouchFeatureFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun TouchFeatureFactory__initFields(this: i64) i64 {
+    TouchFeatureFactory__uset_TOUCH_ENABLED(this, TouchFeature__new_1(jr_literal(?jls_4f3bb50f5585, "Touch Enabled\0", 13)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchFeatureFactory__uset_SHOW_SCREEN_BUTTONS(this, TouchFeature__new_1(jr_literal(?jls_ed402825666e, "Show\0", 4)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchFeatureFactory__uset_AUTO_HIDE_SHOW_SCREEN_BUTTONS(this, TouchFeature__new_1(jr_literal(?jls_f5aafb84a7dc, "Auto Hide (One Level)\0", 21)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchFeatureFactory__uset_HIDE_SCREEN_BUTTONS(this, TouchFeature__new_1(jr_literal(?jls_a9dfd7965d2d, "Hide\0", 4)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TouchFeatureFactory__s_getInstance_0() i64 {
+    TouchFeatureFactory__clinit();
+    ret TouchFeatureFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TouchFeatureFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchFeatureFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TouchFeatureFactory__new_0() i64 {
+    TouchFeatureFactory__clinit();
+    var this: i64 = jnew(jcid_TouchFeatureFactory, jsize_TouchFeatureFactory);
+    TouchFeatureFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_4f3bb50f5585: i64 = 0;
+var jls_ed402825666e: i64 = 0;
+var jls_f5aafb84a7dc: i64 = 0;
+var jls_a9dfd7965d2d: i64 = 0;
+

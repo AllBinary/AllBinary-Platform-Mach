@@ -1,0 +1,150 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2003 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass RTSGameStrings extends Object
+# jfield RTSGameStrings DRAG_TO_SPOT NOT_YOURS NEW_UNIT NEW_WAYPOINT BUILDING UPGRADE DOWNGRADE NO_MONEY SPOT_TAKEN BUILDING_COLLISION STRUCTURE_TO_CLOSE MAP_EDGE ROAD_COLLISION SELECT_BUILD_SPOT BUILD_ON_PATH DRAGGABLE
+var RTSGameStrings__sinit: i64 = 0;
+var RTSGameStrings__sv_instance: i64 = 0;
+fun RTSGameStrings__sget_instance() i64 {
+    RTSGameStrings__clinit();
+    ret RTSGameStrings__sv_instance;
+    ret 0;
+}
+fun RTSGameStrings__sset_instance(v: i64) i64 {
+    RTSGameStrings__clinit();
+    RTSGameStrings__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun RTSGameStrings__clinit() i64 {
+    if ((RTSGameStrings__sinit != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__sinit = 1;
+    Object__clinit();
+    RTSGameStrings__sv_instance = RTSGameStrings__new_0();
+    ret 0;
+    ret 0;
+}
+fun RTSGameStrings__initFields(this: i64) i64 {
+    RTSGameStrings__uset_DRAG_TO_SPOT(this, jr_literal(?jls_d4fffb95b543, "Please Drag\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_NOT_YOURS(this, jr_literal(?jls_db23a16de204, "Not Yours\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_NEW_UNIT(this, jr_literal(?jls_e18379d314c5, "New Unit\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_NEW_WAYPOINT(this, jr_literal(?jls_4ed4cbe6541e, "New Waypoint\0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_BUILDING(this, jr_literal(?jls_76f27d59297a, "Building\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_UPGRADE(this, jr_literal(?jls_d2215aef4dcf, "Upgrading\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_DOWNGRADE(this, jr_literal(?jls_5f70534a18d3, "Downgrading\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_NO_MONEY(this, jr_literal(?jls_a53d7f2db301, "Not Enough Money\0", 16));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_SPOT_TAKEN(this, jr_literal(?jls_2f88cf0571c4, "Spot Taken\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_BUILDING_COLLISION(this, jr_literal(?jls_14003caa0d33, "Building Collision\0", 18));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_STRUCTURE_TO_CLOSE(this, jr_literal(?jls_f8d87b16bb06, "Building To Close\0", 17));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_MAP_EDGE(this, jr_literal(?jls_f35718611a2c, "Map Edge\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_ROAD_COLLISION(this, jr_literal(?jls_09a821847cd1, "Road Collision\0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_SELECT_BUILD_SPOT(this, jr_literal(?jls_d1276321d85f, "Select Build Spot\0", 17));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_BUILD_ON_PATH(this, jr_literal(?jls_9b73b16642d6, "Not On Path\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RTSGameStrings__uset_DRAGGABLE(this, jr_literal(?jls_e37956614aa9, "Draggable\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RTSGameStrings__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret RTSGameStrings__initFields(this);
+    ret 0;
+}
+fun RTSGameStrings__new_0() i64 {
+    RTSGameStrings__clinit();
+    var this: i64 = jnew(jcid_RTSGameStrings, jsize_RTSGameStrings);
+    RTSGameStrings__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun RTSGameStrings__s_getInstance_0() i64 {
+    RTSGameStrings__clinit();
+    ret RTSGameStrings__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_d4fffb95b543: i64 = 0;
+var jls_db23a16de204: i64 = 0;
+var jls_e18379d314c5: i64 = 0;
+var jls_4ed4cbe6541e: i64 = 0;
+var jls_76f27d59297a: i64 = 0;
+var jls_d2215aef4dcf: i64 = 0;
+var jls_5f70534a18d3: i64 = 0;
+var jls_a53d7f2db301: i64 = 0;
+var jls_2f88cf0571c4: i64 = 0;
+var jls_14003caa0d33: i64 = 0;
+var jls_f8d87b16bb06: i64 = 0;
+var jls_f35718611a2c: i64 = 0;
+var jls_09a821847cd1: i64 = 0;
+var jls_d1276321d85f: i64 = 0;
+var jls_9b73b16642d6: i64 = 0;
+var jls_e37956614aa9: i64 = 0;
+

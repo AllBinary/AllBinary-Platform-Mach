@@ -1,0 +1,113 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.hud.basic
+# jclass LapWidget extends BasicHud
+# jfield LapWidget LAP_STR OF_STR string
+var LapWidget__sinit: i64 = 0;
+fun LapWidget__clinit() i64 {
+    if ((LapWidget__sinit != 0)) {
+        ret 0;
+    }
+    LapWidget__sinit = 1;
+    BasicHud__clinit();
+    ret 0;
+    ret 0;
+}
+fun LapWidget__initFields(this: i64) i64 {
+    LapWidget__uset_LAP_STR(this, jr_literal(?jls_533b779410e0, "Lap \0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LapWidget__uset_OF_STR(this, jr_literal(?jls_233b8caa91ea, " of \0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LapWidget__uset_string(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LapWidget__init_3(this: i64, p_location: i64, p_direction: i64, p_basicColor: i64) i64 {
+    var l_location: i64 = p_location;
+    var l_direction: i64 = p_direction;
+    var l_basicColor: i64 = p_basicColor;
+    BasicHud__init_4(this, l_location, l_direction, 2, l_basicColor);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LapWidget__initFields(this);
+    LapWidget__uset_updateMaxHeight(this, 15);
+    LapWidget__uset_updateMaxWidth(this, 40);
+    ret 0;
+    ret 0;
+}
+fun LapWidget__new_3(p_location: i64, p_direction: i64, p_basicColor: i64) i64 {
+    LapWidget__clinit();
+    var this: i64 = jnew(jcid_LapWidget, jsize_LapWidget);
+    LapWidget__init_3(this, p_location, p_direction, p_basicColor);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LapWidget__m_update_1__pO(this: i64, p_lapInfo: i64) i64 {
+    var l_lapInfo: i64 = p_lapInfo;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LapWidget__uget_LAP_STR(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(l_lapInfo));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LapWidget__uget_OF_STR(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(l_lapInfo));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LapWidget__uset_string(this, jm_toString_0(l_stringBuffer));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LapWidget__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+    var l_graphics: i64 = p_graphics;
+    BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_533b779410e0: i64 = 0;
+var jls_233b8caa91ea: i64 = 0;
+

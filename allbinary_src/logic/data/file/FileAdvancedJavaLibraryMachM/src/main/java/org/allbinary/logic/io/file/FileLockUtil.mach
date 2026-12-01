@@ -1,0 +1,269 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass FileLockUtil extends Object
+# jfield FileLockUtil logUtil
+var FileLockUtil__sinit: i64 = 0;
+var FileLockUtil__sv_instance: i64 = 0;
+fun FileLockUtil__sget_instance() i64 {
+    FileLockUtil__clinit();
+    ret FileLockUtil__sv_instance;
+    ret 0;
+}
+fun FileLockUtil__sset_instance(v: i64) i64 {
+    FileLockUtil__clinit();
+    FileLockUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun FileLockUtil__clinit() i64 {
+    if ((FileLockUtil__sinit != 0)) {
+        ret 0;
+    }
+    FileLockUtil__sinit = 1;
+    Object__clinit();
+    FileLockUtil__sv_instance = FileLockUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun FileLockUtil__initFields(this: i64) i64 {
+    FileLockUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun FileLockUtil__s_getInstance_0() i64 {
+    FileLockUtil__clinit();
+    ret FileLockUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun FileLockUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FileLockUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun FileLockUtil__new_0() i64 {
+    FileLockUtil__clinit();
+    var this: i64 = jnew(jcid_FileLockUtil, jsize_FileLockUtil);
+    FileLockUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun FileLockUtil__m_getAll_2__pOZ(this: i64, p_vector: i64, p_isReturnOnFailure: i64) i64 {
+    var l_vector: i64 = p_vector;
+    var l_isReturnOnFailure: i64 = p_isReturnOnFailure;
+    var l_fileLockVector: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_vector);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N69532: u1 = jtrue;
+        for {
+            if ((!jfirst_N69532)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N69532 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_file: i64 = jm_get_1__hI(l_vector, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            var l_fileLock: i64 = jm_getLock_1__hO(this, l_file);
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((l_fileLock != 0)))) {
+                jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_concat(jr_literal(?jls_3b03df6cd22a, "File Lock Obtained: \0", 20), jm_getAbsolutePath_0(l_file)), this, jr_literal(?jls_768326c5e1f1, "getAll\0", 6));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_add_1__hO(l_fileLockVector, l_fileLock);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or (jt(l_isReturnOnFailure)) {
+                jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_concat(jr_literal(?jls_7ff8cd9ac5ac, "Total Locks Obtained: \0", 22), jr_strOfLong(jm_size_0(l_fileLockVector))), this, jr_literal(?jls_768326c5e1f1, "getAll\0", 6));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                ret l_fileLockVector;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_concat(jr_literal(?jls_7ff8cd9ac5ac, "Total Locks Obtained: \0", 22), jr_strOfLong(jm_size_0(l_fileLockVector))), this, jr_literal(?jls_768326c5e1f1, "getAll\0", 6));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_fileLockVector;
+    ret 0;
+    ret 0;
+}
+fun FileLockUtil__m_getAllPossible_1__pO(this: i64, p_vector: i64) i64 {
+    var l_vector: i64 = p_vector;
+    ret jm_getAll_2__hOZ(this, l_vector, 0);
+    ret 0;
+    ret 0;
+}
+fun FileLockUtil__m_getAllOrNone_1__pO(this: i64, p_vector: i64) i64 {
+    var l_vector: i64 = p_vector;
+    var l_fileLockVector: i64 = jm_getAll_2__hOZ(this, l_vector, 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jm_size_0(l_vector) != jm_size_0(l_fileLockVector))))) {
+        ret BasicArrayListD__new_0();
+    } or {
+        ret l_fileLockVector;
+    }
+    ret 0;
+    ret 0;
+}
+fun FileLockUtil__m_getLock_1__pO(this: i64, p_file: i64) i64 {
+    var l_file: i64 = p_file;
+    for {
+        ret jm_getLock_1__hU(this, AbFileOutputStream__s_createFromAbFileAppend_2__hOZ(l_file, 1));
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(FileLockUtil__uget_logUtil(this), jr_literal(?jls_d856b2d8cb6f, "Exception returns null\0", 22), this, jr_literal(?jls_114ab395408d, "getLock\0", 7), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret 0;
+    }
+    {
+        var jsave_N70358: i64 = jexc;
+        jexc = 0;
+        if ((jexc == 0)) {
+            jexc = jsave_N70358;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun FileLockUtil__m_getLock_1__pO(this: i64, p_fileOutputStream: i64) i64 {
+    var l_fileOutputStream: i64 = p_fileOutputStream;
+    for {
+        var l_fileLock: i64 = jm_getLock_1__hU(this, jm_getChannel_0(l_fileOutputStream));
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_fileLock;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(FileLockUtil__uget_logUtil(this), jr_literal(?jls_d856b2d8cb6f, "Exception returns null\0", 22), this, jr_literal(?jls_114ab395408d, "getLock\0", 7), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret 0;
+    }
+    {
+        var jsave_N70565: i64 = jexc;
+        jexc = 0;
+        jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_literal(?jls_98e5b378a32a, "Finally - Closing FileOutputStream\0", 34), this, jr_literal(?jls_114ab395408d, "getLock\0", 7));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if ((jexc == 0)) {
+            jexc = jsave_N70565;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun FileLockUtil__m_getLock_1__pO(this: i64, p_fileChannel: i64) i64 {
+    var l_fileChannel: i64 = p_fileChannel;
+    for {
+        var l_fileLock: i64 = jm_tryLock_0(l_fileChannel);
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_fileLock;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(FileLockUtil__uget_logUtil(this), jr_literal(?jls_d856b2d8cb6f, "Exception returns null\0", 22), this, jr_literal(?jls_114ab395408d, "getLock\0", 7), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret 0;
+    }
+    {
+        var jsave_N70872: i64 = jexc;
+        jexc = 0;
+        jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_literal(?jls_6dff55d96afc, "Finally - Closing FileChannel\0", 29), this, jr_literal(?jls_114ab395408d, "getLock\0", 7));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_close_0(l_fileChannel);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if ((jexc == 0)) {
+            jexc = jsave_N70872;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_3b03df6cd22a: i64 = 0;
+var jls_768326c5e1f1: i64 = 0;
+var jls_7ff8cd9ac5ac: i64 = 0;
+var jls_d856b2d8cb6f: i64 = 0;
+var jls_114ab395408d: i64 = 0;
+var jls_98e5b378a32a: i64 = 0;
+var jls_6dff55d96afc: i64 = 0;
+

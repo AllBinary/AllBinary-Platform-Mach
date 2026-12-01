@@ -1,0 +1,134 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.hardware.components
+# jclass ComponentFactory extends Object
+# jfield ComponentFactory VGA IDE SCSI BRIDGE ETHERNET USB MULTIMEDIA PCI RAID SMBUS PIC Class UNKNOWN
+var ComponentFactory__sinit: i64 = 0;
+var ComponentFactory__sv_instance: i64 = 0;
+fun ComponentFactory__sget_instance() i64 {
+    ComponentFactory__clinit();
+    ret ComponentFactory__sv_instance;
+    ret 0;
+}
+fun ComponentFactory__sset_instance(v: i64) i64 {
+    ComponentFactory__clinit();
+    ComponentFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ComponentFactory__clinit() i64 {
+    if ((ComponentFactory__sinit != 0)) {
+        ret 0;
+    }
+    ComponentFactory__sinit = 1;
+    Object__clinit();
+    ComponentFactory__sv_instance = ComponentFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun ComponentFactory__initFields(this: i64) i64 {
+    ComponentFactory__uset_VGA(this, Component__new_1(jr_literal(?jls_63032280464f, "VGA\0", 3)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ComponentFactory__uset_IDE(this, Component__new_1(jr_literal(?jls_21a52869f914, "IDE\0", 3)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ComponentFactory__uset_SCSI(this, Component__new_1(jr_literal(?jls_b15c325cf4b3, "SCSI\0", 4)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ComponentFactory__uset_BRIDGE(this, Component__new_1(jr_literal(?jls_319435134465, "bridge\0", 6)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ComponentFactory__uset_ETHERNET(this, Component__new_1(jr_literal(?jls_84d4f05e7dcf, "Ethernet\0", 8)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ComponentFactory__uset_USB(this, Component__new_1(jr_literal(?jls_12254e57a7d1, "USB\0", 3)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ComponentFactory__uset_MULTIMEDIA(this, Component__new_1(jr_literal(?jls_1299b6eac5f1, "Multimedia\0", 10)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ComponentFactory__uset_PCI(this, Component__new_1(jr_literal(?jls_4f4eca65ef9c, "PCI\0", 3)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ComponentFactory__uset_RAID(this, Component__new_1(jr_literal(?jls_a25007eaa3ef, "RAID\0", 4)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ComponentFactory__uset_SMBUS(this, Component__new_1(jr_literal(?jls_8a7d61055a41, "SMBus\0", 5)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ComponentFactory__uset_PIC(this, Component__new_1(jr_literal(?jls_02c40705ad30, "PIC\0", 3)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ComponentFactory__uset_Class(this, Component__new_1(jr_literal(?jls_921495bf5c72, "Class\0", 5)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ComponentFactory__uset_UNKNOWN(this, Component__new_1(jgetf_UNKNOWN(CommonStrings__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ComponentFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ComponentFactory__initFields(this);
+    ret 0;
+}
+fun ComponentFactory__new_0() i64 {
+    ComponentFactory__clinit();
+    var this: i64 = jnew(jcid_ComponentFactory, jsize_ComponentFactory);
+    ComponentFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ComponentFactory__s_getInstance_0() i64 {
+    ComponentFactory__clinit();
+    ret ComponentFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_63032280464f: i64 = 0;
+var jls_21a52869f914: i64 = 0;
+var jls_b15c325cf4b3: i64 = 0;
+var jls_319435134465: i64 = 0;
+var jls_84d4f05e7dcf: i64 = 0;
+var jls_12254e57a7d1: i64 = 0;
+var jls_1299b6eac5f1: i64 = 0;
+var jls_4f4eca65ef9c: i64 = 0;
+var jls_a25007eaa3ef: i64 = 0;
+var jls_8a7d61055a41: i64 = 0;
+var jls_02c40705ad30: i64 = 0;
+var jls_921495bf5c72: i64 = 0;
+

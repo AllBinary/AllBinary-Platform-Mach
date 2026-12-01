@@ -1,0 +1,315 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.math
+# jclass SmallIntegerSingletonFactory extends Object
+# jfield SmallIntegerSingletonFactory NEGATIVE_MAX POSITIVE_MAX INTEGER_ARRAY STRING_ARRAY MIN lastMin lastNegativeMin
+var SmallIntegerSingletonFactory__sinit: i64 = 0;
+var SmallIntegerSingletonFactory__sv_instance: i64 = 0;
+fun SmallIntegerSingletonFactory__sget_instance() i64 {
+    SmallIntegerSingletonFactory__clinit();
+    ret SmallIntegerSingletonFactory__sv_instance;
+    ret 0;
+}
+fun SmallIntegerSingletonFactory__sset_instance(v: i64) i64 {
+    SmallIntegerSingletonFactory__clinit();
+    SmallIntegerSingletonFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun SmallIntegerSingletonFactory__clinit() i64 {
+    if ((SmallIntegerSingletonFactory__sinit != 0)) {
+        ret 0;
+    }
+    SmallIntegerSingletonFactory__sinit = 1;
+    Object__clinit();
+    SmallIntegerSingletonFactory__sv_instance = SmallIntegerSingletonFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun SmallIntegerSingletonFactory__initFields(this: i64) i64 {
+    SmallIntegerSingletonFactory__uset_NEGATIVE_MAX(this, 500);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SmallIntegerSingletonFactory__uset_POSITIVE_MAX(this, 721);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SmallIntegerSingletonFactory__uset_INTEGER_ARRAY(this, jr_newArray(ji((SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this) + SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this)))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SmallIntegerSingletonFactory__uset_STRING_ARRAY(this, jr_newArray(ji((SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this) + SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this)))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SmallIntegerSingletonFactory__uset_MIN(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SmallIntegerSingletonFactory__uset_lastMin(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SmallIntegerSingletonFactory__uset_lastNegativeMin(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SmallIntegerSingletonFactory__s_getInstance_0() i64 {
+    SmallIntegerSingletonFactory__clinit();
+    ret SmallIntegerSingletonFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun SmallIntegerSingletonFactory__m_getMin_0(this: i64) i64 {
+    var l_minAllowed: i64 = jm_getMinAllowed_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((SmallIntegerSingletonFactory__uget_MIN(this) <= l_minAllowed)))) {
+        if (jt(J2MEUtil__s_isJ2ME_0())) {
+        } or (jt(AndroidUtil__s_isAndroid_0())) {
+            var l_logUtil: i64 = LogUtil__s_getInstance_0();
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_16531d4e5c7f, "Android InputFactory was initialized before GameMidlet: \0", 56)), SmallIntegerSingletonFactory__uget_MIN(this))), this, jr_literal(?jls_71f38671425a, "getMin\0", 6));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_initWithRange_2__hII(this, 657, 6);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        } or {
+            var l_logUtil: i64 = LogUtil__s_getInstance_0();
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_f7245ab4a3d5, "InputFactory was initialized before GameMidlet or KeyFactoryInitializer - Currently this is occurs on JS build by TouchMotionGestureFactory constructor: \0", 153)), SmallIntegerSingletonFactory__uget_MIN(this))), this, jr_literal(?jls_71f38671425a, "getMin\0", 6));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_initWithRange_2__hII(this, 720, 6);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    }
+    if (jt(jb((SmallIntegerSingletonFactory__uget_MIN(this) <= l_minAllowed)))) {
+        var l_logUtil: i64 = LogUtil__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSO(l_logUtil, jr_literal(?jls_ae473365c015, "This means you loaded the InputFactory before determining the platform input size requirements.\0", 95), this, jr_literal(?jls_71f38671425a, "getMin\0", 6), Exception__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret SmallIntegerSingletonFactory__uget_MIN(this);
+    ret 0;
+    ret 0;
+}
+fun SmallIntegerSingletonFactory__m_getMinAllowed_0(this: i64) i64 {
+    if (jt(J2MEUtil__s_isJ2ME_0())) {
+        ret 0;
+    } or {
+        if (jt(AndroidUtil__s_isAndroid_0())) {
+            ret 257;
+        } or {
+            ret 23;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun SmallIntegerSingletonFactory__m_initWithRange_2__pII(this: i64, p_value: i64, p_negativeValue: i64) i64 {
+    var l_value: i64 = p_value;
+    var l_negativeValue: i64 = p_negativeValue;
+    {
+        var l_index: i64 = ji((l_value - 1));
+        var jfirst_N68466: u1 = jtrue;
+        for {
+            if ((!jfirst_N68466)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N68466 = jfalse;
+            if ((!jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastMin(this)))))) {
+                brk;
+            }
+            jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), ji((l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))), Integer__new_1(l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = ji((l_negativeValue - 1));
+        var jfirst_N68627: u1 = jtrue;
+        for {
+            if ((!jfirst_N68627)) {
+                l_index = ji((l_index - 1));
+            }
+            jfirst_N68627 = jfalse;
+            if ((!jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this)))))) {
+                brk;
+            }
+            jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), l_index, Integer__new_1(ji((0 - l_index))));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((SmallIntegerSingletonFactory__uget_lastMin(this) < l_value)))) {
+        SmallIntegerSingletonFactory__uset_lastMin(this, l_value);
+        SmallIntegerSingletonFactory__uset_MIN(this, l_value);
+    }
+    if (jt(jb((SmallIntegerSingletonFactory__uget_lastNegativeMin(this) < l_negativeValue)))) {
+        SmallIntegerSingletonFactory__uset_lastNegativeMin(this, l_negativeValue);
+    }
+    ret 0;
+    ret 0;
+}
+fun SmallIntegerSingletonFactory__m_init_0(this: i64) i64 {
+    if (jt(jb((jt(jb((SmallIntegerSingletonFactory__uget_lastMin(this) < SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this)))) || jt(jb((SmallIntegerSingletonFactory__uget_lastNegativeMin(this) < SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this)))))))) {
+        {
+            var l_index: i64 = ji((SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this) - 1));
+            var jfirst_N69052: u1 = jtrue;
+            for {
+                if ((!jfirst_N69052)) {
+                    l_index = ji((l_index - 1));
+                }
+                jfirst_N69052 = jfalse;
+                if ((!jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastMin(this)))))) {
+                    brk;
+                }
+                jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), ji((l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))), Integer__new_1(l_index));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+            var l_index: i64 = ji((SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this) - 1));
+            var jfirst_N69216: u1 = jtrue;
+            for {
+                if ((!jfirst_N69216)) {
+                    l_index = ji((l_index - 1));
+                }
+                jfirst_N69216 = jfalse;
+                if ((!jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this)))))) {
+                    brk;
+                }
+                jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), l_index, Integer__new_1(ji((0 - l_index))));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        SmallIntegerSingletonFactory__uset_lastMin(this, SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this));
+        SmallIntegerSingletonFactory__uset_MIN(this, SmallIntegerSingletonFactory__uget_lastMin(this));
+        SmallIntegerSingletonFactory__uset_lastNegativeMin(this, SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this));
+    }
+    ret 0;
+    ret 0;
+}
+fun SmallIntegerSingletonFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SmallIntegerSingletonFactory__initFields(this);
+    jm_initWithRange_2__hII(this, 23, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SmallIntegerSingletonFactory__new_0() i64 {
+    SmallIntegerSingletonFactory__clinit();
+    var this: i64 = jnew(jcid_SmallIntegerSingletonFactory, jsize_SmallIntegerSingletonFactory);
+    SmallIntegerSingletonFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SmallIntegerSingletonFactory__m_getAt_1__pI(this: i64, p_index: i64) i64 {
+    var l_index: i64 = p_index;
+    ret jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), ji((l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))));
+    ret 0;
+    ret 0;
+}
+fun SmallIntegerSingletonFactory__m_getAtNoThrow_1__pI(this: i64, p_index: i64) i64 {
+    var l_index: i64 = p_index;
+    if (jt(jb((ji((l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))) > ji((jr_alen(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this)) - 1)))))) {
+        ret jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), ji((((-1)) + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))));
+    }
+    ret jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), ji((l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))));
+    ret 0;
+    ret 0;
+}
+fun SmallIntegerSingletonFactory__m_createInstance_1__pI(this: i64, p_index: i64) i64 {
+    var l_index: i64 = p_index;
+    var l_integer: i64 = jm_getAt_1__hI(this, l_index);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_integer == 0)))) {
+        l_integer = Integer__new_1(l_index);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret l_integer;
+    ret 0;
+    ret 0;
+}
+fun SmallIntegerSingletonFactory__m_getString_1__pI(this: i64, p_index: i64) i64 {
+    var l_index: i64 = p_index;
+    var l_i: i64 = ji((l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this)));
+    if (jt(jb((jr_aget(SmallIntegerSingletonFactory__uget_STRING_ARRAY(this), l_i) == 0)))) {
+        jr_aset(SmallIntegerSingletonFactory__uget_STRING_ARRAY(this), l_i, jm_toString_0(jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), l_i)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret jr_aget(SmallIntegerSingletonFactory__uget_STRING_ARRAY(this), l_i);
+    ret 0;
+    ret 0;
+}
+var jls_16531d4e5c7f: i64 = 0;
+var jls_71f38671425a: i64 = 0;
+var jls_f7245ab4a3d5: i64 = 0;
+var jls_ae473365c015: i64 = 0;
+

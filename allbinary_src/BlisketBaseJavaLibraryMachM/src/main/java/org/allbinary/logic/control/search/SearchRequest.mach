@@ -1,0 +1,124 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.control.search
+# jclass SearchRequest extends AbContext
+# jfield SearchRequest xslFile pageName contentType searchParams storeFront
+var SearchRequest__sinit: i64 = 0;
+fun SearchRequest__clinit() i64 {
+    if ((SearchRequest__sinit != 0)) {
+        ret 0;
+    }
+    SearchRequest__sinit = 1;
+    AbContext__clinit();
+    ret 0;
+    ret 0;
+}
+fun SearchRequest__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SearchRequest__init_6(this: i64, p_storeFront: i64, p_searchParams: i64, p_xslFile: i64, p_contentType: i64, p_propertiesHashMap: i64, p_pageContext: i64) i64 {
+    var l_storeFront: i64 = p_storeFront;
+    var l_searchParams: i64 = p_searchParams;
+    var l_xslFile: i64 = p_xslFile;
+    var l_contentType: i64 = p_contentType;
+    var l_propertiesHashMap: i64 = p_propertiesHashMap;
+    var l_pageContext: i64 = p_pageContext;
+    AbContext__init_2(this, l_propertiesHashMap, l_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SearchRequest__initFields(this);
+    SearchRequest__uset_storeFront(this, l_storeFront);
+    SearchRequest__uset_searchParams(this, l_searchParams);
+    SearchRequest__uset_xslFile(this, l_xslFile);
+    SearchRequest__uset_pageName(this, SearchRequest__uget_pageName(this));
+    SearchRequest__uset_contentType(this, l_contentType);
+    ret 0;
+    ret 0;
+}
+fun SearchRequest__new_6(p_storeFront: i64, p_searchParams: i64, p_xslFile: i64, p_contentType: i64, p_propertiesHashMap: i64, p_pageContext: i64) i64 {
+    SearchRequest__clinit();
+    var this: i64 = jnew(jcid_SearchRequest, jsize_SearchRequest);
+    SearchRequest__init_6(this, p_storeFront, p_searchParams, p_xslFile, p_contentType, p_propertiesHashMap, p_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SearchRequest__m_setStoreFront_1__pO(this: i64, p_storeFront: i64) i64 {
+    var l_storeFront: i64 = p_storeFront;
+    SearchRequest__uset_storeFront(this, l_storeFront);
+    ret 0;
+    ret 0;
+}
+fun SearchRequest__m_setParams_1__pO(this: i64, p_searchParams: i64) i64 {
+    var l_searchParams: i64 = p_searchParams;
+    SearchRequest__uset_searchParams(this, l_searchParams);
+    ret 0;
+    ret 0;
+}
+fun SearchRequest__m_setXslFile_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    SearchRequest__uset_xslFile(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun SearchRequest__m_setFileBaseName_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    SearchRequest__uset_pageName(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun SearchRequest__m_setContentType_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    SearchRequest__uset_contentType(this, l_value);
+    ret 0;
+    ret 0;
+}
+fun SearchRequest__m_getStoreFront_0(this: i64) i64 {
+    ret SearchRequest__uget_storeFront(this);
+    ret 0;
+    ret 0;
+}
+fun SearchRequest__m_getParams_0(this: i64) i64 {
+    ret SearchRequest__uget_searchParams(this);
+    ret 0;
+    ret 0;
+}
+fun SearchRequest__m_getXslFile_0(this: i64) i64 {
+    ret SearchRequest__uget_xslFile(this);
+    ret 0;
+    ret 0;
+}
+fun SearchRequest__m_getFileBaseName_0(this: i64) i64 {
+    ret SearchRequest__uget_pageName(this);
+    ret 0;
+    ret 0;
+}
+fun SearchRequest__m_getContentType_0(this: i64) i64 {
+    ret SearchRequest__uget_contentType(this);
+    ret 0;
+    ret 0;
+}
+fun SearchRequest__m_getFileBaseNameNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this));
+    ret 0;
+    ret 0;
+}
+

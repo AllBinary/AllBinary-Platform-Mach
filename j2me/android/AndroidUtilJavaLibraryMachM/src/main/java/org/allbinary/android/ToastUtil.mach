@@ -1,0 +1,144 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android
+# jclass ToastUtil extends Object
+# jfield ToastUtil logUtil
+var ToastUtil__sinit: i64 = 0;
+var ToastUtil__sv_instance: i64 = 0;
+fun ToastUtil__sget_instance() i64 {
+    ToastUtil__clinit();
+    ret ToastUtil__sv_instance;
+    ret 0;
+}
+fun ToastUtil__sset_instance(v: i64) i64 {
+    ToastUtil__clinit();
+    ToastUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ToastUtil__clinit() i64 {
+    if ((ToastUtil__sinit != 0)) {
+        ret 0;
+    }
+    ToastUtil__sinit = 1;
+    Object__clinit();
+    ToastUtil__sv_instance = ToastUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun ToastUtil__initFields(this: i64) i64 {
+    ToastUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ToastUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ToastUtil__initFields(this);
+    ret 0;
+}
+fun ToastUtil__new_0() i64 {
+    ToastUtil__clinit();
+    var this: i64 = jnew(jcid_ToastUtil, jsize_ToastUtil);
+    ToastUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ToastUtil__s_getInstance_0() i64 {
+    ToastUtil__clinit();
+    ret ToastUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ToastUtil__m_makeToast_4__pOOSI(this: i64, p_view: i64, p_context: i64, p_message: i64, p_time: i64) i64 {
+    var l_view: i64 = p_view;
+    var l_context: i64 = p_context;
+    var l_message: i64 = p_message;
+    var l_time: i64 = p_time;
+    jm_post_1__hO(l_view, MakeToast__new_3(l_context, l_message, l_time));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+# jclass MakeToast extends Object implements Runnable
+# jfield MakeToast context string time
+# jouter MakeToast ToastUtil
+var MakeToast__sinit: i64 = 0;
+fun MakeToast__clinit() i64 {
+    if ((MakeToast__sinit != 0)) {
+        ret 0;
+    }
+    MakeToast__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun MakeToast__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ToastUtil__init_3(this: i64, p_context: i64, p_string: i64, p_time: i64) i64 {
+    var l_context: i64 = p_context;
+    var l_string: i64 = p_string;
+    var l_time: i64 = p_time;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ToastUtil__initFields(this);
+    ToastUtil__uset_context(this, l_context);
+    ToastUtil__uset_string(this, l_string);
+    ToastUtil__uset_time(this, l_time);
+    ret 0;
+    ret 0;
+}
+fun ToastUtil__new_3(p_context: i64, p_string: i64, p_time: i64) i64 {
+    ToastUtil__clinit();
+    var this: i64 = jnew(jcid_ToastUtil, jsize_ToastUtil);
+    ToastUtil__init_3(this, p_context, p_string, p_time);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ToastUtil__m_run_0(this: i64) i64 {
+    var l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    for {
+        jm_show_0(Toast__s_makeText_3__hOSI(ToastUtil__uget_context(this), ToastUtil__uget_string(this), ToastUtil__uget_time(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

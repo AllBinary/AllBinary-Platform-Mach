@@ -1,0 +1,246 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.j2me.workarea.canvas.event
+# jclass MyCanvasEventService extends Object
+var MyCanvasEventService__sinit: i64 = 0;
+var MyCanvasEventService__sv_listenerList: i64 = 0;
+fun MyCanvasEventService__sget_listenerList() i64 {
+    MyCanvasEventService__clinit();
+    ret MyCanvasEventService__sv_listenerList;
+    ret 0;
+}
+fun MyCanvasEventService__sset_listenerList(v: i64) i64 {
+    MyCanvasEventService__clinit();
+    MyCanvasEventService__sv_listenerList = v;
+    ret v;
+    ret 0;
+}
+var MyCanvasEventService__sv_DELETE: i64 = 0;
+fun MyCanvasEventService__sget_DELETE() i64 {
+    MyCanvasEventService__clinit();
+    ret MyCanvasEventService__sv_DELETE;
+    ret 0;
+}
+fun MyCanvasEventService__sset_DELETE(v: i64) i64 {
+    MyCanvasEventService__clinit();
+    MyCanvasEventService__sv_DELETE = v;
+    ret v;
+    ret 0;
+}
+var MyCanvasEventService__sv_DUPLICATE: i64 = 0;
+fun MyCanvasEventService__sget_DUPLICATE() i64 {
+    MyCanvasEventService__clinit();
+    ret MyCanvasEventService__sv_DUPLICATE;
+    ret 0;
+}
+fun MyCanvasEventService__sset_DUPLICATE(v: i64) i64 {
+    MyCanvasEventService__clinit();
+    MyCanvasEventService__sv_DUPLICATE = v;
+    ret v;
+    ret 0;
+}
+var MyCanvasEventService__sv_SELECT: i64 = 0;
+fun MyCanvasEventService__sget_SELECT() i64 {
+    MyCanvasEventService__clinit();
+    ret MyCanvasEventService__sv_SELECT;
+    ret 0;
+}
+fun MyCanvasEventService__sset_SELECT(v: i64) i64 {
+    MyCanvasEventService__clinit();
+    MyCanvasEventService__sv_SELECT = v;
+    ret v;
+    ret 0;
+}
+var MyCanvasEventService__sv_ROTATE: i64 = 0;
+fun MyCanvasEventService__sget_ROTATE() i64 {
+    MyCanvasEventService__clinit();
+    ret MyCanvasEventService__sv_ROTATE;
+    ret 0;
+}
+fun MyCanvasEventService__sset_ROTATE(v: i64) i64 {
+    MyCanvasEventService__clinit();
+    MyCanvasEventService__sv_ROTATE = v;
+    ret v;
+    ret 0;
+}
+var MyCanvasEventService__sv_EXPLODE: i64 = 0;
+fun MyCanvasEventService__sget_EXPLODE() i64 {
+    MyCanvasEventService__clinit();
+    ret MyCanvasEventService__sv_EXPLODE;
+    ret 0;
+}
+fun MyCanvasEventService__sset_EXPLODE(v: i64) i64 {
+    MyCanvasEventService__clinit();
+    MyCanvasEventService__sv_EXPLODE = v;
+    ret v;
+    ret 0;
+}
+var MyCanvasEventService__sv_AUTOEXPLODE: i64 = 0;
+fun MyCanvasEventService__sget_AUTOEXPLODE() i64 {
+    MyCanvasEventService__clinit();
+    ret MyCanvasEventService__sv_AUTOEXPLODE;
+    ret 0;
+}
+fun MyCanvasEventService__sset_AUTOEXPLODE(v: i64) i64 {
+    MyCanvasEventService__clinit();
+    MyCanvasEventService__sv_AUTOEXPLODE = v;
+    ret v;
+    ret 0;
+}
+var MyCanvasEventService__sv_CENTER: i64 = 0;
+fun MyCanvasEventService__sget_CENTER() i64 {
+    MyCanvasEventService__clinit();
+    ret MyCanvasEventService__sv_CENTER;
+    ret 0;
+}
+fun MyCanvasEventService__sset_CENTER(v: i64) i64 {
+    MyCanvasEventService__clinit();
+    MyCanvasEventService__sv_CENTER = v;
+    ret v;
+    ret 0;
+}
+fun MyCanvasEventService__clinit() i64 {
+    if ((MyCanvasEventService__sinit != 0)) {
+        ret 0;
+    }
+    MyCanvasEventService__sinit = 1;
+    Object__clinit();
+    MyCanvasEventService__sv_listenerList = EventListenerList__new_0();
+    MyCanvasEventService__sv_DELETE = jr_literal(?jls_f075c7f64986, "delete\0", 6);
+    MyCanvasEventService__sv_DUPLICATE = jr_literal(?jls_b719d088c050, "duplicate\0", 9);
+    MyCanvasEventService__sv_SELECT = jr_literal(?jls_c459d417b803, "select\0", 6);
+    MyCanvasEventService__sv_ROTATE = jr_literal(?jls_1ebf9e87c318, "rotate\0", 6);
+    MyCanvasEventService__sv_EXPLODE = jr_literal(?jls_5f8d8d4c9f09, "explode\0", 7);
+    MyCanvasEventService__sv_AUTOEXPLODE = jr_literal(?jls_aff3dfed35eb, "autoExplode\0", 11);
+    MyCanvasEventService__sv_CENTER = jr_literal(?jls_0ae62654e358, "center\0", 6);
+    ret 0;
+    ret 0;
+}
+fun MyCanvasEventService__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MyCanvasEventService__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MyCanvasEventService__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun MyCanvasEventService__new_0() i64 {
+    MyCanvasEventService__clinit();
+    var this: i64 = jnew(jcid_MyCanvasEventService, jsize_MyCanvasEventService);
+    MyCanvasEventService__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MyCanvasEventService__s_addListener_1__pO(p_listener: i64) i64 {
+    MyCanvasEventService__clinit();
+    var l_listener: i64 = p_listener;
+    jm_add_2__hOO(MyCanvasEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvasEventService__s_removeListener_1__pO(p_listener: i64) i64 {
+    MyCanvasEventService__clinit();
+    var l_listener: i64 = p_listener;
+    jm_remove_2__hOO(MyCanvasEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MyCanvasEventService__s_fire_1__pO(p_evt: i64) i64 {
+    MyCanvasEventService__clinit();
+    var l_evt: i64 = p_evt;
+    var l_listeners: i64 = jm_getListenerList_0(MyCanvasEventService__uget_listenerList(0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_i: i64 = 0;
+        var jfirst_N67262: u1 = jtrue;
+        for {
+            if ((!jfirst_N67262)) {
+                l_i = ji((l_i + 2));
+            }
+            jfirst_N67262 = jfalse;
+            if ((!jt(jb((l_i < jr_alen(l_listeners)))))) {
+                brk;
+            }
+            if (jt(jb((jr_aget(l_listeners, l_i) == jr_classNameOf(jr_aget(l_listeners, ji((l_i + 1)))))))) {
+                if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DELETE()) == 0)))) {
+                    jm_delete_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                } or (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DUPLICATE()) == 0)))) {
+                    jm_duplicate_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                } or (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_SELECT()) == 0)))) {
+                    jm_select_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                } or (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_ROTATE()) == 0)))) {
+                    jm_rotate_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                } or (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_EXPLODE()) == 0)))) {
+                    jm_explode_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                } or (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_AUTOEXPLODE()) == 0)))) {
+                    jm_autoExplode_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                } or (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_CENTER()) == 0)))) {
+                    jm_center_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_f075c7f64986: i64 = 0;
+var jls_b719d088c050: i64 = 0;
+var jls_c459d417b803: i64 = 0;
+var jls_1ebf9e87c318: i64 = 0;
+var jls_5f8d8d4c9f09: i64 = 0;
+var jls_aff3dfed35eb: i64 = 0;
+var jls_0ae62654e358: i64 = 0;
+

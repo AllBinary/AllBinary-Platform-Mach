@@ -1,0 +1,138 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.combat.damage
+# jclass DamageUtil extends Object
+# jfield DamageUtil logUtil COLLIDE
+var DamageUtil__sinit: i64 = 0;
+var DamageUtil__sv_instance: i64 = 0;
+fun DamageUtil__sget_instance() i64 {
+    DamageUtil__clinit();
+    ret DamageUtil__sv_instance;
+    ret 0;
+}
+fun DamageUtil__sset_instance(v: i64) i64 {
+    DamageUtil__clinit();
+    DamageUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun DamageUtil__clinit() i64 {
+    if ((DamageUtil__sinit != 0)) {
+        ret 0;
+    }
+    DamageUtil__sinit = 1;
+    Object__clinit();
+    DamageUtil__sv_instance = DamageUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun DamageUtil__initFields(this: i64) i64 {
+    DamageUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DamageUtil__uset_COLLIDE(this, jr_literal(?jls_49710b717dc4, "collide\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DamageUtil__s_getInstance_0() i64 {
+    DamageUtil__clinit();
+    ret DamageUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun DamageUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DamageUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun DamageUtil__new_0() i64 {
+    DamageUtil__clinit();
+    var this: i64 = jnew(jcid_DamageUtil, jsize_DamageUtil);
+    DamageUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DamageUtil__m_process_2__pOO(this: i64, p_damageableInterface: i64, p_damageableInterface2: i64) i64 {
+    var l_damageableInterface: i64 = p_damageableInterface;
+    var l_damageableInterface2: i64 = p_damageableInterface2;
+    jm_damage_2__hII(l_damageableInterface, jm_getDamage_1__hI(l_damageableInterface2, 0), 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun DamageUtil__m_debugDamage_2__pOO(this: i64, p_collidableInterfaceCompositeInterface1: i64, p_collidableInterfaceCompositeInterface: i64) i64 {
+    var l_collidableInterfaceCompositeInterface1: i64 = p_collidableInterfaceCompositeInterface1;
+    var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
+    var l_collidableDestroyableDamageableLayer: i64 = l_collidableInterfaceCompositeInterface;
+    var l_damage: i64 = jm_getDamage_1__hI(l_collidableDestroyableDamageableLayer, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_damage > 20000)))) {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_a2b1a4e621a4, "Collision \0", 10));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_collidableInterfaceCompositeInterface1));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_498589e6dd41, " with: \0", 7));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_collidableInterfaceCompositeInterface));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_943a95845aae, " damage: \0", 9));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, l_damage);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_putF_3__hSOS(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_49710b717dc4: i64 = 0;
+var jls_a2b1a4e621a4: i64 = 0;
+var jls_498589e6dd41: i64 = 0;
+var jls_943a95845aae: i64 = 0;
+

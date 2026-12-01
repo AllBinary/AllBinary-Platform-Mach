@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.compound
+# jclass CompoundIndexedAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
+var CompoundIndexedAnimationInterfaceFactory__sinit: i64 = 0;
+fun CompoundIndexedAnimationInterfaceFactory__clinit() i64 {
+    if ((CompoundIndexedAnimationInterfaceFactory__sinit != 0)) {
+        ret 0;
+    }
+    CompoundIndexedAnimationInterfaceFactory__sinit = 1;
+    CompoundAnimationInterfaceFactory__clinit();
+    ret 0;
+    ret 0;
+}
+fun CompoundIndexedAnimationInterfaceFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun CompoundIndexedAnimationInterfaceFactory__init_2(this: i64, p_basicAnimationInterfaceFactoryInterfaceArray: i64, p_animationBehaviorFactory: i64) i64 {
+    var l_basicAnimationInterfaceFactoryInterfaceArray: i64 = p_basicAnimationInterfaceFactoryInterfaceArray;
+    var l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    CompoundAnimationInterfaceFactory__init_2(this, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CompoundIndexedAnimationInterfaceFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun CompoundIndexedAnimationInterfaceFactory__new_2(p_basicAnimationInterfaceFactoryInterfaceArray: i64, p_animationBehaviorFactory: i64) i64 {
+    CompoundIndexedAnimationInterfaceFactory__clinit();
+    var this: i64 = jnew(jcid_CompoundIndexedAnimationInterfaceFactory, jsize_CompoundIndexedAnimationInterfaceFactory);
+    CompoundIndexedAnimationInterfaceFactory__init_2(this, p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI(this: i64, p_size: i64) i64 {
+    var l_size: i64 = p_size;
+    ret jr_newArray(l_size);
+    ret 0;
+    ret 0;
+}
+fun CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA(this: i64, p_animationArray: i64) i64 {
+    var l_animationArray: i64 = p_animationArray;
+    ret CompoundIndexedAnimation__new_2(l_animationArray, jm_getOrCreateInstance_0(CompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
+    ret 0;
+    ret 0;
+}
+

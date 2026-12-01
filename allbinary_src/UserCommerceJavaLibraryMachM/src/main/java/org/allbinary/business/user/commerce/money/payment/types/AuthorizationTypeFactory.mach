@@ -1,0 +1,105 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.types
+# jclass AuthorizationTypeFactory extends Object
+# jfield AuthorizationTypeFactory NONE VOICE RETINAL IMAGE DNA PRINT CHIP
+var AuthorizationTypeFactory__sinit: i64 = 0;
+var AuthorizationTypeFactory__sv_instance: i64 = 0;
+fun AuthorizationTypeFactory__sget_instance() i64 {
+    AuthorizationTypeFactory__clinit();
+    ret AuthorizationTypeFactory__sv_instance;
+    ret 0;
+}
+fun AuthorizationTypeFactory__sset_instance(v: i64) i64 {
+    AuthorizationTypeFactory__clinit();
+    AuthorizationTypeFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AuthorizationTypeFactory__clinit() i64 {
+    if ((AuthorizationTypeFactory__sinit != 0)) {
+        ret 0;
+    }
+    AuthorizationTypeFactory__sinit = 1;
+    Object__clinit();
+    AuthorizationTypeFactory__sv_instance = AuthorizationTypeFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun AuthorizationTypeFactory__initFields(this: i64) i64 {
+    AuthorizationTypeFactory__uset_NONE(this, AuthorizationType__new_1(jr_literal(?jls_b4f51c90559a, "None\0", 4)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AuthorizationTypeFactory__uset_VOICE(this, AuthorizationType__new_1(jr_literal(?jls_57ef62c7b8c6, "Voice\0", 5)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AuthorizationTypeFactory__uset_RETINAL(this, AuthorizationType__new_1(jr_literal(?jls_67bec6c0e910, "Retinal\0", 7)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AuthorizationTypeFactory__uset_IMAGE(this, AuthorizationType__new_1(jr_literal(?jls_5210e0e65e25, "Image\0", 5)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AuthorizationTypeFactory__uset_DNA(this, AuthorizationType__new_1(jr_literal(?jls_0560bdc8248c, "DNA\0", 3)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AuthorizationTypeFactory__uset_PRINT(this, AuthorizationType__new_1(jr_literal(?jls_244f6426da88, "Print\0", 5)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AuthorizationTypeFactory__uset_CHIP(this, AuthorizationType__new_1(jr_literal(?jls_ec2f80bc280c, "Chip\0", 4)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AuthorizationTypeFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AuthorizationTypeFactory__initFields(this);
+    ret 0;
+}
+fun AuthorizationTypeFactory__new_0() i64 {
+    AuthorizationTypeFactory__clinit();
+    var this: i64 = jnew(jcid_AuthorizationTypeFactory, jsize_AuthorizationTypeFactory);
+    AuthorizationTypeFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AuthorizationTypeFactory__s_getInstance_0() i64 {
+    AuthorizationTypeFactory__clinit();
+    ret AuthorizationTypeFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_b4f51c90559a: i64 = 0;
+var jls_57ef62c7b8c6: i64 = 0;
+var jls_67bec6c0e910: i64 = 0;
+var jls_5210e0e65e25: i64 = 0;
+var jls_0560bdc8248c: i64 = 0;
+var jls_244f6426da88: i64 = 0;
+var jls_ec2f80bc280c: i64 = 0;
+

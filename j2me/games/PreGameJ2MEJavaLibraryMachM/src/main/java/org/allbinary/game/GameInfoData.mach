@@ -1,0 +1,101 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game
+# jclass GameInfoData extends Object
+# jfield GameInfoData GAME_TYPE GAME_MODE PLAYER_TYPE HIGHEST_LEVEL CURRENT_LEVEL SOFTWARE_INFORMATION
+var GameInfoData__sinit: i64 = 0;
+var GameInfoData__sv_instance: i64 = 0;
+fun GameInfoData__sget_instance() i64 {
+    GameInfoData__clinit();
+    ret GameInfoData__sv_instance;
+    ret 0;
+}
+fun GameInfoData__sset_instance(v: i64) i64 {
+    GameInfoData__clinit();
+    GameInfoData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun GameInfoData__clinit() i64 {
+    if ((GameInfoData__sinit != 0)) {
+        ret 0;
+    }
+    GameInfoData__sinit = 1;
+    Object__clinit();
+    GameInfoData__sv_instance = GameInfoData__new_0();
+    ret 0;
+    ret 0;
+}
+fun GameInfoData__initFields(this: i64) i64 {
+    GameInfoData__uset_GAME_TYPE(this, jr_literal(?jls_7584b8a68066, "GAME_TYPE\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameInfoData__uset_GAME_MODE(this, jr_literal(?jls_73bab7838f87, "GAME_MODE\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameInfoData__uset_PLAYER_TYPE(this, jr_literal(?jls_8f9c7e5c3659, "PLAYER_TYPE\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameInfoData__uset_HIGHEST_LEVEL(this, jr_literal(?jls_119920ab6b60, "HIGHEST_LEVEL\0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameInfoData__uset_CURRENT_LEVEL(this, jr_literal(?jls_69e8d3f5d990, "CURRENT_LEVEL\0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameInfoData__uset_SOFTWARE_INFORMATION(this, jr_literal(?jls_d542fafa8820, "SOFTWARE_INFORMATION\0", 20));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GameInfoData__s_getInstance_0() i64 {
+    GameInfoData__clinit();
+    ret GameInfoData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun GameInfoData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameInfoData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GameInfoData__new_0() i64 {
+    GameInfoData__clinit();
+    var this: i64 = jnew(jcid_GameInfoData, jsize_GameInfoData);
+    GameInfoData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_7584b8a68066: i64 = 0;
+var jls_73bab7838f87: i64 = 0;
+var jls_8f9c7e5c3659: i64 = 0;
+var jls_119920ab6b60: i64 = 0;
+var jls_69e8d3f5d990: i64 = 0;
+var jls_d542fafa8820: i64 = 0;
+

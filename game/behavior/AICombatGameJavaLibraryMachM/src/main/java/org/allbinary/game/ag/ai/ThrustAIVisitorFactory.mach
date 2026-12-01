@@ -1,0 +1,69 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai
+# jclass ThrustAIVisitorFactory extends Object
+var ThrustAIVisitorFactory__sinit: i64 = 0;
+var ThrustAIVisitorFactory__sv_instance: i64 = 0;
+fun ThrustAIVisitorFactory__sget_instance() i64 {
+    ThrustAIVisitorFactory__clinit();
+    ret ThrustAIVisitorFactory__sv_instance;
+    ret 0;
+}
+fun ThrustAIVisitorFactory__sset_instance(v: i64) i64 {
+    ThrustAIVisitorFactory__clinit();
+    ThrustAIVisitorFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ThrustAIVisitorFactory__clinit() i64 {
+    if ((ThrustAIVisitorFactory__sinit != 0)) {
+        ret 0;
+    }
+    ThrustAIVisitorFactory__sinit = 1;
+    Object__clinit();
+    ThrustAIVisitorFactory__sv_instance = ThrustAIVisitor__new_0();
+    ret 0;
+    ret 0;
+}
+fun ThrustAIVisitorFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ThrustAIVisitorFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ThrustAIVisitorFactory__initFields(this);
+    ret 0;
+}
+fun ThrustAIVisitorFactory__new_0() i64 {
+    ThrustAIVisitorFactory__clinit();
+    var this: i64 = jnew(jcid_ThrustAIVisitorFactory, jsize_ThrustAIVisitorFactory);
+    ThrustAIVisitorFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ThrustAIVisitorFactory__s_getInstance_0() i64 {
+    ThrustAIVisitorFactory__clinit();
+    ret ThrustAIVisitorFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+

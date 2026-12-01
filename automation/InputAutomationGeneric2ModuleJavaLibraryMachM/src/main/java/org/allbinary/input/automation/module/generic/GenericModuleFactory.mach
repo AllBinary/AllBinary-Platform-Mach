@@ -1,0 +1,78 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic
+# jclass GenericModuleFactory extends AbstractInputAutomationFactory
+var GenericModuleFactory__sinit: i64 = 0;
+var GenericModuleFactory__sv_NAME: i64 = 0;
+fun GenericModuleFactory__sget_NAME() i64 {
+    GenericModuleFactory__clinit();
+    ret GenericModuleFactory__sv_NAME;
+    ret 0;
+}
+fun GenericModuleFactory__sset_NAME(v: i64) i64 {
+    GenericModuleFactory__clinit();
+    GenericModuleFactory__sv_NAME = v;
+    ret v;
+    ret 0;
+}
+fun GenericModuleFactory__clinit() i64 {
+    if ((GenericModuleFactory__sinit != 0)) {
+        ret 0;
+    }
+    GenericModuleFactory__sinit = 1;
+    AbstractInputAutomationFactory__clinit();
+    GenericModuleFactory__sv_NAME = jr_concat(jr_literal(?jls_d2b90ed04e4f, "Generic\0", 7), InputAutomationModuleData__sget_MODULE_NAME_END());
+    ret 0;
+    ret 0;
+}
+fun GenericModuleFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GenericModuleFactory__init_0(this: i64) i64 {
+    AbstractInputAutomationFactory__init_2(this, GenericModuleFactory__uget_NAME(this), GenericModuleConfigurationJPanel__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GenericModuleFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GenericModuleFactory__new_0() i64 {
+    GenericModuleFactory__clinit();
+    var this: i64 = jnew(jcid_GenericModuleFactory, jsize_GenericModuleFactory);
+    GenericModuleFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GenericModuleFactory__m_getInstance_0(this: i64) i64 {
+    var l_genericProfile: i64 = jm_getSelectedGenericProfile_0((jm_getConfigurationJPanel_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_inputAutomationActionInterface: i64 = GenericInputAutomationAction__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret GenericInputAutomationWorker__new_4(l_inputAutomationActionInterface, l_genericProfile, NoMotionRectangleConstraints__new_0(), NoImageComparatorConstraints__new_0());
+    ret 0;
+    ret 0;
+}
+var jls_d2b90ed04e4f: i64 = 0;
+

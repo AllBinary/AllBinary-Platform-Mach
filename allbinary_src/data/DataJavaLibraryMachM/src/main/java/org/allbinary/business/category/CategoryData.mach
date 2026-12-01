@@ -1,0 +1,119 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.category
+# jclass CategoryData extends Object
+# jfield CategoryData PARENT NAME PATH LABEL VIEW LEVEL REQUEST ROOTCATEGORY UNCRYPTED_EXTENSION ENCRYPTED_EXTENSION
+var CategoryData__sinit: i64 = 0;
+var CategoryData__sv_instance: i64 = 0;
+fun CategoryData__sget_instance() i64 {
+    CategoryData__clinit();
+    ret CategoryData__sv_instance;
+    ret 0;
+}
+fun CategoryData__sset_instance(v: i64) i64 {
+    CategoryData__clinit();
+    CategoryData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun CategoryData__clinit() i64 {
+    if ((CategoryData__sinit != 0)) {
+        ret 0;
+    }
+    CategoryData__sinit = 1;
+    Object__clinit();
+    CategoryData__sv_instance = CategoryData__new_0();
+    ret 0;
+    ret 0;
+}
+fun CategoryData__initFields(this: i64) i64 {
+    CategoryData__uset_PARENT(this, jr_literal(?jls_4c5a115776de, "CATEGORY_PARENT\0", 15));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CategoryData__uset_NAME(this, jr_literal(?jls_b27896c83710, "CATEGORY_NAME\0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CategoryData__uset_PATH(this, jr_literal(?jls_4adc7a14bc52, "CATEGORY_PATH\0", 13));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CategoryData__uset_LABEL(this, jr_literal(?jls_d17246684605, "CATEGORY_LABEL\0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CategoryData__uset_VIEW(this, jr_literal(?jls_3d8cea4148ad, "CATEGORY_VIEW_CATEGORY\0", 22));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CategoryData__uset_LEVEL(this, jr_literal(?jls_7fc1c5d094e3, "CATEGORY_LEVEL\0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CategoryData__uset_REQUEST(this, jr_literal(?jls_7f9dbd9d04c5, "request\0", 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CategoryData__uset_ROOTCATEGORY(this, jr_literal(?jls_7e6e946fdf02, "Category\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CategoryData__uset_UNCRYPTED_EXTENSION(this, jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CategoryData__uset_ENCRYPTED_EXTENSION(this, jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CategoryData__s_getInstance_0() i64 {
+    CategoryData__clinit();
+    ret CategoryData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun CategoryData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CategoryData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun CategoryData__new_0() i64 {
+    CategoryData__clinit();
+    var this: i64 = jnew(jcid_CategoryData, jsize_CategoryData);
+    CategoryData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_4c5a115776de: i64 = 0;
+var jls_b27896c83710: i64 = 0;
+var jls_4adc7a14bc52: i64 = 0;
+var jls_d17246684605: i64 = 0;
+var jls_3d8cea4148ad: i64 = 0;
+var jls_7fc1c5d094e3: i64 = 0;
+var jls_7f9dbd9d04c5: i64 = 0;
+var jls_7e6e946fdf02: i64 = 0;
+

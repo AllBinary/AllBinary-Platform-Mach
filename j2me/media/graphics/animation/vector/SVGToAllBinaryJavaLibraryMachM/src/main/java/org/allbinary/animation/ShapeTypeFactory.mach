@@ -1,0 +1,103 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2026 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation
+# jclass ShapeTypeFactory extends Object
+# jfield ShapeTypeFactory KEY_LINE KEY_CIRCLE KEY_RECTANGLE KEY_RECT LINE CIRCLE RECTANGLE
+var ShapeTypeFactory__sinit: i64 = 0;
+var ShapeTypeFactory__sv_instance: i64 = 0;
+fun ShapeTypeFactory__sget_instance() i64 {
+    ShapeTypeFactory__clinit();
+    ret ShapeTypeFactory__sv_instance;
+    ret 0;
+}
+fun ShapeTypeFactory__sset_instance(v: i64) i64 {
+    ShapeTypeFactory__clinit();
+    ShapeTypeFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ShapeTypeFactory__clinit() i64 {
+    if ((ShapeTypeFactory__sinit != 0)) {
+        ret 0;
+    }
+    ShapeTypeFactory__sinit = 1;
+    Object__clinit();
+    ShapeTypeFactory__sv_instance = ShapeTypeFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun ShapeTypeFactory__initFields(this: i64) i64 {
+    ShapeTypeFactory__uset_KEY_LINE(this, jr_literal(?jls_7a52a3021d09, "line\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShapeTypeFactory__uset_KEY_CIRCLE(this, jr_literal(?jls_85976eed2b35, "circle\0", 6));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShapeTypeFactory__uset_KEY_RECTANGLE(this, jr_literal(?jls_42c95b6e440a, "rectangle\0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShapeTypeFactory__uset_KEY_RECT(this, jr_literal(?jls_5583f9416e35, "rect\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ShapeTypeFactory__s_getInstance_0() i64 {
+    ShapeTypeFactory__clinit();
+    ret ShapeTypeFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ShapeTypeFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShapeTypeFactory__initFields(this);
+    ShapeTypeFactory__uset_LINE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_LINE(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShapeTypeFactory__uset_CIRCLE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_CIRCLE(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ShapeTypeFactory__uset_RECTANGLE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_RECTANGLE(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ShapeTypeFactory__new_0() i64 {
+    ShapeTypeFactory__clinit();
+    var this: i64 = jnew(jcid_ShapeTypeFactory, jsize_ShapeTypeFactory);
+    ShapeTypeFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_7a52a3021d09: i64 = 0;
+var jls_85976eed2b35: i64 = 0;
+var jls_42c95b6e440a: i64 = 0;
+var jls_5583f9416e35: i64 = 0;
+

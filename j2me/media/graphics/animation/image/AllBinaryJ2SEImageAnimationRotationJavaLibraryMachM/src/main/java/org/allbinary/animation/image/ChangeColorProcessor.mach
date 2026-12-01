@@ -1,0 +1,82 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass ChangeColorProcessor extends ModifierBaseProcessor
+var ChangeColorProcessor__sinit: i64 = 0;
+var ChangeColorProcessor__sv_instanceC: i64 = 0;
+fun ChangeColorProcessor__sget_instanceC() i64 {
+    ChangeColorProcessor__clinit();
+    ret ChangeColorProcessor__sv_instanceC;
+    ret 0;
+}
+fun ChangeColorProcessor__sset_instanceC(v: i64) i64 {
+    ChangeColorProcessor__clinit();
+    ChangeColorProcessor__sv_instanceC = v;
+    ret v;
+    ret 0;
+}
+fun ChangeColorProcessor__clinit() i64 {
+    if ((ChangeColorProcessor__sinit != 0)) {
+        ret 0;
+    }
+    ChangeColorProcessor__sinit = 1;
+    ModifierBaseProcessor__clinit();
+    ChangeColorProcessor__sv_instanceC = ChangeColorProcessor__new_0();
+    ret 0;
+    ret 0;
+}
+fun ChangeColorProcessor__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ChangeColorProcessor__init_0(this: i64) i64 {
+    ModifierBaseProcessor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ChangeColorProcessor__initFields(this);
+    ret 0;
+}
+fun ChangeColorProcessor__new_0() i64 {
+    ChangeColorProcessor__clinit();
+    var this: i64 = jnew(jcid_ChangeColorProcessor, jsize_ChangeColorProcessor);
+    ChangeColorProcessor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ChangeColorProcessor__s_getInstance_0() i64 {
+    ChangeColorProcessor__clinit();
+    ret ChangeColorProcessor__sget_instanceC();
+    ret 0;
+    ret 0;
+}
+fun ChangeColorProcessor__m_updateColor_5__pOOOIO(this: i64, p_imageModifierUtil: i64, p_originalImage: i64, p_imageToShow: i64, p_index: i64, p_basicColor: i64) i64 {
+    var l_imageModifierUtil: i64 = p_imageModifierUtil;
+    var l_originalImage: i64 = p_originalImage;
+    var l_imageToShow: i64 = p_imageToShow;
+    var l_index: i64 = p_index;
+    var l_basicColor: i64 = p_basicColor;
+    jm_changeColor_4__hOOIO(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

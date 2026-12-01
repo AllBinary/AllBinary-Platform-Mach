@@ -1,0 +1,71 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.actions.script.condition.processors.output
+# jclass ProfileActionScriptOutputFactory extends Object
+var ProfileActionScriptOutputFactory__sinit: i64 = 0;
+fun ProfileActionScriptOutputFactory__clinit() i64 {
+    if ((ProfileActionScriptOutputFactory__sinit != 0)) {
+        ret 0;
+    }
+    ProfileActionScriptOutputFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ProfileActionScriptOutputFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ProfileActionScriptOutputFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ProfileActionScriptOutputFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ProfileActionScriptOutputFactory__new_0() i64 {
+    ProfileActionScriptOutputFactory__clinit();
+    var this: i64 = jnew(jcid_ProfileActionScriptOutputFactory, jsize_ProfileActionScriptOutputFactory);
+    ProfileActionScriptOutputFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ProfileActionScriptOutputFactory__s_getInstance_1__pO(p_node: i64) i64 {
+    ProfileActionScriptOutputFactory__clinit();
+    var l_node: i64 = p_node;
+    var l_profileActionScriptOutputInterface: i64 = 0;
+    if (jt(jb((DomSearchHelper__s_getNodeNoThrow_2__hSU(ImageActionScriptOutputData__sget_NAME(), jm_getChildNodes_0(l_node)) != 0)))) {
+        l_profileActionScriptOutputInterface = ImageActionScriptOutput__new_1(l_node);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_b635b157418d, "No Such ActionScript Output\0", 27)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret l_profileActionScriptOutputInterface;
+    ret 0;
+    ret 0;
+}
+var jls_b635b157418d: i64 = 0;
+

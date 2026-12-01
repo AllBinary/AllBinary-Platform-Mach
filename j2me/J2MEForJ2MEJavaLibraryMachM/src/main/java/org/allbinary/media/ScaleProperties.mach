@@ -1,0 +1,81 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media
+# jclass ScaleProperties extends Object
+# jfield ScaleProperties scaleX scaleY scaleWidth scaleHeight shouldScale
+var ScaleProperties__sinit: i64 = 0;
+var ScaleProperties__sv_instance: i64 = 0;
+fun ScaleProperties__sget_instance() i64 {
+    ScaleProperties__clinit();
+    ret ScaleProperties__sv_instance;
+    ret 0;
+}
+fun ScaleProperties__sset_instance(v: i64) i64 {
+    ScaleProperties__clinit();
+    ScaleProperties__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ScaleProperties__clinit() i64 {
+    if ((ScaleProperties__sinit != 0)) {
+        ret 0;
+    }
+    ScaleProperties__sinit = 1;
+    Object__clinit();
+    ScaleProperties__sv_instance = ScaleProperties__new_0();
+    ret 0;
+    ret 0;
+}
+fun ScaleProperties__initFields(this: i64) i64 {
+    ScaleProperties__uset_scaleX(this, jd(1.0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ScaleProperties__uset_scaleY(this, jd(1.0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ScaleProperties__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ScaleProperties__initFields(this);
+    ret 0;
+}
+fun ScaleProperties__new_0() i64 {
+    ScaleProperties__clinit();
+    var this: i64 = jnew(jcid_ScaleProperties, jsize_ScaleProperties);
+    ScaleProperties__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ScaleProperties__m_toString_0(this: i64) i64 {
+    ret jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), ScaleProperties__uget_shouldScale(this)), jr_literal(?jls_3d2b180ad8e4, "scaleX: \0", 8)), ScaleProperties__uget_scaleX(this)), jr_literal(?jls_e3712ff99a70, "scaleY: \0", 8)), ScaleProperties__uget_scaleY(this)), jr_literal(?jls_9ac8d88344e1, "scaleWidth: \0", 12)), ScaleProperties__uget_scaleWidth(this)), jr_literal(?jls_71a67ae3ce8b, "scaleHeight: \0", 13)), ScaleProperties__uget_scaleHeight(this)));
+    ret 0;
+    ret 0;
+}
+var jls_3d2b180ad8e4: i64 = 0;
+var jls_e3712ff99a70: i64 = 0;
+var jls_9ac8d88344e1: i64 = 0;
+var jls_71a67ae3ce8b: i64 = 0;
+

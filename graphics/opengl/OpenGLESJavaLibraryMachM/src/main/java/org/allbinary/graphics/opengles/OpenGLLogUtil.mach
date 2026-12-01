@@ -1,0 +1,177 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles
+# jclass OpenGLLogUtil extends Object
+# jfield OpenGLLogUtil MAX_TEXTURE LOG_ERROR IMAGE
+var OpenGLLogUtil__sinit: i64 = 0;
+var OpenGLLogUtil__sv_instance: i64 = 0;
+fun OpenGLLogUtil__sget_instance() i64 {
+    OpenGLLogUtil__clinit();
+    ret OpenGLLogUtil__sv_instance;
+    ret 0;
+}
+fun OpenGLLogUtil__sset_instance(v: i64) i64 {
+    OpenGLLogUtil__clinit();
+    OpenGLLogUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun OpenGLLogUtil__clinit() i64 {
+    if ((OpenGLLogUtil__sinit != 0)) {
+        ret 0;
+    }
+    OpenGLLogUtil__sinit = 1;
+    Object__clinit();
+    OpenGLLogUtil__sv_instance = OpenGLLogUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun OpenGLLogUtil__initFields(this: i64) i64 {
+    OpenGLLogUtil__uset_MAX_TEXTURE(this, jr_literal(?jls_76bc572dbb50, " Max Texture Size: \0", 19));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OpenGLLogUtil__uset_LOG_ERROR(this, jr_literal(?jls_3e0f91e23e28, "logError\0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OpenGLLogUtil__uset_IMAGE(this, jr_literal(?jls_3b8e1bb6a667, " Image: \0", 8));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OpenGLLogUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret OpenGLLogUtil__initFields(this);
+    ret 0;
+}
+fun OpenGLLogUtil__new_0() i64 {
+    OpenGLLogUtil__clinit();
+    var this: i64 = jnew(jcid_OpenGLLogUtil, jsize_OpenGLLogUtil);
+    OpenGLLogUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OpenGLLogUtil__s_getInstance_0() i64 {
+    OpenGLLogUtil__clinit();
+    ret OpenGLLogUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun OpenGLLogUtil__m_logError_1__pO(this: i64, p_gl: i64) i64 {
+    var l_gl: i64 = p_gl;
+    var l_error: i64 = jm_glGetError_0(l_gl);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_error != GL10__sget_GL_NO_ERROR())))) {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_GL_ERROR_LABEL(OpenGLStrings__s_getInstance_0()));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, l_error);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jb((l_error == 1281)))) {
+            jm_append_1__hS(l_stringBuffer, OpenGLLogUtil__uget_MAX_TEXTURE(this));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            var l_maxTextureSize: i64 = jr_newArray(1);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_appendint_1__hI(l_stringBuffer, jr_aget(l_maxTextureSize, 0));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        if (jt(jb((l_error == 1280)))) {
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, jgetf_SET(OpenGLStrings__s_getInstance_0()));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        } or {
+            ForcedLogUtil__s_log_2__hSO(jm_toString_0(l_stringBuffer), this);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun OpenGLLogUtil__m_logError_2__pOO(this: i64, p_gl: i64, p_image: i64) i64 {
+    var l_gl: i64 = p_gl;
+    var l_image: i64 = p_image;
+    var l_error: i64 = jm_glGetError_0(l_gl);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_error != GL10__sget_GL_NO_ERROR())))) {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_GL_ERROR_LABEL(OpenGLStrings__s_getInstance_0()));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, l_error);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jb((l_error == 1281)))) {
+            jm_append_1__hS(l_stringBuffer, OpenGLLogUtil__uget_MAX_TEXTURE(this));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            var l_maxTextureSize: i64 = jr_newArray(1);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_appendint_1__hI(l_stringBuffer, jr_aget(l_maxTextureSize, 0));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jm_append_1__hS(l_stringBuffer, OpenGLLogUtil__uget_IMAGE(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_image));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, OpenGLLogUtil__uget_LOG_ERROR(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_76bc572dbb50: i64 = 0;
+var jls_3e0f91e23e28: i64 = 0;
+var jls_3b8e1bb6a667: i64 = 0;
+

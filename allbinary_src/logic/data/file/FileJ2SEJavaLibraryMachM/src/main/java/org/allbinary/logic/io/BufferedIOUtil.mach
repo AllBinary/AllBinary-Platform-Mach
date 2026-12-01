@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass BufferedIOUtil extends Object
+var BufferedIOUtil__sinit: i64 = 0;
+fun BufferedIOUtil__clinit() i64 {
+    if ((BufferedIOUtil__sinit != 0)) {
+        ret 0;
+    }
+    BufferedIOUtil__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun BufferedIOUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun BufferedIOUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret BufferedIOUtil__initFields(this);
+    ret 0;
+}
+fun BufferedIOUtil__new_0() i64 {
+    BufferedIOUtil__clinit();
+    var this: i64 = jnew(jcid_BufferedIOUtil, jsize_BufferedIOUtil);
+    BufferedIOUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BufferedIOUtil__s_copy_2__pOO(p_backupFile: i64, p_backupFileBak: i64) i64 {
+    BufferedIOUtil__clinit();
+    var l_backupFile: i64 = p_backupFile;
+    var l_backupFileBak: i64 = p_backupFileBak;
+    var l_line: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_tmpOut: i64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFileBak)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_tmpIn: i64 = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFile)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    for (jt(jm_ready_0(l_tmpIn))) {
+        l_line = jm_readLine_0(l_tmpIn);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_write_3__hSII(l_tmpOut, l_line, 0, jm_length_0(l_line));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_newLine_0(l_tmpOut);
+        if ((jexc != 0)) {
+            brk;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_flush_0(l_tmpOut);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

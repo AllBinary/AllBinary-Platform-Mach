@@ -1,0 +1,116 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.layer
+# jclass LayerProcessor extends Object implements LayerProcessorInterface
+# jfield LayerProcessor commonStrings layerManager
+var LayerProcessor__sinit: i64 = 0;
+fun LayerProcessor__clinit() i64 {
+    if ((LayerProcessor__sinit != 0)) {
+        ret 0;
+    }
+    LayerProcessor__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun LayerProcessor__initFields(this: i64) i64 {
+    LayerProcessor__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LayerProcessor__init_1(this: i64, p_layerManager: i64) i64 {
+    var l_layerManager: i64 = p_layerManager;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LayerProcessor__initFields(this);
+    LayerProcessor__uset_layerManager(this, l_layerManager);
+    ret 0;
+    ret 0;
+}
+fun LayerProcessor__new_1(p_layerManager: i64) i64 {
+    LayerProcessor__clinit();
+    var this: i64 = jnew(jcid_LayerProcessor, jsize_LayerProcessor);
+    LayerProcessor__init_1(this, p_layerManager);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LayerProcessor__m_processAt_3__pOOI(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_index: i64) i64 {
+    var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    var l_layerInterface: i64 = p_layerInterface;
+    var l_index: i64 = p_index;
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LayerProcessor__m_isProcessorLayer_1__pO(this: i64, p_layerInterface: i64) i64 {
+    var l_layerInterface: i64 = p_layerInterface;
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LayerProcessor__m_getLayerManager_0(this: i64) i64 {
+    ret LayerProcessor__uget_layerManager(this);
+    ret 0;
+    ret 0;
+}
+fun LayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 {
+    var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    var l_layerManager: i64 = jm_getLayerManager_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_getSize_0(l_layerManager);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N69925: u1 = jtrue;
+        for {
+            if ((!jfirst_N69925)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N69925 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

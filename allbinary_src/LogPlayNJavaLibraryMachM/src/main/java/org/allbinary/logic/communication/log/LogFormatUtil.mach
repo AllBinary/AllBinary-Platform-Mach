@@ -1,0 +1,260 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log
+# jclass LogFormatUtil extends Object
+# jfield LogFormatUtil timeStampUtil commonSeps LOG_ERROR EMPTY STACK_TRACE TIME CLASS_NAME FUNCTION_CALL SPECIAL_MESSAGE stringUtil exceptionUtil nullUtil
+var LogFormatUtil__sinit: i64 = 0;
+var LogFormatUtil__sv_instance: i64 = 0;
+fun LogFormatUtil__sget_instance() i64 {
+    LogFormatUtil__clinit();
+    ret LogFormatUtil__sv_instance;
+    ret 0;
+}
+fun LogFormatUtil__sset_instance(v: i64) i64 {
+    LogFormatUtil__clinit();
+    LogFormatUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun LogFormatUtil__clinit() i64 {
+    if ((LogFormatUtil__sinit != 0)) {
+        ret 0;
+    }
+    LogFormatUtil__sinit = 1;
+    Object__clinit();
+    LogFormatUtil__sv_instance = LogFormatUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun LogFormatUtil__initFields(this: i64) i64 {
+    LogFormatUtil__uset_timeStampUtil(this, TimeStampUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogFormatUtil__uset_commonSeps(this, CommonSeps__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogFormatUtil__uset_LOG_ERROR(this, jr_literal(?jls_720d54f41e15, "\x0aLog-Error: \0", 12));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogFormatUtil__uset_EMPTY(this, jr_literal(?jls_b100434512cb, "Empty\0", 5));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogFormatUtil__uset_STACK_TRACE(this, jr_literal(?jls_1e9fee326ddc, "\x0aStack Trace: \0", 14));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogFormatUtil__uset_TIME(this, jr_literal(?jls_e6dc9553f6bc, "Time: \0", 6));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogFormatUtil__uset_CLASS_NAME(this, jgetf_SPACE(LogFormatUtil__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogFormatUtil__uset_FUNCTION_CALL(this, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogFormatUtil__uset_SPECIAL_MESSAGE(this, jr_literal(?jls_2636cf3d06cd, "> \0", 2));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogFormatUtil__uset_stringUtil(this, StringUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogFormatUtil__uset_exceptionUtil(this, ExceptionUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogFormatUtil__uset_nullUtil(this, NullUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun LogFormatUtil__s_getInstance_0() i64 {
+    LogFormatUtil__clinit();
+    ret LogFormatUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun LogFormatUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LogFormatUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun LogFormatUtil__new_0() i64 {
+    LogFormatUtil__clinit();
+    var this: i64 = jnew(jcid_LogFormatUtil, jsize_LogFormatUtil);
+    LogFormatUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LogFormatUtil__m_get_4__pSSSO(this: i64, p_className: i64, p_functionName: i64, p_specialMessage: i64, p_exception: i64) i64 {
+    var l_className: i64 = p_className;
+    var l_functionName: i64 = p_functionName;
+    var l_specialMessage: i64 = p_specialMessage;
+    var l_exception: i64 = p_exception;
+    var l_stringBuffer: i64 = jm_getF_2__hSS(this, l_className, l_functionName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO(this, l_exception)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_specialMessage);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+fun LogFormatUtil__m_getS_3__pSSS(this: i64, p_className: i64, p_functionName: i64, p_specialMessage: i64) i64 {
+    var l_className: i64 = p_className;
+    var l_functionName: i64 = p_functionName;
+    var l_specialMessage: i64 = p_specialMessage;
+    var l_stringBuffer: i64 = jm_getF_2__hSS(this, l_className, l_functionName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_specialMessage);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+fun LogFormatUtil__m_getF_2__pSS(this: i64, p_className: i64, p_functionName: i64) i64 {
+    var l_className: i64 = p_className;
+    var l_functionName: i64 = p_functionName;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_TIME(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getAsString_0(LogFormatUtil__uget_timeStampUtil(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_CLASS_NAME(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_className);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_FUNCTION_CALL(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_functionName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_stringBuffer;
+    ret 0;
+    ret 0;
+}
+fun LogFormatUtil__m_getO_1__pO(this: i64, p_exception: i64) i64 {
+    var l_exception: i64 = p_exception;
+    if (jt(jb((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))))) {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_LOG_ERROR(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_exceptionAsString: i64 = jm_toString_0(l_exception);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jb((l_exceptionAsString != 0)))) {
+            jm_append_1__hS(l_stringBuffer, l_exceptionAsString);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        } or {
+            jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_EMPTY(this));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_STACK_TRACE(this));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        if (jt(jb((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))))) {
+            jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO(LogFormatUtil__uget_exceptionUtil(this), l_exception));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        } or {
+            jm_append_1__hS(l_stringBuffer, jgetf_NULL_STRING(LogFormatUtil__uget_stringUtil(this)));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret jm_toString_0(l_stringBuffer);
+    } or {
+        ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    }
+    ret 0;
+    ret 0;
+}
+var jls_720d54f41e15: i64 = 0;
+var jls_b100434512cb: i64 = 0;
+var jls_1e9fee326ddc: i64 = 0;
+var jls_e6dc9553f6bc: i64 = 0;
+var jls_2636cf3d06cd: i64 = 0;
+

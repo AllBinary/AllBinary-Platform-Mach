@@ -1,0 +1,174 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.life
+# jclass Life extends Object implements LifeInterface
+# jfield Life lives startLives maxlives
+var Life__sinit: i64 = 0;
+var Life__sv_NO_LIFE: i64 = 0;
+fun Life__sget_NO_LIFE() i64 {
+    Life__clinit();
+    ret Life__sv_NO_LIFE;
+    ret 0;
+}
+fun Life__sset_NO_LIFE(v: i64) i64 {
+    Life__clinit();
+    Life__sv_NO_LIFE = v;
+    ret v;
+    ret 0;
+}
+fun Life__clinit() i64 {
+    if ((Life__sinit != 0)) {
+        ret 0;
+    }
+    Life__sinit = 1;
+    Object__clinit();
+    Life__sv_NO_LIFE = Life__s_createLife_0();
+    ret 0;
+    ret 0;
+}
+fun Life__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun Life__s_createLife_0() i64 {
+    Life__clinit();
+    for {
+        ret Life__new_2(jr_i16(0), jr_i16(0));
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jthrow(RuntimeException__new_0());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun Life__init_2(this: i64, p_lives: i64, p_maxlives: i64) i64 {
+    var l_lives: i64 = p_lives;
+    var l_maxlives: i64 = p_maxlives;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    Life__initFields(this);
+    Life__uset_maxlives(this, l_maxlives);
+    if (jt(jb((l_lives > Life__uget_maxlives(this))))) {
+        jthrow(Exception__new_1(jr_literal(?jls_7b17be5575ca, "To Many Lives\0", 13)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    Life__uset_lives(this, l_lives);
+    Life__uset_startLives(this, l_lives);
+    ret 0;
+    ret 0;
+}
+fun Life__new_2(p_lives: i64, p_maxlives: i64) i64 {
+    Life__clinit();
+    var this: i64 = jnew(jcid_Life, jsize_Life);
+    Life__init_2(this, p_lives, p_maxlives);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun Life__m_get_0(this: i64) i64 {
+    ret Life__uget_lives(this);
+    ret 0;
+    ret 0;
+}
+fun Life__m_set_1__pI(this: i64, p_lives: i64) i64 {
+    var l_lives: i64 = p_lives;
+    Life__uset_lives(this, l_lives);
+    ret 0;
+    ret 0;
+}
+fun Life__m_reset_0(this: i64) i64 {
+    Life__uset_lives(this, Life__uget_startLives(this));
+    ret 0;
+    ret 0;
+}
+fun Life__m_add_1__pI(this: i64, p_lives: i64) i64 {
+    var l_lives: i64 = p_lives;
+    if (jt(jnot(jm_reachedLimit_0(this)))) {
+        if (jt(jb((ji((Life__uget_lives(this) + l_lives)) <= jm_getMaxlives_0(this))))) {
+            Life__uset_lives(this, jr_i16((ji((Life__uget_lives(this) + l_lives)))));
+        } or {
+            Life__uset_lives(this, jm_getMaxlives_0(this));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun Life__m_isAlive_0(this: i64) i64 {
+    if (jt(jb((Life__uget_lives(this) <= 0)))) {
+        ret 0;
+    } or {
+        ret 1;
+    }
+    ret 0;
+    ret 0;
+}
+fun Life__m_getMaxlives_0(this: i64) i64 {
+    ret Life__uget_maxlives(this);
+    ret 0;
+    ret 0;
+}
+fun Life__m_reachedLimit_0(this: i64) i64 {
+    if (jt(jb((jt(jb((Life__uget_lives(this) > Life__uget_maxlives(this)))) || jt(jb((Life__uget_lives(this) < 0))))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun Life__m_deaths_1__pI(this: i64, p_lives: i64) i64 {
+    var l_lives: i64 = p_lives;
+    if (jt(jnot(jm_reachedLimit_0(this)))) {
+        if (jt(jb((ji((Life__uget_lives(this) - l_lives)) >= 0)))) {
+            Life__uset_lives(this, jr_i16((ji((Life__uget_lives(this) - l_lives)))));
+        } or {
+            Life__uset_lives(this, 0);
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun Life__m_getStartLives_0(this: i64) i64 {
+    ret Life__uget_startLives(this);
+    ret 0;
+    ret 0;
+}
+fun Life__m_setStartLives_1__pI(this: i64, p_startLives: i64) i64 {
+    var l_startLives: i64 = p_startLives;
+    Life__uset_startLives(this, l_startLives);
+    ret 0;
+    ret 0;
+}
+var jls_7b17be5575ca: i64 = 0;
+

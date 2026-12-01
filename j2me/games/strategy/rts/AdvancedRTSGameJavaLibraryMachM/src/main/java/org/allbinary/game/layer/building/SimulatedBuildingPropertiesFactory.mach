@@ -1,0 +1,103 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.building
+# jclass SimulatedBuildingPropertiesFactory extends BuildingPropertiesFactory
+var SimulatedBuildingPropertiesFactory__sinit: i64 = 0;
+var SimulatedBuildingPropertiesFactory__sv_instanceC: i64 = 0;
+fun SimulatedBuildingPropertiesFactory__sget_instanceC() i64 {
+    SimulatedBuildingPropertiesFactory__clinit();
+    ret SimulatedBuildingPropertiesFactory__sv_instanceC;
+    ret 0;
+}
+fun SimulatedBuildingPropertiesFactory__sset_instanceC(v: i64) i64 {
+    SimulatedBuildingPropertiesFactory__clinit();
+    SimulatedBuildingPropertiesFactory__sv_instanceC = v;
+    ret v;
+    ret 0;
+}
+fun SimulatedBuildingPropertiesFactory__clinit() i64 {
+    if ((SimulatedBuildingPropertiesFactory__sinit != 0)) {
+        ret 0;
+    }
+    SimulatedBuildingPropertiesFactory__sinit = 1;
+    BuildingPropertiesFactory__clinit();
+    SimulatedBuildingPropertiesFactory__sv_instanceC = SimulatedBuildingPropertiesFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun SimulatedBuildingPropertiesFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SimulatedBuildingPropertiesFactory__init_0(this: i64) i64 {
+    BuildingPropertiesFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret SimulatedBuildingPropertiesFactory__initFields(this);
+    ret 0;
+}
+fun SimulatedBuildingPropertiesFactory__new_0() i64 {
+    SimulatedBuildingPropertiesFactory__clinit();
+    var this: i64 = jnew(jcid_SimulatedBuildingPropertiesFactory, jsize_SimulatedBuildingPropertiesFactory);
+    SimulatedBuildingPropertiesFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SimulatedBuildingPropertiesFactory__s_getInstance_0() i64 {
+    SimulatedBuildingPropertiesFactory__clinit();
+    ret SimulatedBuildingPropertiesFactory__sget_instanceC();
+    ret 0;
+    ret 0;
+}
+fun SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO(this: i64, p_buildingLayer: i64) i64 {
+    var l_buildingLayer: i64 = p_buildingLayer;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO(this: i64, p_buildingLayer: i64) i64 {
+    var l_buildingLayer: i64 = p_buildingLayer;
+    var l_damageFloaters: i64 = DamageFloaters__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SimulatedBuildingPropertiesFactory__uset_damageFloatersPaintableInterface(this, l_damageFloaters);
+    ret l_damageFloaters;
+    ret 0;
+    ret 0;
+}
+fun SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO(this: i64, p_buildingLayer: i64) i64 {
+    var l_buildingLayer: i64 = p_buildingLayer;
+    ret NullPaintable__s_getInstance_0();
+    ret 0;
+    ret 0;
+}
+fun SimulatedBuildingPropertiesFactory__m_getHashtable_0(this: i64) i64 {
+    ret jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+fun SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO(this: i64, p_buildingLayer: i64) i64 {
+    var l_buildingLayer: i64 = p_buildingLayer;
+    ret TrackingEvent__new_1(TrackingEventHandler__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+

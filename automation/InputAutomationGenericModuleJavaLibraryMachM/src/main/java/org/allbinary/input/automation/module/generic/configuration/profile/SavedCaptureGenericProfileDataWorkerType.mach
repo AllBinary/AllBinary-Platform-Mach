@@ -1,0 +1,100 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic.configuration.profile
+# jclass SavedCaptureGenericProfileDataWorkerType extends GenericProfileDataWorkerType
+# jfield SavedCaptureGenericProfileDataWorkerType path lastFrame
+var SavedCaptureGenericProfileDataWorkerType__sinit: i64 = 0;
+var SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE: i64 = 0;
+fun SavedCaptureGenericProfileDataWorkerType__sget_SAVED_CAPTURE() i64 {
+    SavedCaptureGenericProfileDataWorkerType__clinit();
+    ret SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE;
+    ret 0;
+}
+fun SavedCaptureGenericProfileDataWorkerType__sset_SAVED_CAPTURE(v: i64) i64 {
+    SavedCaptureGenericProfileDataWorkerType__clinit();
+    SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = v;
+    ret v;
+    ret 0;
+}
+fun SavedCaptureGenericProfileDataWorkerType__clinit() i64 {
+    if ((SavedCaptureGenericProfileDataWorkerType__sinit != 0)) {
+        ret 0;
+    }
+    SavedCaptureGenericProfileDataWorkerType__sinit = 1;
+    GenericProfileDataWorkerType__clinit();
+    SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = SavedCaptureGenericProfileDataWorkerType__new_3(jr_concat(jr_literal(?jls_48edb97adbe7, "Saved \0", 6), jm_getName_0(InputImageType__sget_CAPTURE())), jr_literal(?jls_5c2d098c5b95, "c:\\share\\captures\\2\\\0", 20), 100);
+    ret 0;
+    ret 0;
+}
+fun SavedCaptureGenericProfileDataWorkerType__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SavedCaptureGenericProfileDataWorkerType__init_3(this: i64, p_name: i64, p_path: i64, p_lastFrame: i64) i64 {
+    var l_name: i64 = p_name;
+    var l_path: i64 = p_path;
+    var l_lastFrame: i64 = p_lastFrame;
+    GenericProfileDataWorkerType__init_1(this, l_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SavedCaptureGenericProfileDataWorkerType__initFields(this);
+    jm_setPath_1__hS(this, l_path);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setLastFrame_1__hI(this, l_lastFrame);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SavedCaptureGenericProfileDataWorkerType__new_3(p_name: i64, p_path: i64, p_lastFrame: i64) i64 {
+    SavedCaptureGenericProfileDataWorkerType__clinit();
+    var this: i64 = jnew(jcid_SavedCaptureGenericProfileDataWorkerType, jsize_SavedCaptureGenericProfileDataWorkerType);
+    SavedCaptureGenericProfileDataWorkerType__init_3(this, p_name, p_path, p_lastFrame);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SavedCaptureGenericProfileDataWorkerType__m_getPath_0(this: i64) i64 {
+    ret SavedCaptureGenericProfileDataWorkerType__uget_path(this);
+    ret 0;
+    ret 0;
+}
+fun SavedCaptureGenericProfileDataWorkerType__m_setPath_1__pS(this: i64, p_path: i64) i64 {
+    var l_path: i64 = p_path;
+    SavedCaptureGenericProfileDataWorkerType__uset_path(this, l_path);
+    ret 0;
+    ret 0;
+}
+fun SavedCaptureGenericProfileDataWorkerType__m_getLastFrame_0(this: i64) i64 {
+    ret SavedCaptureGenericProfileDataWorkerType__uget_lastFrame(this);
+    ret 0;
+    ret 0;
+}
+fun SavedCaptureGenericProfileDataWorkerType__m_setLastFrame_1__pI(this: i64, p_lastFrame: i64) i64 {
+    var l_lastFrame: i64 = p_lastFrame;
+    SavedCaptureGenericProfileDataWorkerType__uset_lastFrame(this, l_lastFrame);
+    ret 0;
+    ret 0;
+}
+var jls_48edb97adbe7: i64 = 0;
+var jls_5c2d098c5b95: i64 = 0;
+

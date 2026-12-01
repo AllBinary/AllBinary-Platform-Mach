@@ -1,0 +1,164 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module
+# jclass InputAutomationModuleFactoryFactory extends Object
+# jfield InputAutomationModuleFactoryFactory logUtil hashMap defaultListModelHelper helpSetListenerInterface
+var InputAutomationModuleFactoryFactory__sinit: i64 = 0;
+fun InputAutomationModuleFactoryFactory__clinit() i64 {
+    if ((InputAutomationModuleFactoryFactory__sinit != 0)) {
+        ret 0;
+    }
+    InputAutomationModuleFactoryFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun InputAutomationModuleFactoryFactory__initFields(this: i64) i64 {
+    InputAutomationModuleFactoryFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputAutomationModuleFactoryFactory__init_2(this: i64, p_inputAutomationModuleConfigurations: i64, p_helpSetListenerInterface: i64) i64 {
+    var l_inputAutomationModuleConfigurations: i64 = p_inputAutomationModuleConfigurations;
+    var l_helpSetListenerInterface: i64 = p_helpSetListenerInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InputAutomationModuleFactoryFactory__initFields(this);
+    InputAutomationModuleFactoryFactory__uset_helpSetListenerInterface(this, l_helpSetListenerInterface);
+    InputAutomationModuleFactoryFactory__uset_defaultListModelHelper(this, DefaultListModelHelper__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    InputAutomationModuleFactoryFactory__uset_hashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_collection: i64 = jm_values_0(jm_getHashMap_0(l_inputAutomationModuleConfigurations));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_iterator: i64 = jm_iterator_0(l_collection);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_inputAutomationModuleConfiguration: i64 = 0;
+    for (jt(jm_hasNext_0(l_iterator))) {
+        l_inputAutomationModuleConfiguration = jm_next_0(l_iterator);
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_add_1__hO(this, l_inputAutomationModuleConfiguration);
+        if ((jexc != 0)) {
+            brk;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_initDefaultModelList_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_literal(?jls_d12368edadc1, "Loaded \0", 7), jr_strOfLong(jm_size_0(InputAutomationModuleFactoryFactory__uget_hashMap(this)))), jr_literal(?jls_11d3bb138d05, "/\0", 1)), jr_strOf(jm_getSize_0(jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))))), jr_literal(?jls_541a2660be9d, " Input Automation Modules\0", 25)), this, jr_literal(?jls_111e8e253cf1, "Contructor\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun InputAutomationModuleFactoryFactory__new_2(p_inputAutomationModuleConfigurations: i64, p_helpSetListenerInterface: i64) i64 {
+    InputAutomationModuleFactoryFactory__clinit();
+    var this: i64 = jnew(jcid_InputAutomationModuleFactoryFactory, jsize_InputAutomationModuleFactoryFactory);
+    InputAutomationModuleFactoryFactory__init_2(this, p_inputAutomationModuleConfigurations, p_helpSetListenerInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun InputAutomationModuleFactoryFactory__m_add_1__pO(this: i64, p_inputAutomationModuleConfiguration: i64) i64 {
+    var l_inputAutomationModuleConfiguration: i64 = p_inputAutomationModuleConfiguration;
+    var l_inputAutomationModuleInterface: i64 = jm_getInputAutomationModuleInterface_0(l_inputAutomationModuleConfiguration);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSO(InputAutomationModuleFactoryFactory__uget_hashMap(this), jm_getName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this), jm_getName_0(l_inputAutomationModuleConfiguration));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_helpSet: i64 = jm_getHelpSet_0(l_inputAutomationModuleInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jnot(JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet)))) {
+        var l_helpSetEvent: i64 = HelpSetEvent__new_3(this, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED());
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_helpSetAdded_1__hO(InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface(this), l_helpSetEvent);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+fun InputAutomationModuleFactoryFactory__m_getListModel_0(this: i64) i64 {
+    ret jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this));
+    ret 0;
+    ret 0;
+}
+fun InputAutomationModuleFactoryFactory__m_getInstance_1__pS(this: i64, p_moduleName: i64) i64 {
+    var l_moduleName: i64 = p_moduleName;
+    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_literal(?jls_a4cb8b614cba, "Getting Module: \0", 16), l_moduleName), this, jgetf_GET_INSTANCE(l_commonStrings));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_inputAutomationModuleFactoryInterface: i64 = jm_get_1__hS(InputAutomationModuleFactoryFactory__uget_hashMap(this), l_moduleName);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_inputAutomationModuleFactoryInterface == 0)))) {
+        jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_literal(?jls_1ddac5177a90, "Module: \0", 8), l_moduleName), jr_literal(?jls_f4fd345cb266, " was null\0", 9)), this, jgetf_GET_INSTANCE(l_commonStrings));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret l_inputAutomationModuleFactoryInterface;
+    ret 0;
+    ret 0;
+}
+var jls_d12368edadc1: i64 = 0;
+var jls_11d3bb138d05: i64 = 0;
+var jls_541a2660be9d: i64 = 0;
+var jls_111e8e253cf1: i64 = 0;
+var jls_a4cb8b614cba: i64 = 0;
+var jls_1ddac5177a90: i64 = 0;
+var jls_f4fd345cb266: i64 = 0;
+

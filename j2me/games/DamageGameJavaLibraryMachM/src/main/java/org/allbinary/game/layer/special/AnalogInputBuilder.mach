@@ -1,0 +1,129 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.special
+# jclass AnalogInputBuilder extends Object
+var AnalogInputBuilder__sinit: i64 = 0;
+var AnalogInputBuilder__sv_instance: i64 = 0;
+fun AnalogInputBuilder__sget_instance() i64 {
+    AnalogInputBuilder__clinit();
+    ret AnalogInputBuilder__sv_instance;
+    ret 0;
+}
+fun AnalogInputBuilder__sset_instance(v: i64) i64 {
+    AnalogInputBuilder__clinit();
+    AnalogInputBuilder__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AnalogInputBuilder__clinit() i64 {
+    if ((AnalogInputBuilder__sinit != 0)) {
+        ret 0;
+    }
+    AnalogInputBuilder__sinit = 1;
+    Object__clinit();
+    AnalogInputBuilder__sv_instance = AnalogInputBuilder__new_0();
+    ret 0;
+    ret 0;
+}
+fun AnalogInputBuilder__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AnalogInputBuilder__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AnalogInputBuilder__initFields(this);
+    ret 0;
+}
+fun AnalogInputBuilder__new_0() i64 {
+    AnalogInputBuilder__clinit();
+    var this: i64 = jnew(jcid_AnalogInputBuilder, jsize_AnalogInputBuilder);
+    AnalogInputBuilder__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AnalogInputBuilder__s_getInstance_0() i64 {
+    AnalogInputBuilder__clinit();
+    ret AnalogInputBuilder__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun AnalogInputBuilder__m_disable_2__pAO(this: i64, p_inputProcessorArray: i64, p_collidableDestroyableDamageableLayer: i64) i64 {
+    var l_inputProcessorArray: i64 = p_inputProcessorArray;
+    var l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
+    jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_DOWN(), SpecialDownGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_RIGHT(), SpecialRightGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_LEFT(), SpecialLeftGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM0(), Special1GameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM5(), Special3GameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AnalogInputBuilder__m_enable_2__pAO(this: i64, p_inputProcessorArray: i64, p_collidableDestroyableDamageableLayer: i64) i64 {
+    var l_inputProcessorArray: i64 = p_inputProcessorArray;
+    var l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
+    jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialAnalogUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_DOWN(), SpecialAnalogDownGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_RIGHT(), SpecialAnalogRightGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_LEFT(), SpecialAnalogLeftGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM0(), SpecialAnalogLeftTriggerGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM5(), SpecialAnalogRightTriggerGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.theme
+# jclass ThemePropertiesView extends Object implements DomNodeInterface
+# jfield ThemePropertiesView themeInterface
+var ThemePropertiesView__sinit: i64 = 0;
+fun ThemePropertiesView__clinit() i64 {
+    if ((ThemePropertiesView__sinit != 0)) {
+        ret 0;
+    }
+    ThemePropertiesView__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ThemePropertiesView__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ThemePropertiesView__init_1(this: i64, p_themeInterface: i64) i64 {
+    var l_themeInterface: i64 = p_themeInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ThemePropertiesView__initFields(this);
+    ThemePropertiesView__uset_themeInterface(this, l_themeInterface);
+    ret 0;
+    ret 0;
+}
+fun ThemePropertiesView__new_1(p_themeInterface: i64) i64 {
+    ThemePropertiesView__clinit();
+    var this: i64 = jnew(jcid_ThemePropertiesView, jsize_ThemePropertiesView);
+    ThemePropertiesView__init_1(this, p_themeInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ThemePropertiesView__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(ThemePropertiesView__uget_themeInterface(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_node;
+    ret 0;
+    ret 0;
+}
+

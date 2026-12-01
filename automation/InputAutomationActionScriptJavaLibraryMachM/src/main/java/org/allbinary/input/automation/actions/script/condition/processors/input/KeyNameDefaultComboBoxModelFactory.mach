@@ -1,0 +1,89 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+# jclass KeyNameDefaultComboBoxModelFactory extends Object
+var KeyNameDefaultComboBoxModelFactory__sinit: i64 = 0;
+fun KeyNameDefaultComboBoxModelFactory__clinit() i64 {
+    if ((KeyNameDefaultComboBoxModelFactory__sinit != 0)) {
+        ret 0;
+    }
+    KeyNameDefaultComboBoxModelFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun KeyNameDefaultComboBoxModelFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun KeyNameDefaultComboBoxModelFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    KeyNameDefaultComboBoxModelFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun KeyNameDefaultComboBoxModelFactory__new_0() i64 {
+    KeyNameDefaultComboBoxModelFactory__clinit();
+    var this: i64 = jnew(jcid_KeyNameDefaultComboBoxModelFactory, jsize_KeyNameDefaultComboBoxModelFactory);
+    KeyNameDefaultComboBoxModelFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun KeyNameDefaultComboBoxModelFactory__s_getInstance_0() i64 {
+    KeyNameDefaultComboBoxModelFactory__clinit();
+    var l_defaultComboBoxModel: i64 = DefaultComboBoxModel__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_keyArray: i64 = KeySingletonFactory__s_getArray_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N66702: u1 = jtrue;
+        for {
+            if ((!jfirst_N66702)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N66702 = jfalse;
+            if ((!jt(jb((l_index < jr_alen(l_keyArray)))))) {
+                brk;
+            }
+            var l_keyAsString: i64 = AwtKeyEvent__s_getKeyText_1__hO(jr_aget(l_keyArray, l_index));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_addElement_1__hS(l_defaultComboBoxModel, l_keyAsString);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_defaultComboBoxModel;
+    ret 0;
+    ret 0;
+}
+

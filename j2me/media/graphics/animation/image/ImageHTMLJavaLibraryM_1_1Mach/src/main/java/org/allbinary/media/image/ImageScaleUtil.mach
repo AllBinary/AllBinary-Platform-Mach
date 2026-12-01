@@ -1,0 +1,154 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageScaleUtil extends Object
+var ImageScaleUtil__sinit: i64 = 0;
+var ImageScaleUtil__sv_instance: i64 = 0;
+fun ImageScaleUtil__sget_instance() i64 {
+    ImageScaleUtil__clinit();
+    ret ImageScaleUtil__sv_instance;
+    ret 0;
+}
+fun ImageScaleUtil__sset_instance(v: i64) i64 {
+    ImageScaleUtil__clinit();
+    ImageScaleUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ImageScaleUtil__clinit() i64 {
+    if ((ImageScaleUtil__sinit != 0)) {
+        ret 0;
+    }
+    ImageScaleUtil__sinit = 1;
+    Object__clinit();
+    ImageScaleUtil__sv_instance = ImageScaleUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun ImageScaleUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ImageScaleUtil__s_getInstance_0() i64 {
+    ImageScaleUtil__clinit();
+    ret ImageScaleUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ImageScaleUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageScaleUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ImageScaleUtil__new_0() i64 {
+    ImageScaleUtil__clinit();
+    var this: i64 = jnew(jcid_ImageScaleUtil, jsize_ImageScaleUtil);
+    ImageScaleUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ImageScaleUtil__m_createImage2_7__pOODDDDZ(this: i64, p_imageCache: i64, p_originalImage: i64, p_scaleNominatorX: i64, p_scaleDenominatorX: i64, p_scaleNominatorY: i64, p_scaleDenominatorY: i64, p_cached: i64) i64 {
+    var l_imageCache: i64 = p_imageCache;
+    var l_originalImage: i64 = p_originalImage;
+    var l_scaleNominatorX: i64 = p_scaleNominatorX;
+    var l_scaleDenominatorX: i64 = p_scaleDenominatorX;
+    var l_scaleNominatorY: i64 = p_scaleNominatorY;
+    var l_scaleDenominatorY: i64 = p_scaleDenominatorY;
+    var l_cached: i64 = p_cached;
+    ret jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
+    ret 0;
+    ret 0;
+}
+fun ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this: i64, p_imageCache: i64, p_originalImage: i64, p_scaleNominatorX: i64, p_scaleDenominatorX: i64, p_scaleNominatorY: i64, p_scaleDenominatorY: i64, p_cached: i64, p_mutable: i64) i64 {
+    var l_imageCache: i64 = p_imageCache;
+    var l_originalImage: i64 = p_originalImage;
+    var l_scaleNominatorX: i64 = p_scaleNominatorX;
+    var l_scaleDenominatorX: i64 = p_scaleDenominatorX;
+    var l_scaleNominatorY: i64 = p_scaleNominatorY;
+    var l_scaleDenominatorY: i64 = p_scaleDenominatorY;
+    var l_cached: i64 = p_cached;
+    var l_mutable: i64 = p_mutable;
+    var l_scaleX: i64 = jd2f(jd((jf(l_scaleNominatorX) / jf(l_scaleDenominatorX))));
+    var l_scaleY: i64 = jd2f(jd((jf(l_scaleNominatorY) / jf(l_scaleDenominatorY))));
+    ret jm_createImage_5__hOODDZ(this, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached);
+    ret 0;
+    ret 0;
+}
+fun ImageScaleUtil__m_createImage_5__pOODDZ(this: i64, p_imageCache: i64, p_originalImage: i64, p_scaleX: i64, p_scaleY: i64, p_cached: i64) i64 {
+    var l_imageCache: i64 = p_imageCache;
+    var l_originalImage: i64 = p_originalImage;
+    var l_scaleX: i64 = p_scaleX;
+    var l_scaleY: i64 = p_scaleY;
+    var l_cached: i64 = p_cached;
+    ret jm_createImageInternal_3__hODD(this, l_originalImage, l_scaleX, l_scaleY);
+    ret 0;
+    ret 0;
+}
+fun ImageScaleUtil__m_createImageInternal_3__pODD(this: i64, p_originalImage: i64, p_scaleX: i64, p_scaleY: i64) i64 {
+    var l_originalImage: i64 = p_originalImage;
+    var l_scaleX: i64 = p_scaleX;
+    var l_scaleY: i64 = p_scaleY;
+    var l_image: i64 = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getWidth_0(l_originalImage)))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getHeight_0(l_originalImage)))) * jf(l_scaleY)))))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_isMutable_0(l_image))) {
+        var l_originalPlayNImage: i64 = 0;
+        if (jt(jm_isMutable_0(l_originalImage))) {
+            var l_originalHTMLImage: i64 = l_originalImage;
+            l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        } or {
+            var l_originalHTMLImage: i64 = l_originalImage;
+            l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        var l_htmlImage: i64 = l_image;
+        var l_canvasImage: i64 = jm_getImage_0(l_htmlImage);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        var l_canvasSurface: i64 = jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_drawImage_9__hOIIIIIIII(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret l_image;
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_3893f7392ea9, "Not Mutable\0", 11)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret 0;
+    ret 0;
+}
+var jls_3893f7392ea9: i64 = 0;
+

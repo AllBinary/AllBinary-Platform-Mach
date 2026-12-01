@@ -1,0 +1,80 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.style
+# jclass StyleData extends Object
+# jfield StyleData NAME NAMEMAXLEN
+var StyleData__sinit: i64 = 0;
+var StyleData__sv_instance: i64 = 0;
+fun StyleData__sget_instance() i64 {
+    StyleData__clinit();
+    ret StyleData__sv_instance;
+    ret 0;
+}
+fun StyleData__sset_instance(v: i64) i64 {
+    StyleData__clinit();
+    StyleData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun StyleData__clinit() i64 {
+    if ((StyleData__sinit != 0)) {
+        ret 0;
+    }
+    StyleData__sinit = 1;
+    Object__clinit();
+    StyleData__sv_instance = StyleData__new_0();
+    ret 0;
+    ret 0;
+}
+fun StyleData__initFields(this: i64) i64 {
+    StyleData__uset_NAME(this, jr_literal(?jls_a35334a1d472, "STYLE_NAME\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StyleData__uset_NAMEMAXLEN(this, 255);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StyleData__s_getInstance_0() i64 {
+    StyleData__clinit();
+    ret StyleData__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun StyleData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StyleData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun StyleData__new_0() i64 {
+    StyleData__clinit();
+    var this: i64 = jnew(jcid_StyleData, jsize_StyleData);
+    StyleData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_a35334a1d472: i64 = 0;
+

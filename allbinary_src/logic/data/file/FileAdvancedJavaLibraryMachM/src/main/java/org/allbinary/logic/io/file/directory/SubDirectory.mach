@@ -1,0 +1,149 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file.directory
+# jclass SubDirectory extends Object
+# jfield SubDirectory directory
+var SubDirectory__sinit: i64 = 0;
+var SubDirectory__sv_instance: i64 = 0;
+fun SubDirectory__sget_instance() i64 {
+    SubDirectory__clinit();
+    ret SubDirectory__sv_instance;
+    ret 0;
+}
+fun SubDirectory__sset_instance(v: i64) i64 {
+    SubDirectory__clinit();
+    SubDirectory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun SubDirectory__clinit() i64 {
+    if ((SubDirectory__sinit != 0)) {
+        ret 0;
+    }
+    SubDirectory__sinit = 1;
+    Object__clinit();
+    SubDirectory__sv_instance = SubDirectory__new_0();
+    ret 0;
+    ret 0;
+}
+fun SubDirectory__initFields(this: i64) i64 {
+    SubDirectory__uset_directory(this, Directory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun SubDirectory__s_getInstance_0() i64 {
+    SubDirectory__clinit();
+    ret SubDirectory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun SubDirectory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    SubDirectory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun SubDirectory__new_0() i64 {
+    SubDirectory__clinit();
+    var this: i64 = jnew(jcid_SubDirectory, jsize_SubDirectory);
+    SubDirectory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SubDirectory__m_search_2__pOO(this: i64, p_fileFilter: i64, p_file: i64) i64 {
+    var l_fileFilter: i64 = p_fileFilter;
+    var l_file: i64 = p_file;
+    ret jm_search_3__hOOZ(SubDirectory__uget_directory(this), l_fileFilter, l_file, 1);
+    ret 0;
+    ret 0;
+}
+fun SubDirectory__m_search_1__pO(this: i64, p_file: i64) i64 {
+    var l_file: i64 = p_file;
+    ret jm_search_2__hOZ(SubDirectory__uget_directory(this), l_file, 1);
+    ret 0;
+    ret 0;
+}
+fun SubDirectory__m_search_2__pSO(this: i64, p_searchValue: i64, p_file: i64) i64 {
+    var l_searchValue: i64 = p_searchValue;
+    var l_file: i64 = p_file;
+    ret jm_search_3__hSOZ(SubDirectory__uget_directory(this), l_searchValue, l_file, 1);
+    ret 0;
+    ret 0;
+}
+fun SubDirectory__m_search_2__pIO(this: i64, p_level: i64, p_file: i64) i64 {
+    var l_level: i64 = p_level;
+    var l_file: i64 = p_file;
+    ret jm_search_3__hIOZ(SubDirectory__uget_directory(this), l_level, l_file, 1);
+    ret 0;
+    ret 0;
+}
+fun SubDirectory__s_toString_1__pO(p_files: i64) i64 {
+    SubDirectory__clinit();
+    var l_files: i64 = p_files;
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_NEW_LINE: i64 = jgetf_NEW_LINE(CommonSeps__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_size_0(l_files);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N68567: u1 = jtrue;
+        for {
+            if ((!jfirst_N68567)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N68567 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            var l_file: i64 = jm_get_1__hI(l_files, l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file));
+            if ((jexc != 0)) {
+                brk;
+            }
+            jm_append_1__hS(l_stringBuffer, l_NEW_LINE);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+

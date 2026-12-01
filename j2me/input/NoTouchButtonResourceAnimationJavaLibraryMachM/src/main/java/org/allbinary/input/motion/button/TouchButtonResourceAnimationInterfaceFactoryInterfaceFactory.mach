@@ -1,0 +1,104 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory extends BaseResourceAnimationInterfaceFactoryInterfaceFactory
+var TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit: i64 = 0;
+fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__clinit() i64 {
+    if ((TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit != 0)) {
+        ret 0;
+    }
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 1;
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__clinit();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__s_createFactory_0() i64 {
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__clinit();
+    ret TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__new_1(jr_literal(?jls_b0833d0abf86, "TouchButton Animations\0", 22));
+    ret 0;
+    ret 0;
+}
+fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__init_1(this: i64, p_name: i64) i64 {
+    var l_name: i64 = p_name;
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__init_4(this, l_name, jm_createHashtable_0(StdUtil__s_getInstance_0()), jm_createHashtable_0(StdUtil__s_getInstance_0()), jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__new_1(p_name: i64) i64 {
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__clinit();
+    var this: i64 = jnew(jcid_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory, jsize_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory);
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__init_1(this, p_name);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this: i64, p_level: i64) i64 {
+    var l_level: i64 = p_level;
+    jm_initImageCache_2__hUI(this, ImageCacheFactory__s_getInstance_0(), l_level);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this: i64, p_imageCache: i64, p_level: i64) i64 {
+    var l_imageCache: i64 = p_imageCache;
+    var l_level: i64 = p_level;
+    if (jt(jm_isInitialized_0(this))) {
+        ret 0;
+    }
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__hI(this, l_level);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI(this: i64, p_level: i64) i64 {
+    var l_level: i64 = p_level;
+    var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_TOUCH(l_resourceLoadingLevelFactory)))))) {
+        ret 1;
+    } or {
+        ret BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__hI(this, l_level);
+    }
+    ret 0;
+    ret 0;
+}
+fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isFeature_0(this: i64) i64 {
+    if (jt(jnot(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_b0833d0abf86: i64 = 0;
+

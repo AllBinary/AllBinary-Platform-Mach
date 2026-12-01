@@ -1,0 +1,82 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass BufferedLineReader extends Object
+# jfield BufferedLineReader tmpIn
+var BufferedLineReader__sinit: i64 = 0;
+fun BufferedLineReader__clinit() i64 {
+    if ((BufferedLineReader__sinit != 0)) {
+        ret 0;
+    }
+    BufferedLineReader__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun BufferedLineReader__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun BufferedLineReader__init_1(this: i64, p_file: i64) i64 {
+    var l_file: i64 = p_file;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BufferedLineReader__initFields(this);
+    BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_file))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BufferedLineReader__new_1(p_file: i64) i64 {
+    BufferedLineReader__clinit();
+    var this: i64 = jnew(jcid_BufferedLineReader, jsize_BufferedLineReader);
+    BufferedLineReader__init_1(this, p_file);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BufferedLineReader__m_readUpToLines_1__pL(this: i64, p_readAheadIndex: i64) i64 {
+    var l_readAheadIndex: i64 = p_readAheadIndex;
+    ret 0;
+    ret 0;
+}
+fun BufferedLineReader__m_readLine_0(this: i64) i64 {
+    ret jm_readLine_0(BufferedLineReader__uget_tmpIn(this));
+    ret 0;
+    ret 0;
+}
+fun BufferedLineReader__m_ready_0(this: i64) i64 {
+    ret jm_ready_0(BufferedLineReader__uget_tmpIn(this));
+    ret 0;
+    ret 0;
+}
+fun BufferedLineReader__m_getSize_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun BufferedLineReader__m_getCurrent_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,97 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.gui.swing.workers
+# jclass JListSwingWorker extends SwingWorker
+# jfield JListSwingWorker jList listModel
+var JListSwingWorker__sinit: i64 = 0;
+fun JListSwingWorker__clinit() i64 {
+    if ((JListSwingWorker__sinit != 0)) {
+        ret 0;
+    }
+    JListSwingWorker__sinit = 1;
+    SwingWorker__clinit();
+    ret 0;
+    ret 0;
+}
+fun JListSwingWorker__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun JListSwingWorker__init_2(this: i64, p_jList: i64, p_listModel: i64) i64 {
+    var l_jList: i64 = p_jList;
+    var l_listModel: i64 = p_listModel;
+    SwingWorker__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    JListSwingWorker__initFields(this);
+    jm_setJList_1__hO(this, l_jList);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setListModel_1__hO(this, l_listModel);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun JListSwingWorker__new_2(p_jList: i64, p_listModel: i64) i64 {
+    JListSwingWorker__clinit();
+    var this: i64 = jnew(jcid_JListSwingWorker, jsize_JListSwingWorker);
+    JListSwingWorker__init_2(this, p_jList, p_listModel);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun JListSwingWorker__m_doInBackground_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun JListSwingWorker__m_done_0(this: i64) i64 {
+    jm_setModel_1__hO(jm_getJList_0(this), jm_getListModel_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun JListSwingWorker__m_getJList_0(this: i64) i64 {
+    ret JListSwingWorker__uget_jList(this);
+    ret 0;
+    ret 0;
+}
+fun JListSwingWorker__m_setJList_1__pO(this: i64, p_jList: i64) i64 {
+    var l_jList: i64 = p_jList;
+    JListSwingWorker__uset_jList(this, l_jList);
+    ret 0;
+    ret 0;
+}
+fun JListSwingWorker__m_getListModel_0(this: i64) i64 {
+    ret JListSwingWorker__uget_listModel(this);
+    ret 0;
+    ret 0;
+}
+fun JListSwingWorker__m_setListModel_1__pO(this: i64, p_listModel: i64) i64 {
+    var l_listModel: i64 = p_listModel;
+    JListSwingWorker__uset_listModel(this, l_listModel);
+    ret 0;
+    ret 0;
+}
+

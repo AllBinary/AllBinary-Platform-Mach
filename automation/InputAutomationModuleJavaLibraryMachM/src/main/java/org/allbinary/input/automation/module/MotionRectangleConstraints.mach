@@ -1,0 +1,137 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module
+# jclass MotionRectangleConstraints extends Object implements MotionRectangleConstraintsInterface
+# jfield MotionRectangleConstraints minDimension maxDimension maxMotionRectangles minArea
+var MotionRectangleConstraints__sinit: i64 = 0;
+fun MotionRectangleConstraints__clinit() i64 {
+    if ((MotionRectangleConstraints__sinit != 0)) {
+        ret 0;
+    }
+    MotionRectangleConstraints__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun MotionRectangleConstraints__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MotionRectangleConstraints__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MotionRectangleConstraints__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun MotionRectangleConstraints__new_0() i64 {
+    MotionRectangleConstraints__clinit();
+    var this: i64 = jnew(jcid_MotionRectangleConstraints, jsize_MotionRectangleConstraints);
+    MotionRectangleConstraints__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MotionRectangleConstraints__m_getMinDimension_0(this: i64) i64 {
+    ret MotionRectangleConstraints__uget_minDimension(this);
+    ret 0;
+    ret 0;
+}
+fun MotionRectangleConstraints__m_getMaxDimension_0(this: i64) i64 {
+    ret MotionRectangleConstraints__uget_maxDimension(this);
+    ret 0;
+    ret 0;
+}
+fun MotionRectangleConstraints__m_isTooSmall_1__pO(this: i64, p_rectangle: i64) i64 {
+    var l_rectangle: i64 = p_rectangle;
+    if (jt(jb((jt(jb((jgetf_width(l_rectangle) < jgetf_width(jm_getMinDimension_0(this))))) || jt(jb((jgetf_height(l_rectangle) < jgetf_height(jm_getMinDimension_0(this))))))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MotionRectangleConstraints__m_isAreaTooSmall_1__pO(this: i64, p_rectangle: i64) i64 {
+    var l_rectangle: i64 = p_rectangle;
+    if (jt(jb((ji((jgetf_width(l_rectangle) * jgetf_height(l_rectangle))) < jm_getMinArea_0(this))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MotionRectangleConstraints__m_isTooBig_1__pO(this: i64, p_rectangle: i64) i64 {
+    var l_rectangle: i64 = p_rectangle;
+    if (jt(jb((jt(jb((jgetf_width(l_rectangle) > jgetf_width(jm_getMaxDimension_0(this))))) || jt(jb((jgetf_height(l_rectangle) > jgetf_height(jm_getMaxDimension_0(this))))))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MotionRectangleConstraints__m_isValid_3__pOOO(this: i64, p_frame: i64, p_bufferedImage: i64, p_rectangle: i64) i64 {
+    var l_frame: i64 = p_frame;
+    var l_bufferedImage: i64 = p_bufferedImage;
+    var l_rectangle: i64 = p_rectangle;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MotionRectangleConstraints__m_setMinDimension_1__pO(this: i64, p_minDimension: i64) i64 {
+    var l_minDimension: i64 = p_minDimension;
+    MotionRectangleConstraints__uset_minDimension(this, l_minDimension);
+    ret 0;
+    ret 0;
+}
+fun MotionRectangleConstraints__m_setMaxDimension_1__pO(this: i64, p_maxDimension: i64) i64 {
+    var l_maxDimension: i64 = p_maxDimension;
+    MotionRectangleConstraints__uset_maxDimension(this, l_maxDimension);
+    ret 0;
+    ret 0;
+}
+fun MotionRectangleConstraints__m_getMaxMotionRectangles_0(this: i64) i64 {
+    ret MotionRectangleConstraints__uget_maxMotionRectangles(this);
+    ret 0;
+    ret 0;
+}
+fun MotionRectangleConstraints__m_setMaxMotionRectangles_1__pI(this: i64, p_maxMotionRectangles: i64) i64 {
+    var l_maxMotionRectangles: i64 = p_maxMotionRectangles;
+    MotionRectangleConstraints__uset_maxMotionRectangles(this, l_maxMotionRectangles);
+    ret 0;
+    ret 0;
+}
+fun MotionRectangleConstraints__m_getMinArea_0(this: i64) i64 {
+    ret MotionRectangleConstraints__uget_minArea(this);
+    ret 0;
+    ret 0;
+}
+fun MotionRectangleConstraints__m_setMinArea_1__pI(this: i64, p_minArea: i64) i64 {
+    var l_minArea: i64 = p_minArea;
+    MotionRectangleConstraints__uset_minArea(this, l_minArea);
+    ret 0;
+    ret 0;
+}
+

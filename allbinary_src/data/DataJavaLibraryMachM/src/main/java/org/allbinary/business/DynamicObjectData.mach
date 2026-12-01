@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business
+# jclass DynamicObjectData extends Object
+var DynamicObjectData__sinit: i64 = 0;
+var DynamicObjectData__sv_NAME: i64 = 0;
+fun DynamicObjectData__sget_NAME() i64 {
+    DynamicObjectData__clinit();
+    ret DynamicObjectData__sv_NAME;
+    ret 0;
+}
+fun DynamicObjectData__sset_NAME(v: i64) i64 {
+    DynamicObjectData__clinit();
+    DynamicObjectData__sv_NAME = v;
+    ret v;
+    ret 0;
+}
+fun DynamicObjectData__clinit() i64 {
+    if ((DynamicObjectData__sinit != 0)) {
+        ret 0;
+    }
+    DynamicObjectData__sinit = 1;
+    Object__clinit();
+    DynamicObjectData__sv_NAME = jr_literal(?jls_e49024136084, "DYNAMICCOMPONENT_NAME\0", 21);
+    ret 0;
+    ret 0;
+}
+fun DynamicObjectData__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DynamicObjectData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DynamicObjectData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun DynamicObjectData__new_0() i64 {
+    DynamicObjectData__clinit();
+    var this: i64 = jnew(jcid_DynamicObjectData, jsize_DynamicObjectData);
+    DynamicObjectData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_e49024136084: i64 = 0;
+

@@ -1,0 +1,153 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage tags.admin.inventory
+# jclass DownloadItemTag extends StoreValidationTransformTag
+var DownloadItemTag__sinit: i64 = 0;
+fun DownloadItemTag__clinit() i64 {
+    if ((DownloadItemTag__sinit != 0)) {
+        ret 0;
+    }
+    DownloadItemTag__sinit = 1;
+    StoreValidationTransformTag__clinit();
+    ret 0;
+    ret 0;
+}
+fun DownloadItemTag__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DownloadItemTag__init_0(this: i64) i64 {
+    StoreValidationTransformTag__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    DownloadItemTag__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun DownloadItemTag__new_0() i64 {
+    DownloadItemTag__clinit();
+    var this: i64 = jnew(jcid_DownloadItemTag, jsize_DownloadItemTag);
+    DownloadItemTag__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DownloadItemTag__m_doStartTag_0(this: i64) i64 {
+    for {
+        if (jt(jb((jm_getCommand_0(this) != 0)))) {
+            if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0)))) {
+                jthrow(Exception__new_1(jr_concat(jr_literal(?jls_4e7be25845cb, "No Such View Command: \0", 22), jr_strOf(jm_getCommand_0(this)))));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(DownloadItemTag__uget_commonStrings(this))) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(?jls_f8683986934b, "Add Inventory Item Validation View\0", 34));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(?jls_00e0c217f52b, "views.admin.inventory.download.AddFileValidationView\0", 52));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(DownloadItemTag__uget_commonStrings(this))) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(?jls_c53ebd6b2177, "Delete Inventory Item Validation View\0", 37));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(?jls_c304fe62ac05, "views.admin.inventory.download.DeleteFileValidationView\0", 55));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(?jls_467ae9aaaebe, "Edit Inventory Item Validation View\0", 35));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(?jls_c6c7d9be5814, "views.admin.inventory.download.EditValidationView\0", 49));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_NEW()) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(?jls_100ffde8b415, "New Inventory Item Validation View\0", 34));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(?jls_1b16e5cd1efd, "views.admin.inventory.download.NewValidationView\0", 48));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(DownloadItemTag__uget_commonStrings(this))) == 0)))) {
+                jm_setName_1__hS(this, jr_literal(?jls_41e7dfc28917, "Update Inventory Item Validation View\0", 37));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(?jls_40ecf5cb71e0, "views.admin.inventory.download.UpdateFileValidationView\0", 55));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or {
+                jthrow(Exception__new_1(jr_concat(jr_literal(?jls_4e7be25845cb, "No Such View Command: \0", 22), jr_strOf(jm_getCommand_0(this)))));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            ret StoreValidationTransformTag__m_doStartTag_0(this);
+        }
+        jthrow(Exception__new_1(jr_literal(?jls_e319f5752e87, "Command Null\0", 12)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(DownloadItemTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret DownloadItemTag__uget_SKIP_BODY(this);
+    } or (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(DownloadItemTag__uget_pageContext(this), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret DownloadItemTag__uget_SKIP_BODY(this);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_4e7be25845cb: i64 = 0;
+var jls_f8683986934b: i64 = 0;
+var jls_00e0c217f52b: i64 = 0;
+var jls_c53ebd6b2177: i64 = 0;
+var jls_c304fe62ac05: i64 = 0;
+var jls_467ae9aaaebe: i64 = 0;
+var jls_c6c7d9be5814: i64 = 0;
+var jls_100ffde8b415: i64 = 0;
+var jls_1b16e5cd1efd: i64 = 0;
+var jls_41e7dfc28917: i64 = 0;
+var jls_40ecf5cb71e0: i64 = 0;
+var jls_e319f5752e87: i64 = 0;
+

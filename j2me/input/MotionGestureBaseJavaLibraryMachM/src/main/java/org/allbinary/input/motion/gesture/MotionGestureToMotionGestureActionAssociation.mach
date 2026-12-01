@@ -1,0 +1,110 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.gesture
+# jclass MotionGestureToMotionGestureActionAssociation extends Object
+# jfield MotionGestureToMotionGestureActionAssociation list motionGestureAction
+var MotionGestureToMotionGestureActionAssociation__sinit: i64 = 0;
+fun MotionGestureToMotionGestureActionAssociation__clinit() i64 {
+    if ((MotionGestureToMotionGestureActionAssociation__sinit != 0)) {
+        ret 0;
+    }
+    MotionGestureToMotionGestureActionAssociation__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun MotionGestureToMotionGestureActionAssociation__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MotionGestureToMotionGestureActionAssociation__init_2(this: i64, p_list: i64, p_commandAction: i64) i64 {
+    var l_list: i64 = p_list;
+    var l_commandAction: i64 = p_commandAction;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MotionGestureToMotionGestureActionAssociation__initFields(this);
+    MotionGestureToMotionGestureActionAssociation__uset_list(this, l_list);
+    MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this, l_commandAction);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureToMotionGestureActionAssociation__new_2(p_list: i64, p_commandAction: i64) i64 {
+    MotionGestureToMotionGestureActionAssociation__clinit();
+    var this: i64 = jnew(jcid_MotionGestureToMotionGestureActionAssociation, jsize_MotionGestureToMotionGestureActionAssociation);
+    MotionGestureToMotionGestureActionAssociation__init_2(this, p_list, p_commandAction);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0(this: i64) i64 {
+    ret MotionGestureToMotionGestureActionAssociation__uget_list(this);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(this: i64, p_list: i64) i64 {
+    var l_list: i64 = p_list;
+    MotionGestureToMotionGestureActionAssociation__uset_list(this, l_list);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0(this: i64) i64 {
+    ret MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction(this);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO(this: i64, p_commandAction: i64) i64 {
+    var l_commandAction: i64 = p_commandAction;
+    MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this, l_commandAction);
+    ret 0;
+    ret 0;
+}
+fun MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO(this: i64, p_aList: i64) i64 {
+    var l_aList: i64 = p_aList;
+    var l_size: i64 = jm_size_0(l_aList);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((jm_size_0(MotionGestureToMotionGestureActionAssociation__uget_list(this)) != l_size)))) {
+        ret 0;
+    }
+    {
+        var l_i: i64 = ji((l_size - 1));
+        var jfirst_N67100: u1 = jtrue;
+        for {
+            if ((!jfirst_N67100)) {
+                l_i = ji((l_i - 1));
+            }
+            jfirst_N67100 = jfalse;
+            if ((!jt(jb((l_i >= 0))))) {
+                brk;
+            }
+            if (jt(jb((jr_aget(jgetf_objectArray(l_aList), l_i) != jr_aget(jgetf_objectArray(MotionGestureToMotionGestureActionAssociation__uget_list(this)), l_i))))) {
+                ret 0;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 1;
+    ret 0;
+    ret 0;
+}
+

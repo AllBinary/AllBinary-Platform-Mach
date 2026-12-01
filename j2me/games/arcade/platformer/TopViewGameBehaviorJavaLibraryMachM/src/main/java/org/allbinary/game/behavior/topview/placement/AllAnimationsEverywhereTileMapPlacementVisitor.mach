@@ -1,0 +1,121 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.behavior.topview.placement
+# jclass AllAnimationsEverywhereTileMapPlacementVisitor extends TileMapPlacementVisitor
+var AllAnimationsEverywhereTileMapPlacementVisitor__sinit: i64 = 0;
+fun AllAnimationsEverywhereTileMapPlacementVisitor__clinit() i64 {
+    if ((AllAnimationsEverywhereTileMapPlacementVisitor__sinit != 0)) {
+        ret 0;
+    }
+    AllAnimationsEverywhereTileMapPlacementVisitor__sinit = 1;
+    TileMapPlacementVisitor__clinit();
+    ret 0;
+    ret 0;
+}
+fun AllAnimationsEverywhereTileMapPlacementVisitor__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AllAnimationsEverywhereTileMapPlacementVisitor__init_0(this: i64) i64 {
+    TileMapPlacementVisitor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AllAnimationsEverywhereTileMapPlacementVisitor__initFields(this);
+    ret 0;
+}
+fun AllAnimationsEverywhereTileMapPlacementVisitor__new_0() i64 {
+    AllAnimationsEverywhereTileMapPlacementVisitor__clinit();
+    var this: i64 = jnew(jcid_AllAnimationsEverywhereTileMapPlacementVisitor, jsize_AllAnimationsEverywhereTileMapPlacementVisitor);
+    AllAnimationsEverywhereTileMapPlacementVisitor__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(this: i64, p_lastMap: i64, p_mapData: i64) i64 {
+    var l_lastMap: i64 = p_lastMap;
+    var l_mapData: i64 = p_mapData;
+    var l_size: i64 = jr_alen(l_mapData);
+    var l_size2: i64 = ji((jr_alen(jr_aget(l_mapData, 0)) - 7));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N67621: u1 = jtrue;
+        for {
+            if ((!jfirst_N67621)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N67621 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            {
+                var l_index2: i64 = 0;
+                var jfirst_N67629: u1 = jtrue;
+                for {
+                    if ((!jfirst_N67629)) {
+                        l_index2 = ji((l_index2 + 7));
+                    }
+                    jfirst_N67629 = jfalse;
+                    if ((!jt(jb((l_index2 < l_size2))))) {
+                        brk;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), l_index2, 1);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 + 1)), 17);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 + 2)), 33);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 + 3)), 49);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 + 4)), 65);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 + 5)), 81);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 + 6)), 97);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

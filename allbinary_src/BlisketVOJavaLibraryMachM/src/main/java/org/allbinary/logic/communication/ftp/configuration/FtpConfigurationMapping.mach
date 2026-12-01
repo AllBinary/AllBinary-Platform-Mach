@@ -1,0 +1,109 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.ftp.configuration
+# jclass FtpConfigurationMapping extends Object implements TableMappingInterface
+# jfield FtpConfigurationMapping ftpConfigurationInterface
+var FtpConfigurationMapping__sinit: i64 = 0;
+fun FtpConfigurationMapping__clinit() i64 {
+    if ((FtpConfigurationMapping__sinit != 0)) {
+        ret 0;
+    }
+    FtpConfigurationMapping__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun FtpConfigurationMapping__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun FtpConfigurationMapping__init_1(this: i64, p_ftpConfigurationInterface: i64) i64 {
+    var l_ftpConfigurationInterface: i64 = p_ftpConfigurationInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    FtpConfigurationMapping__initFields(this);
+    FtpConfigurationMapping__uset_ftpConfigurationInterface(this, l_ftpConfigurationInterface);
+    ret 0;
+    ret 0;
+}
+fun FtpConfigurationMapping__new_1(p_ftpConfigurationInterface: i64) i64 {
+    FtpConfigurationMapping__clinit();
+    var this: i64 = jnew(jcid_FtpConfigurationMapping, jsize_FtpConfigurationMapping);
+    FtpConfigurationMapping__init_1(this, p_ftpConfigurationInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun FtpConfigurationMapping__m_toHashMap_0(this: i64) i64 {
+    var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, FtpConfigurationData__sget_SERVER(), jm_getServer_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, FtpConfigurationData__sget_USERNAME(), jm_getUserName_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, FtpConfigurationData__sget_PASSWORD(), jm_getPassword_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, FtpConfigurationData__sget_PATH(), jm_getPath_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_hashMap;
+    ret 0;
+    ret 0;
+}
+fun FtpConfigurationMapping__m_getKey_0(this: i64) i64 {
+    ret FtpConfigurationData__sget_NAME();
+    ret 0;
+    ret 0;
+}
+fun FtpConfigurationMapping__m_toVector_0(this: i64) i64 {
+    var l_vector: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_vector, jm_getServer_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_vector, jm_getUserName_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_vector, jm_getPassword_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_vector, jm_getPath_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_vector;
+    ret 0;
+    ret 0;
+}
+

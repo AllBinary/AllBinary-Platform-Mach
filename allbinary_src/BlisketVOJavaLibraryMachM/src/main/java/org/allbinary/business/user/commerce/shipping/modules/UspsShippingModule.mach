@@ -1,0 +1,78 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.shipping.modules
+# jclass UspsShippingModule extends Object implements ShippingInterface
+# jfield UspsShippingModule name description
+var UspsShippingModule__sinit: i64 = 0;
+fun UspsShippingModule__clinit() i64 {
+    if ((UspsShippingModule__sinit != 0)) {
+        ret 0;
+    }
+    UspsShippingModule__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun UspsShippingModule__initFields(this: i64) i64 {
+    UspsShippingModule__uset_name(this, jr_literal(?jls_ba76f478c598, "USPS\0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UspsShippingModule__uset_description(this, jr_literal(?jls_b7464160e59e, "Snail Mail\0", 10));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun UspsShippingModule__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    UspsShippingModule__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun UspsShippingModule__new_0() i64 {
+    UspsShippingModule__clinit();
+    var this: i64 = jnew(jcid_UspsShippingModule, jsize_UspsShippingModule);
+    UspsShippingModule__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun UspsShippingModule__m_getCost_1__pO(this: i64, p_order: i64) i64 {
+    var l_order: i64 = p_order;
+    ret Money__new_0();
+    ret 0;
+    ret 0;
+}
+fun UspsShippingModule__m_getDescription_0(this: i64) i64 {
+    ret UspsShippingModule__uget_description(this);
+    ret 0;
+    ret 0;
+}
+fun UspsShippingModule__m_getName_0(this: i64) i64 {
+    ret UspsShippingModule__uget_name(this);
+    ret 0;
+    ret 0;
+}
+var jls_ba76f478c598: i64 = 0;
+var jls_b7464160e59e: i64 = 0;
+

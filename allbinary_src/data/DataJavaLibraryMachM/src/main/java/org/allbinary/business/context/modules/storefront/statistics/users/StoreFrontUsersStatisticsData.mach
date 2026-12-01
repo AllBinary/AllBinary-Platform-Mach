@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.modules.storefront.statistics.users
+# jclass StoreFrontUsersStatisticsData extends Object
+# jfield StoreFrontUsersStatisticsData NAME NUMBEROFUSERS
+var StoreFrontUsersStatisticsData__sinit: i64 = 0;
+var StoreFrontUsersStatisticsData__sv_instance: i64 = 0;
+fun StoreFrontUsersStatisticsData__sget_instance() i64 {
+    StoreFrontUsersStatisticsData__clinit();
+    ret StoreFrontUsersStatisticsData__sv_instance;
+    ret 0;
+}
+fun StoreFrontUsersStatisticsData__sset_instance(v: i64) i64 {
+    StoreFrontUsersStatisticsData__clinit();
+    StoreFrontUsersStatisticsData__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun StoreFrontUsersStatisticsData__clinit() i64 {
+    if ((StoreFrontUsersStatisticsData__sinit != 0)) {
+        ret 0;
+    }
+    StoreFrontUsersStatisticsData__sinit = 1;
+    Object__clinit();
+    StoreFrontUsersStatisticsData__sv_instance = StoreFrontUsersStatisticsData__new_0();
+    ret 0;
+    ret 0;
+}
+fun StoreFrontUsersStatisticsData__initFields(this: i64) i64 {
+    StoreFrontUsersStatisticsData__uset_NAME(this, jr_literal(?jls_f8bad0fab489, "STOREFRONT_USERS_STATISTICS_NAME\0", 32));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontUsersStatisticsData__uset_NUMBEROFUSERS(this, jr_literal(?jls_51c1b2131471, "STOREFRONT_USERS_STATISTICS_NUMBER_OF_USERS\0", 43));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun StoreFrontUsersStatisticsData__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    StoreFrontUsersStatisticsData__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun StoreFrontUsersStatisticsData__new_0() i64 {
+    StoreFrontUsersStatisticsData__clinit();
+    var this: i64 = jnew(jcid_StoreFrontUsersStatisticsData, jsize_StoreFrontUsersStatisticsData);
+    StoreFrontUsersStatisticsData__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun StoreFrontUsersStatisticsData__s_getInstance_0() i64 {
+    StoreFrontUsersStatisticsData__clinit();
+    ret StoreFrontUsersStatisticsData__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_f8bad0fab489: i64 = 0;
+var jls_51c1b2131471: i64 = 0;
+

@@ -1,0 +1,196 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.template.customizer.includes.style.css
+# jclass GenericCssStyleValidation extends Validation implements DomNodeInterface
+# jfield GenericCssStyleValidation logUtil
+var GenericCssStyleValidation__sinit: i64 = 0;
+fun GenericCssStyleValidation__clinit() i64 {
+    if ((GenericCssStyleValidation__sinit != 0)) {
+        ret 0;
+    }
+    GenericCssStyleValidation__sinit = 1;
+    Validation__clinit();
+    ret 0;
+    ret 0;
+}
+fun GenericCssStyleValidation__initFields(this: i64) i64 {
+    GenericCssStyleValidation__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GenericCssStyleValidation__init_0(this: i64) i64 {
+    Validation__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GenericCssStyleValidation__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GenericCssStyleValidation__new_0() i64 {
+    GenericCssStyleValidation__clinit();
+    var this: i64 = jnew(jcid_GenericCssStyleValidation, jsize_GenericCssStyleValidation);
+    GenericCssStyleValidation__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GenericCssStyleValidation__init_1(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    Validation__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GenericCssStyleValidation__initFields(this);
+    var l_nodeList: i64 = jm_getElementsByTagName_1__hS(l_document, jgetf_NAME(StylesData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GenericCssStyleValidation__new_1(p_document: i64) i64 {
+    GenericCssStyleValidation__clinit();
+    var this: i64 = jnew(jcid_GenericCssStyleValidation, jsize_GenericCssStyleValidation);
+    GenericCssStyleValidation__init_1(this, p_document);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GenericCssStyleValidation__init_b_1(this: i64, p_hashMap: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    Validation__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GenericCssStyleValidation__initFields(this);
+    jm_getFormData_1__hO(this, l_hashMap);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GenericCssStyleValidation__new_b_1(p_hashMap: i64) i64 {
+    GenericCssStyleValidation__clinit();
+    var this: i64 = jnew(jcid_GenericCssStyleValidation, jsize_GenericCssStyleValidation);
+    GenericCssStyleValidation__init_b_1(this, p_hashMap);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GenericCssStyleValidation__m_getFormData_1__pO(this: i64, p_hashMap: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    ret 0;
+    ret 0;
+}
+fun GenericCssStyleValidation__m_isValid_0(this: i64) i64 {
+    for {
+        var l_isValid: i64 = 1;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(GenericCssStyleValidation__uget_logUtil(this), jgetf_START(GenericCssStyleValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(GenericCssStyleValidation__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(GenericCssStyleValidation__uget_logUtil(this), jr_concat(jr_literal(?jls_327d8a5b66d7, "End: \0", 5), jr_strOf(l_isValid)), this, jgetf_IS_VALID(GenericCssStyleValidation__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_isValid;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(GenericCssStyleValidation__uget_logUtil(this), jr_literal(?jls_2162a029ef52, "Failed to validate form\0", 23), this, jgetf_IS_VALID(GenericCssStyleValidation__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GenericCssStyleValidation__m_validationInfo_0(this: i64) i64 {
+    for {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret jm_toString_0(l_stringBuffer);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(GenericCssStyleValidation__uget_logUtil(this), jr_literal(?jls_294a13797aa9, "Failed to generate validation error info\0", 40), this, jr_literal(?jls_8f49f401fdce, "validationInfo()\0", 16), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret jr_literal(?jls_da95caae2a0d, "Error Validating Form\0", 21);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun GenericCssStyleValidation__m_toValidationInfoDoc_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun GenericCssStyleValidation__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun GenericCssStyleValidation__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(BodyData__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_node;
+    ret 0;
+    ret 0;
+}
+var jls_327d8a5b66d7: i64 = 0;
+var jls_2162a029ef52: i64 = 0;
+var jls_294a13797aa9: i64 = 0;
+var jls_8f49f401fdce: i64 = 0;
+var jls_da95caae2a0d: i64 = 0;
+

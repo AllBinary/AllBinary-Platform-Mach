@@ -1,0 +1,69 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.gui
+# jclass ImageIconUnique extends ImageIcon
+# jfield ImageIconUnique id
+var ImageIconUnique__sinit: i64 = 0;
+fun ImageIconUnique__clinit() i64 {
+    if ((ImageIconUnique__sinit != 0)) {
+        ret 0;
+    }
+    ImageIconUnique__sinit = 1;
+    ImageIcon__clinit();
+    ret 0;
+    ret 0;
+}
+fun ImageIconUnique__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ImageIconUnique__init_2(this: i64, p_bufferedImage: i64, p_index: i64) i64 {
+    var l_bufferedImage: i64 = p_bufferedImage;
+    var l_index: i64 = p_index;
+    ImageIcon__init_1(this, l_bufferedImage);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ImageIconUnique__initFields(this);
+    jm_setId_1__hI(this, l_index);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ImageIconUnique__new_2(p_bufferedImage: i64, p_index: i64) i64 {
+    ImageIconUnique__clinit();
+    var this: i64 = jnew(jcid_ImageIconUnique, jsize_ImageIconUnique);
+    ImageIconUnique__init_2(this, p_bufferedImage, p_index);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ImageIconUnique__m_getId_0(this: i64) i64 {
+    ret ImageIconUnique__uget_id(this);
+    ret 0;
+    ret 0;
+}
+fun ImageIconUnique__m_setId_1__pI(this: i64, p_id: i64) i64 {
+    var l_id: i64 = p_id;
+    ImageIconUnique__uset_id(this, l_id);
+    ret 0;
+    ret 0;
+}
+

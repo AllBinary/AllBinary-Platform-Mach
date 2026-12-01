@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.event
+# jclass GameFeatureEventHandler extends BasicEventHandler
+var GameFeatureEventHandler__sinit: i64 = 0;
+var GameFeatureEventHandler__sv_gameKeyEventHandler: i64 = 0;
+fun GameFeatureEventHandler__sget_gameKeyEventHandler() i64 {
+    GameFeatureEventHandler__clinit();
+    ret GameFeatureEventHandler__sv_gameKeyEventHandler;
+    ret 0;
+}
+fun GameFeatureEventHandler__sset_gameKeyEventHandler(v: i64) i64 {
+    GameFeatureEventHandler__clinit();
+    GameFeatureEventHandler__sv_gameKeyEventHandler = v;
+    ret v;
+    ret 0;
+}
+fun GameFeatureEventHandler__clinit() i64 {
+    if ((GameFeatureEventHandler__sinit != 0)) {
+        ret 0;
+    }
+    GameFeatureEventHandler__sinit = 1;
+    BasicEventHandler__clinit();
+    GameFeatureEventHandler__sv_gameKeyEventHandler = GameFeatureEventHandler__new_0();
+    ret 0;
+    ret 0;
+}
+fun GameFeatureEventHandler__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun GameFeatureEventHandler__init_0(this: i64) i64 {
+    BasicEventHandler__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    GameFeatureEventHandler__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun GameFeatureEventHandler__new_0() i64 {
+    GameFeatureEventHandler__clinit();
+    var this: i64 = jnew(jcid_GameFeatureEventHandler, jsize_GameFeatureEventHandler);
+    GameFeatureEventHandler__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun GameFeatureEventHandler__s_getInstance_0() i64 {
+    GameFeatureEventHandler__clinit();
+    ret GameFeatureEventHandler__sget_gameKeyEventHandler();
+    ret 0;
+    ret 0;
+}
+fun GameFeatureEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
+    var l_eventObject: i64 = p_eventObject;
+    var l_eventListenerInterface: i64 = p_eventListenerInterface;
+    var l_gameFeatureListenerInterface: i64 = (l_eventListenerInterface);
+    jm_onGameFeatureChange_1__hO(l_gameFeatureListenerInterface, l_eventObject);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

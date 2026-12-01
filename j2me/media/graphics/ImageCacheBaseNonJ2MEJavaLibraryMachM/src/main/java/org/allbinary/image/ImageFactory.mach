@@ -1,0 +1,100 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image
+# jclass ImageFactory extends Object
+var ImageFactory__sinit: i64 = 0;
+var ImageFactory__sv_instance: i64 = 0;
+fun ImageFactory__sget_instance() i64 {
+    ImageFactory__clinit();
+    ret ImageFactory__sv_instance;
+    ret 0;
+}
+fun ImageFactory__sset_instance(v: i64) i64 {
+    ImageFactory__clinit();
+    ImageFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun ImageFactory__clinit() i64 {
+    if ((ImageFactory__sinit != 0)) {
+        ret 0;
+    }
+    ImageFactory__sinit = 1;
+    Object__clinit();
+    ImageFactory__sv_instance = ImageFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun ImageFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ImageFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret ImageFactory__initFields(this);
+    ret 0;
+}
+fun ImageFactory__new_0() i64 {
+    ImageFactory__clinit();
+    var this: i64 = jnew(jcid_ImageFactory, jsize_ImageFactory);
+    ImageFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ImageFactory__s_getInstance_0() i64 {
+    ImageFactory__clinit();
+    ret ImageFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun ImageFactory__m_createImageUrl_1__pS(this: i64, p_url: i64) i64 {
+    var l_url: i64 = p_url;
+    ret Image__s_createImage_1(l_url);
+    ret 0;
+    ret 0;
+}
+fun ImageFactory__m_createImage_3__pSII(this: i64, p_caller: i64, p_width: i64, p_height: i64) i64 {
+    var l_caller: i64 = p_caller;
+    var l_width: i64 = p_width;
+    var l_height: i64 = p_height;
+    ret Image__s_createImageWH_2__hII(l_width, l_height);
+    ret 0;
+    ret 0;
+}
+fun ImageFactory__m_createImageFromInputStream_2__pOO(this: i64, p_key: i64, p_inputStream: i64) i64 {
+    var l_key: i64 = p_key;
+    var l_inputStream: i64 = p_inputStream;
+    var l_image: i64 = Image__s_createImageFromInputStream_1__hO(l_inputStream);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_image;
+    ret 0;
+    ret 0;
+}
+fun ImageFactory__m_createImageFromInputStream_1__pO(this: i64, p_inputStream: i64) i64 {
+    var l_inputStream: i64 = p_inputStream;
+    ret Image__s_createImageFromInputStream_1__hO(l_inputStream);
+    ret 0;
+    ret 0;
+}
+

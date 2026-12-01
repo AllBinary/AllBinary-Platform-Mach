@@ -1,0 +1,100 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.util
+# jclass EnumerationUtil extends Object
+var EnumerationUtil__sinit: i64 = 0;
+var EnumerationUtil__sv_instance: i64 = 0;
+fun EnumerationUtil__sget_instance() i64 {
+    EnumerationUtil__clinit();
+    ret EnumerationUtil__sv_instance;
+    ret 0;
+}
+fun EnumerationUtil__sset_instance(v: i64) i64 {
+    EnumerationUtil__clinit();
+    EnumerationUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun EnumerationUtil__clinit() i64 {
+    if ((EnumerationUtil__sinit != 0)) {
+        ret 0;
+    }
+    EnumerationUtil__sinit = 1;
+    Object__clinit();
+    EnumerationUtil__sv_instance = EnumerationUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun EnumerationUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun EnumerationUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret EnumerationUtil__initFields(this);
+    ret 0;
+}
+fun EnumerationUtil__new_0() i64 {
+    EnumerationUtil__clinit();
+    var this: i64 = jnew(jcid_EnumerationUtil, jsize_EnumerationUtil);
+    EnumerationUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun EnumerationUtil__s_getInstance_0() i64 {
+    EnumerationUtil__clinit();
+    ret EnumerationUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun EnumerationUtil__m_hasMoreElements_1__pO(this: i64, p_enumeration: i64) i64 {
+    var l_enumeration: i64 = p_enumeration;
+    ret jm_hasMoreElements_0(l_enumeration);
+    ret 0;
+    ret 0;
+}
+fun EnumerationUtil__m_nextElement_1__pO(this: i64, p_enumeration: i64) i64 {
+    var l_enumeration: i64 = p_enumeration;
+    ret jm_nextElement_0(l_enumeration);
+    ret 0;
+    ret 0;
+}
+fun EnumerationUtil__m_getAsArray_1__pO(this: i64, p_enumeration: i64) i64 {
+    var l_enumeration: i64 = p_enumeration;
+    var l_basicArrayList: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    for (jt(jm_hasMoreElements_1__hO(this, l_enumeration))) {
+        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this, l_enumeration));
+        if ((jexc != 0)) {
+            brk;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret jm_toArray_0(l_basicArrayList);
+    ret 0;
+    ret 0;
+}
+

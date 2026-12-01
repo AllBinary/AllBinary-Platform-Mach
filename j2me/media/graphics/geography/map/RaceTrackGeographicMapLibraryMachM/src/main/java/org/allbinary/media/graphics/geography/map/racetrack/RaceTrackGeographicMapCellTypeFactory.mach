@@ -1,0 +1,119 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.racetrack
+# jclass RaceTrackGeographicMapCellTypeFactory extends GeographicMapCellTypeFactory
+# jfield RaceTrackGeographicMapCellTypeFactory EMPTY_CELL_TYPE EASY_CELL_TYPE BOTTOM_LEFT_TURN_ROAD_CELL_TYPE BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE TOP_LEFT_TURN_ROAD_CELL_TYPE TOP_RIGHT_TURN_ROAD_CELL_TYPE HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE VERTICAL_STRAIGHT_ROAD_CELL_TYPE START_LINE_ROAD_CELL_TYPE DEFAULT_FINISH_LINE_ROAD_CELL_TYPE FINISH_LINE_ROAD_CELL_TYPE
+var RaceTrackGeographicMapCellTypeFactory__sinit: i64 = 0;
+var RaceTrackGeographicMapCellTypeFactory__sv_instanceC: i64 = 0;
+fun RaceTrackGeographicMapCellTypeFactory__sget_instanceC() i64 {
+    RaceTrackGeographicMapCellTypeFactory__clinit();
+    ret RaceTrackGeographicMapCellTypeFactory__sv_instanceC;
+    ret 0;
+}
+fun RaceTrackGeographicMapCellTypeFactory__sset_instanceC(v: i64) i64 {
+    RaceTrackGeographicMapCellTypeFactory__clinit();
+    RaceTrackGeographicMapCellTypeFactory__sv_instanceC = v;
+    ret v;
+    ret 0;
+}
+fun RaceTrackGeographicMapCellTypeFactory__clinit() i64 {
+    if ((RaceTrackGeographicMapCellTypeFactory__sinit != 0)) {
+        ret 0;
+    }
+    RaceTrackGeographicMapCellTypeFactory__sinit = 1;
+    GeographicMapCellTypeFactory__clinit();
+    RaceTrackGeographicMapCellTypeFactory__sv_instanceC = RaceTrackGeographicMapCellTypeFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun RaceTrackGeographicMapCellTypeFactory__initFields(this: i64) i64 {
+    RaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this, GeographicMapCellType__new_2(0, ((-1))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE(this, RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RaceTrackGeographicMapCellTypeFactory__uset_FINISH_LINE_ROAD_CELL_TYPE(this, GeographicMapCellType__sget_NULL_GEOGRAPHIC_MAP_CELL_TYPE());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RaceTrackGeographicMapCellTypeFactory__s_getInstance_0() i64 {
+    RaceTrackGeographicMapCellTypeFactory__clinit();
+    ret RaceTrackGeographicMapCellTypeFactory__sget_instanceC();
+    ret 0;
+    ret 0;
+}
+fun RaceTrackGeographicMapCellTypeFactory__init_0(this: i64) i64 {
+    GeographicMapCellTypeFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RaceTrackGeographicMapCellTypeFactory__initFields(this);
+    var l_raceTrackGeographicMapCellTypes: i64 = RaceTrackGeographicMapCellTypes__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RaceTrackGeographicMapCellTypeFactory__uset_BOTTOM_LEFT_TURN_ROAD_CELL_TYPE(this, jgetf_BOTTOM_LEFT_TURN_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes));
+    RaceTrackGeographicMapCellTypeFactory__uset_BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE(this, jgetf_BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes));
+    RaceTrackGeographicMapCellTypeFactory__uset_TOP_LEFT_TURN_ROAD_CELL_TYPE(this, jgetf_TOP_LEFT_TURN_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes));
+    RaceTrackGeographicMapCellTypeFactory__uset_TOP_RIGHT_TURN_ROAD_CELL_TYPE(this, jgetf_TOP_RIGHT_TURN_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes));
+    RaceTrackGeographicMapCellTypeFactory__uset_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE(this, jgetf_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes));
+    RaceTrackGeographicMapCellTypeFactory__uset_VERTICAL_STRAIGHT_ROAD_CELL_TYPE(this, jgetf_VERTICAL_STRAIGHT_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes));
+    RaceTrackGeographicMapCellTypeFactory__uset_START_LINE_ROAD_CELL_TYPE(this, jgetf_START_LINE_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes));
+    RaceTrackGeographicMapCellTypeFactory__uset_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(this, jgetf_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypes));
+    ret 0;
+    ret 0;
+}
+fun RaceTrackGeographicMapCellTypeFactory__new_0() i64 {
+    RaceTrackGeographicMapCellTypeFactory__clinit();
+    var this: i64 = jnew(jcid_RaceTrackGeographicMapCellTypeFactory, jsize_RaceTrackGeographicMapCellTypeFactory);
+    RaceTrackGeographicMapCellTypeFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun RaceTrackGeographicMapCellTypeFactory__m_getStartType_0(this: i64) i64 {
+    ret jm_getType_0(RaceTrackGeographicMapCellTypeFactory__uget_START_LINE_ROAD_CELL_TYPE(this));
+    ret 0;
+    ret 0;
+}
+fun RaceTrackGeographicMapCellTypeFactory__m_getEndType_0(this: i64) i64 {
+    ret jm_getType_0(RaceTrackGeographicMapCellTypeFactory__uget_FINISH_LINE_ROAD_CELL_TYPE(this));
+    ret 0;
+    ret 0;
+}
+fun RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0(this: i64) i64 {
+    ret jm_getType_0(RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this));
+    ret 0;
+    ret 0;
+}
+fun RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO(this: i64, p_cellType: i64) i64 {
+    var l_cellType: i64 = p_cellType;
+    if (jt(jb((jt(jb((l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this)))) && jt(jb((l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE(this)))))))) {
+        ret 1;
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+

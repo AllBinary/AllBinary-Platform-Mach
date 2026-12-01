@@ -1,0 +1,125 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.rts.technology
+# jclass RepairTechnology extends Object implements RTSInterface
+# jfield RepairTechnology level maxLevel
+var RepairTechnology__sinit: i64 = 0;
+fun RepairTechnology__clinit() i64 {
+    if ((RepairTechnology__sinit != 0)) {
+        ret 0;
+    }
+    RepairTechnology__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun RepairTechnology__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun RepairTechnology__init_1(this: i64, p_maxLevel: i64) i64 {
+    var l_maxLevel: i64 = p_maxLevel;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RepairTechnology__initFields(this);
+    RepairTechnology__uset_maxLevel(this, l_maxLevel);
+    ret 0;
+    ret 0;
+}
+fun RepairTechnology__new_1(p_maxLevel: i64) i64 {
+    RepairTechnology__clinit();
+    var this: i64 = jnew(jcid_RepairTechnology, jsize_RepairTechnology);
+    RepairTechnology__init_1(this, p_maxLevel);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun RepairTechnology__m_isCompleted_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun RepairTechnology__m_getPercentComplete_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun RepairTechnology__m_getLevel_0(this: i64) i64 {
+    ret RepairTechnology__uget_level(this);
+    ret 0;
+    ret 0;
+}
+fun RepairTechnology__m_getMaxLevel_0(this: i64) i64 {
+    ret RepairTechnology__uget_maxLevel(this);
+    ret 0;
+    ret 0;
+}
+fun RepairTechnology__m_getCost_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun RepairTechnology__m_downgrade_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun RepairTechnology__m_getDowngradeCost_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun RepairTechnology__m_isDowngradeable_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun RepairTechnology__m_getUpgradeCost_0(this: i64) i64 {
+    ret ji(((ji((jm_getLevel_0(this) * jm_getLevel_0(this)))) * 1000));
+    ret 0;
+    ret 0;
+}
+fun RepairTechnology__m_isUpgradeable_0(this: i64) i64 {
+    if (jt(jb((jm_getLevel_0(this) < jm_getMaxLevel_0(this))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RepairTechnology__m_upgrade_0(this: i64) i64 {
+    RepairTechnology__uset_level(this, ji((RepairTechnology__uget_level(this) + 1)));
+    var l_unitTechnologySingletonFactory: i64 = UnitTechnologySingletonFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setRepair_1__hI(l_unitTechnologySingletonFactory, ji((jm_getRepair_0(l_unitTechnologySingletonFactory) + (ji((jm_getLevel_0(this) * 10))))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RepairTechnology__m_isSelfUpgradeable_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+

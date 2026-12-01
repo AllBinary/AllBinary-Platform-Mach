@@ -1,0 +1,132 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.osgi.service
+# jclass OSGIServiceUtil extends Object
+# jfield OSGIServiceUtil logUtil
+var OSGIServiceUtil__sinit: i64 = 0;
+var OSGIServiceUtil__sv_instance: i64 = 0;
+fun OSGIServiceUtil__sget_instance() i64 {
+    OSGIServiceUtil__clinit();
+    ret OSGIServiceUtil__sv_instance;
+    ret 0;
+}
+fun OSGIServiceUtil__sset_instance(v: i64) i64 {
+    OSGIServiceUtil__clinit();
+    OSGIServiceUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun OSGIServiceUtil__clinit() i64 {
+    if ((OSGIServiceUtil__sinit != 0)) {
+        ret 0;
+    }
+    OSGIServiceUtil__sinit = 1;
+    Object__clinit();
+    OSGIServiceUtil__sv_instance = OSGIServiceUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun OSGIServiceUtil__initFields(this: i64) i64 {
+    OSGIServiceUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun OSGIServiceUtil__s_getInstance_0() i64 {
+    OSGIServiceUtil__clinit();
+    ret OSGIServiceUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun OSGIServiceUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    OSGIServiceUtil__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun OSGIServiceUtil__new_0() i64 {
+    OSGIServiceUtil__clinit();
+    var this: i64 = jnew(jcid_OSGIServiceUtil, jsize_OSGIServiceUtil);
+    OSGIServiceUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun OSGIServiceUtil__m_getServicesObjectVector_2__pOA(this: i64, p_bundleContext: i64, p_serviceReferences: i64) i64 {
+    var l_bundleContext: i64 = p_bundleContext;
+    var l_serviceReferences: i64 = p_serviceReferences;
+    var l_vector: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_serviceReferences != 0)))) {
+        var l_size: i64 = jr_alen(l_serviceReferences);
+        jm_putF_3__hSOS(OSGIServiceUtil__uget_logUtil(this), jr_concat(jr_literal(?jls_70b17e057b8d, "Service References: \0", 20), jr_strOfLong(l_size)), this, jr_literal(?jls_ea94202b163a, "getServicesObjectVector\0", 23));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N68816: u1 = jtrue;
+            for {
+                if ((!jfirst_N68816)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N68816 = jfalse;
+                if ((!jt(jb((l_index < l_size))))) {
+                    brk;
+                }
+                var l_serviceReference: i64 = jr_aget(l_serviceReferences, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((l_serviceReference != 0)))) {
+                    var l_osgiServiceInterface: i64 = jm_getService_1__hO(l_bundleContext, l_serviceReference);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    if (jt(jb((l_osgiServiceInterface == 0)))) {
+                        jthrow(Exception__new_1(jr_literal(?jls_e13bb09c068a, "No Service For Reference\0", 24)));
+                        if ((jexc != 0)) {
+                            brk;
+                        }
+                    }
+                    jm_add_1__hO(l_vector, l_osgiServiceInterface);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret l_vector;
+    ret 0;
+    ret 0;
+}
+var jls_70b17e057b8d: i64 = 0;
+var jls_ea94202b163a: i64 = 0;
+var jls_e13bb09c068a: i64 = 0;
+

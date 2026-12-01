@@ -1,0 +1,119 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass AbFileInputStream extends InputStream
+# jfield AbFileInputStream fileInputStream
+var AbFileInputStream__sinit: i64 = 0;
+fun AbFileInputStream__clinit() i64 {
+    if ((AbFileInputStream__sinit != 0)) {
+        ret 0;
+    }
+    AbFileInputStream__sinit = 1;
+    InputStream__clinit();
+    ret 0;
+    ret 0;
+}
+fun AbFileInputStream__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AbFileInputStream__init_1(this: i64, p_fileInputStream: i64) i64 {
+    var l_fileInputStream: i64 = p_fileInputStream;
+    InputStream__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    AbFileInputStream__initFields(this);
+    AbFileInputStream__uset_fileInputStream(this, l_fileInputStream);
+    ret 0;
+    ret 0;
+}
+fun AbFileInputStream__new_1(p_fileInputStream: i64) i64 {
+    AbFileInputStream__clinit();
+    var this: i64 = jnew(jcid_AbFileInputStream, jsize_AbFileInputStream);
+    AbFileInputStream__init_1(this, p_fileInputStream);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AbFileInputStream__m_mark_1__pI(this: i64, p_readlimit: i64) i64 {
+    var l_readlimit: i64 = p_readlimit;
+    jm_mark_1__hI(AbFileInputStream__uget_fileInputStream(this), l_readlimit);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbFileInputStream__m_markSupported_0(this: i64) i64 {
+    ret jm_markSupported_0(AbFileInputStream__uget_fileInputStream(this));
+    ret 0;
+    ret 0;
+}
+fun AbFileInputStream__m_reset_0(this: i64) i64 {
+    jm_reset_0(AbFileInputStream__uget_fileInputStream(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbFileInputStream__m_available_0(this: i64) i64 {
+    ret jm_available_0(AbFileInputStream__uget_fileInputStream(this));
+    ret 0;
+    ret 0;
+}
+fun AbFileInputStream__m_close_0(this: i64) i64 {
+    jm_close_0(AbFileInputStream__uget_fileInputStream(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AbFileInputStream__m_getChannel_0(this: i64) i64 {
+    ret jm_getChannel_0(AbFileInputStream__uget_fileInputStream(this));
+    ret 0;
+    ret 0;
+}
+fun AbFileInputStream__m_read_0(this: i64) i64 {
+    ret jm_read_0(AbFileInputStream__uget_fileInputStream(this));
+    ret 0;
+    ret 0;
+}
+fun AbFileInputStream__m_read_1__pA(this: i64, p_b: i64) i64 {
+    var l_b: i64 = p_b;
+    ret jm_read_1__hA(AbFileInputStream__uget_fileInputStream(this), l_b);
+    ret 0;
+    ret 0;
+}
+fun AbFileInputStream__m_read_3__pAII(this: i64, p_buffer: i64, p_offset: i64, p_count: i64) i64 {
+    var l_buffer: i64 = p_buffer;
+    var l_offset: i64 = p_offset;
+    var l_count: i64 = p_count;
+    ret jm_read_3__hAII(AbFileInputStream__uget_fileInputStream(this), l_buffer, l_offset, l_count);
+    ret 0;
+    ret 0;
+}
+fun AbFileInputStream__m_skip_1__pL(this: i64, p_n: i64) i64 {
+    var l_n: i64 = p_n;
+    ret jm_skip_1__hL(AbFileInputStream__uget_fileInputStream(this), l_n);
+    ret 0;
+    ret 0;
+}
+

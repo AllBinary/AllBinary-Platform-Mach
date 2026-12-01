@@ -1,0 +1,123 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass FileWrapperUtil extends Object
+var FileWrapperUtil__sinit: i64 = 0;
+fun FileWrapperUtil__clinit() i64 {
+    if ((FileWrapperUtil__sinit != 0)) {
+        ret 0;
+    }
+    FileWrapperUtil__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun FileWrapperUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun FileWrapperUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret FileWrapperUtil__initFields(this);
+    ret 0;
+}
+fun FileWrapperUtil__new_0() i64 {
+    FileWrapperUtil__clinit();
+    var this: i64 = jnew(jcid_FileWrapperUtil, jsize_FileWrapperUtil);
+    FileWrapperUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun FileWrapperUtil__s_wrapFiles_1__pA(p_files: i64) i64 {
+    FileWrapperUtil__clinit();
+    var l_files: i64 = p_files;
+    for {
+        var l_abFileArray: i64 = jr_newArray(jr_alen(l_files));
+        if ((jexc != 0)) {
+            brk;
+        }
+        {
+            var l_index: i64 = ji((jr_alen(l_files) - 1));
+            var jfirst_N67319: u1 = jtrue;
+            for {
+                if ((!jfirst_N67319)) {
+                    l_index = ji((l_index - 1));
+                }
+                jfirst_N67319 = jfalse;
+                if ((!jt(jb((l_index >= 0))))) {
+                    brk;
+                }
+                jr_aset(l_abFileArray, l_index, AbFile__new_1(jr_aget(l_files, l_index)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret l_abFileArray;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        PreLogUtil__s_putSE_4__hSSSU(jr_literal(?jls_8e95c24c2f92, "Exception Wrapping Files\0", 24), jr_literal(?jls_6b6325ee02ae, "FileWrapperUtil\0", 15), jr_literal(?jls_5ba09ce4d70d, "wrapFiles\0", 9), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret jr_newArray(0);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun FileWrapperUtil__s_wrapFile_1__pO(p_file: i64) i64 {
+    FileWrapperUtil__clinit();
+    var l_file: i64 = p_file;
+    for {
+        ret AbFile__new_1(l_file);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        PreLogUtil__s_putSE_4__hSSSU(jr_literal(?jls_6a9963b9ce62, "Exception Wrapping File\0", 23), jr_literal(?jls_6b6325ee02ae, "FileWrapperUtil\0", 15), jr_literal(?jls_52d95d02445c, "wrapFile\0", 8), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret AbFile__sget_NULL_FILE();
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_8e95c24c2f92: i64 = 0;
+var jls_6b6325ee02ae: i64 = 0;
+var jls_5ba09ce4d70d: i64 = 0;
+var jls_6a9963b9ce62: i64 = 0;
+var jls_52d95d02445c: i64 = 0;
+

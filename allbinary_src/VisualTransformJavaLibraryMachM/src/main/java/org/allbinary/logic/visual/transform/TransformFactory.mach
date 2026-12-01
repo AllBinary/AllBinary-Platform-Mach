@@ -1,0 +1,274 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform
+# jclass TransformFactory extends Object
+# jfield TransformFactory logUtil commonStrings
+var TransformFactory__sinit: i64 = 0;
+var TransformFactory__sv_instance: i64 = 0;
+fun TransformFactory__sget_instance() i64 {
+    TransformFactory__clinit();
+    ret TransformFactory__sv_instance;
+    ret 0;
+}
+fun TransformFactory__sset_instance(v: i64) i64 {
+    TransformFactory__clinit();
+    TransformFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TransformFactory__clinit() i64 {
+    if ((TransformFactory__sinit != 0)) {
+        ret 0;
+    }
+    TransformFactory__sinit = 1;
+    Object__clinit();
+    TransformFactory__sv_instance = TransformFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun TransformFactory__initFields(this: i64) i64 {
+    TransformFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformFactory__s_getInstance_0() i64 {
+    TransformFactory__clinit();
+    ret TransformFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TransformFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TransformFactory__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TransformFactory__new_0() i64 {
+    TransformFactory__clinit();
+    var this: i64 = jnew(jcid_TransformFactory, jsize_TransformFactory);
+    TransformFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TransformFactory__m_getInstance_3__pOSO(this: i64, p_abeClientInformation: i64, p_viewName: i64, p_ownerTransformInfoInterface: i64) i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_viewName: i64 = p_viewName;
+    var l_ownerTransformInfoInterface: i64 = p_ownerTransformInfoInterface;
+    for {
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_literal(?jls_39c96eff1c5c, "Creating Transform: \0", 20), l_viewName), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        var l_ownerTransformInfoHttpInterface: i64 = l_ownerTransformInfoInterface;
+        var l_transformInfoEntity: i64 = TransformInfoEntityBuilder__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_transformInfoInterface: i64 = jm_get_3__hSUU(l_transformInfoEntity, l_viewName, jm_getPropertiesHashMap_0(l_ownerTransformInfoHttpInterface), jm_getPageContext_0(l_ownerTransformInfoHttpInterface));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((l_transformInfoInterface == 0)))) {
+            jthrow(Exception__new_1(jr_concat(jr_literal(?jls_c2f67adbf13e, "No Such View In DB: \0", 20), l_viewName)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        jm_setChild_0(l_transformInfoInterface);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_anyType: i64 = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_literal(?jls_6a217800f396, "Created Transform: \0", 19), l_viewName), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_anyType;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(TransformFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformFactory__m_getInstance_3__pOOO(this: i64, p_abeClientInformation: i64, p_propertiesHashMap: i64, p_pageContext: i64) i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_propertiesHashMap: i64 = p_propertiesHashMap;
+    var l_pageContext: i64 = p_pageContext;
+    for {
+        var l_transformInfoData: i64 = TransformInfoData__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_literal(?jls_39c96eff1c5c, "Creating Transform: \0", 20), jr_strOf(jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)))), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        var l_transformInfoEntity: i64 = TransformInfoEntityBuilder__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_transformInfoInterface: i64 = jm_get_3__hOOO(l_transformInfoEntity, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)), l_propertiesHashMap, l_pageContext);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((l_transformInfoInterface != 0)))) {
+            jm_override_1__hO(l_transformInfoInterface, l_propertiesHashMap);
+            if ((jexc != 0)) {
+                brk;
+            }
+        } or {
+            l_transformInfoInterface = TransformInfoHttpFactory__s_getInstance_2__hOO(l_propertiesHashMap, l_pageContext);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        var l_anyType: i64 = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_literal(?jls_6a217800f396, "Created Transform: \0", 19), jr_strOf(jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)))), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_anyType;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            var l_stringBuffer: i64 = StringMaker__new_0();
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_31c94b7f58b6, "Failed To Get Instance: \0", 24));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1(l_stringBuffer, jr_strOf(jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(TransformInfoData__s_getInstance_0()))));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(?jls_959e82186c37, "->TransformFactory\0", 18));
+            if ((jexc != 0)) {
+                ret 0;
+            }
+            jm_put_4__hSOSU(TransformFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TransformFactory__m_getInstance_2__pOO(this: i64, p_abeClientInformation: i64, p_transformInfoInterface: i64) i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    for {
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_literal(?jls_39c96eff1c5c, "Creating Transform: \0", 20), jm_getName_0(l_transformInfoInterface)), this, jr_literal(?jls_49b72f8a5b94, "getInstance(TransformInfoInterface)\0", 35));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        var l_anyType: i64 = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_literal(?jls_6a217800f396, "Created Transform: \0", 19), jm_getName_0(l_transformInfoInterface)), this, jr_literal(?jls_49b72f8a5b94, "getInstance(TransformInfoInterface)\0", 35));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_anyType;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(TransformFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformFactory__uget_commonStrings(this)), this, jr_literal(?jls_49b72f8a5b94, "getInstance(TransformInfoInterface)\0", 35), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_39c96eff1c5c: i64 = 0;
+var jls_c2f67adbf13e: i64 = 0;
+var jls_6a217800f396: i64 = 0;
+var jls_31c94b7f58b6: i64 = 0;
+var jls_959e82186c37: i64 = 0;
+var jls_49b72f8a5b94: i64 = 0;
+

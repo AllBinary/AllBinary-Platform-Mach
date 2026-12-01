@@ -1,0 +1,139 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# * 
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass AndroidImageUtil extends Object
+var AndroidImageUtil__sinit: i64 = 0;
+var AndroidImageUtil__sv_instance: i64 = 0;
+fun AndroidImageUtil__sget_instance() i64 {
+    AndroidImageUtil__clinit();
+    ret AndroidImageUtil__sv_instance;
+    ret 0;
+}
+fun AndroidImageUtil__sset_instance(v: i64) i64 {
+    AndroidImageUtil__clinit();
+    AndroidImageUtil__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AndroidImageUtil__clinit() i64 {
+    if ((AndroidImageUtil__sinit != 0)) {
+        ret 0;
+    }
+    AndroidImageUtil__sinit = 1;
+    Object__clinit();
+    AndroidImageUtil__sv_instance = AndroidImageUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun AndroidImageUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AndroidImageUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AndroidImageUtil__initFields(this);
+    ret 0;
+}
+fun AndroidImageUtil__new_0() i64 {
+    AndroidImageUtil__clinit();
+    var this: i64 = jnew(jcid_AndroidImageUtil, jsize_AndroidImageUtil);
+    AndroidImageUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AndroidImageUtil__s_getInstance_0() i64 {
+    AndroidImageUtil__clinit();
+    ret AndroidImageUtil__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun AndroidImageUtil__m_paintBitmap_3__pOOO(this: i64, p_bitmap: i64, p_originalBitmap: i64, p_paint: i64) i64 {
+    var l_bitmap: i64 = p_bitmap;
+    var l_originalBitmap: i64 = p_originalBitmap;
+    var l_paint: i64 = p_paint;
+    jm_eraseColor_1__hU(l_bitmap, Color__sget_TRANSPARENT());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_canvas: i64 = Canvas__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setBitmap_1__hO(l_canvas, l_bitmap);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_drawBitmap_4__hODDO(l_canvas, l_originalBitmap, jd(0.0), jd(0.0), l_paint);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AndroidImageUtil__m_paint_3__pOOO(this: i64, p_image: i64, p_originalImage: i64, p_paint: i64) i64 {
+    var l_image: i64 = p_image;
+    var l_originalImage: i64 = p_originalImage;
+    var l_paint: i64 = p_paint;
+    var l_androidImage: i64 = l_image;
+    jm_eraseColor_1__hU(jm_getBitmap_0(l_androidImage), Color__sget_TRANSPARENT());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_canvas: i64 = jm_getCanvas_0(l_androidImage);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_originalAndroidImage: i64 = l_originalImage;
+    jm_drawBitmap_4__hUDDO(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0), jd(0.0), l_paint);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun AndroidImageUtil__m_rotate_4__pOOOO(this: i64, p_image: i64, p_originalImage: i64, p_matrix: i64, p_paint: i64) i64 {
+    var l_image: i64 = p_image;
+    var l_originalImage: i64 = p_originalImage;
+    var l_matrix: i64 = p_matrix;
+    var l_paint: i64 = p_paint;
+    var l_androidImage: i64 = l_image;
+    jm_eraseColor_1__hU(jm_getBitmap_0(l_androidImage), Color__sget_TRANSPARENT());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_canvas: i64 = jm_getCanvas_0(l_androidImage);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_concat_1__hO(l_canvas, l_matrix);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_originalAndroidImage: i64 = l_originalImage;
+    jm_drawBitmap_4__hUDDO(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0), jd(0.0), l_paint);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tree.dom
+# jclass DomNodeListHelper extends Object
+var DomNodeListHelper__sinit: i64 = 0;
+fun DomNodeListHelper__clinit() i64 {
+    if ((DomNodeListHelper__sinit != 0)) {
+        ret 0;
+    }
+    DomNodeListHelper__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun DomNodeListHelper__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DomNodeListHelper__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret DomNodeListHelper__initFields(this);
+    ret 0;
+}
+fun DomNodeListHelper__new_0() i64 {
+    DomNodeListHelper__clinit();
+    var this: i64 = jnew(jcid_DomNodeListHelper, jsize_DomNodeListHelper);
+    DomNodeListHelper__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DomNodeListHelper__s_getVector_1__pO(p_nodeList: i64) i64 {
+    DomNodeListHelper__clinit();
+    var l_nodeList: i64 = p_nodeList;
+    var l_vector: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    var l_size: i64 = jm_getLength_0(l_nodeList);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    {
+        var l_index: i64 = 0;
+        var jfirst_N67539: u1 = jtrue;
+        for {
+            if ((!jfirst_N67539)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N67539 = jfalse;
+            if ((!jt(jb((l_index < l_size))))) {
+                brk;
+            }
+            jm_add_1__hS(l_vector, DomNodeHelper__s_getTextNodeValue_1__hU(jm_item_1__hI(l_nodeList, l_index)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_vector;
+    ret 0;
+    ret 0;
+}
+

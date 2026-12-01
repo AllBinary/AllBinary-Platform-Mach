@@ -1,0 +1,192 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.category.properties.root
+# jclass RootCategoryPropertiesAbstract extends Object implements RootCategoryPropertiesInterface
+# jfield RootCategoryPropertiesAbstract category fileName
+var RootCategoryPropertiesAbstract__sinit: i64 = 0;
+fun RootCategoryPropertiesAbstract__clinit() i64 {
+    if ((RootCategoryPropertiesAbstract__sinit != 0)) {
+        ret 0;
+    }
+    RootCategoryPropertiesAbstract__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__initFields(this: i64) i64 {
+    RootCategoryPropertiesAbstract__uset_category(this, jgetf_ROOTCATEGORY(CategoryData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RootCategoryPropertiesAbstract__uset_fileName(this, jr_concat(jr_concat(RootCategoryPropertiesAbstract__uget_category(this), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0())));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    RootCategoryPropertiesAbstract__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__new_0() i64 {
+    RootCategoryPropertiesAbstract__clinit();
+    var this: i64 = jnew(jcid_RootCategoryPropertiesAbstract, jsize_RootCategoryPropertiesAbstract);
+    RootCategoryPropertiesAbstract__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_getKey_0(this: i64) i64 {
+    ret jm_getValue_0(this);
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_getValue_0(this: i64) i64 {
+    ret RootCategoryPropertiesAbstract__uget_category(this);
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_setValue_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    jthrow(Exception__new_1(jr_literal(?jls_86c19b4ed62a, "No Value Allowed\0", 16)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_setRootFilePath_1__pS(this: i64, p_value: i64) i64 {
+    var l_value: i64 = p_value;
+    jthrow(Exception__new_1(jr_literal(?jls_86c19b4ed62a, "No Value Allowed\0", 16)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_getRootFilePath_0(this: i64) i64 {
+    jthrow(Exception__new_1(jr_literal(?jls_86c19b4ed62a, "No Value Allowed\0", 16)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_isRealRoot_0(this: i64) i64 {
+    jthrow(Exception__new_1(jr_literal(?jls_d9ccc17553a3, "No A Real Root\0", 14)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_isRoot_0(this: i64) i64 {
+    jthrow(Exception__new_1(jr_literal(?jls_f26addde7e3a, "Root but not implemented\0", 24)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO(this: i64, p_categoryHierarchyInterface: i64) i64 {
+    var l_categoryHierarchyInterface: i64 = p_categoryHierarchyInterface;
+    jthrow(Exception__new_1(jr_literal(?jls_1a2f4b00620e, "Not Root\0", 8)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_getPath_1__pO(this: i64, p_categoryHierarchyInterface: i64) i64 {
+    var l_categoryHierarchyInterface: i64 = p_categoryHierarchyInterface;
+    ret AbPath__s_createAbPath_0();
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_getFileName_0(this: i64) i64 {
+    ret RootCategoryPropertiesAbstract__uget_fileName(this);
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_isValid_0(this: i64) i64 {
+    ret 1;
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_toHashMap_0(this: i64) i64 {
+    var l_categoryHashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_categoryHashMap, jgetf_NAME(CategoryData__s_getInstance_0()), RootCategoryPropertiesAbstract__uget_category(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_categoryHashMap;
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_toVector_0(this: i64) i64 {
+    var l_categoryVector: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hS(l_categoryVector, RootCategoryPropertiesAbstract__uget_category(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_categoryVector;
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_toValidationInfoDoc_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun RootCategoryPropertiesAbstract__m_validationInfo_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+var jls_86c19b4ed62a: i64 = 0;
+var jls_d9ccc17553a3: i64 = 0;
+var jls_f26addde7e3a: i64 = 0;
+var jls_1a2f4b00620e: i64 = 0;
+

@@ -1,0 +1,203 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass WorkFlowRequestHelper extends ModifyTable
+# jfield WorkFlowRequestHelper logUtil abeClientInformation workFlowInterface
+var WorkFlowRequestHelper__sinit: i64 = 0;
+fun WorkFlowRequestHelper__clinit() i64 {
+    if ((WorkFlowRequestHelper__sinit != 0)) {
+        ret 0;
+    }
+    WorkFlowRequestHelper__sinit = 1;
+    ModifyTable__clinit();
+    ret 0;
+    ret 0;
+}
+fun WorkFlowRequestHelper__initFields(this: i64) i64 {
+    WorkFlowRequestHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    WorkFlowRequestHelper__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun WorkFlowRequestHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) i64 {
+    var l_hashMap: i64 = p_hashMap;
+    var l_pageContext: i64 = p_pageContext;
+    ModifyTable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    WorkFlowRequestHelper__initFields(this);
+    WorkFlowRequestHelper__uset_workFlowInterface(this, jm_getInstance_3__hOOO(NewWorkFlowFactory__s_getInstance_0(), WorkFlowRequestHelper__uget_abeClientInformation(this), l_hashMap, l_pageContext));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun WorkFlowRequestHelper__new_2(p_hashMap: i64, p_pageContext: i64) i64 {
+    WorkFlowRequestHelper__clinit();
+    var this: i64 = jnew(jcid_WorkFlowRequestHelper, jsize_WorkFlowRequestHelper);
+    WorkFlowRequestHelper__init_2(this, p_hashMap, p_pageContext);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun WorkFlowRequestHelper__m_delete_0(this: i64) i64 {
+    for {
+        var l_stringUtil: i64 = StringUtil__s_getInstance_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_delete_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), jm_getName_0(WorkFlowRequestHelper__uget_workFlowInterface(this)), jgetf_EMPTY_STRING(l_stringUtil));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_success: i64 = jr_concat(jr_concat(jr_concat(jr_concat(jr_literal(?jls_1376f53abbfe, "Successfully Removed the workflow with \0", 39), jgetf_NAME(WorkFlowData__s_getInstance_0())), jr_literal(?jls_254266398cfd, "= \0", 2)), jm_getName_0(WorkFlowRequestHelper__uget_workFlowInterface(this))), jr_literal(?jls_70720f004139, " from \0", 6));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(WorkFlowRequestHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_3b9fd71c209e, "delete()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        for {
+            var l_error: i64 = jr_concat(jr_concat(jr_concat(jr_concat(jr_literal(?jls_5de2f58d877c, "Failed to remove workflow with \0", 31), jgetf_NAME(WorkFlowData__s_getInstance_0())), jr_literal(?jls_254266398cfd, "= \0", 2)), jm_getName_0(WorkFlowRequestHelper__uget_workFlowInterface(this))), jr_literal(?jls_70720f004139, " from \0", 6));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+                jm_put_4__hSOSU(WorkFlowRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowRequestHelper__uget_commonStrings(this)), this, jr_literal(?jls_3b9fd71c209e, "delete()\0", 8), l_e);
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            jthrow(Exception__new_1(l_e));
+            if ((jexc != 0)) {
+                brk;
+            }
+            brk;
+        }
+        if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+            var l_e2: i64 = jexc;
+            jexc = 0;
+            var l_error: i64 = jr_literal(?jls_dc54a6c1d161, "Failed to get data from workflowinterface to set error string\0", 61);
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+                jm_put_4__hSOSU(WorkFlowRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowRequestHelper__uget_commonStrings(this)), this, jr_literal(?jls_3b9fd71c209e, "delete()\0", 8), l_e2);
+                if ((jexc != 0)) {
+                    ret 0;
+                }
+            }
+            ret l_error;
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun WorkFlowRequestHelper__m_insert_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jr_literal(?jls_88f282a1c975, "New User Successfully added to the Users Table\0", 46);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(WorkFlowRequestHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_b38c1c91a1a5, "add()\0", 5));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_d34fc1af8b73, "Failed to add User\0", 18);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(WorkFlowRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowRequestHelper__uget_commonStrings(this)), this, jr_literal(?jls_b38c1c91a1a5, "add()\0", 5), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun WorkFlowRequestHelper__m_update_0(this: i64) i64 {
+    for {
+        var l_success: i64 = jr_literal(?jls_9aaed65f393d, "Updated WorkFlow Successfully\0", 29);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(WorkFlowRequestHelper__uget_logUtil(this), l_success, this, jr_literal(?jls_9d7e32d7d148, "update()\0", 8));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        ret l_success;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_error: i64 = jr_literal(?jls_6c6f7cacf0a2, "Failed to update WorkFlow\0", 25);
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(WorkFlowRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowRequestHelper__uget_commonStrings(this)), this, jr_literal(?jls_9d7e32d7d148, "update()\0", 8), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret l_error;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_1376f53abbfe: i64 = 0;
+var jls_254266398cfd: i64 = 0;
+var jls_70720f004139: i64 = 0;
+var jls_3b9fd71c209e: i64 = 0;
+var jls_5de2f58d877c: i64 = 0;
+var jls_dc54a6c1d161: i64 = 0;
+var jls_88f282a1c975: i64 = 0;
+var jls_b38c1c91a1a5: i64 = 0;
+var jls_d34fc1af8b73: i64 = 0;
+var jls_9aaed65f393d: i64 = 0;
+var jls_9d7e32d7d148: i64 = 0;
+var jls_6c6f7cacf0a2: i64 = 0;
+

@@ -1,0 +1,503 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2003 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass MultipassWaypointPathRunnable extends WaypointPathRunnableBase
+# jfield MultipassWaypointPathRunnable logUtil basicArrayListUtil multipassState done list pathFindingInfo FIRST_RUNNABLE SECOND_RUNNABLE END_RUNNABLE ALREADY_ENDED_RUNNABLE currentPassRunnable
+var MultipassWaypointPathRunnable__sinit: i64 = 0;
+fun MultipassWaypointPathRunnable__clinit() i64 {
+    if ((MultipassWaypointPathRunnable__sinit != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__sinit = 1;
+    WaypointPathRunnableBase__clinit();
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__initFields(this: i64) i64 {
+    MultipassWaypointPathRunnable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__uset_multipassState(this, MultipassState__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__uset_done(this, 0);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__uset_list(this, jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__uset_FIRST_RUNNABLE(this, FirstRunnable__new_2(this, this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__uset_SECOND_RUNNABLE(this, SecondRunnable__new_2(this, this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__uset_END_RUNNABLE(this, EndRunnable__new_2(this, this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__uset_ALREADY_ENDED_RUNNABLE(this, MultipassWaypointPathRunnable_1__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__uset_currentPassRunnable(this, MultipassWaypointPathRunnable__uget_FIRST_RUNNABLE(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__init_0(this: i64) i64 {
+    WaypointPathRunnableBase__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__new_0() i64 {
+    MultipassWaypointPathRunnable__clinit();
+    var this: i64 = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
+    MultipassWaypointPathRunnable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__m_setRunning_1__pZ(this: i64, p_isRunning: i64) i64 {
+    var l_isRunning: i64 = p_isRunning;
+    MultipassWaypointPathRunnable__uset_runningP(this, l_isRunning);
+    if (jt(MultipassWaypointPathRunnable__uget_runningP(this))) {
+        jm_reset_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        MultipassWaypointPathRunnable__uset_done(this, 0);
+    }
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__m_run_0(this: i64) i64 {
+    var l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    for {
+        jm_run_0(MultipassWaypointPathRunnable__uget_currentPassRunnable(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_setRunning_1__hZ(this, 0);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__m_reset2_0(this: i64) i64 {
+    jsetf_step(MultipassWaypointPathRunnable__uget_multipassState(this), 0);
+    jsetf_iteration(MultipassWaypointPathRunnable__uget_multipassState(this), 0);
+    jsetf_iteration2(MultipassWaypointPathRunnable__uget_multipassState(this), 0);
+    MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__m_finish_0(this: i64) i64 {
+    jm_reset2_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__uset_currentPassRunnable(this, MultipassWaypointPathRunnable__uget_ALREADY_ENDED_RUNNABLE(this));
+    MultipassWaypointPathRunnable__uset_done(this, 1);
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__m_isDone_0(this: i64) i64 {
+    ret MultipassWaypointPathRunnable__uget_done(this);
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__m_reset_0(this: i64) i64 {
+    jm_reset2_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__uset_currentPassRunnable(this, MultipassWaypointPathRunnable__uget_FIRST_RUNNABLE(this));
+    MultipassWaypointPathRunnable__uset_done(this, 0);
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__m_processFirstRunnable_0(this: i64) i64 {
+    for {
+        jm_start_1__hU(jm_getWaypointRunnableLogHelper_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this)), MultipassWaypointPathRunnable__uget_pathFindingLayer(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_reset2_0(this);
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_geographicMapCellPosition: i64 = jm_getCurrentGeographicMapCellPosition_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((l_geographicMapCellPosition == 0)))) {
+            jthrow(Exception__new_1(jr_literal(?jls_f4dd44e947da, "Should never be running here\0", 28)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_localPathFindingInfo: i64 = MultipassWaypointPathRunnable__uget_pathFindingInfo(this);
+        MultipassWaypointPathRunnable__uset_list(this, jm_getPathsList_3__hOOO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition, l_localPathFindingInfo, MultipassWaypointPathRunnable__uget_multipassState(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((MultipassWaypointPathRunnable__uget_list(this) != jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this)))))) {
+            jm_run_0(MultipassWaypointPathRunnable__uget_END_RUNNABLE(this));
+            if ((jexc != 0)) {
+                brk;
+            }
+        } or {
+            MultipassWaypointPathRunnable__uset_currentPassRunnable(this, MultipassWaypointPathRunnable__uget_SECOND_RUNNABLE(this));
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_setRunning_1__hZ(this, 0);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_finish_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__m_processSecondRunnable_0(this: i64) i64 {
+    for {
+        var l_geographicMapCellPosition: i64 = jm_getCurrentGeographicMapCellPosition_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        var l_localPathFindingInfo: i64 = MultipassWaypointPathRunnable__uget_pathFindingInfo(this);
+        MultipassWaypointPathRunnable__uset_list(this, jm_getPathsList_3__hOOO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition, l_localPathFindingInfo, MultipassWaypointPathRunnable__uget_multipassState(this)));
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((MultipassWaypointPathRunnable__uget_list(this) != jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this)))))) {
+            jm_run_0(MultipassWaypointPathRunnable__uget_END_RUNNABLE(this));
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_setRunning_1__hZ(this, 0);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_finish_0(this);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__m_processEndRunnable_0(this: i64) i64 {
+    for {
+        var l_waypointBehavior: i64 = jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_setWaypointPathsList_1__hO(l_waypointBehavior, MultipassWaypointPathRunnable__uget_list(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        jm_end_1__hU(jm_getWaypointRunnableLogHelper_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this)), MultipassWaypointPathRunnable__uget_pathFindingLayer(this));
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_put_4__hSOSU(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        jm_setRunning_1__hZ(this, 0);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_finish_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+# jclass FirstRunnable extends WaypointPathRunnableBase
+# jfield FirstRunnable jouter multipassWaypointPathRunnable
+# jouter FirstRunnable MultipassWaypointPathRunnable
+var FirstRunnable__sinit: i64 = 0;
+fun FirstRunnable__clinit() i64 {
+    if ((FirstRunnable__sinit != 0)) {
+        ret 0;
+    }
+    FirstRunnable__sinit = 1;
+    WaypointPathRunnableBase__clinit();
+    ret 0;
+    ret 0;
+}
+fun FirstRunnable__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__init_1(this: i64, p_multipassWaypointPathRunnable: i64) i64 {
+    var l_multipassWaypointPathRunnable: i64 = p_multipassWaypointPathRunnable;
+    WaypointPathRunnableBase__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__initFields(this);
+    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable: i64) i64 {
+    MultipassWaypointPathRunnable__clinit();
+    var this: i64 = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
+    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__m_run_0(this: i64) i64 {
+    jm_processFirstRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+# jclass SecondRunnable extends WaypointPathRunnableBase
+# jfield SecondRunnable jouter multipassWaypointPathRunnable
+# jouter SecondRunnable MultipassWaypointPathRunnable
+var SecondRunnable__sinit: i64 = 0;
+fun SecondRunnable__clinit() i64 {
+    if ((SecondRunnable__sinit != 0)) {
+        ret 0;
+    }
+    SecondRunnable__sinit = 1;
+    WaypointPathRunnableBase__clinit();
+    ret 0;
+    ret 0;
+}
+fun SecondRunnable__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__init_1(this: i64, p_multipassWaypointPathRunnable: i64) i64 {
+    var l_multipassWaypointPathRunnable: i64 = p_multipassWaypointPathRunnable;
+    WaypointPathRunnableBase__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__initFields(this);
+    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable: i64) i64 {
+    MultipassWaypointPathRunnable__clinit();
+    var this: i64 = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
+    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__m_run_0(this: i64) i64 {
+    jm_processSecondRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+# jclass EndRunnable extends WaypointPathRunnableBase
+# jfield EndRunnable jouter multipassWaypointPathRunnable
+# jouter EndRunnable MultipassWaypointPathRunnable
+var EndRunnable__sinit: i64 = 0;
+fun EndRunnable__clinit() i64 {
+    if ((EndRunnable__sinit != 0)) {
+        ret 0;
+    }
+    EndRunnable__sinit = 1;
+    WaypointPathRunnableBase__clinit();
+    ret 0;
+    ret 0;
+}
+fun EndRunnable__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__init_1(this: i64, p_multipassWaypointPathRunnable: i64) i64 {
+    var l_multipassWaypointPathRunnable: i64 = p_multipassWaypointPathRunnable;
+    WaypointPathRunnableBase__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable__initFields(this);
+    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable: i64) i64 {
+    MultipassWaypointPathRunnable__clinit();
+    var this: i64 = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
+    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable__m_run_0(this: i64) i64 {
+    jm_processEndRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+# jclass MultipassWaypointPathRunnable_1 extends ARunnable
+# jfield MultipassWaypointPathRunnable_1 jouter
+# jouter MultipassWaypointPathRunnable_1 MultipassWaypointPathRunnable
+fun MultipassWaypointPathRunnable_1__clinit() i64 {
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable_1__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable_1__new_1(p_jouter: i64) i64 {
+    var this: i64 = jnew(jcid_MultipassWaypointPathRunnable_1, jsize_MultipassWaypointPathRunnable_1);
+    MultipassWaypointPathRunnable_1__uset_jouter(this, p_jouter);
+    ARunnable__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    MultipassWaypointPathRunnable_1__initFields(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun MultipassWaypointPathRunnable_1__m_run_0(this: i64) i64 {
+    jthrow(RuntimeException__new_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+var jls_f4dd44e947da: i64 = 0;
+

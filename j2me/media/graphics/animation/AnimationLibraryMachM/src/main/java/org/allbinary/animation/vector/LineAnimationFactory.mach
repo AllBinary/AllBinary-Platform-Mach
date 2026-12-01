@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.vector
+# jclass LineAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
+# jfield LineAnimationFactory basicColor
+var LineAnimationFactory__sinit: i64 = 0;
+fun LineAnimationFactory__clinit() i64 {
+    if ((LineAnimationFactory__sinit != 0)) {
+        ret 0;
+    }
+    LineAnimationFactory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun LineAnimationFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun LineAnimationFactory__init_1(this: i64, p_basicColor: i64) i64 {
+    var l_basicColor: i64 = p_basicColor;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    LineAnimationFactory__initFields(this);
+    LineAnimationFactory__uset_basicColor(this, l_basicColor);
+    ret 0;
+    ret 0;
+}
+fun LineAnimationFactory__new_1(p_basicColor: i64) i64 {
+    LineAnimationFactory__clinit();
+    var this: i64 = jnew(jcid_LineAnimationFactory, jsize_LineAnimationFactory);
+    LineAnimationFactory__init_1(this, p_basicColor);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun LineAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) i64 {
+    var l_instanceId: i64 = p_instanceId;
+    ret LineAnimation__new_1(LineAnimationFactory__uget_basicColor(this));
+    ret 0;
+    ret 0;
+}
+fun LineAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) i64 {
+    var l_scaleProperties: i64 = p_scaleProperties;
+    ret 0;
+    ret 0;
+}
+

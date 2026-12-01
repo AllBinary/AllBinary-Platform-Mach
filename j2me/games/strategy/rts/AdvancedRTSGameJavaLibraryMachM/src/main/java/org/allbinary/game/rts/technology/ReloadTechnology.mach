@@ -1,0 +1,125 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.rts.technology
+# jclass ReloadTechnology extends Object implements RTSInterface
+# jfield ReloadTechnology level maxLevel
+var ReloadTechnology__sinit: i64 = 0;
+fun ReloadTechnology__clinit() i64 {
+    if ((ReloadTechnology__sinit != 0)) {
+        ret 0;
+    }
+    ReloadTechnology__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun ReloadTechnology__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ReloadTechnology__init_1(this: i64, p_maxLevel: i64) i64 {
+    var l_maxLevel: i64 = p_maxLevel;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ReloadTechnology__initFields(this);
+    ReloadTechnology__uset_maxLevel(this, l_maxLevel);
+    ret 0;
+    ret 0;
+}
+fun ReloadTechnology__new_1(p_maxLevel: i64) i64 {
+    ReloadTechnology__clinit();
+    var this: i64 = jnew(jcid_ReloadTechnology, jsize_ReloadTechnology);
+    ReloadTechnology__init_1(this, p_maxLevel);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ReloadTechnology__m_isCompleted_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun ReloadTechnology__m_getPercentComplete_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun ReloadTechnology__m_getLevel_0(this: i64) i64 {
+    ret ReloadTechnology__uget_level(this);
+    ret 0;
+    ret 0;
+}
+fun ReloadTechnology__m_getMaxLevel_0(this: i64) i64 {
+    ret ReloadTechnology__uget_maxLevel(this);
+    ret 0;
+    ret 0;
+}
+fun ReloadTechnology__m_getCost_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun ReloadTechnology__m_downgrade_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun ReloadTechnology__m_getDowngradeCost_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun ReloadTechnology__m_isDowngradeable_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun ReloadTechnology__m_getUpgradeCost_0(this: i64) i64 {
+    ret ji(((ji((jm_getLevel_0(this) * jm_getLevel_0(this)))) * 1000));
+    ret 0;
+    ret 0;
+}
+fun ReloadTechnology__m_isUpgradeable_0(this: i64) i64 {
+    if (jt(jb((jm_getLevel_0(this) < jm_getMaxLevel_0(this))))) {
+        ret 1;
+    } or {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ReloadTechnology__m_upgrade_0(this: i64) i64 {
+    ReloadTechnology__uset_level(this, ji((ReloadTechnology__uget_level(this) + 1)));
+    var l_unitTechnologySingletonFactory: i64 = UnitTechnologySingletonFactory__s_getInstance_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_setReload_1__hI(l_unitTechnologySingletonFactory, ji((jm_getReload_0(l_unitTechnologySingletonFactory) + (ji((jm_getLevel_0(this) * 10))))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ReloadTechnology__m_isSelfUpgradeable_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+

@@ -1,0 +1,241 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition
+# jclass TimeIntervalActionScriptCondition extends BasicProfileActionScriptCondition implements TimeIntervalActionScriptConditionInterface
+# jfield TimeIntervalActionScriptCondition logUtil timeIntervalActionScriptConditionJPanel timeHelper
+var TimeIntervalActionScriptCondition__sinit: i64 = 0;
+var TimeIntervalActionScriptCondition__sv_NAME: i64 = 0;
+fun TimeIntervalActionScriptCondition__sget_NAME() i64 {
+    TimeIntervalActionScriptCondition__clinit();
+    ret TimeIntervalActionScriptCondition__sv_NAME;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__sset_NAME(v: i64) i64 {
+    TimeIntervalActionScriptCondition__clinit();
+    TimeIntervalActionScriptCondition__sv_NAME = v;
+    ret v;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__clinit() i64 {
+    if ((TimeIntervalActionScriptCondition__sinit != 0)) {
+        ret 0;
+    }
+    TimeIntervalActionScriptCondition__sinit = 1;
+    BasicProfileActionScriptCondition__clinit();
+    TimeIntervalActionScriptCondition__sv_NAME = jr_literal(?jls_e94b978e3fe4, "Time Interval\0", 13);
+    ret 0;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__initFields(this: i64) i64 {
+    TimeIntervalActionScriptCondition__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__init_1(this: i64, p_node: i64) i64 {
+    var l_node: i64 = p_node;
+    BasicProfileActionScriptCondition__init_2(this, TimeIntervalActionScriptCondition__sget_NAME(), l_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TimeIntervalActionScriptCondition__initFields(this);
+    var l_actionNode: i64 = DomSearchHelper__s_getNode_2__hSU(TimeIntervalActionScriptConditionData__sget_NAME(), jm_getChildNodes_0(l_node));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jb((l_actionNode != 0)))) {
+        var l_nodeList: i64 = jm_getChildNodes_0(l_actionNode);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        {
+            var l_index: i64 = 0;
+            var jfirst_N70347: u1 = jtrue;
+            for {
+                if ((!jfirst_N70347)) {
+                    l_index = ji((l_index + 1));
+                }
+                jfirst_N70347 = jfalse;
+                if ((!jt(jb((l_index < jm_getLength_0(l_nodeList)))))) {
+                    brk;
+                }
+                var l_childNode: i64 = jm_item_1__hI(l_nodeList, l_index);
+                if ((jexc != 0)) {
+                    brk;
+                }
+                if (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), TimeIntervalActionScriptConditionData__sget_TIME()) == 0)))) {
+                    var l_interval: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                    jm_setTimeDelayHelper_1__hO(this, TimeDelayHelper__new_1(Integer__s_valueOfString_1(l_interval)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                } or {
+                    jthrow(Exception__new_1(jr_literal(?jls_ca8767151c6d, "Time Interval Action Script Condition Unknown Node\0", 50)));
+                    if ((jexc != 0)) {
+                        brk;
+                    }
+                }
+            }
+        }
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        jthrow(Exception__new_1(jr_literal(?jls_61f59523d777, "Time Interval Action Script Condition Node Null\0", 47)));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    jm_init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__new_1(p_node: i64) i64 {
+    TimeIntervalActionScriptCondition__clinit();
+    var this: i64 = jnew(jcid_TimeIntervalActionScriptCondition, jsize_TimeIntervalActionScriptCondition);
+    TimeIntervalActionScriptCondition__init_1(this, p_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__init_0(this: i64) i64 {
+    BasicProfileActionScriptCondition__init_1(this, TimeIntervalActionScriptCondition__sget_NAME());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TimeIntervalActionScriptCondition__initFields(this);
+    jm_setTimeDelayHelper_1__hO(this, TimeDelayHelper__new_1(0));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__new_0() i64 {
+    TimeIntervalActionScriptCondition__clinit();
+    var this: i64 = jnew(jcid_TimeIntervalActionScriptCondition, jsize_TimeIntervalActionScriptCondition);
+    TimeIntervalActionScriptCondition__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__m_init_0(this: i64) i64 {
+    TimeIntervalActionScriptCondition__uset_timeIntervalActionScriptConditionJPanel(this, TimeIntervalActionScriptConditionJPanel__new_1(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__m_showDialog_0(this: i64) i64 {
+    jm_setVisible_1__hZ(jm_getTimeIntervalActionJDialog_0(TimeIntervalActionScriptCondition__uget_timeIntervalActionScriptConditionJPanel(this)), 1);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__m_toHashMap_0(this: i64) i64 {
+    var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSS(l_hashMap, TimeIntervalActionScriptConditionData__sget_TIME(), jr_strOfLong(jgetf_delay(TimeIntervalActionScriptCondition__uget_timeHelper(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_putF_3__hSOS(TimeIntervalActionScriptCondition__uget_logUtil(this), jr_concat(jr_literal(?jls_dcccef5222f4, "HashMap: \0", 9), jm_toString_0(l_hashMap)), this, jr_literal(?jls_9728e68fdea2, "toHashMap()\0", 11));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_hashMap;
+    ret 0;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    var l_node: i64 = BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this, l_document);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, TimeIntervalActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_node;
+    ret 0;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__m_log_0(this: i64) i64 {
+    jm_putF_3__hSOS(TimeIntervalActionScriptCondition__uget_logUtil(this), jr_concat(jr_literal(?jls_e3f9c1e7eee0, "Time Interval: \0", 15), jr_strOfLong(jgetf_delay(TimeIntervalActionScriptCondition__uget_timeHelper(this)))), this, jr_literal(?jls_ad18587a4d02, "log\0", 3));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__m_getTimeDelayHelper_0(this: i64) i64 {
+    ret TimeIntervalActionScriptCondition__uget_timeHelper(this);
+    ret 0;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO(this: i64, p_timeHelper: i64) i64 {
+    var l_timeHelper: i64 = p_timeHelper;
+    TimeIntervalActionScriptCondition__uset_timeHelper(this, l_timeHelper);
+    ret 0;
+    ret 0;
+}
+fun TimeIntervalActionScriptCondition__m_shouldProcess_1__pO(this: i64, p_frame: i64) i64 {
+    var l_frame: i64 = p_frame;
+    var l_timeHelper: i64 = jm_getTimeDelayHelper_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_isTimeTNT_0(l_timeHelper))) {
+        jm_setStartTimeTNT_0(l_timeHelper);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this, l_frame);
+    }
+    ret 0;
+    ret 0;
+    ret 0;
+}
+var jls_e94b978e3fe4: i64 = 0;
+var jls_ca8767151c6d: i64 = 0;
+var jls_61f59523d777: i64 = 0;
+var jls_dcccef5222f4: i64 = 0;
+var jls_9728e68fdea2: i64 = 0;
+var jls_e3f9c1e7eee0: i64 = 0;
+var jls_ad18587a4d02: i64 = 0;
+

@@ -1,0 +1,162 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.crypt.jcehelper
+# jclass BasicCrypt extends Object implements CryptInterface
+# jfield BasicCrypt byteUtil key
+var BasicCrypt__sinit: i64 = 0;
+fun BasicCrypt__clinit() i64 {
+    if ((BasicCrypt__sinit != 0)) {
+        ret 0;
+    }
+    BasicCrypt__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun BasicCrypt__initFields(this: i64) i64 {
+    BasicCrypt__uset_byteUtil(this, ByteUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicCrypt__init_1(this: i64, p_keyAsString: i64) i64 {
+    var l_keyAsString: i64 = p_keyAsString;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicCrypt__initFields(this);
+    var l_key: i64 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    for {
+        l_key = jm_getByteArray_1__hS(TsUtil__s_getInstance_0(), l_keyAsString);
+        if ((jexc != 0)) {
+            brk;
+        }
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_literal(?jls_d1585f1b6b2b, "AbCrypt(alg,key)\0", 16), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    BasicCrypt__uset_key(this, l_key);
+    ret 0;
+    ret 0;
+}
+fun BasicCrypt__new_1(p_keyAsString: i64) i64 {
+    BasicCrypt__clinit();
+    var this: i64 = jnew(jcid_BasicCrypt, jsize_BasicCrypt);
+    BasicCrypt__init_1(this, p_keyAsString);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun BasicCrypt__m_encrypt_1__pA(this: i64, p_array: i64) i64 {
+    var l_array: i64 = p_array;
+    for {
+        ret jm_mutilate_1__hA(this, l_array);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        PreLogUtil__s_putOE_4__hSOSU(jr_literal(?jls_250daec3e4e8, "Encrypt Failed\0", 14), this, jr_literal(?jls_85c01ef2905b, "encrypt\0", 7), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicCrypt__m_decrypt_1__pA(this: i64, p_array: i64) i64 {
+    var l_array: i64 = p_array;
+    for {
+        ret jm_mutilate_1__hA(this, l_array);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        PreLogUtil__s_putOE_4__hSOSU(jr_literal(?jls_d1459d6de93d, "decrypt Failed\0", 14), this, jr_literal(?jls_a5745c91036c, "decrypt\0", 7), l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+        ret jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun BasicCrypt__m_mutilate_1__pA(this: i64, p_array: i64) i64 {
+    var l_array: i64 = p_array;
+    var l_value: i64 = 0;
+    {
+        var l_index: i64 = 0;
+        var jfirst_N67760: u1 = jtrue;
+        for {
+            if ((!jfirst_N67760)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N67760 = jfalse;
+            if ((!jt(jb((l_index < jr_alen(BasicCrypt__uget_key(this))))))) {
+                brk;
+            }
+            l_value = jr_aget(BasicCrypt__uget_key(this), l_index);
+            if ((jexc != 0)) {
+                brk;
+            }
+            l_array = jm_xor_2__hAI(BasicCrypt__uget_byteUtil(this), l_array, l_value);
+            if ((jexc != 0)) {
+                brk;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_array;
+    ret 0;
+    ret 0;
+}
+var jls_d1585f1b6b2b: i64 = 0;
+var jls_250daec3e4e8: i64 = 0;
+var jls_85c01ef2905b: i64 = 0;
+var jls_d1459d6de93d: i64 = 0;
+var jls_a5745c91036c: i64 = 0;
+

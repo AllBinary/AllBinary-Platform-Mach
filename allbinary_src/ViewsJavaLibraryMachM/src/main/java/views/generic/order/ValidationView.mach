@@ -1,0 +1,212 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.generic.order
+# jclass ValidationView extends OrderView implements ValidationComponentInterface
+# jfield ValidationView logUtil
+var ValidationView__sinit: i64 = 0;
+fun ValidationView__clinit() i64 {
+    if ((ValidationView__sinit != 0)) {
+        ret 0;
+    }
+    ValidationView__sinit = 1;
+    OrderView__clinit();
+    ret 0;
+    ret 0;
+}
+fun ValidationView__initFields(this: i64) i64 {
+    ValidationView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ValidationView__init_1(this: i64, p_transformInfoInterface: i64) i64 {
+    var l_transformInfoInterface: i64 = p_transformInfoInterface;
+    OrderView__init_1(this, l_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ValidationView__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun ValidationView__new_1(p_transformInfoInterface: i64) i64 {
+    ValidationView__clinit();
+    var this: i64 = jnew(jcid_ValidationView, jsize_ValidationView);
+    ValidationView__init_1(this, p_transformInfoInterface);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun ValidationView__m_isValid_0(this: i64) i64 {
+    for {
+        var l_valid: i64 = 1;
+        if (jt(jb((jm_isIdValid_0(ValidationView__uget_order(this)) == 0)))) {
+            ret 0;
+        } or {
+            ValidationView__uset_orderHistory(this, OrderHistoryFactory__s_getInstance_1__hS(jm_getId_0(ValidationView__uget_order(this))));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jt(jb((ValidationView__uget_orderHistory(this) == 0))) || jt(jb((jm_isValid_0(ValidationView__uget_orderHistory(this)) == 0))))))) {
+                ret 0;
+            }
+            var l_orderItems: i64 = OrderItemsEntity__new_0();
+            if ((jexc != 0)) {
+                brk;
+            }
+            ValidationView__uset_basketReview(this, jm_getBasketReview_1__hS(l_orderItems, jm_getId_0(ValidationView__uget_order(this))));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jt(jb((ValidationView__uget_basketReview(this) == 0))) || jt(jb((jm_isValid_0(ValidationView__uget_basketReview(this)) == 0))))))) {
+                ret 0;
+            }
+        }
+        ret l_valid;
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(ValidationView__uget_logUtil(this), jr_literal(?jls_2162a029ef52, "Failed to validate form\0", 23), this, jgetf_IS_VALID(ValidationView__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret 0;
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ValidationView__m_validationInfo_0(this: i64) i64 {
+    for {
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        if (jt(jb((jm_isIdValid_0(ValidationView__uget_order(this)) == 0)))) {
+            jm_append_1__hS(l_stringBuffer, jm_getIdValidationInfo_0(ValidationView__uget_order(this)));
+            if ((jexc != 0)) {
+                brk;
+            }
+        } or {
+            ValidationView__uset_orderHistory(this, OrderHistoryFactory__s_getInstance_1__hS(jm_getId_0(ValidationView__uget_order(this))));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((jt(jb((ValidationView__uget_orderHistory(this) == 0))) || jt(jb((jm_isValid_0(ValidationView__uget_orderHistory(this)) == 0))))))) {
+                jm_append_1__hS(l_stringBuffer, jr_literal(?jls_77ff61f7247d, "Order History data error for: \0", 30));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getId_0(ValidationView__uget_order(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(?jls_a7bacff9f13d, "<br />\0", 6));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+            var l_orderItems: i64 = OrderItemsEntity__new_0();
+            if ((jexc != 0)) {
+                brk;
+            }
+            ValidationView__uset_basketReview(this, jm_getBasketReview_1__hS(l_orderItems, jm_getId_0(ValidationView__uget_order(this))));
+            if ((jexc != 0)) {
+                brk;
+            }
+            if (jt(jb((ValidationView__uget_basketReview(this) == 0)))) {
+                jm_append_1__hS(l_stringBuffer, jr_literal(?jls_9fc271567ba4, "Order Items data error - does not exist for: \0", 45));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getId_0(ValidationView__uget_order(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(?jls_a7bacff9f13d, "<br />\0", 6));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            } or (jt(jb((jm_isValid_0(ValidationView__uget_basketReview(this)) == 0)))) {
+                jm_append_1__hS(l_stringBuffer, jr_literal(?jls_18417522602a, "Order Items data error - not valid for: \0", 40));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getId_0(ValidationView__uget_order(this)));
+                if ((jexc != 0)) {
+                    brk;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(?jls_a7bacff9f13d, "<br />\0", 6));
+                if ((jexc != 0)) {
+                    brk;
+                }
+            }
+        }
+        ret jm_toString_0(l_stringBuffer);
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_put_4__hSOSU(ValidationView__uget_logUtil(this), jr_literal(?jls_294a13797aa9, "Failed to generate validation error info\0", 40), this, jr_literal(?jls_8f49f401fdce, "validationInfo()\0", 16), l_e);
+            if ((jexc != 0)) {
+                ret 0;
+            }
+        }
+        ret jr_literal(?jls_da95caae2a0d, "Error Validating Form\0", 21);
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun ValidationView__m_toValidationInfoDoc_0(this: i64) i64 {
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun ValidationView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret 0;
+    ret 0;
+    ret 0;
+}
+fun ValidationView__m_getTransformInfoInterface_0(this: i64) i64 {
+    ret OrderView__m_getTransformInfoInterface_0(this);
+    ret 0;
+    ret 0;
+}
+var jls_2162a029ef52: i64 = 0;
+var jls_77ff61f7247d: i64 = 0;
+var jls_a7bacff9f13d: i64 = 0;
+var jls_9fc271567ba4: i64 = 0;
+var jls_18417522602a: i64 = 0;
+var jls_294a13797aa9: i64 = 0;
+var jls_8f49f401fdce: i64 = 0;
+var jls_da95caae2a0d: i64 = 0;
+

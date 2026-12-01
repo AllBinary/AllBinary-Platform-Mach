@@ -1,0 +1,56 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.system
+# jclass Memory extends Object
+var Memory__sinit: i64 = 0;
+fun Memory__clinit() i64 {
+    if ((Memory__sinit != 0)) {
+        ret 0;
+    }
+    Memory__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun Memory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun Memory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret Memory__initFields(this);
+    ret 0;
+}
+fun Memory__new_0() i64 {
+    Memory__clinit();
+    var this: i64 = jnew(jcid_Memory, jsize_Memory);
+    Memory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun Memory__s_getInfo_0() i64 {
+    Memory__clinit();
+    ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    ret 0;
+    ret 0;
+}
+

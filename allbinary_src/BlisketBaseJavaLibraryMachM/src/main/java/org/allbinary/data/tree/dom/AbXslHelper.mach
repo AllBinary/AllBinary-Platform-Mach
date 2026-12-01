@@ -1,0 +1,108 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2022 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# * 
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tree.dom
+# jclass AbXslHelper extends Object
+var AbXslHelper__sinit: i64 = 0;
+var AbXslHelper__sv_instance: i64 = 0;
+fun AbXslHelper__sget_instance() i64 {
+    AbXslHelper__clinit();
+    ret AbXslHelper__sv_instance;
+    ret 0;
+}
+fun AbXslHelper__sset_instance(v: i64) i64 {
+    AbXslHelper__clinit();
+    AbXslHelper__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun AbXslHelper__clinit() i64 {
+    if ((AbXslHelper__sinit != 0)) {
+        ret 0;
+    }
+    AbXslHelper__sinit = 1;
+    Object__clinit();
+    AbXslHelper__sv_instance = AbXslHelper__new_0();
+    ret 0;
+    ret 0;
+}
+fun AbXslHelper__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun AbXslHelper__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret AbXslHelper__initFields(this);
+    ret 0;
+}
+fun AbXslHelper__new_0() i64 {
+    AbXslHelper__clinit();
+    var this: i64 = jnew(jcid_AbXslHelper, jsize_AbXslHelper);
+    AbXslHelper__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun AbXslHelper__s_getInstance_0() i64 {
+    AbXslHelper__clinit();
+    ret AbXslHelper__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun AbXslHelper__m_translate_2__pOO(this: i64, p_xslFile: i64, p_xmlFile: i64) i64 {
+    var l_xslFile: i64 = p_xslFile;
+    var l_xmlFile: i64 = p_xmlFile;
+    ret jm_translate_2__hSS(this, jm_getAbsolutePath_0(l_xslFile), jm_getAbsolutePath_0(l_xmlFile));
+    ret 0;
+    ret 0;
+}
+fun AbXslHelper__m_translate_2__pOO(this: i64, p_xslPath: i64, p_xmlPath: i64) i64 {
+    var l_xslPath: i64 = p_xslPath;
+    var l_xmlPath: i64 = p_xmlPath;
+    ret jm_translate_2__hSS(this, jm_getPath_0(l_xslPath), jm_getPath_0(l_xmlPath));
+    ret 0;
+    ret 0;
+}
+fun AbXslHelper__m_translate_2__pSS(this: i64, p_xsltFilePath: i64, p_xmlFilePath: i64) i64 {
+    var l_xsltFilePath: i64 = p_xsltFilePath;
+    var l_xmlFilePath: i64 = p_xmlFilePath;
+    for {
+        var l_outputStream: i64 = ByteArrayOutputStream__new_0();
+        if ((jexc != 0)) {
+            brk;
+        }
+        ret jm_toString_0(jm_translate_3__hOOO(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream)));
+        brk;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        var l_e: i64 = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

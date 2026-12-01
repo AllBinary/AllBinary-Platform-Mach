@@ -1,0 +1,154 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.java.vm.stats
+# jclass JvmStatisticsMapping extends JvmStatistics implements TableMappingInterface
+var JvmStatisticsMapping__sinit: i64 = 0;
+fun JvmStatisticsMapping__clinit() i64 {
+    if ((JvmStatisticsMapping__sinit != 0)) {
+        ret 0;
+    }
+    JvmStatisticsMapping__sinit = 1;
+    JvmStatistics__clinit();
+    ret 0;
+    ret 0;
+}
+fun JvmStatisticsMapping__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun JvmStatisticsMapping__init_0(this: i64) i64 {
+    JvmStatistics__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    JvmStatisticsMapping__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun JvmStatisticsMapping__new_0() i64 {
+    JvmStatisticsMapping__clinit();
+    var this: i64 = jnew(jcid_JvmStatisticsMapping, jsize_JvmStatisticsMapping);
+    JvmStatisticsMapping__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun JvmStatisticsMapping__m_toHashMap_0(this: i64) i64 {
+    var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_FREE_MEMORY_BYTES(), jm_getFreeMemoryBytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_FREE_MEMORY_KILOBYTES(), jm_getFreeMemoryKilobytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_FREE_MEMORY_MEGABYTES(), jm_getFreeMemoryMegabytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_MAX_MEMORY_BYTES(), jm_getMaxMemoryBytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_MAX_MEMORY_KILOBYTES(), jm_getMaxMemoryKilobytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_MAX_MEMORY_MEGABYTES(), jm_getMaxMemoryMegabytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_NUMBER_OF_THREADS(), jm_getNumberOfThreadsString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_TOTAL_MEMORY_BYTES(), jm_getTotalMemoryBytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_TOTAL_MEMORY_KILOBYTES(), jm_getTotalMemoryKilobytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_put_2__hSU(l_hashMap, JvmStatisticsData__sget_TOTAL_MEMORY_MEGABYTES(), jm_getTotalMemoryMegabytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_hashMap;
+    ret 0;
+    ret 0;
+}
+fun JvmStatisticsMapping__m_getKey_0(this: i64) i64 {
+    ret JvmStatisticsData__sget_NAME();
+    ret 0;
+    ret 0;
+}
+fun JvmStatisticsMapping__m_toVector_0(this: i64) i64 {
+    var l_vector: i64 = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(l_vector, jm_getFreeMemoryBytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(l_vector, jm_getFreeMemoryKilobytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(l_vector, jm_getFreeMemoryMegabytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(l_vector, jm_getMaxMemoryBytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(l_vector, jm_getMaxMemoryKilobytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(l_vector, jm_getMaxMemoryMegabytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(l_vector, jm_getNumberOfThreadsString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(l_vector, jm_getTotalMemoryBytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(l_vector, jm_getTotalMemoryKilobytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_add_1__hU(l_vector, jm_getTotalMemoryMegabytesString_0(this));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret l_vector;
+    ret 0;
+    ret 0;
+}
+

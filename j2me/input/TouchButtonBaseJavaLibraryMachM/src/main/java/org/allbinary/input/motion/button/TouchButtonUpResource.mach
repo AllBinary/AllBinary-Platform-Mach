@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonUpResource extends TouchButtonResource
+var TouchButtonUpResource__sinit: i64 = 0;
+var TouchButtonUpResource__sv_instance: i64 = 0;
+fun TouchButtonUpResource__sget_instance() i64 {
+    TouchButtonUpResource__clinit();
+    ret TouchButtonUpResource__sv_instance;
+    ret 0;
+}
+fun TouchButtonUpResource__sset_instance(v: i64) i64 {
+    TouchButtonUpResource__clinit();
+    TouchButtonUpResource__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun TouchButtonUpResource__clinit() i64 {
+    if ((TouchButtonUpResource__sinit != 0)) {
+        ret 0;
+    }
+    TouchButtonUpResource__sinit = 1;
+    TouchButtonResource__clinit();
+    TouchButtonUpResource__sv_instance = TouchButtonUpResource__new_0();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonUpResource__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TouchButtonUpResource__s_getInstance_0() i64 {
+    TouchButtonUpResource__clinit();
+    ret TouchButtonUpResource__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun TouchButtonUpResource__init_0(this: i64) i64 {
+    TouchButtonResource__init_2(this, jr_literal(?jls_54916cf0178a, "/touch_button_up_arrow_64_by_64.png\0", 35), jr_literal(?jls_99aae81e5497, "/touch_button_up_arrow_hint_64_by_64.png\0", 40));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TouchButtonUpResource__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun TouchButtonUpResource__new_0() i64 {
+    TouchButtonUpResource__clinit();
+    var this: i64 = jnew(jcid_TouchButtonUpResource, jsize_TouchButtonUpResource);
+    TouchButtonUpResource__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+var jls_54916cf0178a: i64 = 0;
+var jls_99aae81e5497: i64 = 0;
+

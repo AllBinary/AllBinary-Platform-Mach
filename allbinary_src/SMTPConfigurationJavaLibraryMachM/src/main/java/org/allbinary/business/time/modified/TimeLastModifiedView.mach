@@ -1,0 +1,98 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.time.modified
+# jclass TimeLastModifiedView extends Object implements DomNodeInterface
+# jfield TimeLastModifiedView timeLastModified
+var TimeLastModifiedView__sinit: i64 = 0;
+fun TimeLastModifiedView__clinit() i64 {
+    if ((TimeLastModifiedView__sinit != 0)) {
+        ret 0;
+    }
+    TimeLastModifiedView__sinit = 1;
+    Object__clinit();
+    ret 0;
+    ret 0;
+}
+fun TimeLastModifiedView__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun TimeLastModifiedView__init_1(this: i64, p_timeLastModified: i64) i64 {
+    var l_timeLastModified: i64 = p_timeLastModified;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TimeLastModifiedView__initFields(this);
+    jm_setTimeLastModified_1__hO(this, l_timeLastModified);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TimeLastModifiedView__new_1(p_timeLastModified: i64) i64 {
+    TimeLastModifiedView__clinit();
+    var this: i64 = jnew(jcid_TimeLastModifiedView, jsize_TimeLastModifiedView);
+    TimeLastModifiedView__init_1(this, p_timeLastModified);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TimeLastModifiedView__init_b_1(this: i64, p_node: i64) i64 {
+    var l_node: i64 = p_node;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    TimeLastModifiedView__initFields(this);
+    jm_setTimeLastModified_1__hO(this, TimeLastModified__new_1(DomNodeHelper__s_getTextNodeValue_1__hO(l_node)));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun TimeLastModifiedView__new_b_1(p_node: i64) i64 {
+    TimeLastModifiedView__clinit();
+    var this: i64 = jnew(jcid_TimeLastModifiedView, jsize_TimeLastModifiedView);
+    TimeLastModifiedView__init_b_1(this, p_node);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun TimeLastModifiedView__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 {
+    var l_document: i64 = p_document;
+    ret ModDomHelper__s_createTextNode_3__hOSS(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeLastModified_0(this)));
+    ret 0;
+    ret 0;
+}
+fun TimeLastModifiedView__m_getTimeLastModified_0(this: i64) i64 {
+    ret TimeLastModifiedView__uget_timeLastModified(this);
+    ret 0;
+    ret 0;
+}
+fun TimeLastModifiedView__m_setTimeLastModified_1__pO(this: i64, p_timeLastModified: i64) i64 {
+    var l_timeLastModified: i64 = p_timeLastModified;
+    TimeLastModifiedView__uset_timeLastModified(this, l_timeLastModified);
+    ret 0;
+    ret 0;
+}
+

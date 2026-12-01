@@ -1,0 +1,110 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.canvas
+# jclass SpecialMessageUtil extends Object
+var SpecialMessageUtil__sinit: i64 = 0;
+var SpecialMessageUtil__sv_SINGLETON: i64 = 0;
+fun SpecialMessageUtil__sget_SINGLETON() i64 {
+    SpecialMessageUtil__clinit();
+    ret SpecialMessageUtil__sv_SINGLETON;
+    ret 0;
+}
+fun SpecialMessageUtil__sset_SINGLETON(v: i64) i64 {
+    SpecialMessageUtil__clinit();
+    SpecialMessageUtil__sv_SINGLETON = v;
+    ret v;
+    ret 0;
+}
+fun SpecialMessageUtil__clinit() i64 {
+    if ((SpecialMessageUtil__sinit != 0)) {
+        ret 0;
+    }
+    SpecialMessageUtil__sinit = 1;
+    Object__clinit();
+    SpecialMessageUtil__sv_SINGLETON = SpecialMessageUtil__new_0();
+    ret 0;
+    ret 0;
+}
+fun SpecialMessageUtil__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun SpecialMessageUtil__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret SpecialMessageUtil__initFields(this);
+    ret 0;
+}
+fun SpecialMessageUtil__new_0() i64 {
+    SpecialMessageUtil__clinit();
+    var this: i64 = jnew(jcid_SpecialMessageUtil, jsize_SpecialMessageUtil);
+    SpecialMessageUtil__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun SpecialMessageUtil__s_getInstance_0() i64 {
+    SpecialMessageUtil__clinit();
+    ret SpecialMessageUtil__sget_SINGLETON();
+    ret 0;
+    ret 0;
+}
+fun SpecialMessageUtil__m_get_0(this: i64) i64 {
+    var l_stringBuffer: i64 = StringMaker__new_0();
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, Memory__s_getInfo_0());
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(GameStatisticsFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_7dafe676d69c, " Option: \0", 9));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    if (jt(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_AUTO_SELECT(OpenGLFeatureFactory__s_getInstance_0())))) {
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jgetf_OPENGL_AUTO_SELECT(OpenGLFeatureFactory__s_getInstance_0())));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jgetf_OPENGL_MINIMUM(OpenGLFeatureFactory__s_getInstance_0())));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret jm_toString_0(l_stringBuffer);
+    ret 0;
+    ret 0;
+}
+var jls_7dafe676d69c: i64 = 0;
+

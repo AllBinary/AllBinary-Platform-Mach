@@ -1,0 +1,198 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.string
+# jclass CommonSeps extends Object
+# jfield CommonSeps NEW_LINE SEMICOLON EQUALS SPACE COMMA COLON PERIOD UNDERSCORE COLON_SEP COMMA_SEP PARENTHESIS_OPEN PARENTHESIS_CLOSE BRACE_OPEN BRACE_CLOSE BRACKET_OPEN BRACKET_CLOSE DASH PERCENT AMPERSAND FORWARD_SLASH BACK_SLASH QUESTION QUOTE QUOTE_END COMMENT INDENT
+var CommonSeps__sinit: i64 = 0;
+var CommonSeps__sv_instance: i64 = 0;
+fun CommonSeps__sget_instance() i64 {
+    CommonSeps__clinit();
+    ret CommonSeps__sv_instance;
+    ret 0;
+}
+fun CommonSeps__sset_instance(v: i64) i64 {
+    CommonSeps__clinit();
+    CommonSeps__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun CommonSeps__clinit() i64 {
+    if ((CommonSeps__sinit != 0)) {
+        ret 0;
+    }
+    CommonSeps__sinit = 1;
+    Object__clinit();
+    CommonSeps__sv_instance = CommonSeps__new_0();
+    ret 0;
+    ret 0;
+}
+fun CommonSeps__initFields(this: i64) i64 {
+    CommonSeps__uset_NEW_LINE(this, jr_literal(?jls_cd8e99ee5f5e, "\x0a\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_SEMICOLON(this, jr_literal(?jls_d7e3a26dadc6, ";\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_EQUALS(this, jr_literal(?jls_678bbb38af96, "=\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_SPACE(this, jr_literal(?jls_2d2eb730d6df, " \0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_COMMA(this, jr_literal(?jls_00c065d01df8, ",\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_COLON(this, jr_literal(?jls_a82a6ad649dc, ":\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_PERIOD(this, jr_literal(?jls_d302cf8f4def, ".\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_UNDERSCORE(this, jr_literal(?jls_3a314ed01bf0, "_\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_COLON_SEP(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CommonSeps__uget_COLON(this)), CommonSeps__uget_SPACE(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_COMMA_SEP(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CommonSeps__uget_COMMA(this)), CommonSeps__uget_SPACE(this))));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_PARENTHESIS_OPEN(this, jr_literal(?jls_7b5dfd5679a8, "(\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_PARENTHESIS_CLOSE(this, jr_literal(?jls_b18d85892f7f, ")\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_BRACE_OPEN(this, jr_literal(?jls_c6beac7e7643, "{\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_BRACE_CLOSE(this, jr_literal(?jls_3a5c64f92eac, "}\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_BRACKET_OPEN(this, jr_literal(?jls_71c3989a4443, "[\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_BRACKET_CLOSE(this, jr_literal(?jls_e3f4abae8fef, "]\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_DASH(this, jr_literal(?jls_da7ce12bd71c, "-\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_PERCENT(this, jr_literal(?jls_9ac0da633a54, "%\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_AMPERSAND(this, jr_literal(?jls_086d6771f100, "&\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_FORWARD_SLASH(this, jr_literal(?jls_11d3bb138d05, "/\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_BACK_SLASH(this, jr_literal(?jls_b9dc82602c22, "\\\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_QUESTION(this, jr_literal(?jls_b7d2af89532b, "?\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_QUOTE(this, jr_literal(?jls_4520141c0477, "\"\0", 1));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_QUOTE_END(this, jr_literal(?jls_093849115255, "\",\0", 2));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_COMMENT(this, jr_literal(?jls_5b2565c61f6b, "//\0", 2));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    CommonSeps__uset_INDENT(this, jr_literal(?jls_fb9e087c54ee, "    \0", 4));
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun CommonSeps__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret CommonSeps__initFields(this);
+    ret 0;
+}
+fun CommonSeps__new_0() i64 {
+    CommonSeps__clinit();
+    var this: i64 = jnew(jcid_CommonSeps, jsize_CommonSeps);
+    CommonSeps__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun CommonSeps__s_getInstance_0() i64 {
+    CommonSeps__clinit();
+    ret CommonSeps__sget_instance();
+    ret 0;
+    ret 0;
+}
+var jls_cd8e99ee5f5e: i64 = 0;
+var jls_d7e3a26dadc6: i64 = 0;
+var jls_678bbb38af96: i64 = 0;
+var jls_2d2eb730d6df: i64 = 0;
+var jls_00c065d01df8: i64 = 0;
+var jls_a82a6ad649dc: i64 = 0;
+var jls_d302cf8f4def: i64 = 0;
+var jls_3a314ed01bf0: i64 = 0;
+var jls_7b5dfd5679a8: i64 = 0;
+var jls_b18d85892f7f: i64 = 0;
+var jls_c6beac7e7643: i64 = 0;
+var jls_3a5c64f92eac: i64 = 0;
+var jls_71c3989a4443: i64 = 0;
+var jls_e3f4abae8fef: i64 = 0;
+var jls_da7ce12bd71c: i64 = 0;
+var jls_9ac0da633a54: i64 = 0;
+var jls_086d6771f100: i64 = 0;
+var jls_11d3bb138d05: i64 = 0;
+var jls_b9dc82602c22: i64 = 0;
+var jls_b7d2af89532b: i64 = 0;
+var jls_4520141c0477: i64 = 0;
+var jls_093849115255: i64 = 0;
+var jls_5b2565c61f6b: i64 = 0;
+var jls_fb9e087c54ee: i64 = 0;
+

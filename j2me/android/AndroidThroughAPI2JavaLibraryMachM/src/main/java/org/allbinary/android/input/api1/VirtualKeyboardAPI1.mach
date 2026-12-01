@@ -1,0 +1,96 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android.input.api1
+# jclass VirtualKeyboardAPI1 extends VirtualKeyboard implements VirtualKeyboardEventListenerInterface
+var VirtualKeyboardAPI1__sinit: i64 = 0;
+var VirtualKeyboardAPI1__sv_MIN_API: i64 = 0;
+fun VirtualKeyboardAPI1__sget_MIN_API() i64 {
+    VirtualKeyboardAPI1__clinit();
+    ret VirtualKeyboardAPI1__sv_MIN_API;
+    ret 0;
+}
+fun VirtualKeyboardAPI1__sset_MIN_API(v: i64) i64 {
+    VirtualKeyboardAPI1__clinit();
+    VirtualKeyboardAPI1__sv_MIN_API = v;
+    ret v;
+    ret 0;
+}
+var VirtualKeyboardAPI1__sv_MAX_API: i64 = 0;
+fun VirtualKeyboardAPI1__sget_MAX_API() i64 {
+    VirtualKeyboardAPI1__clinit();
+    ret VirtualKeyboardAPI1__sv_MAX_API;
+    ret 0;
+}
+fun VirtualKeyboardAPI1__sset_MAX_API(v: i64) i64 {
+    VirtualKeyboardAPI1__clinit();
+    VirtualKeyboardAPI1__sv_MAX_API = v;
+    ret v;
+    ret 0;
+}
+fun VirtualKeyboardAPI1__clinit() i64 {
+    if ((VirtualKeyboardAPI1__sinit != 0)) {
+        ret 0;
+    }
+    VirtualKeyboardAPI1__sinit = 1;
+    VirtualKeyboard__clinit();
+    VirtualKeyboardAPI1__sv_MIN_API = 1;
+    VirtualKeyboardAPI1__sv_MAX_API = 2;
+    ret 0;
+    ret 0;
+}
+fun VirtualKeyboardAPI1__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun VirtualKeyboardAPI1__init_1(this: i64, p_activity: i64) i64 {
+    var l_activity: i64 = p_activity;
+    VirtualKeyboard__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    VirtualKeyboardAPI1__initFields(this);
+    ret 0;
+    ret 0;
+}
+fun VirtualKeyboardAPI1__new_1(p_activity: i64) i64 {
+    VirtualKeyboardAPI1__clinit();
+    var this: i64 = jnew(jcid_VirtualKeyboardAPI1, jsize_VirtualKeyboardAPI1);
+    VirtualKeyboardAPI1__init_1(this, p_activity);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO(this: i64, p_virtualKeyboardEvent: i64) i64 {
+    var l_virtualKeyboardEvent: i64 = p_virtualKeyboardEvent;
+    VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO(this, l_virtualKeyboardEvent);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+fun VirtualKeyboardAPI1__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 {
+    var l_eventObject: i64 = p_eventObject;
+    VirtualKeyboard__m_onEvent_1__hO(this, l_eventObject);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret 0;
+    ret 0;
+}
+

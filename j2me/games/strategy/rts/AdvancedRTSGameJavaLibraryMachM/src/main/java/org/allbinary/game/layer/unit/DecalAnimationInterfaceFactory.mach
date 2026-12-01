@@ -1,0 +1,88 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.unit
+# jclass DecalAnimationInterfaceFactory extends Object
+var DecalAnimationInterfaceFactory__sinit: i64 = 0;
+var DecalAnimationInterfaceFactory__sv_instance: i64 = 0;
+fun DecalAnimationInterfaceFactory__sget_instance() i64 {
+    DecalAnimationInterfaceFactory__clinit();
+    ret DecalAnimationInterfaceFactory__sv_instance;
+    ret 0;
+}
+fun DecalAnimationInterfaceFactory__sset_instance(v: i64) i64 {
+    DecalAnimationInterfaceFactory__clinit();
+    DecalAnimationInterfaceFactory__sv_instance = v;
+    ret v;
+    ret 0;
+}
+fun DecalAnimationInterfaceFactory__clinit() i64 {
+    if ((DecalAnimationInterfaceFactory__sinit != 0)) {
+        ret 0;
+    }
+    DecalAnimationInterfaceFactory__sinit = 1;
+    Object__clinit();
+    DecalAnimationInterfaceFactory__sv_instance = DecalAnimationInterfaceFactory__new_0();
+    ret 0;
+    ret 0;
+}
+fun DecalAnimationInterfaceFactory__initFields(this: i64) i64 {
+    ret 0;
+    ret 0;
+}
+fun DecalAnimationInterfaceFactory__init_0(this: i64) i64 {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret DecalAnimationInterfaceFactory__initFields(this);
+    ret 0;
+}
+fun DecalAnimationInterfaceFactory__new_0() i64 {
+    DecalAnimationInterfaceFactory__clinit();
+    var this: i64 = jnew(jcid_DecalAnimationInterfaceFactory, jsize_DecalAnimationInterfaceFactory);
+    DecalAnimationInterfaceFactory__init_0(this);
+    if ((jexc != 0)) {
+        ret 0;
+    }
+    ret this;
+    ret 0;
+}
+fun DecalAnimationInterfaceFactory__s_getInstance_0() i64 {
+    DecalAnimationInterfaceFactory__clinit();
+    ret DecalAnimationInterfaceFactory__sget_instance();
+    ret 0;
+    ret 0;
+}
+fun DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO(this: i64, p_basicGameResources: i64, p_basicColor: i64) i64 {
+    var l_basicGameResources: i64 = p_basicGameResources;
+    var l_basicColor: i64 = p_basicColor;
+    var l_animationInterfaceFactoryInterface: i64 = 0;
+    if (jt(jb((l_basicColor == jgetf_RED(BasicColorFactory__s_getInstance_0()))))) {
+        l_animationInterfaceFactoryInterface = jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_basicGameResources));
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    } or {
+        l_animationInterfaceFactoryInterface = NullRotationAnimationFactory__s_getFactoryInstance_0();
+        if ((jexc != 0)) {
+            ret 0;
+        }
+    }
+    ret l_animationInterfaceFactoryInterface;
+    ret 0;
+    ret 0;
+}
+
