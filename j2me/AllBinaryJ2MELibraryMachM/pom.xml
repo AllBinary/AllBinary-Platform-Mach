@@ -294,6 +294,15 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
+        <!-- Mach (as GNU Awk): TsUtil of J2MEOnlyJavaLibraryMach (getRecord, getByteArray) is used by KeyValuePersistance of GameConfigurationJ2MEJavaLibraryMach, which has it as an optional dependency (not transitive); the TsUtil of TempBaseJavaLibraryMach lacks those methods, so the strict check reports jm_getRecord_2__hOI and jm_getByteArray_1__hS unresolved without it -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryMach</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
