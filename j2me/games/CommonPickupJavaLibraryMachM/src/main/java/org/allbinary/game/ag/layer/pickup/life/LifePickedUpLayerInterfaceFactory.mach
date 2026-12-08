@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.ag.layer.pickup.life
+
 # jclass LifePickedUpLayerInterfaceFactory extends PickedUpLayerInterfaceFactory implements PickupProcessorInterface
 # jfield LifePickedUpLayerInterfaceFactory pool
 var LifePickedUpLayerInterfaceFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun LifePickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterfa
     ret 0;
 }
 fun LifePickedUpLayerInterfaceFactory__clinit() i64 {
-    if ((LifePickedUpLayerInterfaceFactory__sinit != 0)) {
+    if (LifePickedUpLayerInterfaceFactory__sinit != 0) {
         ret 0;
     }
     LifePickedUpLayerInterfaceFactory__sinit = 1;
@@ -41,7 +42,7 @@ fun LifePickedUpLayerInterfaceFactory__clinit() i64 {
 }
 fun LifePickedUpLayerInterfaceFactory__initFields(this: i64) i64 {
     LifePickedUpLayerInterfaceFactory__uset_pool(this, LifeLayerCircularStaticPool__new_2(LifeLayerFactory__new_0(), 1));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,19 +50,19 @@ fun LifePickedUpLayerInterfaceFactory__initFields(this: i64) i64 {
 }
 fun LifePickedUpLayerInterfaceFactory__s_init_0() i64 {
     LifePickedUpLayerInterfaceFactory__clinit();
-    LifePickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(LifePickedUpLayerInterfaceFactory__new_0());
-    if ((jexc != 0)) {
-        ret 0;
+        LifePickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(LifePickedUpLayerInterfaceFactory__new_0());
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun LifePickedUpLayerInterfaceFactory__init_0(this: i64) i64 {
-    PickedUpLayerInterfaceFactory__init_3(this, jgetf_LIFE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0));
-    if ((jexc != 0)) {
-        ret 0;
+        PickedUpLayerInterfaceFactory__init_3(this, jgetf_LIFE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0));
+        if (jexc != 0) {
+    ret 0;
     }
-    LifePickedUpLayerInterfaceFactory__initFields(this);
+        LifePickedUpLayerInterfaceFactory__initFields(this);
     ret 0;
     ret 0;
 }
@@ -69,28 +70,28 @@ fun LifePickedUpLayerInterfaceFactory__new_0() i64 {
     LifePickedUpLayerInterfaceFactory__clinit();
     var this: i64 = jnew(jcid_LifePickedUpLayerInterfaceFactory, jsize_LifePickedUpLayerInterfaceFactory);
     LifePickedUpLayerInterfaceFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun LifePickedUpLayerInterfaceFactory__m_getTotal_0(this: i64) i64 {
-    ret 1;
+        ret 1;
     ret 0;
     ret 0;
 }
 fun LifePickedUpLayerInterfaceFactory__s_getInstance_0() i64 {
     LifePickedUpLayerInterfaceFactory__clinit();
-    ret LifePickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface();
+        ret LifePickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface();
     ret 0;
     ret 0;
 }
 fun LifePickedUpLayerInterfaceFactory__m_process_1__pO(this: i64, p_sourceLayerInterface: i64) i64 {
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
-    jm_visit_1__hO(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_visit_1__hO(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

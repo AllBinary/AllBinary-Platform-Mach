@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.security.licensing
+
 # jclass LockedResources extends Object
 # jfield LockedResources LOCKED_DEMO_GAME_FEATURE_RESOURCE
 var LockedResources__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun LockedResources__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun LockedResources__clinit() i64 {
-    if ((LockedResources__sinit != 0)) {
+    if (LockedResources__sinit != 0) {
         ret 0;
     }
     LockedResources__sinit = 1;
@@ -41,7 +42,7 @@ fun LockedResources__clinit() i64 {
 }
 fun LockedResources__initFields(this: i64) i64 {
     LockedResources__uset_LOCKED_DEMO_GAME_FEATURE_RESOURCE(this, jr_literal(?jls_6423c72c8d5b, "/locked_demo_game_feature_64_by_64.png\0", 38));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun LockedResources__initFields(this: i64) i64 {
 }
 fun LockedResources__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret LockedResources__initFields(this);
@@ -59,7 +60,7 @@ fun LockedResources__new_0() i64 {
     LockedResources__clinit();
     var this: i64 = jnew(jcid_LockedResources, jsize_LockedResources);
     LockedResources__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -67,7 +68,7 @@ fun LockedResources__new_0() i64 {
 }
 fun LockedResources__s_getInstance_0() i64 {
     LockedResources__clinit();
-    ret LockedResources__sget_instance();
+        ret LockedResources__sget_instance();
     ret 0;
     ret 0;
 }

@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.tick
+
 # jclass OptimizedTickableLayerProcessor extends LayerProcessor
 var OptimizedTickableLayerProcessor__sinit: i64 = 0;
 fun OptimizedTickableLayerProcessor__clinit() i64 {
-    if ((OptimizedTickableLayerProcessor__sinit != 0)) {
+    if (OptimizedTickableLayerProcessor__sinit != 0) {
         ret 0;
     }
     OptimizedTickableLayerProcessor__sinit = 1;
@@ -30,11 +31,11 @@ fun OptimizedTickableLayerProcessor__initFields(this: i64) i64 {
     ret 0;
 }
 fun OptimizedTickableLayerProcessor__init_0(this: i64) i64 {
-    LayerProcessor__init_1(this, OptimizedTickableLayerManager__new_0());
-    if ((jexc != 0)) {
-        ret 0;
+        LayerProcessor__init_1(this, OptimizedTickableLayerManager__new_0());
+        if (jexc != 0) {
+    ret 0;
     }
-    OptimizedTickableLayerProcessor__initFields(this);
+        OptimizedTickableLayerProcessor__initFields(this);
     ret 0;
     ret 0;
 }
@@ -42,7 +43,7 @@ fun OptimizedTickableLayerProcessor__new_0() i64 {
     OptimizedTickableLayerProcessor__clinit();
     var this: i64 = jnew(jcid_OptimizedTickableLayerProcessor, jsize_OptimizedTickableLayerProcessor);
     OptimizedTickableLayerProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -52,21 +53,21 @@ fun OptimizedTickableLayerProcessor__m_processAt_3__pOOI(this: i64, p_allBinaryL
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     var l_layerInterface: i64 = p_layerInterface;
     var l_index: i64 = p_index;
-    var l_tickableInterface: i64 = l_layerInterface;
-    jm_processTick_1__hO(l_tickableInterface, l_allBinaryLayerManager);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_tickableInterface: i64 = l_layerInterface;
+        jm_processTick_1__hO(l_tickableInterface, l_allBinaryLayerManager);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO(this: i64, p_layerInterface: i64) i64 {
     var l_layerInterface: i64 = p_layerInterface;
-    if (jt(jm_implmentsTickableInterface_0(l_layerInterface))) {
-        ret 1;
-    } or {
-        ret 0;
-    }
+        if (jt(jm_implmentsTickableInterface_0(l_layerInterface))) {
+            ret 1;
+        } or {
+            ret 0;
+        }
     ret 0;
     ret 0;
 }

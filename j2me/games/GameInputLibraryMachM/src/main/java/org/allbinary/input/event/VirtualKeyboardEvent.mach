@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.event
+
 # jclass VirtualKeyboardEvent extends AllBinaryEventObject
 var VirtualKeyboardEvent__sinit: i64 = 0;
 fun VirtualKeyboardEvent__clinit() i64 {
-    if ((VirtualKeyboardEvent__sinit != 0)) {
+    if (VirtualKeyboardEvent__sinit != 0) {
         ret 0;
     }
     VirtualKeyboardEvent__sinit = 1;
@@ -31,11 +32,11 @@ fun VirtualKeyboardEvent__initFields(this: i64) i64 {
 }
 fun VirtualKeyboardEvent__init_1(this: i64, p_anyType: i64) i64 {
     var l_anyType: i64 = p_anyType;
-    AllBinaryEventObject__init_1(this, l_anyType);
-    if ((jexc != 0)) {
-        ret 0;
+        AllBinaryEventObject__init_1(this, l_anyType);
+        if (jexc != 0) {
+    ret 0;
     }
-    VirtualKeyboardEvent__initFields(this);
+        VirtualKeyboardEvent__initFields(this);
     ret 0;
     ret 0;
 }
@@ -43,7 +44,7 @@ fun VirtualKeyboardEvent__new_1(p_anyType: i64) i64 {
     VirtualKeyboardEvent__clinit();
     var this: i64 = jnew(jcid_VirtualKeyboardEvent, jsize_VirtualKeyboardEvent);
     VirtualKeyboardEvent__init_1(this, p_anyType);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.ai
+
 # jclass OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer extends LayerProcessor
 var OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__sinit: i64 = 0;
 fun OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__clinit() i64 {
-    if ((OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__sinit != 0)) {
+    if (OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__sinit != 0) {
         ret 0;
     }
     OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__sinit = 1;
@@ -30,11 +31,11 @@ fun OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__initFields(
     ret 0;
 }
 fun OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__init_0(this: i64) i64 {
-    LayerProcessor__init_1(this, OptimizedArtificialIntelligenceLayerManager__new_0());
-    if ((jexc != 0)) {
-        ret 0;
+        LayerProcessor__init_1(this, OptimizedArtificialIntelligenceLayerManager__new_0());
+        if (jexc != 0) {
+    ret 0;
     }
-    OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__initFields(this);
+        OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__initFields(this);
     ret 0;
     ret 0;
 }
@@ -42,7 +43,7 @@ fun OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__new_0() i64
     OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__clinit();
     var this: i64 = jnew(jcid_OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer, jsize_OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer);
     OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -52,21 +53,21 @@ fun OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_processAt
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     var l_layerInterface: i64 = p_layerInterface;
     var l_index: i64 = p_index;
-    var l_artificialIntelligenceCompositeInterface: i64 = l_layerInterface;
-    jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_artificialIntelligenceCompositeInterface: i64 = l_layerInterface;
+        jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(this: i64, p_layerInterface: i64) i64 {
     var l_layerInterface: i64 = p_layerInterface;
-    if (jt(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_layerInterface))) {
-        ret 1;
-    } or {
-        ret 0;
-    }
+        if (jt(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_layerInterface))) {
+            ret 1;
+        } or {
+            ret 0;
+        }
     ret 0;
     ret 0;
 }

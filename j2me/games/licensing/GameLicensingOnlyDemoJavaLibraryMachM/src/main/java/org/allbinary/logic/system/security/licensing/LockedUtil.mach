@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.security.licensing
+
 # jclass LockedUtil extends Object implements LockedUtilInterface
 var LockedUtil__sinit: i64 = 0;
 var LockedUtil__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun LockedUtil__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun LockedUtil__clinit() i64 {
-    if ((LockedUtil__sinit != 0)) {
+    if (LockedUtil__sinit != 0) {
         ret 0;
     }
     LockedUtil__sinit = 1;
@@ -44,7 +45,7 @@ fun LockedUtil__initFields(this: i64) i64 {
 }
 fun LockedUtil__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret LockedUtil__initFields(this);
@@ -54,7 +55,7 @@ fun LockedUtil__new_0() i64 {
     LockedUtil__clinit();
     var this: i64 = jnew(jcid_LockedUtil, jsize_LockedUtil);
     LockedUtil__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,18 +63,18 @@ fun LockedUtil__new_0() i64 {
 }
 fun LockedUtil__s_getInstance_0() i64 {
     LockedUtil__clinit();
-    ret LockedUtil__sget_instance();
+        ret LockedUtil__sget_instance();
     ret 0;
     ret 0;
 }
 fun LockedUtil__m_isLocked_0(this: i64) i64 {
-    ret 1;
+        ret 1;
     ret 0;
     ret 0;
 }
 fun LockedUtil__m_isLockedFeature_1__pO(this: i64, p_lockableFeatrue: i64) i64 {
     var l_lockableFeatrue: i64 = p_lockableFeatrue;
-    ret 1;
+        ret 1;
     ret 0;
     ret 0;
 }

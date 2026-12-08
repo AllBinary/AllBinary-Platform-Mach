@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.form
+
 # jclass LockableFormPaintableFactory extends ItemPaintableFactory
 # jfield LockableFormPaintableFactory lockedIndex
 var LockableFormPaintableFactory__sinit: i64 = 0;
 fun LockableFormPaintableFactory__clinit() i64 {
-    if ((LockableFormPaintableFactory__sinit != 0)) {
+    if (LockableFormPaintableFactory__sinit != 0) {
         ret 0;
     }
     LockableFormPaintableFactory__sinit = 1;
@@ -33,11 +34,11 @@ fun LockableFormPaintableFactory__initFields(this: i64) i64 {
 fun LockableFormPaintableFactory__init_1(this: i64, p_lockedIndex: i64) i64 {
     var l_lockedIndex: i64 = p_lockedIndex;
     ItemPaintableFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     LockableFormPaintableFactory__initFields(this);
-    LockableFormPaintableFactory__uset_lockedIndex(this, l_lockedIndex);
+        LockableFormPaintableFactory__uset_lockedIndex(this, l_lockedIndex);
     ret 0;
     ret 0;
 }
@@ -45,7 +46,7 @@ fun LockableFormPaintableFactory__new_1(p_lockedIndex: i64) i64 {
     LockableFormPaintableFactory__clinit();
     var this: i64 = jnew(jcid_LockableFormPaintableFactory, jsize_LockableFormPaintableFactory);
     LockableFormPaintableFactory__init_1(this, p_lockedIndex);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -53,7 +54,7 @@ fun LockableFormPaintableFactory__new_1(p_lockedIndex: i64) i64 {
 }
 fun LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(this: i64, p_paintableForm: i64) i64 {
     var l_paintableForm: i64 = p_paintableForm;
-    ret LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(this));
+        ret LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(this));
     ret 0;
     ret 0;
 }

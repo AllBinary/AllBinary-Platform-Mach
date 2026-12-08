@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.gesture.observer
+
 # jclass MotionGestureReceiveInterfaceFactory extends Object
 var MotionGestureReceiveInterfaceFactory__sinit: i64 = 0;
 fun MotionGestureReceiveInterfaceFactory__clinit() i64 {
-    if ((MotionGestureReceiveInterfaceFactory__sinit != 0)) {
+    if (MotionGestureReceiveInterfaceFactory__sinit != 0) {
         ret 0;
     }
     MotionGestureReceiveInterfaceFactory__sinit = 1;
@@ -31,7 +32,7 @@ fun MotionGestureReceiveInterfaceFactory__initFields(this: i64) i64 {
 }
 fun MotionGestureReceiveInterfaceFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret MotionGestureReceiveInterfaceFactory__initFields(this);
@@ -41,7 +42,7 @@ fun MotionGestureReceiveInterfaceFactory__new_0() i64 {
     MotionGestureReceiveInterfaceFactory__clinit();
     var this: i64 = jnew(jcid_MotionGestureReceiveInterfaceFactory, jsize_MotionGestureReceiveInterfaceFactory);
     MotionGestureReceiveInterfaceFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -49,15 +50,15 @@ fun MotionGestureReceiveInterfaceFactory__new_0() i64 {
 }
 fun MotionGestureReceiveInterfaceFactory__s_getInstance_0() i64 {
     MotionGestureReceiveInterfaceFactory__clinit();
-    var l_configuration: i64 = MotionGestureConfigurationFactory__s_getInstance_0();
-    if ((jexc != 0)) {
-        ret 0;
+        var l_configuration: i64 = MotionGestureConfigurationFactory__s_getInstance_0();
+        if (jexc != 0) {
+    ret 0;
     }
-    if (jt(jnot(jm_isExecutingActionsAllowed_0(l_configuration)))) {
-        ret NullCompleteMotionGestureReceiver__new_0();
-    } or {
-        ret ResolveCompleteMotionGestureListener__new_0();
-    }
+        if (jt(jnot(jm_isExecutingActionsAllowed_0(l_configuration)))) {
+            ret NullCompleteMotionGestureReceiver__new_0();
+        } or {
+            ret ResolveCompleteMotionGestureListener__new_0();
+        }
     ret 0;
     ret 0;
 }

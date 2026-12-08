@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics
+
 # jclass ScreenCaptureNoneFactory extends Object
 var ScreenCaptureNoneFactory__sinit: i64 = 0;
 var ScreenCaptureNoneFactory__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun ScreenCaptureNoneFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun ScreenCaptureNoneFactory__clinit() i64 {
-    if ((ScreenCaptureNoneFactory__sinit != 0)) {
+    if (ScreenCaptureNoneFactory__sinit != 0) {
         ret 0;
     }
     ScreenCaptureNoneFactory__sinit = 1;
@@ -44,7 +45,7 @@ fun ScreenCaptureNoneFactory__initFields(this: i64) i64 {
 }
 fun ScreenCaptureNoneFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret ScreenCaptureNoneFactory__initFields(this);
@@ -54,7 +55,7 @@ fun ScreenCaptureNoneFactory__new_0() i64 {
     ScreenCaptureNoneFactory__clinit();
     var this: i64 = jnew(jcid_ScreenCaptureNoneFactory, jsize_ScreenCaptureNoneFactory);
     ScreenCaptureNoneFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun ScreenCaptureNoneFactory__new_0() i64 {
 }
 fun ScreenCaptureNoneFactory__s_getInstance_0() i64 {
     ScreenCaptureNoneFactory__clinit();
-    ret ScreenCaptureNoneFactory__sget_instance();
+        ret ScreenCaptureNoneFactory__sget_instance();
     ret 0;
     ret 0;
 }

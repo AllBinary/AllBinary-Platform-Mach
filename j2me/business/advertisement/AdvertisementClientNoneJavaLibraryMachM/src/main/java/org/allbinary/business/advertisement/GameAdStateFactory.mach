@@ -1,5 +1,6 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.business.advertisement
+
 # jclass GameAdStateFactory extends Object implements GameAdStateFactoryInterface
 # jfield GameAdStateFactory gameAdStateArray gameAdState
 var GameAdStateFactory__sinit: i64 = 0;
@@ -16,7 +17,7 @@ fun GameAdStateFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun GameAdStateFactory__clinit() i64 {
-    if ((GameAdStateFactory__sinit != 0)) {
+    if (GameAdStateFactory__sinit != 0) {
         ret 0;
     }
     GameAdStateFactory__sinit = 1;
@@ -27,11 +28,11 @@ fun GameAdStateFactory__clinit() i64 {
 }
 fun GameAdStateFactory__initFields(this: i64) i64 {
     GameAdStateFactory__uset_gameAdStateArray(this, jr_aput(jr_newArray(1), 0, GameAdState__new_1(AppNameLicensingAdConfiguration__new_0())));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     GameAdStateFactory__uset_gameAdState(this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -39,7 +40,7 @@ fun GameAdStateFactory__initFields(this: i64) i64 {
 }
 fun GameAdStateFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret GameAdStateFactory__initFields(this);
@@ -49,7 +50,7 @@ fun GameAdStateFactory__new_0() i64 {
     GameAdStateFactory__clinit();
     var this: i64 = jnew(jcid_GameAdStateFactory, jsize_GameAdStateFactory);
     GameAdStateFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -57,27 +58,27 @@ fun GameAdStateFactory__new_0() i64 {
 }
 fun GameAdStateFactory__s_getInstance_0() i64 {
     GameAdStateFactory__clinit();
-    ret GameAdStateFactory__sget_instance();
+        ret GameAdStateFactory__sget_instance();
     ret 0;
     ret 0;
 }
 fun GameAdStateFactory__m_getCurrentInstance_0(this: i64) i64 {
-    ret GameAdStateFactory__uget_gameAdState(this);
+        ret GameAdStateFactory__uget_gameAdState(this);
     ret 0;
     ret 0;
 }
 fun GameAdStateFactory__m_getInstanceForApp_1__pO(this: i64, p_softwareInformation: i64) i64 {
     var l_softwareInformation: i64 = p_softwareInformation;
-    GameAdStateFactory__uset_gameAdState(this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0));
-    if ((jexc != 0)) {
-        ret 0;
+        GameAdStateFactory__uset_gameAdState(this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0));
+        if (jexc != 0) {
+    ret 0;
     }
-    ret jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0);
+        ret jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0);
     ret 0;
     ret 0;
 }
 fun GameAdStateFactory__m_isEnabled_0(this: i64) i64 {
-    ret 0;
+        ret 0;
     ret 0;
     ret 0;
 }

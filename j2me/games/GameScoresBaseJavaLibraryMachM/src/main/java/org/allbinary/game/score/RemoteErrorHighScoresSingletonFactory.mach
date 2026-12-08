@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.score
+
 # jclass RemoteErrorHighScoresSingletonFactory extends Object
 var RemoteErrorHighScoresSingletonFactory__sinit: i64 = 0;
 var RemoteErrorHighScoresSingletonFactory__sv_SINGLETON: i64 = 0;
@@ -29,7 +30,7 @@ fun RemoteErrorHighScoresSingletonFactory__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun RemoteErrorHighScoresSingletonFactory__clinit() i64 {
-    if ((RemoteErrorHighScoresSingletonFactory__sinit != 0)) {
+    if (RemoteErrorHighScoresSingletonFactory__sinit != 0) {
         ret 0;
     }
     RemoteErrorHighScoresSingletonFactory__sinit = 1;
@@ -44,7 +45,7 @@ fun RemoteErrorHighScoresSingletonFactory__initFields(this: i64) i64 {
 }
 fun RemoteErrorHighScoresSingletonFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret RemoteErrorHighScoresSingletonFactory__initFields(this);
@@ -54,7 +55,7 @@ fun RemoteErrorHighScoresSingletonFactory__new_0() i64 {
     RemoteErrorHighScoresSingletonFactory__clinit();
     var this: i64 = jnew(jcid_RemoteErrorHighScoresSingletonFactory, jsize_RemoteErrorHighScoresSingletonFactory);
     RemoteErrorHighScoresSingletonFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun RemoteErrorHighScoresSingletonFactory__new_0() i64 {
 }
 fun RemoteErrorHighScoresSingletonFactory__s_getInstance_0() i64 {
     RemoteErrorHighScoresSingletonFactory__clinit();
-    ret RemoteErrorHighScoresSingletonFactory__sget_SINGLETON();
+        ret RemoteErrorHighScoresSingletonFactory__sget_SINGLETON();
     ret 0;
     ret 0;
 }

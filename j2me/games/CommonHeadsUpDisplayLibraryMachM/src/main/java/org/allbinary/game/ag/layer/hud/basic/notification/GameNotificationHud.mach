@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.ag.layer.hud.basic.notification
+
 # jclass GameNotificationHud extends BasicHud implements GameNotificationListenerInterface
 # jfield GameNotificationHud METHOD_NAME lastGameNotificationEvent
 var GameNotificationHud__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun GameNotificationHud__sset_NULL_GAME_NOTIFICATION(v: i64) i64 {
     ret 0;
 }
 fun GameNotificationHud__clinit() i64 {
-    if ((GameNotificationHud__sinit != 0)) {
+    if (GameNotificationHud__sinit != 0) {
         ret 0;
     }
     GameNotificationHud__sinit = 1;
@@ -41,11 +42,11 @@ fun GameNotificationHud__clinit() i64 {
 }
 fun GameNotificationHud__initFields(this: i64) i64 {
     GameNotificationHud__uset_METHOD_NAME(this, jr_literal(?jls_72e9e492a0ff, "onGameNotificationEvent\0", 23));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     GameNotificationHud__uset_lastGameNotificationEvent(this, GameNotification__sget_NULL_GAME_NOTIFICATION_EVENT());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -56,11 +57,11 @@ fun GameNotificationHud__init_4(this: i64, p_location: i64, p_direction: i64, p_
     var l_direction: i64 = p_direction;
     var l_bufferZone: i64 = p_bufferZone;
     var l_basicColor: i64 = p_basicColor;
-    BasicHud__init_4(this, l_location, l_direction, l_bufferZone, l_basicColor);
-    if ((jexc != 0)) {
-        ret 0;
+        BasicHud__init_4(this, l_location, l_direction, l_bufferZone, l_basicColor);
+        if (jexc != 0) {
+    ret 0;
     }
-    GameNotificationHud__initFields(this);
+        GameNotificationHud__initFields(this);
     ret 0;
     ret 0;
 }
@@ -68,7 +69,7 @@ fun GameNotificationHud__new_4(p_location: i64, p_direction: i64, p_bufferZone: 
     GameNotificationHud__clinit();
     var this: i64 = jnew(jcid_GameNotificationHud, jsize_GameNotificationHud);
     GameNotificationHud__init_4(this, p_location, p_direction, p_bufferZone, p_basicColor);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -76,25 +77,25 @@ fun GameNotificationHud__new_4(p_location: i64, p_direction: i64, p_bufferZone: 
 }
 fun GameNotificationHud__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 {
     var l_eventObject: i64 = p_eventObject;
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
-    if ((jexc != 0)) {
-        ret 0;
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun GameNotificationHud__m_onGameNotificationEvent_1__pO(this: i64, p_gameNotificationEvent: i64) i64 {
     var l_gameNotificationEvent: i64 = p_gameNotificationEvent;
-    if (jt(jb((GameNotificationHud__uget_lastGameNotificationEvent(this) != l_gameNotificationEvent)))) {
-        GameNotificationHud__uset_lastGameNotificationEvent(this, l_gameNotificationEvent);
-        jm_putF_3__hSOS(GameNotificationHud__uget_logUtil(this), jm_getString_0(l_gameNotificationEvent), this, GameNotificationHud__uget_METHOD_NAME(this));
-        if ((jexc != 0)) {
-            ret 0;
-        }
+        if (jt(jb(GameNotificationHud__uget_lastGameNotificationEvent(this) != l_gameNotificationEvent))) {
+            GameNotificationHud__uset_lastGameNotificationEvent(this, l_gameNotificationEvent);
+            jm_putF_3__hSOS(GameNotificationHud__uget_logUtil(this), jm_getString_0(l_gameNotificationEvent), this, GameNotificationHud__uget_METHOD_NAME(this));
+            if (jexc != 0) {
+    ret 0;
     }
-    jm_add_4__hSUUU(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent));
-    if ((jexc != 0)) {
-        ret 0;
+        }
+        jm_add_4__hSUUU(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

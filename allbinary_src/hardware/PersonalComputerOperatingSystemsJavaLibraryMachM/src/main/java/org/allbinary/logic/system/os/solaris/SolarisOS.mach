@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.os.solaris
+
 # jclass SolarisOS extends GenericOperatingSystem
 var SolarisOS__sinit: i64 = 0;
 fun SolarisOS__clinit() i64 {
-    if ((SolarisOS__sinit != 0)) {
+    if (SolarisOS__sinit != 0) {
         ret 0;
     }
     SolarisOS__sinit = 1;
@@ -31,11 +32,11 @@ fun SolarisOS__initFields(this: i64) i64 {
 }
 fun SolarisOS__init_0(this: i64) i64 {
     GenericOperatingSystem__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     SolarisOS__initFields(this);
-    SolarisOS__uset_scalable(this, 1);
+        SolarisOS__uset_scalable(this, 1);
     ret 0;
     ret 0;
 }
@@ -43,14 +44,14 @@ fun SolarisOS__new_0() i64 {
     SolarisOS__clinit();
     var this: i64 = jnew(jcid_SolarisOS, jsize_SolarisOS);
     SolarisOS__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun SolarisOS__m_isAutoHide_0(this: i64) i64 {
-    ret 1;
+        ret 1;
     ret 0;
     ret 0;
 }

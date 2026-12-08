@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion
+
 # jclass AllMotionRecognizer extends Object
 # jfield AllMotionRecognizer id
 var AllMotionRecognizer__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun AllMotionRecognizer__sset_index(v: i64) i64 {
     ret 0;
 }
 fun AllMotionRecognizer__clinit() i64 {
-    if ((AllMotionRecognizer__sinit != 0)) {
+    if (AllMotionRecognizer__sinit != 0) {
         ret 0;
     }
     AllMotionRecognizer__sinit = 1;
@@ -45,11 +46,11 @@ fun AllMotionRecognizer__initFields(this: i64) i64 {
 }
 fun AllMotionRecognizer__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     AllMotionRecognizer__initFields(this);
-    AllMotionRecognizer__uset_id(this, ji((AllMotionRecognizer__sset_index(ji((AllMotionRecognizer__sget_index() + 1))) - 1)));
+        AllMotionRecognizer__uset_id(this, ji(AllMotionRecognizer__sset_index(ji(AllMotionRecognizer__sget_index() + 1)) - 1));
     ret 0;
     ret 0;
 }
@@ -57,7 +58,7 @@ fun AllMotionRecognizer__new_0() i64 {
     AllMotionRecognizer__clinit();
     var this: i64 = jnew(jcid_AllMotionRecognizer, jsize_AllMotionRecognizer);
     AllMotionRecognizer__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -104,7 +105,7 @@ fun AllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII(this: i64, p_x: i
     ret 0;
 }
 fun AllMotionRecognizer__m_getId_0(this: i64) i64 {
-    ret AllMotionRecognizer__uget_id(this);
+        ret AllMotionRecognizer__uget_id(this);
     ret 0;
     ret 0;
 }

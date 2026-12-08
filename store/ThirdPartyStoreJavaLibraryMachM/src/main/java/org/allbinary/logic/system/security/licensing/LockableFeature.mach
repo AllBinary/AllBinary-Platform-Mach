@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.security.licensing
+
 # jclass LockableFeature extends Object
 # jfield LockableFeature name
 var LockableFeature__sinit: i64 = 0;
 fun LockableFeature__clinit() i64 {
-    if ((LockableFeature__sinit != 0)) {
+    if (LockableFeature__sinit != 0) {
         ret 0;
     }
     LockableFeature__sinit = 1;
@@ -33,11 +34,11 @@ fun LockableFeature__initFields(this: i64) i64 {
 fun LockableFeature__init_1(this: i64, p_name: i64) i64 {
     var l_name: i64 = p_name;
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     LockableFeature__initFields(this);
-    LockableFeature__uset_name(this, l_name);
+        LockableFeature__uset_name(this, l_name);
     ret 0;
     ret 0;
 }
@@ -45,14 +46,14 @@ fun LockableFeature__new_1(p_name: i64) i64 {
     LockableFeature__clinit();
     var this: i64 = jnew(jcid_LockableFeature, jsize_LockableFeature);
     LockableFeature__init_1(this, p_name);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun LockableFeature__m_getName_0(this: i64) i64 {
-    ret LockableFeature__uget_name(this);
+        ret LockableFeature__uget_name(this);
     ret 0;
     ret 0;
 }

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.opengles.shader
+
 # jclass ShaderManagerFactory extends Object
 var ShaderManagerFactory__sinit: i64 = 0;
 var ShaderManagerFactory__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun ShaderManagerFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun ShaderManagerFactory__clinit() i64 {
-    if ((ShaderManagerFactory__sinit != 0)) {
+    if (ShaderManagerFactory__sinit != 0) {
         ret 0;
     }
     ShaderManagerFactory__sinit = 1;
@@ -44,7 +45,7 @@ fun ShaderManagerFactory__initFields(this: i64) i64 {
 }
 fun ShaderManagerFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret ShaderManagerFactory__initFields(this);
@@ -54,7 +55,7 @@ fun ShaderManagerFactory__new_0() i64 {
     ShaderManagerFactory__clinit();
     var this: i64 = jnew(jcid_ShaderManagerFactory, jsize_ShaderManagerFactory);
     ShaderManagerFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,12 +63,12 @@ fun ShaderManagerFactory__new_0() i64 {
 }
 fun ShaderManagerFactory__s_getInstance_0() i64 {
     ShaderManagerFactory__clinit();
-    ret ShaderManagerFactory__sget_instance();
+        ret ShaderManagerFactory__sget_instance();
     ret 0;
     ret 0;
 }
 fun ShaderManagerFactory__m_create_0(this: i64) i64 {
-    ret ShaderManager__s_getInstance_0();
+        ret ShaderManager__s_getInstance_0();
     ret 0;
     ret 0;
 }

@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.system
+
 # jclass Memory extends Object
 var Memory__sinit: i64 = 0;
 fun Memory__clinit() i64 {
-    if ((Memory__sinit != 0)) {
+    if (Memory__sinit != 0) {
         ret 0;
     }
     Memory__sinit = 1;
@@ -31,7 +32,7 @@ fun Memory__initFields(this: i64) i64 {
 }
 fun Memory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret Memory__initFields(this);
@@ -41,7 +42,7 @@ fun Memory__new_0() i64 {
     Memory__clinit();
     var this: i64 = jnew(jcid_Memory, jsize_Memory);
     Memory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -49,7 +50,7 @@ fun Memory__new_0() i64 {
 }
 fun Memory__s_getInfo_0() i64 {
     Memory__clinit();
-    ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+        ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     ret 0;
     ret 0;
 }

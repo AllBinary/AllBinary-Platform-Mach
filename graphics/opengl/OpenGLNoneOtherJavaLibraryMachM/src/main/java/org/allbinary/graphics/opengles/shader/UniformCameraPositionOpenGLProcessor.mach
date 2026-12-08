@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.opengles.shader
+
 # jclass UniformCameraPositionOpenGLProcessor extends OpenGLObject3dProcessor
 var UniformCameraPositionOpenGLProcessor__sinit: i64 = 0;
 fun UniformCameraPositionOpenGLProcessor__clinit() i64 {
-    if ((UniformCameraPositionOpenGLProcessor__sinit != 0)) {
+    if (UniformCameraPositionOpenGLProcessor__sinit != 0) {
         ret 0;
     }
     UniformCameraPositionOpenGLProcessor__sinit = 1;
@@ -33,7 +34,7 @@ fun UniformCameraPositionOpenGLProcessor__init_2(this: i64, p_shaderComposite: i
     var l_shaderComposite: i64 = p_shaderComposite;
     var l_handleIndex: i64 = p_handleIndex;
     OpenGLObject3dProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     UniformCameraPositionOpenGLProcessor__initFields(this);
@@ -44,7 +45,7 @@ fun UniformCameraPositionOpenGLProcessor__new_2(p_shaderComposite: i64, p_handle
     UniformCameraPositionOpenGLProcessor__clinit();
     var this: i64 = jnew(jcid_UniformCameraPositionOpenGLProcessor, jsize_UniformCameraPositionOpenGLProcessor);
     UniformCameraPositionOpenGLProcessor__init_2(this, p_shaderComposite, p_handleIndex);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics
+
 # jclass OpenGLBitmapConfig extends Object
 # jfield OpenGLBitmapConfig bitmapConfig
 var OpenGLBitmapConfig__sinit: i64 = 0;
 fun OpenGLBitmapConfig__clinit() i64 {
-    if ((OpenGLBitmapConfig__sinit != 0)) {
+    if (OpenGLBitmapConfig__sinit != 0) {
         ret 0;
     }
     OpenGLBitmapConfig__sinit = 1;
@@ -33,11 +34,11 @@ fun OpenGLBitmapConfig__initFields(this: i64) i64 {
 fun OpenGLBitmapConfig__init_1(this: i64, p_bitmapConfig: i64) i64 {
     var l_bitmapConfig: i64 = p_bitmapConfig;
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     OpenGLBitmapConfig__initFields(this);
-    OpenGLBitmapConfig__uset_bitmapConfig(this, l_bitmapConfig);
+        OpenGLBitmapConfig__uset_bitmapConfig(this, l_bitmapConfig);
     ret 0;
     ret 0;
 }
@@ -45,7 +46,7 @@ fun OpenGLBitmapConfig__new_1(p_bitmapConfig: i64) i64 {
     OpenGLBitmapConfig__clinit();
     var this: i64 = jnew(jcid_OpenGLBitmapConfig, jsize_OpenGLBitmapConfig);
     OpenGLBitmapConfig__init_1(this, p_bitmapConfig);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

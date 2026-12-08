@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.resource
+
 # jclass FeatureResourceInitializationUtil extends Object
 # jfield FeatureResourceInitializationUtil logUtil
 var FeatureResourceInitializationUtil__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun FeatureResourceInitializationUtil__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun FeatureResourceInitializationUtil__clinit() i64 {
-    if ((FeatureResourceInitializationUtil__sinit != 0)) {
+    if (FeatureResourceInitializationUtil__sinit != 0) {
         ret 0;
     }
     FeatureResourceInitializationUtil__sinit = 1;
@@ -41,7 +42,7 @@ fun FeatureResourceInitializationUtil__clinit() i64 {
 }
 fun FeatureResourceInitializationUtil__initFields(this: i64) i64 {
     FeatureResourceInitializationUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun FeatureResourceInitializationUtil__initFields(this: i64) i64 {
 }
 fun FeatureResourceInitializationUtil__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret FeatureResourceInitializationUtil__initFields(this);
@@ -59,7 +60,7 @@ fun FeatureResourceInitializationUtil__new_0() i64 {
     FeatureResourceInitializationUtil__clinit();
     var this: i64 = jnew(jcid_FeatureResourceInitializationUtil, jsize_FeatureResourceInitializationUtil);
     FeatureResourceInitializationUtil__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -67,31 +68,31 @@ fun FeatureResourceInitializationUtil__new_0() i64 {
 }
 fun FeatureResourceInitializationUtil__s_getInstance_0() i64 {
     FeatureResourceInitializationUtil__clinit();
-    ret FeatureResourceInitializationUtil__sget_instance();
+        ret FeatureResourceInitializationUtil__sget_instance();
     ret 0;
     ret 0;
 }
 fun FeatureResourceInitializationUtil__m_init_1__pI(this: i64, p_level: i64) i64 {
     var l_level: i64 = p_level;
-    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
-    if ((jexc != 0)) {
-        ret 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_putF_3__hSOS(FeatureResourceInitializationUtil__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_putF_3__hSOS(FeatureResourceInitializationUtil__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings));
+        if (jexc != 0) {
+    ret 0;
     }
-    var l_featuredResourceFactory: i64 = FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0();
-    if ((jexc != 0)) {
-        ret 0;
+        var l_featuredResourceFactory: i64 = FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0();
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_init_1__hI(l_featuredResourceFactory, l_level);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_init_1__hI(l_featuredResourceFactory, l_level);
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_init_1__hI(FeaturedResourceRelativeRelationshipFactory__s_getInstance_0(), l_level);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_init_1__hI(FeaturedResourceRelativeRelationshipFactory__s_getInstance_0(), l_level);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

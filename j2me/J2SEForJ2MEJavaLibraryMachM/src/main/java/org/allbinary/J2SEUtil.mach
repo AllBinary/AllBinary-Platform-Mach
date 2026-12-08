@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary
+
 # jclass J2SEUtil extends Object
 var J2SEUtil__sinit: i64 = 0;
 var J2SEUtil__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun J2SEUtil__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun J2SEUtil__clinit() i64 {
-    if ((J2SEUtil__sinit != 0)) {
+    if (J2SEUtil__sinit != 0) {
         ret 0;
     }
     J2SEUtil__sinit = 1;
@@ -44,7 +45,7 @@ fun J2SEUtil__initFields(this: i64) i64 {
 }
 fun J2SEUtil__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret J2SEUtil__initFields(this);
@@ -54,7 +55,7 @@ fun J2SEUtil__new_0() i64 {
     J2SEUtil__clinit();
     var this: i64 = jnew(jcid_J2SEUtil, jsize_J2SEUtil);
     J2SEUtil__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,37 +63,37 @@ fun J2SEUtil__new_0() i64 {
 }
 fun J2SEUtil__s_getInstance_0() i64 {
     J2SEUtil__clinit();
-    ret J2SEUtil__sget_instance();
+        ret J2SEUtil__sget_instance();
     ret 0;
     ret 0;
 }
 fun J2SEUtil__m_getHashMapAsArray_1__pO(this: i64, p_hashMap: i64) i64 {
     var l_hashMap: i64 = p_hashMap;
-    var l_objectArray: i64 = jm_toArray_0(jm_keySet_0(l_hashMap));
-    if ((jexc != 0)) {
-        ret 0;
+        var l_objectArray: i64 = jm_toArray_0(jm_keySet_0(l_hashMap));
+        if (jexc != 0) {
+    ret 0;
     }
-    ret l_objectArray;
+        ret l_objectArray;
     ret 0;
     ret 0;
 }
 fun J2SEUtil__m_getMapAsArray_1__pO(this: i64, p_map: i64) i64 {
     var l_map: i64 = p_map;
-    var l_objectArray: i64 = jm_toArray_0(jm_keySet_0(l_map));
-    if ((jexc != 0)) {
-        ret 0;
+        var l_objectArray: i64 = jm_toArray_0(jm_keySet_0(l_map));
+        if (jexc != 0) {
+    ret 0;
     }
-    ret l_objectArray;
+        ret l_objectArray;
     ret 0;
     ret 0;
 }
 fun J2SEUtil__m_getSetAsArray_1__pO(this: i64, p_set: i64) i64 {
     var l_set: i64 = p_set;
-    var l_objectArray: i64 = jm_toArray_0(l_set);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_objectArray: i64 = jm_toArray_0(l_set);
+        if (jexc != 0) {
+    ret 0;
     }
-    ret l_objectArray;
+        ret l_objectArray;
     ret 0;
     ret 0;
 }

@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.math
+
 # jclass NamedAngle extends Angle
 # jfield NamedAngle name
 var NamedAngle__sinit: i64 = 0;
 fun NamedAngle__clinit() i64 {
-    if ((NamedAngle__sinit != 0)) {
+    if (NamedAngle__sinit != 0) {
         ret 0;
     }
     NamedAngle__sinit = 1;
@@ -33,12 +34,12 @@ fun NamedAngle__initFields(this: i64) i64 {
 fun NamedAngle__init_2(this: i64, p_angle: i64, p_name: i64) i64 {
     var l_angle: i64 = p_angle;
     var l_name: i64 = p_name;
-    Angle__init_1(this, l_angle);
-    if ((jexc != 0)) {
-        ret 0;
+        Angle__init_1(this, l_angle);
+        if (jexc != 0) {
+    ret 0;
     }
-    NamedAngle__initFields(this);
-    NamedAngle__uset_name(this, l_name);
+        NamedAngle__initFields(this);
+        NamedAngle__uset_name(this, l_name);
     ret 0;
     ret 0;
 }
@@ -46,7 +47,7 @@ fun NamedAngle__new_2(p_angle: i64, p_name: i64) i64 {
     NamedAngle__clinit();
     var this: i64 = jnew(jcid_NamedAngle, jsize_NamedAngle);
     NamedAngle__init_2(this, p_angle, p_name);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

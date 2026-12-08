@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.touch.action
+
 # jclass DiagonalDownRightTouchInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
 var DiagonalDownRightTouchInputToGameKeyEventAction__sinit: i64 = 0;
 var DiagonalDownRightTouchInputToGameKeyEventAction__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun DiagonalDownRightTouchInputToGameKeyEventAction__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun DiagonalDownRightTouchInputToGameKeyEventAction__clinit() i64 {
-    if ((DiagonalDownRightTouchInputToGameKeyEventAction__sinit != 0)) {
+    if (DiagonalDownRightTouchInputToGameKeyEventAction__sinit != 0) {
         ret 0;
     }
     DiagonalDownRightTouchInputToGameKeyEventAction__sinit = 1;
@@ -44,22 +45,22 @@ fun DiagonalDownRightTouchInputToGameKeyEventAction__initFields(this: i64) i64 {
 }
 fun DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0() i64 {
     DiagonalDownRightTouchInputToGameKeyEventAction__clinit();
-    if (jt(jb((DiagonalDownRightTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
-        DiagonalDownRightTouchInputToGameKeyEventAction__sset_instance(DiagonalDownRightTouchInputToGameKeyEventAction__new_0());
-        if ((jexc != 0)) {
-            ret 0;
-        }
+        if (jt(jb(DiagonalDownRightTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+            DiagonalDownRightTouchInputToGameKeyEventAction__sset_instance(DiagonalDownRightTouchInputToGameKeyEventAction__new_0());
+            if (jexc != 0) {
+    ret 0;
     }
-    ret DiagonalDownRightTouchInputToGameKeyEventAction__sget_instance();
+        }
+        ret DiagonalDownRightTouchInputToGameKeyEventAction__sget_instance();
     ret 0;
     ret 0;
 }
 fun DiagonalDownRightTouchInputToGameKeyEventAction__init_0(this: i64) i64 {
-    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(?jls_ee1d588160fb, "Diagonal Down Right Action\0", 26), jgetf_DIAGONAL_DOWN_RIGHT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
-    if ((jexc != 0)) {
-        ret 0;
+        GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(?jls_ee1d588160fb, "Diagonal Down Right Action\0", 26), jgetf_DIAGONAL_DOWN_RIGHT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+        if (jexc != 0) {
+    ret 0;
     }
-    DiagonalDownRightTouchInputToGameKeyEventAction__initFields(this);
+        DiagonalDownRightTouchInputToGameKeyEventAction__initFields(this);
     ret 0;
     ret 0;
 }
@@ -67,7 +68,7 @@ fun DiagonalDownRightTouchInputToGameKeyEventAction__new_0() i64 {
     DiagonalDownRightTouchInputToGameKeyEventAction__clinit();
     var this: i64 = jnew(jcid_DiagonalDownRightTouchInputToGameKeyEventAction, jsize_DiagonalDownRightTouchInputToGameKeyEventAction);
     DiagonalDownRightTouchInputToGameKeyEventAction__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.score
+
 # jclass NoScoreable extends Scoreable
 var NoScoreable__sinit: i64 = 0;
 var NoScoreable__sv_SINGLETON: i64 = 0;
@@ -29,7 +30,7 @@ fun NoScoreable__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun NoScoreable__clinit() i64 {
-    if ((NoScoreable__sinit != 0)) {
+    if (NoScoreable__sinit != 0) {
         ret 0;
     }
     NoScoreable__sinit = 1;
@@ -44,16 +45,16 @@ fun NoScoreable__initFields(this: i64) i64 {
 }
 fun NoScoreable__s_getInstance_0() i64 {
     NoScoreable__clinit();
-    ret NoScoreable__sget_SINGLETON();
+        ret NoScoreable__sget_SINGLETON();
     ret 0;
     ret 0;
 }
 fun NoScoreable__init_0(this: i64) i64 {
-    Scoreable__init_1(this, 0);
-    if ((jexc != 0)) {
-        ret 0;
+        Scoreable__init_1(this, 0);
+        if (jexc != 0) {
+    ret 0;
     }
-    NoScoreable__initFields(this);
+        NoScoreable__initFields(this);
     ret 0;
     ret 0;
 }
@@ -61,7 +62,7 @@ fun NoScoreable__new_0() i64 {
     NoScoreable__clinit();
     var this: i64 = jnew(jcid_NoScoreable, jsize_NoScoreable);
     NoScoreable__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

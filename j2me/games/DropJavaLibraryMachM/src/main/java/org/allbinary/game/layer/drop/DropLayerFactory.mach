@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer.drop
+
 # jclass DropLayerFactory extends Object
 # jfield DropLayerFactory list basicArrayListUtil
 var DropLayerFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun DropLayerFactory__sset_DROP_LAYER_FACTORY(v: i64) i64 {
     ret 0;
 }
 fun DropLayerFactory__clinit() i64 {
-    if ((DropLayerFactory__sinit != 0)) {
+    if (DropLayerFactory__sinit != 0) {
         ret 0;
     }
     DropLayerFactory__sinit = 1;
@@ -41,11 +42,11 @@ fun DropLayerFactory__clinit() i64 {
 }
 fun DropLayerFactory__initFields(this: i64) i64 {
     DropLayerFactory__uset_list(this, BasicArrayListD__new_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     DropLayerFactory__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -53,7 +54,7 @@ fun DropLayerFactory__initFields(this: i64) i64 {
 }
 fun DropLayerFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     DropLayerFactory__initFields(this);
@@ -64,47 +65,47 @@ fun DropLayerFactory__new_0() i64 {
     DropLayerFactory__clinit();
     var this: i64 = jnew(jcid_DropLayerFactory, jsize_DropLayerFactory);
     DropLayerFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun DropLayerFactory__m_clear_0(this: i64) i64 {
-    jm_clear_0(DropLayerFactory__uget_list(this));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_clear_0(DropLayerFactory__uget_list(this));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun DropLayerFactory__s_getInstance_0() i64 {
     DropLayerFactory__clinit();
-    ret DropLayerFactory__sget_DROP_LAYER_FACTORY();
+        ret DropLayerFactory__sget_DROP_LAYER_FACTORY();
     ret 0;
     ret 0;
 }
 fun DropLayerFactory__m_getSize_0(this: i64) i64 {
-    ret jm_size_0(DropLayerFactory__uget_list(this));
+        ret jm_size_0(DropLayerFactory__uget_list(this));
     ret 0;
     ret 0;
 }
 fun DropLayerFactory__m_getRandomInstance_0(this: i64) i64 {
-    ret jm_getRandom_1__hO(DropLayerFactory__uget_basicArrayListUtil(this), DropLayerFactory__uget_list(this));
+        ret jm_getRandom_1__hO(DropLayerFactory__uget_basicArrayListUtil(this), DropLayerFactory__uget_list(this));
     ret 0;
     ret 0;
 }
 fun DropLayerFactory__m_add_1__pO(this: i64, p_layerInterfaceFactoryInterface: i64) i64 {
     var l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
-    jm_add_1__hO(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_add_1__hO(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun DropLayerFactory__m_getList_0(this: i64) i64 {
-    ret DropLayerFactory__uget_list(this);
+        ret DropLayerFactory__uget_list(this);
     ret 0;
     ret 0;
 }

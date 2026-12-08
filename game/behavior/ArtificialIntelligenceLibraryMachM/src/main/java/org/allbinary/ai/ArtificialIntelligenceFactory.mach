@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.ai
+
 # jclass ArtificialIntelligenceFactory extends Object implements ArtificialIntelligenceFactoryInterface
 var ArtificialIntelligenceFactory__sinit: i64 = 0;
 fun ArtificialIntelligenceFactory__clinit() i64 {
-    if ((ArtificialIntelligenceFactory__sinit != 0)) {
+    if (ArtificialIntelligenceFactory__sinit != 0) {
         ret 0;
     }
     ArtificialIntelligenceFactory__sinit = 1;
@@ -31,7 +32,7 @@ fun ArtificialIntelligenceFactory__initFields(this: i64) i64 {
 }
 fun ArtificialIntelligenceFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret ArtificialIntelligenceFactory__initFields(this);
@@ -41,7 +42,7 @@ fun ArtificialIntelligenceFactory__new_0() i64 {
     ArtificialIntelligenceFactory__clinit();
     var this: i64 = jnew(jcid_ArtificialIntelligenceFactory, jsize_ArtificialIntelligenceFactory);
     ArtificialIntelligenceFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -49,9 +50,9 @@ fun ArtificialIntelligenceFactory__new_0() i64 {
 }
 fun ArtificialIntelligenceFactory__m_getInstance_1__pO(this: i64, p_anyType: i64) i64 {
     var l_anyType: i64 = p_anyType;
-    jthrow(RuntimeException__new_0());
-    if ((jexc != 0)) {
-        ret 0;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

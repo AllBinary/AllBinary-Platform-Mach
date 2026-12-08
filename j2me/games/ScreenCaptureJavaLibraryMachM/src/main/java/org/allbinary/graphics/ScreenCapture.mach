@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics
+
 # jclass ScreenCapture extends Object
 var ScreenCapture__sinit: i64 = 0;
 fun ScreenCapture__clinit() i64 {
-    if ((ScreenCapture__sinit != 0)) {
+    if (ScreenCapture__sinit != 0) {
         ret 0;
     }
     ScreenCapture__sinit = 1;
@@ -31,7 +32,7 @@ fun ScreenCapture__initFields(this: i64) i64 {
 }
 fun ScreenCapture__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret ScreenCapture__initFields(this);
@@ -41,7 +42,7 @@ fun ScreenCapture__new_0() i64 {
     ScreenCapture__clinit();
     var this: i64 = jnew(jcid_ScreenCapture, jsize_ScreenCapture);
     ScreenCapture__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.math
+
 # jclass RectangleCollisionUtil extends Object
 var RectangleCollisionUtil__sinit: i64 = 0;
 var RectangleCollisionUtil__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun RectangleCollisionUtil__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun RectangleCollisionUtil__clinit() i64 {
-    if ((RectangleCollisionUtil__sinit != 0)) {
+    if (RectangleCollisionUtil__sinit != 0) {
         ret 0;
     }
     RectangleCollisionUtil__sinit = 1;
@@ -44,13 +45,13 @@ fun RectangleCollisionUtil__initFields(this: i64) i64 {
 }
 fun RectangleCollisionUtil__s_getInstance_0() i64 {
     RectangleCollisionUtil__clinit();
-    ret RectangleCollisionUtil__sget_instance();
+        ret RectangleCollisionUtil__sget_instance();
     ret 0;
     ret 0;
 }
 fun RectangleCollisionUtil__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     RectangleCollisionUtil__initFields(this);
@@ -61,7 +62,7 @@ fun RectangleCollisionUtil__new_0() i64 {
     RectangleCollisionUtil__clinit();
     var this: i64 = jnew(jcid_RectangleCollisionUtil, jsize_RectangleCollisionUtil);
     RectangleCollisionUtil__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -76,11 +77,11 @@ fun RectangleCollisionUtil__m_isCollision_8__pIIIIIIII(this: i64, p_rectX1: i64,
     var l_rect2Y1: i64 = p_rect2Y1;
     var l_rect2X2: i64 = p_rect2X2;
     var l_rect2Y2: i64 = p_rect2Y2;
-    if (jt(jb((jt(jb((jt(jb((jt(jb((l_rect2X1 >= l_rectX2))) || jt(jb((l_rect2Y1 >= l_rectY2)))))) || jt(jb((l_rect2X2 <= l_rectX1)))))) || jt(jb((l_rect2Y2 <= l_rectY1))))))) {
-        ret 0;
-    } or {
-        ret 1;
-    }
+        if (jt(jb(jt(jb(jt(jb(jt(jb(l_rect2X1 >= l_rectX2)) || jt(jb(l_rect2Y1 >= l_rectY2)))) || jt(jb(l_rect2X2 <= l_rectX1)))) || jt(jb(l_rect2Y2 <= l_rectY1))))) {
+            ret 0;
+        } or {
+            ret 1;
+        }
     ret 0;
     ret 0;
 }
@@ -91,11 +92,11 @@ fun RectangleCollisionUtil__m_isInside_6__pIIIIII(this: i64, p_rectX1: i64, p_re
     var l_rectY2: i64 = p_rectY2;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-    if (jt(jb((jt(jb((jt(jb((jt(jb((l_x >= l_rectX2))) || jt(jb((l_y >= l_rectY2)))))) || jt(jb((l_x <= l_rectX1)))))) || jt(jb((l_y <= l_rectY1))))))) {
-        ret 0;
-    } or {
-        ret 1;
-    }
+        if (jt(jb(jt(jb(jt(jb(jt(jb(l_x >= l_rectX2)) || jt(jb(l_y >= l_rectY2)))) || jt(jb(l_x <= l_rectX1)))) || jt(jb(l_y <= l_rectY1))))) {
+            ret 0;
+        } or {
+            ret 1;
+        }
     ret 0;
     ret 0;
 }

@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.opengles.shader
+
 # jclass UniformLightColorOpenGLProcessor extends OpenGLObject3dProcessor
 var UniformLightColorOpenGLProcessor__sinit: i64 = 0;
 fun UniformLightColorOpenGLProcessor__clinit() i64 {
-    if ((UniformLightColorOpenGLProcessor__sinit != 0)) {
+    if (UniformLightColorOpenGLProcessor__sinit != 0) {
         ret 0;
     }
     UniformLightColorOpenGLProcessor__sinit = 1;
@@ -33,7 +34,7 @@ fun UniformLightColorOpenGLProcessor__init_2(this: i64, p_shaderComposite: i64, 
     var l_shaderComposite: i64 = p_shaderComposite;
     var l_handleIndex: i64 = p_handleIndex;
     OpenGLObject3dProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     UniformLightColorOpenGLProcessor__initFields(this);
@@ -44,7 +45,7 @@ fun UniformLightColorOpenGLProcessor__new_2(p_shaderComposite: i64, p_handleInde
     UniformLightColorOpenGLProcessor__clinit();
     var this: i64 = jnew(jcid_UniformLightColorOpenGLProcessor, jsize_UniformLightColorOpenGLProcessor);
     UniformLightColorOpenGLProcessor__init_2(this, p_shaderComposite, p_handleIndex);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

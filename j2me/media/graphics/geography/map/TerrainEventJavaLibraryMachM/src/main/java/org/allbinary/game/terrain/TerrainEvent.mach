@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.terrain
+
 # jclass TerrainEvent extends AllBinaryEventObject
 # jfield TerrainEvent basicTerrainInfo
 var TerrainEvent__sinit: i64 = 0;
 fun TerrainEvent__clinit() i64 {
-    if ((TerrainEvent__sinit != 0)) {
+    if (TerrainEvent__sinit != 0) {
         ret 0;
     }
     TerrainEvent__sinit = 1;
@@ -28,7 +29,7 @@ fun TerrainEvent__clinit() i64 {
 }
 fun TerrainEvent__initFields(this: i64) i64 {
     TerrainEvent__uset_basicTerrainInfo(this, BasicTerrainInfo__sget_NULL_BASIC_TERRAIN_INFO());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -36,14 +37,14 @@ fun TerrainEvent__initFields(this: i64) i64 {
 }
 fun TerrainEvent__init_1(this: i64, p_basicTerrainInfo: i64) i64 {
     var l_basicTerrainInfo: i64 = p_basicTerrainInfo;
-    AllBinaryEventObject__init_1(this, l_basicTerrainInfo);
-    if ((jexc != 0)) {
-        ret 0;
+        AllBinaryEventObject__init_1(this, l_basicTerrainInfo);
+        if (jexc != 0) {
+    ret 0;
     }
-    TerrainEvent__initFields(this);
-    jm_setBasicTerrainInfo_1__hO(this, TerrainEvent__uget_basicTerrainInfo(this));
-    if ((jexc != 0)) {
-        ret 0;
+        TerrainEvent__initFields(this);
+        jm_setBasicTerrainInfo_1__hO(this, TerrainEvent__uget_basicTerrainInfo(this));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
@@ -52,47 +53,47 @@ fun TerrainEvent__new_1(p_basicTerrainInfo: i64) i64 {
     TerrainEvent__clinit();
     var this: i64 = jnew(jcid_TerrainEvent, jsize_TerrainEvent);
     TerrainEvent__init_1(this, p_basicTerrainInfo);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun TerrainEvent__m_toString_0(this: i64) i64 {
-    var l_stringBuffer: i64 = StringMaker__new_0();
-    if ((jexc != 0)) {
-        ret 0;
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_a03e7bafaad6, "TerrainEvent: \x0a\0", 15));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_a03e7bafaad6, "TerrainEvent: \x0a\0", 15));
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_3333cf943a24, "LayerInterface: \0", 16));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_3333cf943a24, "LayerInterface: \0", 16));
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(TerrainEvent__uget_basicTerrainInfo(this)));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(TerrainEvent__uget_basicTerrainInfo(this)));
+        if (jexc != 0) {
+    ret 0;
     }
-    ret jm_toString_0(l_stringBuffer);
+        ret jm_toString_0(l_stringBuffer);
     ret 0;
     ret 0;
 }
 fun TerrainEvent__m_getBasicTerrainInfo_0(this: i64) i64 {
-    ret TerrainEvent__uget_basicTerrainInfo(this);
+        ret TerrainEvent__uget_basicTerrainInfo(this);
     ret 0;
     ret 0;
 }
 fun TerrainEvent__m_setBasicTerrainInfo_1__pO(this: i64, p_basicTerrainInfo: i64) i64 {
     var l_basicTerrainInfo: i64 = p_basicTerrainInfo;
-    TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo);
+        TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo);
     ret 0;
     ret 0;
 }
 fun TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO(this: i64, p_basicTerrainInfo: i64) i64 {
     var l_basicTerrainInfo: i64 = p_basicTerrainInfo;
-    TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo);
+        TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo);
     ret 0;
     ret 0;
 }

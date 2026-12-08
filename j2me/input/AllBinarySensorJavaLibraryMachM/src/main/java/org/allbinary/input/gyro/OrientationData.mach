@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.gyro
+
 # jclass OrientationData extends Object
 # jfield OrientationData ORIENTATION_SENSOR_INPUT ORIENTATION_TYPE
 var OrientationData__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun OrientationData__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun OrientationData__clinit() i64 {
-    if ((OrientationData__sinit != 0)) {
+    if (OrientationData__sinit != 0) {
         ret 0;
     }
     OrientationData__sinit = 1;
@@ -41,11 +42,11 @@ fun OrientationData__clinit() i64 {
 }
 fun OrientationData__initFields(this: i64) i64 {
     OrientationData__uset_ORIENTATION_SENSOR_INPUT(this, jr_literal(?jls_16aa6449b5f1, "Orientation Sensor Input\0", 24));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     OrientationData__uset_ORIENTATION_TYPE(this, jr_literal(?jls_53eeaca2f89c, "Orientation Type\0", 16));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -53,7 +54,7 @@ fun OrientationData__initFields(this: i64) i64 {
 }
 fun OrientationData__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     OrientationData__initFields(this);
@@ -64,7 +65,7 @@ fun OrientationData__new_0() i64 {
     OrientationData__clinit();
     var this: i64 = jnew(jcid_OrientationData, jsize_OrientationData);
     OrientationData__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -72,7 +73,7 @@ fun OrientationData__new_0() i64 {
 }
 fun OrientationData__s_getInstance_0() i64 {
     OrientationData__clinit();
-    ret OrientationData__sget_SINGLETON();
+        ret OrientationData__sget_SINGLETON();
     ret 0;
     ret 0;
 }

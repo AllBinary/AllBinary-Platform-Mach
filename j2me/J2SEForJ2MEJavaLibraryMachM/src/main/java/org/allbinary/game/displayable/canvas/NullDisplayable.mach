@@ -1,5 +1,6 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.displayable.canvas
+
 # jclass NullDisplayable extends Canvas
 # jfield NullDisplayable baseGameStatistics
 var NullDisplayable__sinit: i64 = 0;
@@ -16,7 +17,7 @@ fun NullDisplayable__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun NullDisplayable__clinit() i64 {
-    if ((NullDisplayable__sinit != 0)) {
+    if (NullDisplayable__sinit != 0) {
         ret 0;
     }
     NullDisplayable__sinit = 1;
@@ -27,7 +28,7 @@ fun NullDisplayable__clinit() i64 {
 }
 fun NullDisplayable__initFields(this: i64) i64 {
     NullDisplayable__uset_baseGameStatistics(this, GameStatisticsFactory__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -35,13 +36,13 @@ fun NullDisplayable__initFields(this: i64) i64 {
 }
 fun NullDisplayable__s_getInstance_0() i64 {
     NullDisplayable__clinit();
-    ret NullDisplayable__sget_SINGLETON();
+        ret NullDisplayable__sget_SINGLETON();
     ret 0;
     ret 0;
 }
 fun NullDisplayable__init_0(this: i64) i64 {
     Canvas__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     NullDisplayable__initFields(this);
@@ -52,7 +53,7 @@ fun NullDisplayable__new_0() i64 {
     NullDisplayable__clinit();
     var this: i64 = jnew(jcid_NullDisplayable, jsize_NullDisplayable);
     NullDisplayable__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -60,9 +61,9 @@ fun NullDisplayable__new_0() i64 {
 }
 fun NullDisplayable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
-    jm_nextRefresh_0(NullDisplayable__uget_baseGameStatistics(this));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_nextRefresh_0(NullDisplayable__uget_baseGameStatistics(this));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

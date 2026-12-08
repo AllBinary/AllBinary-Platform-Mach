@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.animation.image
+
 # jclass AdjustedImageArrayAnimation extends ImageArrayAnimation
 # jfield AdjustedImageArrayAnimation dx dy
 var AdjustedImageArrayAnimation__sinit: i64 = 0;
 fun AdjustedImageArrayAnimation__clinit() i64 {
-    if ((AdjustedImageArrayAnimation__sinit != 0)) {
+    if (AdjustedImageArrayAnimation__sinit != 0) {
         ret 0;
     }
     AdjustedImageArrayAnimation__sinit = 1;
@@ -35,14 +36,14 @@ fun AdjustedImageArrayAnimation__init_4(this: i64, p_imageArray: i64, p_dx: i64,
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
     var l_animationBehavior: i64 = p_animationBehavior;
-    ImageArrayAnimation__init_2(this, l_imageArray, l_animationBehavior);
-    if ((jexc != 0)) {
-        ret 0;
+        ImageArrayAnimation__init_2(this, l_imageArray, l_animationBehavior);
+        if (jexc != 0) {
+    ret 0;
     }
-    AdjustedImageArrayAnimation__initFields(this);
-    jm_init_2__hII(this, l_dx, l_dy);
-    if ((jexc != 0)) {
-        ret 0;
+        AdjustedImageArrayAnimation__initFields(this);
+        jm_init_2__hII(this, l_dx, l_dy);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
@@ -51,7 +52,7 @@ fun AdjustedImageArrayAnimation__new_4(p_imageArray: i64, p_dx: i64, p_dy: i64, 
     AdjustedImageArrayAnimation__clinit();
     var this: i64 = jnew(jcid_AdjustedImageArrayAnimation, jsize_AdjustedImageArrayAnimation);
     AdjustedImageArrayAnimation__init_4(this, p_imageArray, p_dx, p_dy, p_animationBehavior);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -60,13 +61,13 @@ fun AdjustedImageArrayAnimation__new_4(p_imageArray: i64, p_dx: i64, p_dy: i64, 
 fun AdjustedImageArrayAnimation__m_init_2__pII(this: i64, p_dx: i64, p_dy: i64) i64 {
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
-    jm_setDx_1__hI(this, l_dx);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_setDx_1__hI(this, l_dx);
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_setDy_1__hI(this, l_dy);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_setDy_1__hI(this, l_dy);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
@@ -75,32 +76,32 @@ fun AdjustedImageArrayAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-    ImageArrayAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustedImageArrayAnimation__uget_dx(this))), ji((l_y + AdjustedImageArrayAnimation__uget_dy(this))));
-    if ((jexc != 0)) {
-        ret 0;
+        ImageArrayAnimation__m_paintXY_3__hOII(this, l_graphics, ji(l_x + AdjustedImageArrayAnimation__uget_dx(this)), ji(l_y + AdjustedImageArrayAnimation__uget_dy(this)));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun AdjustedImageArrayAnimation__m_setDx_1__pI(this: i64, p_dx: i64) i64 {
     var l_dx: i64 = p_dx;
-    AdjustedImageArrayAnimation__uset_dx(this, l_dx);
+        AdjustedImageArrayAnimation__uset_dx(this, l_dx);
     ret 0;
     ret 0;
 }
 fun AdjustedImageArrayAnimation__m_getDx_0(this: i64) i64 {
-    ret AdjustedImageArrayAnimation__uget_dx(this);
+        ret AdjustedImageArrayAnimation__uget_dx(this);
     ret 0;
     ret 0;
 }
 fun AdjustedImageArrayAnimation__m_setDy_1__pI(this: i64, p_dy: i64) i64 {
     var l_dy: i64 = p_dy;
-    AdjustedImageArrayAnimation__uset_dy(this, l_dy);
+        AdjustedImageArrayAnimation__uset_dy(this, l_dy);
     ret 0;
     ret 0;
 }
 fun AdjustedImageArrayAnimation__m_getDy_0(this: i64) i64 {
-    ret AdjustedImageArrayAnimation__uget_dy(this);
+        ret AdjustedImageArrayAnimation__uget_dy(this);
     ret 0;
     ret 0;
 }

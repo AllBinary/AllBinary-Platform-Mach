@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.init
+
 # jclass Init extends Object implements InitInterface
 # jfield Init commonStrings
 var Init__sinit: i64 = 0;
 fun Init__clinit() i64 {
-    if ((Init__sinit != 0)) {
+    if (Init__sinit != 0) {
         ret 0;
     }
     Init__sinit = 1;
@@ -28,7 +29,7 @@ fun Init__clinit() i64 {
 }
 fun Init__initFields(this: i64) i64 {
     Init__uset_commonStrings(this, CommonStrings__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -36,7 +37,7 @@ fun Init__initFields(this: i64) i64 {
 }
 fun Init__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret Init__initFields(this);
@@ -46,7 +47,7 @@ fun Init__new_0() i64 {
     Init__clinit();
     var this: i64 = jnew(jcid_Init, jsize_Init);
     Init__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

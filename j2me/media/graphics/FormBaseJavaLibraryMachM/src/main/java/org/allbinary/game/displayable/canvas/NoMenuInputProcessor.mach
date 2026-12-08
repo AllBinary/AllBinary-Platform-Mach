@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.displayable.canvas
+
 # jclass NoMenuInputProcessor extends BasicMenuInputProcessor
 var NoMenuInputProcessor__sinit: i64 = 0;
 var NoMenuInputProcessor__sv_SINGLETON: i64 = 0;
@@ -29,7 +30,7 @@ fun NoMenuInputProcessor__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun NoMenuInputProcessor__clinit() i64 {
-    if ((NoMenuInputProcessor__sinit != 0)) {
+    if (NoMenuInputProcessor__sinit != 0) {
         ret 0;
     }
     NoMenuInputProcessor__sinit = 1;
@@ -44,16 +45,16 @@ fun NoMenuInputProcessor__initFields(this: i64) i64 {
 }
 fun NoMenuInputProcessor__s_getInstance_0() i64 {
     NoMenuInputProcessor__clinit();
-    ret NoMenuInputProcessor__sget_SINGLETON();
+        ret NoMenuInputProcessor__sget_SINGLETON();
     ret 0;
     ret 0;
 }
 fun NoMenuInputProcessor__init_0(this: i64) i64 {
-    BasicMenuInputProcessor__init_3(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), ((-1)), NullCanvas__sget_NULL_CANVAS());
-    if ((jexc != 0)) {
-        ret 0;
+        BasicMenuInputProcessor__init_3(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), (-1), NullCanvas__sget_NULL_CANVAS());
+        if (jexc != 0) {
+    ret 0;
     }
-    NoMenuInputProcessor__initFields(this);
+        NoMenuInputProcessor__initFields(this);
     ret 0;
     ret 0;
 }
@@ -61,7 +62,7 @@ fun NoMenuInputProcessor__new_0() i64 {
     NoMenuInputProcessor__clinit();
     var this: i64 = jnew(jcid_NoMenuInputProcessor, jsize_NoMenuInputProcessor);
     NoMenuInputProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

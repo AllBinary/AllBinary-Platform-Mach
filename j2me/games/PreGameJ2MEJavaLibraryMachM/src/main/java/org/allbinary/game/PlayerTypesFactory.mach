@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game
+
 # jclass PlayerTypesFactory extends Object
 # jfield PlayerTypesFactory PLAYER_TYPE_ONE PLAYER_TYPE_TWO PLAYER_TYPE_THREE
 var PlayerTypesFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun PlayerTypesFactory__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun PlayerTypesFactory__clinit() i64 {
-    if ((PlayerTypesFactory__sinit != 0)) {
+    if (PlayerTypesFactory__sinit != 0) {
         ret 0;
     }
     PlayerTypesFactory__sinit = 1;
@@ -41,15 +42,15 @@ fun PlayerTypesFactory__clinit() i64 {
 }
 fun PlayerTypesFactory__initFields(this: i64) i64 {
     PlayerTypesFactory__uset_PLAYER_TYPE_ONE(this, PlayerType__new_2(jr_literal(?jls_0dba62550ab0, "Player Type One\0", 15), 0));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     PlayerTypesFactory__uset_PLAYER_TYPE_TWO(this, PlayerType__new_2(jr_literal(?jls_e8496c56c2b1, "Player Type Two\0", 15), 1));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     PlayerTypesFactory__uset_PLAYER_TYPE_THREE(this, PlayerType__new_2(jr_literal(?jls_d2361e551c81, "Player Type Three\0", 17), 2));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -57,7 +58,7 @@ fun PlayerTypesFactory__initFields(this: i64) i64 {
 }
 fun PlayerTypesFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret PlayerTypesFactory__initFields(this);
@@ -67,7 +68,7 @@ fun PlayerTypesFactory__new_0() i64 {
     PlayerTypesFactory__clinit();
     var this: i64 = jnew(jcid_PlayerTypesFactory, jsize_PlayerTypesFactory);
     PlayerTypesFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -75,7 +76,7 @@ fun PlayerTypesFactory__new_0() i64 {
 }
 fun PlayerTypesFactory__s_getInstance_0() i64 {
     PlayerTypesFactory__clinit();
-    ret PlayerTypesFactory__sget_SINGLETON();
+        ret PlayerTypesFactory__sget_SINGLETON();
     ret 0;
     ret 0;
 }

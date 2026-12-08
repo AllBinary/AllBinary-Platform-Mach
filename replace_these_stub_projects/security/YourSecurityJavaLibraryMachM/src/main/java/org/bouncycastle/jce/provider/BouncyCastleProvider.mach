@@ -1,5 +1,6 @@
 # Generated Code Do Not Modify
 # jpackage org.bouncycastle.jce.provider
+
 # jclass BouncyCastleProvider extends Provider
 var BouncyCastleProvider__sinit: i64 = 0;
 var BouncyCastleProvider__sv_info: i64 = 0;
@@ -27,7 +28,7 @@ fun BouncyCastleProvider__sset_PROVIDER_NAME(v: i64) i64 {
     ret 0;
 }
 fun BouncyCastleProvider__clinit() i64 {
-    if ((BouncyCastleProvider__sinit != 0)) {
+    if (BouncyCastleProvider__sinit != 0) {
         ret 0;
     }
     BouncyCastleProvider__sinit = 1;
@@ -42,11 +43,11 @@ fun BouncyCastleProvider__initFields(this: i64) i64 {
     ret 0;
 }
 fun BouncyCastleProvider__init_0(this: i64) i64 {
-    Provider__init_3(this, BouncyCastleProvider__sget_PROVIDER_NAME(), jd(1.41), BouncyCastleProvider__sget_info());
-    if ((jexc != 0)) {
-        ret 0;
+        Provider__init_3(this, BouncyCastleProvider__sget_PROVIDER_NAME(), jd(1.41), BouncyCastleProvider__sget_info());
+        if (jexc != 0) {
+    ret 0;
     }
-    BouncyCastleProvider__initFields(this);
+        BouncyCastleProvider__initFields(this);
     ret 0;
     ret 0;
 }
@@ -54,7 +55,7 @@ fun BouncyCastleProvider__new_0() i64 {
     BouncyCastleProvider__clinit();
     var this: i64 = jnew(jcid_BouncyCastleProvider, jsize_BouncyCastleProvider);
     BouncyCastleProvider__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

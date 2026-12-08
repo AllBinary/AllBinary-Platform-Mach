@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.displayable.canvas
+
 # jclass TitleResource extends Object
 var TitleResource__sinit: i64 = 0;
 var TitleResource__sv_RESOURCE_TITLE: i64 = 0;
@@ -29,7 +30,7 @@ fun TitleResource__sset_RESOURCE_TITLE(v: i64) i64 {
     ret 0;
 }
 fun TitleResource__clinit() i64 {
-    if ((TitleResource__sinit != 0)) {
+    if (TitleResource__sinit != 0) {
         ret 0;
     }
     TitleResource__sinit = 1;
@@ -44,7 +45,7 @@ fun TitleResource__initFields(this: i64) i64 {
 }
 fun TitleResource__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret TitleResource__initFields(this);
@@ -54,7 +55,7 @@ fun TitleResource__new_0() i64 {
     TitleResource__clinit();
     var this: i64 = jnew(jcid_TitleResource, jsize_TitleResource);
     TitleResource__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

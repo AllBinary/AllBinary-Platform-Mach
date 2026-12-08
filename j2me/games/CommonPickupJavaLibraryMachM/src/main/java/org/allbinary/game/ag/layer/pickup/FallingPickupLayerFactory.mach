@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.ag.layer.pickup
+
 # jclass FallingPickupLayerFactory extends Object implements AllBinaryLayerFactoryInterface
 var FallingPickupLayerFactory__sinit: i64 = 0;
 fun FallingPickupLayerFactory__clinit() i64 {
-    if ((FallingPickupLayerFactory__sinit != 0)) {
+    if (FallingPickupLayerFactory__sinit != 0) {
         ret 0;
     }
     FallingPickupLayerFactory__sinit = 1;
@@ -31,7 +32,7 @@ fun FallingPickupLayerFactory__initFields(this: i64) i64 {
 }
 fun FallingPickupLayerFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret FallingPickupLayerFactory__initFields(this);
@@ -41,14 +42,14 @@ fun FallingPickupLayerFactory__new_0() i64 {
     FallingPickupLayerFactory__clinit();
     var this: i64 = jnew(jcid_FallingPickupLayerFactory, jsize_FallingPickupLayerFactory);
     FallingPickupLayerFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun FallingPickupLayerFactory__m_getInstance_0(this: i64) i64 {
-    ret FallingPickupLayer__new_1(RemoteInfo__sget_REMOTE_INFO());
+        ret FallingPickupLayer__new_1(RemoteInfo__sget_REMOTE_INFO());
     ret 0;
     ret 0;
 }

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.physics.velocity
+
 # jclass NoDragVelocityBehavior extends VelocityBehaviorBase
 var NoDragVelocityBehavior__sinit: i64 = 0;
 var NoDragVelocityBehavior__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun NoDragVelocityBehavior__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun NoDragVelocityBehavior__clinit() i64 {
-    if ((NoDragVelocityBehavior__sinit != 0)) {
+    if (NoDragVelocityBehavior__sinit != 0) {
         ret 0;
     }
     NoDragVelocityBehavior__sinit = 1;
@@ -44,7 +45,7 @@ fun NoDragVelocityBehavior__initFields(this: i64) i64 {
 }
 fun NoDragVelocityBehavior__init_0(this: i64) i64 {
     VelocityBehaviorBase__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret NoDragVelocityBehavior__initFields(this);
@@ -54,7 +55,7 @@ fun NoDragVelocityBehavior__new_0() i64 {
     NoDragVelocityBehavior__clinit();
     var this: i64 = jnew(jcid_NoDragVelocityBehavior, jsize_NoDragVelocityBehavior);
     NoDragVelocityBehavior__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

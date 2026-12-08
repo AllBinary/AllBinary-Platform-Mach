@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.ag.layer.hud.basic.notification
+
 # jclass NoGameGameNotificationHud extends GameNotificationHud
 var NoGameGameNotificationHud__sinit: i64 = 0;
 fun NoGameGameNotificationHud__clinit() i64 {
-    if ((NoGameGameNotificationHud__sinit != 0)) {
+    if (NoGameGameNotificationHud__sinit != 0) {
         ret 0;
     }
     NoGameGameNotificationHud__sinit = 1;
@@ -30,13 +31,13 @@ fun NoGameGameNotificationHud__initFields(this: i64) i64 {
     ret 0;
 }
 fun NoGameGameNotificationHud__init_0(this: i64) i64 {
-    GameNotificationHud__init_4(this, jgetf_TOPCENTER(BasicHudFactory__s_getInstance_0()), jgetf_HORIZONTAL(BasicHudFactory__s_getInstance_0()), 2, jgetf_RED(BasicColorFactory__s_getInstance_0()));
-    if ((jexc != 0)) {
-        ret 0;
+        GameNotificationHud__init_4(this, jgetf_TOPCENTER(BasicHudFactory__s_getInstance_0()), jgetf_HORIZONTAL(BasicHudFactory__s_getInstance_0()), 2, jgetf_RED(BasicColorFactory__s_getInstance_0()));
+        if (jexc != 0) {
+    ret 0;
     }
-    NoGameGameNotificationHud__initFields(this);
-    NoGameGameNotificationHud__uset_updateMaxWidth(this, 40);
-    NoGameGameNotificationHud__uset_updateMaxHeight(this, 14);
+        NoGameGameNotificationHud__initFields(this);
+        NoGameGameNotificationHud__uset_updateMaxWidth(this, 40);
+        NoGameGameNotificationHud__uset_updateMaxHeight(this, 14);
     ret 0;
     ret 0;
 }
@@ -44,7 +45,7 @@ fun NoGameGameNotificationHud__new_0() i64 {
     NoGameGameNotificationHud__clinit();
     var this: i64 = jnew(jcid_NoGameGameNotificationHud, jsize_NoGameGameNotificationHud);
     NoGameGameNotificationHud__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.image.opengles
+
 # jclass OpenGLESImage extends Object implements OpenGLSurfaceChangedInterface
 # jfield OpenGLESImage commonStrings textureFactory openGLBitmap openGLESImageProperties
 var OpenGLESImage__sinit: i64 = 0;
@@ -54,7 +55,7 @@ fun OpenGLESImage__sset_TYPE(v: i64) i64 {
     ret 0;
 }
 fun OpenGLESImage__clinit() i64 {
-    if ((OpenGLESImage__sinit != 0)) {
+    if (OpenGLESImage__sinit != 0) {
         ret 0;
     }
     OpenGLESImage__sinit = 1;
@@ -67,11 +68,11 @@ fun OpenGLESImage__clinit() i64 {
 }
 fun OpenGLESImage__initFields(this: i64) i64 {
     OpenGLESImage__uset_commonStrings(this, CommonStrings__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     OpenGLESImage__uset_openGLESImageProperties(this, OpenGLESImageProperties__new_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -82,15 +83,15 @@ fun OpenGLESImage__init_3(this: i64, p_image: i64, p_bitmapFactory: i64, p_textu
     var l_bitmapFactory: i64 = p_bitmapFactory;
     var l_textureFactory: i64 = p_textureFactory;
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     OpenGLESImage__initFields(this);
-    OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO(l_bitmapFactory, l_image));
-    if ((jexc != 0)) {
-        ret 0;
+        OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO(l_bitmapFactory, l_image));
+        if (jexc != 0) {
+    ret 0;
     }
-    OpenGLESImage__uset_textureFactory(this, l_textureFactory);
+        OpenGLESImage__uset_textureFactory(this, l_textureFactory);
     ret 0;
     ret 0;
 }
@@ -98,7 +99,7 @@ fun OpenGLESImage__new_3(p_image: i64, p_bitmapFactory: i64, p_textureFactory: i
     OpenGLESImage__clinit();
     var this: i64 = jnew(jcid_OpenGLESImage, jsize_OpenGLESImage);
     OpenGLESImage__init_3(this, p_image, p_bitmapFactory, p_textureFactory);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -106,16 +107,16 @@ fun OpenGLESImage__new_3(p_image: i64, p_bitmapFactory: i64, p_textureFactory: i
 }
 fun OpenGLESImage__m_set_1__pO(this: i64, p_gl: i64) i64 {
     var l_gl: i64 = p_gl;
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(this))));
-    if ((jexc != 0)) {
-        ret 0;
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(this))));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun OpenGLESImage__m_initTexture_1__pO(this: i64, p_gl: i64) i64 {
     var l_gl: i64 = p_gl;
-    ret 0;
+        ret 0;
     ret 0;
     ret 0;
 }
@@ -141,7 +142,7 @@ fun OpenGLESImage__m_draw_4__pOIII(this: i64, p_gl: i64, p_x: i64, p_y: i64, p_z
     ret 0;
 }
 fun OpenGLESImage__m_getType_0(this: i64) i64 {
-    ret OpenGLESImage__sget_TYPE();
+        ret OpenGLESImage__sget_TYPE();
     ret 0;
     ret 0;
 }

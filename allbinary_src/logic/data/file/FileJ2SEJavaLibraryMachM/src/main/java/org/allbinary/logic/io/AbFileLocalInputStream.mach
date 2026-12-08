@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.io
+
 # jclass AbFileLocalInputStream extends AbFileInputStream
 var AbFileLocalInputStream__sinit: i64 = 0;
 fun AbFileLocalInputStream__clinit() i64 {
-    if ((AbFileLocalInputStream__sinit != 0)) {
+    if (AbFileLocalInputStream__sinit != 0) {
         ret 0;
     }
     AbFileLocalInputStream__sinit = 1;
@@ -31,11 +32,11 @@ fun AbFileLocalInputStream__initFields(this: i64) i64 {
 }
 fun AbFileLocalInputStream__init_1(this: i64, p_file: i64) i64 {
     var l_file: i64 = p_file;
-    AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
-    if ((jexc != 0)) {
-        ret 0;
+        AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
+        if (jexc != 0) {
+    ret 0;
     }
-    AbFileLocalInputStream__initFields(this);
+        AbFileLocalInputStream__initFields(this);
     ret 0;
     ret 0;
 }
@@ -43,7 +44,7 @@ fun AbFileLocalInputStream__new_1(p_file: i64) i64 {
     AbFileLocalInputStream__clinit();
     var this: i64 = jnew(jcid_AbFileLocalInputStream, jsize_AbFileLocalInputStream);
     AbFileLocalInputStream__init_1(this, p_file);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

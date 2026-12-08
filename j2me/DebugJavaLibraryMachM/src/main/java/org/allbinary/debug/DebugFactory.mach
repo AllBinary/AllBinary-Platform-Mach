@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.debug
+
 # jclass DebugFactory extends Object
 var DebugFactory__sinit: i64 = 0;
 fun DebugFactory__clinit() i64 {
-    if ((DebugFactory__sinit != 0)) {
+    if (DebugFactory__sinit != 0) {
         ret 0;
     }
     DebugFactory__sinit = 1;
@@ -31,7 +32,7 @@ fun DebugFactory__initFields(this: i64) i64 {
 }
 fun DebugFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret DebugFactory__initFields(this);
@@ -41,7 +42,7 @@ fun DebugFactory__new_0() i64 {
     DebugFactory__clinit();
     var this: i64 = jnew(jcid_DebugFactory, jsize_DebugFactory);
     DebugFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -49,7 +50,7 @@ fun DebugFactory__new_0() i64 {
 }
 fun DebugFactory__s_getInstance_0() i64 {
     DebugFactory__clinit();
-    ret NoDebug__s_getInstance_0();
+        ret NoDebug__s_getInstance_0();
     ret 0;
     ret 0;
 }

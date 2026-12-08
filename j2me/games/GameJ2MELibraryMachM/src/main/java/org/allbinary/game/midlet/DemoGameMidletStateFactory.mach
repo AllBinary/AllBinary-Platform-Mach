@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.midlet
+
 # jclass DemoGameMidletStateFactory extends Object
 # jfield DemoGameMidletStateFactory NONE START_DEMO START_GAME START_INPUT_MAPPING
 var DemoGameMidletStateFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun DemoGameMidletStateFactory__sset_STATE(v: i64) i64 {
     ret 0;
 }
 fun DemoGameMidletStateFactory__clinit() i64 {
-    if ((DemoGameMidletStateFactory__sinit != 0)) {
+    if (DemoGameMidletStateFactory__sinit != 0) {
         ret 0;
     }
     DemoGameMidletStateFactory__sinit = 1;
@@ -41,19 +42,19 @@ fun DemoGameMidletStateFactory__clinit() i64 {
 }
 fun DemoGameMidletStateFactory__initFields(this: i64) i64 {
     DemoGameMidletStateFactory__uset_NONE(this, DemoGameMidletState__new_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     DemoGameMidletStateFactory__uset_START_DEMO(this, DemoGameMidletState__new_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     DemoGameMidletStateFactory__uset_START_GAME(this, DemoGameMidletState__new_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     DemoGameMidletStateFactory__uset_START_INPUT_MAPPING(this, DemoGameMidletState__new_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -61,7 +62,7 @@ fun DemoGameMidletStateFactory__initFields(this: i64) i64 {
 }
 fun DemoGameMidletStateFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     DemoGameMidletStateFactory__initFields(this);
@@ -72,7 +73,7 @@ fun DemoGameMidletStateFactory__new_0() i64 {
     DemoGameMidletStateFactory__clinit();
     var this: i64 = jnew(jcid_DemoGameMidletStateFactory, jsize_DemoGameMidletStateFactory);
     DemoGameMidletStateFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -80,7 +81,7 @@ fun DemoGameMidletStateFactory__new_0() i64 {
 }
 fun DemoGameMidletStateFactory__s_getInstance_0() i64 {
     DemoGameMidletStateFactory__clinit();
-    ret DemoGameMidletStateFactory__sget_STATE();
+        ret DemoGameMidletStateFactory__sget_STATE();
     ret 0;
     ret 0;
 }

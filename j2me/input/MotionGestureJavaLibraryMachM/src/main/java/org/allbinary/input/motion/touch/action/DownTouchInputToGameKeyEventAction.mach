@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.touch.action
+
 # jclass DownTouchInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
 var DownTouchInputToGameKeyEventAction__sinit: i64 = 0;
 var DownTouchInputToGameKeyEventAction__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun DownTouchInputToGameKeyEventAction__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun DownTouchInputToGameKeyEventAction__clinit() i64 {
-    if ((DownTouchInputToGameKeyEventAction__sinit != 0)) {
+    if (DownTouchInputToGameKeyEventAction__sinit != 0) {
         ret 0;
     }
     DownTouchInputToGameKeyEventAction__sinit = 1;
@@ -44,22 +45,22 @@ fun DownTouchInputToGameKeyEventAction__initFields(this: i64) i64 {
 }
 fun DownTouchInputToGameKeyEventAction__s_getInstance_0() i64 {
     DownTouchInputToGameKeyEventAction__clinit();
-    if (jt(jb((DownTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
-        DownTouchInputToGameKeyEventAction__sset_instance(DownTouchInputToGameKeyEventAction__new_0());
-        if ((jexc != 0)) {
-            ret 0;
-        }
+        if (jt(jb(DownTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+            DownTouchInputToGameKeyEventAction__sset_instance(DownTouchInputToGameKeyEventAction__new_0());
+            if (jexc != 0) {
+    ret 0;
     }
-    ret DownTouchInputToGameKeyEventAction__sget_instance();
+        }
+        ret DownTouchInputToGameKeyEventAction__sget_instance();
     ret 0;
     ret 0;
 }
 fun DownTouchInputToGameKeyEventAction__init_0(this: i64) i64 {
-    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(?jls_d8ef9b296212, "Down Action\0", 11), jgetf_DOWN(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
-    if ((jexc != 0)) {
-        ret 0;
+        GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(?jls_d8ef9b296212, "Down Action\0", 11), jgetf_DOWN(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+        if (jexc != 0) {
+    ret 0;
     }
-    DownTouchInputToGameKeyEventAction__initFields(this);
+        DownTouchInputToGameKeyEventAction__initFields(this);
     ret 0;
     ret 0;
 }
@@ -67,7 +68,7 @@ fun DownTouchInputToGameKeyEventAction__new_0() i64 {
     DownTouchInputToGameKeyEventAction__clinit();
     var this: i64 = jnew(jcid_DownTouchInputToGameKeyEventAction, jsize_DownTouchInputToGameKeyEventAction);
     DownTouchInputToGameKeyEventAction__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

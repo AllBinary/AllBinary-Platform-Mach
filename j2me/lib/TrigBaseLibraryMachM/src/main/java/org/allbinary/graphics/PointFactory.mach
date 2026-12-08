@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics
+
 # jclass PointFactory extends Object
 # jfield PointFactory ZERO_ZERO
 var PointFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun PointFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun PointFactory__clinit() i64 {
-    if ((PointFactory__sinit != 0)) {
+    if (PointFactory__sinit != 0) {
         ret 0;
     }
     PointFactory__sinit = 1;
@@ -41,7 +42,7 @@ fun PointFactory__clinit() i64 {
 }
 fun PointFactory__initFields(this: i64) i64 {
     PointFactory__uset_ZERO_ZERO(this, jm_createXYZ_3__hIII(this, 0, 0, 0));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun PointFactory__initFields(this: i64) i64 {
 }
 fun PointFactory__s_getInstance_0() i64 {
     PointFactory__clinit();
-    ret PointFactory__sget_instance();
+        ret PointFactory__sget_instance();
     ret 0;
     ret 0;
 }
@@ -59,7 +60,7 @@ fun PointFactory__m_init_0(this: i64) i64 {
 }
 fun PointFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     PointFactory__initFields(this);
@@ -70,7 +71,7 @@ fun PointFactory__new_0() i64 {
     PointFactory__clinit();
     var this: i64 = jnew(jcid_PointFactory, jsize_PointFactory);
     PointFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -79,7 +80,7 @@ fun PointFactory__new_0() i64 {
 fun PointFactory__m_createXY_2__pII(this: i64, p_x: i64, p_y: i64) i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-    ret GPoint__new_3(l_x, l_y, 0);
+        ret GPoint__new_3(l_x, l_y, 0);
     ret 0;
     ret 0;
 }
@@ -87,7 +88,7 @@ fun PointFactory__m_createXYZ_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i64) i
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_z: i64 = p_z;
-    ret GPoint__new_3(l_x, l_y, l_z);
+        ret GPoint__new_3(l_x, l_y, l_z);
     ret 0;
     ret 0;
 }

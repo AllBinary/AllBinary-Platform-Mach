@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.displayable.event
+
 # jclass DisplayChangeEvent extends AllBinaryEventObject
 var DisplayChangeEvent__sinit: i64 = 0;
 fun DisplayChangeEvent__clinit() i64 {
-    if ((DisplayChangeEvent__sinit != 0)) {
+    if (DisplayChangeEvent__sinit != 0) {
         ret 0;
     }
     DisplayChangeEvent__sinit = 1;
@@ -31,11 +32,11 @@ fun DisplayChangeEvent__initFields(this: i64) i64 {
 }
 fun DisplayChangeEvent__init_1(this: i64, p_anyType: i64) i64 {
     var l_anyType: i64 = p_anyType;
-    AllBinaryEventObject__init_1(this, l_anyType);
-    if ((jexc != 0)) {
-        ret 0;
+        AllBinaryEventObject__init_1(this, l_anyType);
+        if (jexc != 0) {
+    ret 0;
     }
-    DisplayChangeEvent__initFields(this);
+        DisplayChangeEvent__initFields(this);
     ret 0;
     ret 0;
 }
@@ -43,7 +44,7 @@ fun DisplayChangeEvent__new_1(p_anyType: i64) i64 {
     DisplayChangeEvent__clinit();
     var this: i64 = jnew(jcid_DisplayChangeEvent, jsize_DisplayChangeEvent);
     DisplayChangeEvent__init_1(this, p_anyType);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

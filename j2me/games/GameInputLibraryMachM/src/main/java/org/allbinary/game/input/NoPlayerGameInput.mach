@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
+
 # jclass NoPlayerGameInput extends PlayerGameInput
 var NoPlayerGameInput__sinit: i64 = 0;
 var NoPlayerGameInput__sv_SINGLETON: i64 = 0;
@@ -29,7 +30,7 @@ fun NoPlayerGameInput__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun NoPlayerGameInput__clinit() i64 {
-    if ((NoPlayerGameInput__sinit != 0)) {
+    if (NoPlayerGameInput__sinit != 0) {
         ret 0;
     }
     NoPlayerGameInput__sinit = 1;
@@ -44,16 +45,16 @@ fun NoPlayerGameInput__initFields(this: i64) i64 {
 }
 fun NoPlayerGameInput__s_getInstance_0() i64 {
     NoPlayerGameInput__clinit();
-    ret NoPlayerGameInput__sget_SINGLETON();
+        ret NoPlayerGameInput__sget_SINGLETON();
     ret 0;
     ret 0;
 }
 fun NoPlayerGameInput__init_0(this: i64) i64 {
-    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)));
-    if ((jexc != 0)) {
-        ret 0;
+        PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), (-1));
+        if (jexc != 0) {
+    ret 0;
     }
-    NoPlayerGameInput__initFields(this);
+        NoPlayerGameInput__initFields(this);
     ret 0;
     ret 0;
 }
@@ -61,7 +62,7 @@ fun NoPlayerGameInput__new_0() i64 {
     NoPlayerGameInput__clinit();
     var this: i64 = jnew(jcid_NoPlayerGameInput, jsize_NoPlayerGameInput);
     NoPlayerGameInput__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

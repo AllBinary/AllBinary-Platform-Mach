@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.identification
+
 # jclass BasicGroupFactory extends Object
 # jfield BasicGroupFactory NAME NO_SUCH_GROUP GOOD ENEMY ENEMY_ON_LEVEL NONE GOOD_ARRAY ENEMY_ARRAY ENEMY_ON_LEVEL_ARRAY NONE_ARRAY
 var BasicGroupFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun BasicGroupFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun BasicGroupFactory__clinit() i64 {
-    if ((BasicGroupFactory__sinit != 0)) {
+    if (BasicGroupFactory__sinit != 0) {
         ret 0;
     }
     BasicGroupFactory__sinit = 1;
@@ -41,43 +42,43 @@ fun BasicGroupFactory__clinit() i64 {
 }
 fun BasicGroupFactory__initFields(this: i64) i64 {
     BasicGroupFactory__uset_NAME(this, jr_literal(?jls_442325fe3938, "GROUP_NAME\0", 10));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     BasicGroupFactory__uset_NO_SUCH_GROUP(this, jr_literal(?jls_21d173aff84d, "No Such Group: \0", 15));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     BasicGroupFactory__uset_GOOD(this, Group__new_2(jr_literal(?jls_6d1244e9adf9, "Good Guys\0", 9), jr_i16(0)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     BasicGroupFactory__uset_ENEMY(this, Group__new_2(jr_literal(?jls_9d2fb52cdc61, "Bad Guys\0", 8), jr_i16(1)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     BasicGroupFactory__uset_ENEMY_ON_LEVEL(this, Group__new_2(jr_literal(?jls_01ba9f39a614, "Bad Guys on Level\0", 17), jr_i16(2)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     BasicGroupFactory__uset_NONE(this, Group__new_2(jr_literal(?jls_4e2003efc3d7, "Not On A Team\0", 13), jr_i16(3)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     BasicGroupFactory__uset_GOOD_ARRAY(this, jr_aput(jr_newArray(1), 0, BasicGroupFactory__uget_GOOD(this)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     BasicGroupFactory__uset_ENEMY_ARRAY(this, jr_aput(jr_newArray(1), 0, BasicGroupFactory__uget_ENEMY(this)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     BasicGroupFactory__uset_ENEMY_ON_LEVEL_ARRAY(this, jr_aput(jr_aput(jr_newArray(2), 0, BasicGroupFactory__uget_ENEMY(this)), 1, BasicGroupFactory__uget_ENEMY_ON_LEVEL(this)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     BasicGroupFactory__uset_NONE_ARRAY(this, jr_aput(jr_newArray(1), 0, BasicGroupFactory__uget_NONE(this)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -85,7 +86,7 @@ fun BasicGroupFactory__initFields(this: i64) i64 {
 }
 fun BasicGroupFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret BasicGroupFactory__initFields(this);
@@ -95,7 +96,7 @@ fun BasicGroupFactory__new_0() i64 {
     BasicGroupFactory__clinit();
     var this: i64 = jnew(jcid_BasicGroupFactory, jsize_BasicGroupFactory);
     BasicGroupFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -103,13 +104,13 @@ fun BasicGroupFactory__new_0() i64 {
 }
 fun BasicGroupFactory__s_getInstance_0() i64 {
     BasicGroupFactory__clinit();
-    if (jt(jb((BasicGroupFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
-        BasicGroupFactory__sset_instance(BasicGroupFactory__new_0());
-        if ((jexc != 0)) {
-            ret 0;
-        }
+        if (jt(jb(BasicGroupFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+            BasicGroupFactory__sset_instance(BasicGroupFactory__new_0());
+            if (jexc != 0) {
+    ret 0;
     }
-    ret BasicGroupFactory__sget_instance();
+        }
+        ret BasicGroupFactory__sget_instance();
     ret 0;
     ret 0;
 }

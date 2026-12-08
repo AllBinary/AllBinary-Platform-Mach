@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.midlet
+
 # jclass SpecialDemoGameMidlet extends DemoGameMidlet
 var SpecialDemoGameMidlet__sinit: i64 = 0;
 fun SpecialDemoGameMidlet__clinit() i64 {
-    if ((SpecialDemoGameMidlet__sinit != 0)) {
+    if (SpecialDemoGameMidlet__sinit != 0) {
         ret 0;
     }
     SpecialDemoGameMidlet__sinit = 1;
@@ -34,11 +35,11 @@ fun SpecialDemoGameMidlet__init_4(this: i64, p_clientInformationFactory: i64, p_
     var l_licenseLoadingType: i64 = p_licenseLoadingType;
     var l_demoSetupFactory: i64 = p_demoSetupFactory;
     var l_licenseCheckRunnableFactory: i64 = p_licenseCheckRunnableFactory;
-    DemoGameMidlet__init_1(this, l_clientInformationFactory);
-    if ((jexc != 0)) {
-        ret 0;
+        DemoGameMidlet__init_1(this, l_clientInformationFactory);
+        if (jexc != 0) {
+    ret 0;
     }
-    SpecialDemoGameMidlet__initFields(this);
+        SpecialDemoGameMidlet__initFields(this);
     ret 0;
     ret 0;
 }
@@ -46,7 +47,7 @@ fun SpecialDemoGameMidlet__new_4(p_clientInformationFactory: i64, p_licenseLoadi
     SpecialDemoGameMidlet__clinit();
     var this: i64 = jnew(jcid_SpecialDemoGameMidlet, jsize_SpecialDemoGameMidlet);
     SpecialDemoGameMidlet__init_4(this, p_clientInformationFactory, p_licenseLoadingType, p_demoSetupFactory, p_licenseCheckRunnableFactory);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -57,9 +58,9 @@ fun SpecialDemoGameMidlet__m_initView_0(this: i64) i64 {
     ret 0;
 }
 fun SpecialDemoGameMidlet__m_preInit_0(this: i64) i64 {
-    jm_init_0(LicenseServerInitFileUtil__new_0());
-    if ((jexc != 0)) {
-        ret 0;
+        jm_init_0(LicenseServerInitFileUtil__new_0());
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

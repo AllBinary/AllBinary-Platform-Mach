@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
+
 # jclass EarlySoundsFactory extends BaseSoundsFactory
 var EarlySoundsFactory__sinit: i64 = 0;
 var EarlySoundsFactory__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun EarlySoundsFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun EarlySoundsFactory__clinit() i64 {
-    if ((EarlySoundsFactory__sinit != 0)) {
+    if (EarlySoundsFactory__sinit != 0) {
         ret 0;
     }
     EarlySoundsFactory__sinit = 1;
@@ -44,7 +45,7 @@ fun EarlySoundsFactory__initFields(this: i64) i64 {
 }
 fun EarlySoundsFactory__init_0(this: i64) i64 {
     BaseSoundsFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret EarlySoundsFactory__initFields(this);
@@ -54,33 +55,33 @@ fun EarlySoundsFactory__new_0() i64 {
     EarlySoundsFactory__clinit();
     var this: i64 = jnew(jcid_EarlySoundsFactory, jsize_EarlySoundsFactory);
     EarlySoundsFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun EarlySoundsFactory__m_getSoundInterfaceArray_0(this: i64) i64 {
-    var l_soundInterfaceArray: i64 = jr_newArray(2);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_soundInterfaceArray: i64 = jr_newArray(2);
+        if (jexc != 0) {
+    ret 0;
     }
-    var l_index: i64 = 0;
-    jr_aset(l_soundInterfaceArray, jr_postinc(?l_index), SelectSound__s_getInstance_0());
-    if ((jexc != 0)) {
-        ret 0;
+        var l_index: i64 = 0;
+        jr_aset(l_soundInterfaceArray, jr_postinc(?l_index), SelectSound__s_getInstance_0());
+        if (jexc != 0) {
+    ret 0;
     }
-    jr_aset(l_soundInterfaceArray, jr_postinc(?l_index), ErrorSound__s_getInstance_0());
-    if ((jexc != 0)) {
-        ret 0;
+        jr_aset(l_soundInterfaceArray, jr_postinc(?l_index), ErrorSound__s_getInstance_0());
+        if (jexc != 0) {
+    ret 0;
     }
-    ret l_soundInterfaceArray;
+        ret l_soundInterfaceArray;
     ret 0;
     ret 0;
 }
 fun EarlySoundsFactory__s_getInstance_0() i64 {
     EarlySoundsFactory__clinit();
-    ret EarlySoundsFactory__sget_instance();
+        ret EarlySoundsFactory__sget_instance();
     ret 0;
     ret 0;
 }

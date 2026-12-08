@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage javax.microedition.lcdui
+
 # jclass NullImage extends Object
 var NullImage__sinit: i64 = 0;
 var NullImage__sv_NULL_IMAGE_ARRAY: i64 = 0;
@@ -41,7 +42,7 @@ fun NullImage__sset_NULL_IMAGE(v: i64) i64 {
     ret 0;
 }
 fun NullImage__clinit() i64 {
-    if ((NullImage__sinit != 0)) {
+    if (NullImage__sinit != 0) {
         ret 0;
     }
     NullImage__sinit = 1;
@@ -57,7 +58,7 @@ fun NullImage__initFields(this: i64) i64 {
 }
 fun NullImage__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret NullImage__initFields(this);
@@ -67,7 +68,7 @@ fun NullImage__new_0() i64 {
     NullImage__clinit();
     var this: i64 = jnew(jcid_NullImage, jsize_NullImage);
     NullImage__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

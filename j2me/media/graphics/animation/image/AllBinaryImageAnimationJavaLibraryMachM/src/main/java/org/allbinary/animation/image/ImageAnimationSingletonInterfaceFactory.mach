@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.animation.image
+
 # jclass ImageAnimationSingletonInterfaceFactory extends SingletonAnimationInterfaceFactory
 var ImageAnimationSingletonInterfaceFactory__sinit: i64 = 0;
 fun ImageAnimationSingletonInterfaceFactory__clinit() i64 {
-    if ((ImageAnimationSingletonInterfaceFactory__sinit != 0)) {
+    if (ImageAnimationSingletonInterfaceFactory__sinit != 0) {
         ret 0;
     }
     ImageAnimationSingletonInterfaceFactory__sinit = 1;
@@ -33,11 +34,11 @@ fun ImageAnimationSingletonInterfaceFactory__init_3(this: i64, p_animationInterf
     var l_animationInterface: i64 = p_animationInterface;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
-    SingletonAnimationInterfaceFactory__init_1(this, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_animationInterface), AnimationBehavior__s_getInstance_0()));
-    if ((jexc != 0)) {
-        ret 0;
+        SingletonAnimationInterfaceFactory__init_1(this, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_animationInterface), AnimationBehavior__s_getInstance_0()));
+        if (jexc != 0) {
+    ret 0;
     }
-    ImageAnimationSingletonInterfaceFactory__initFields(this);
+        ImageAnimationSingletonInterfaceFactory__initFields(this);
     ret 0;
     ret 0;
 }
@@ -45,7 +46,7 @@ fun ImageAnimationSingletonInterfaceFactory__new_3(p_animationInterface: i64, p_
     ImageAnimationSingletonInterfaceFactory__clinit();
     var this: i64 = jnew(jcid_ImageAnimationSingletonInterfaceFactory, jsize_ImageAnimationSingletonInterfaceFactory);
     ImageAnimationSingletonInterfaceFactory__init_3(this, p_animationInterface, p_width, p_height);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

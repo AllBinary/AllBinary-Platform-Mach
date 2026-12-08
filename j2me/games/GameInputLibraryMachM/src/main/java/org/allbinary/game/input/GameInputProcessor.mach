@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
+
 # jclass GameInputProcessor extends Object
 var GameInputProcessor__sinit: i64 = 0;
 var GameInputProcessor__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun GameInputProcessor__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun GameInputProcessor__clinit() i64 {
-    if ((GameInputProcessor__sinit != 0)) {
+    if (GameInputProcessor__sinit != 0) {
         ret 0;
     }
     GameInputProcessor__sinit = 1;
@@ -44,13 +45,13 @@ fun GameInputProcessor__initFields(this: i64) i64 {
 }
 fun GameInputProcessor__s_getInstance_0() i64 {
     GameInputProcessor__clinit();
-    ret GameInputProcessor__sget_instance();
+        ret GameInputProcessor__sget_instance();
     ret 0;
     ret 0;
 }
 fun GameInputProcessor__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     GameInputProcessor__initFields(this);
@@ -61,7 +62,7 @@ fun GameInputProcessor__new_0() i64 {
     GameInputProcessor__clinit();
     var this: i64 = jnew(jcid_GameInputProcessor, jsize_GameInputProcessor);
     GameInputProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.device
+
 # jclass NullGL10 extends Object implements GL10
 var NullGL10__sinit: i64 = 0;
 var NullGL10__sv_NULL_GL10: i64 = 0;
@@ -29,7 +30,7 @@ fun NullGL10__sset_NULL_GL10(v: i64) i64 {
     ret 0;
 }
 fun NullGL10__clinit() i64 {
-    if ((NullGL10__sinit != 0)) {
+    if (NullGL10__sinit != 0) {
         ret 0;
     }
     NullGL10__sinit = 1;
@@ -44,7 +45,7 @@ fun NullGL10__initFields(this: i64) i64 {
 }
 fun NullGL10__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret NullGL10__initFields(this);
@@ -54,7 +55,7 @@ fun NullGL10__new_0() i64 {
     NullGL10__clinit();
     var this: i64 = jnew(jcid_NullGL10, jsize_NullGL10);
     NullGL10__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

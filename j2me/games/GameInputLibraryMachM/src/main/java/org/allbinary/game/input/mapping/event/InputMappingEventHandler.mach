@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input.mapping.event
+
 # jclass InputMappingEventHandler extends BasicEventHandler
 var InputMappingEventHandler__sinit: i64 = 0;
 var InputMappingEventHandler__sv_gameKeyEventHandler: i64 = 0;
@@ -29,7 +30,7 @@ fun InputMappingEventHandler__sset_gameKeyEventHandler(v: i64) i64 {
     ret 0;
 }
 fun InputMappingEventHandler__clinit() i64 {
-    if ((InputMappingEventHandler__sinit != 0)) {
+    if (InputMappingEventHandler__sinit != 0) {
         ret 0;
     }
     InputMappingEventHandler__sinit = 1;
@@ -44,7 +45,7 @@ fun InputMappingEventHandler__initFields(this: i64) i64 {
 }
 fun InputMappingEventHandler__init_0(this: i64) i64 {
     BasicEventHandler__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     InputMappingEventHandler__initFields(this);
@@ -55,7 +56,7 @@ fun InputMappingEventHandler__new_0() i64 {
     InputMappingEventHandler__clinit();
     var this: i64 = jnew(jcid_InputMappingEventHandler, jsize_InputMappingEventHandler);
     InputMappingEventHandler__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -63,17 +64,17 @@ fun InputMappingEventHandler__new_0() i64 {
 }
 fun InputMappingEventHandler__s_getInstance_0() i64 {
     InputMappingEventHandler__clinit();
-    ret InputMappingEventHandler__sget_gameKeyEventHandler();
+        ret InputMappingEventHandler__sget_gameKeyEventHandler();
     ret 0;
     ret 0;
 }
 fun InputMappingEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-    var l_inputMappingEventListenerInterface: i64 = l_eventListenerInterface;
-    jm_onInputMappingEvent_1__hO(l_inputMappingEventListenerInterface, l_eventObject);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_inputMappingEventListenerInterface: i64 = l_eventListenerInterface;
+        jm_onInputMappingEvent_1__hO(l_inputMappingEventListenerInterface, l_eventObject);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

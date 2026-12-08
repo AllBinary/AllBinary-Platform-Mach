@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.thread
+
 # jclass NullThread extends Object
 var NullThread__sinit: i64 = 0;
 var NullThread__sv_NULL_THREAD: i64 = 0;
@@ -29,7 +30,7 @@ fun NullThread__sset_NULL_THREAD(v: i64) i64 {
     ret 0;
 }
 fun NullThread__clinit() i64 {
-    if ((NullThread__sinit != 0)) {
+    if (NullThread__sinit != 0) {
         ret 0;
     }
     NullThread__sinit = 1;
@@ -44,7 +45,7 @@ fun NullThread__initFields(this: i64) i64 {
 }
 fun NullThread__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret NullThread__initFields(this);
@@ -54,7 +55,7 @@ fun NullThread__new_0() i64 {
     NullThread__clinit();
     var this: i64 = jnew(jcid_NullThread, jsize_NullThread);
     NullThread__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

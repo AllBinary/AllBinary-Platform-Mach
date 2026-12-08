@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.ag.ai
+
 # jclass BoundBounceAI extends BasicAI
 # jfield BoundBounceAI currentRelativeAngle layerBounds boundsVisitorInterface
 var BoundBounceAI__sinit: i64 = 0;
 fun BoundBounceAI__clinit() i64 {
-    if ((BoundBounceAI__sinit != 0)) {
+    if (BoundBounceAI__sinit != 0) {
         ret 0;
     }
     BoundBounceAI__sinit = 1;
@@ -28,7 +29,7 @@ fun BoundBounceAI__clinit() i64 {
 }
 fun BoundBounceAI__initFields(this: i64) i64 {
     BoundBounceAI__uset_currentRelativeAngle(this, 0);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -39,13 +40,13 @@ fun BoundBounceAI__init_4(this: i64, p_ownerLayerInterface: i64, p_gameInput: i6
     var l_gameInput: i64 = p_gameInput;
     var l_layerBounds: i64 = p_layerBounds;
     var l_boundsVisitorInterface: i64 = p_boundsVisitorInterface;
-    BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
-    if ((jexc != 0)) {
-        ret 0;
+        BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
+        if (jexc != 0) {
+    ret 0;
     }
-    BoundBounceAI__initFields(this);
-    BoundBounceAI__uset_layerBounds(this, l_layerBounds);
-    BoundBounceAI__uset_boundsVisitorInterface(this, l_boundsVisitorInterface);
+        BoundBounceAI__initFields(this);
+        BoundBounceAI__uset_layerBounds(this, l_layerBounds);
+        BoundBounceAI__uset_boundsVisitorInterface(this, l_boundsVisitorInterface);
     ret 0;
     ret 0;
 }
@@ -53,7 +54,7 @@ fun BoundBounceAI__new_4(p_ownerLayerInterface: i64, p_gameInput: i64, p_layerBo
     BoundBounceAI__clinit();
     var this: i64 = jnew(jcid_BoundBounceAI, jsize_BoundBounceAI);
     BoundBounceAI__init_4(this, p_ownerLayerInterface, p_gameInput, p_layerBounds, p_boundsVisitorInterface);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -61,22 +62,22 @@ fun BoundBounceAI__new_4(p_ownerLayerInterface: i64, p_gameInput: i64, p_layerBo
 }
 fun BoundBounceAI__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
-    var l_rectange: i64 = jm_getRectangleP_0(BoundBounceAI__uget_layerBounds(this));
-    if ((jexc != 0)) {
-        ret 0;
+        var l_rectange: i64 = jm_getRectangleP_0(BoundBounceAI__uget_layerBounds(this));
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_drawRect_4__hIIII(l_graphics, jm_getX_0(jm_getPoint_0(l_rectange)), jm_getY_0(jm_getPoint_0(l_rectange)), jm_getWidth_0(l_rectange), jm_getHeight_0(l_rectange));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_drawRect_4__hIIII(l_graphics, jm_getX_0(jm_getPoint_0(l_rectange)), jm_getY_0(jm_getPoint_0(l_rectange)), jm_getWidth_0(l_rectange), jm_getHeight_0(l_rectange));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun BoundBounceAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
-    jm_visit_1__hO(BoundBounceAI__uget_layerBounds(this), BoundBounceAI__uget_boundsVisitorInterface(this));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_visit_1__hO(BoundBounceAI__uget_layerBounds(this), BoundBounceAI__uget_boundsVisitorInterface(this));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

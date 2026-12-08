@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.bounds.event
+
 # jclass BoundsChangeEvent extends AllBinaryEventObject
 var BoundsChangeEvent__sinit: i64 = 0;
 fun BoundsChangeEvent__clinit() i64 {
-    if ((BoundsChangeEvent__sinit != 0)) {
+    if (BoundsChangeEvent__sinit != 0) {
         ret 0;
     }
     BoundsChangeEvent__sinit = 1;
@@ -31,11 +32,11 @@ fun BoundsChangeEvent__initFields(this: i64) i64 {
 }
 fun BoundsChangeEvent__init_1(this: i64, p_rectangle: i64) i64 {
     var l_rectangle: i64 = p_rectangle;
-    AllBinaryEventObject__init_1(this, l_rectangle);
-    if ((jexc != 0)) {
-        ret 0;
+        AllBinaryEventObject__init_1(this, l_rectangle);
+        if (jexc != 0) {
+    ret 0;
     }
-    BoundsChangeEvent__initFields(this);
+        BoundsChangeEvent__initFields(this);
     ret 0;
     ret 0;
 }
@@ -43,14 +44,14 @@ fun BoundsChangeEvent__new_1(p_rectangle: i64) i64 {
     BoundsChangeEvent__clinit();
     var this: i64 = jnew(jcid_BoundsChangeEvent, jsize_BoundsChangeEvent);
     BoundsChangeEvent__init_1(this, p_rectangle);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun BoundsChangeEvent__m_getRectangle_0(this: i64) i64 {
-    ret jm_getSource_0(this);
+        ret jm_getSource_0(this);
     ret 0;
     ret 0;
 }

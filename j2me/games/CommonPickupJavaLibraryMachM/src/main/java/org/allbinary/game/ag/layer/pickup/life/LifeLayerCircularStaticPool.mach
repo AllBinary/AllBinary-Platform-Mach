@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.ag.layer.pickup.life
+
 # jclass LifeLayerCircularStaticPool extends AllBinaryLayerCircularPool
 var LifeLayerCircularStaticPool__sinit: i64 = 0;
 fun LifeLayerCircularStaticPool__clinit() i64 {
-    if ((LifeLayerCircularStaticPool__sinit != 0)) {
+    if (LifeLayerCircularStaticPool__sinit != 0) {
         ret 0;
     }
     LifeLayerCircularStaticPool__sinit = 1;
@@ -33,13 +34,13 @@ fun LifeLayerCircularStaticPool__init_2(this: i64, p_allbinaryLayerFactoryInterf
     var l_allbinaryLayerFactoryInterface: i64 = p_allbinaryLayerFactoryInterface;
     var l_total: i64 = p_total;
     AllBinaryLayerCircularPool__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     LifeLayerCircularStaticPool__initFields(this);
-    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total);
-    if ((jexc != 0)) {
-        ret 0;
+        AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
@@ -48,7 +49,7 @@ fun LifeLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface: i64, p_
     LifeLayerCircularStaticPool__clinit();
     var this: i64 = jnew(jcid_LifeLayerCircularStaticPool, jsize_LifeLayerCircularStaticPool);
     LifeLayerCircularStaticPool__init_2(this, p_allbinaryLayerFactoryInterface, p_total);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -56,18 +57,18 @@ fun LifeLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface: i64, p_
 }
 fun LifeLayerCircularStaticPool__m_visit_1__pO(this: i64, p_sourceLayerInterface: i64) i64 {
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
-    var l_lifeLayer: i64 = jm_getNextInstance_0(this);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_lifeLayer: i64 = jm_getNextInstance_0(this);
+        if (jexc != 0) {
+    ret 0;
     }
-    var l_lifeInterfaceCompositeInterface: i64 = l_sourceLayerInterface;
-    var l_lifeInterface: i64 = jm_getLifeInterface_0(l_lifeInterfaceCompositeInterface);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_lifeInterfaceCompositeInterface: i64 = l_sourceLayerInterface;
+        var l_lifeInterface: i64 = jm_getLifeInterface_0(l_lifeInterfaceCompositeInterface);
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_visit_1__hO(l_lifeLayer, l_lifeInterface);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_visit_1__hO(l_lifeLayer, l_lifeInterface);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion
+
 # jclass CompleteMotionGestureInputToGameMotionGestureInput extends Object
 # jfield CompleteMotionGestureInputToGameMotionGestureInput logUtil
 var CompleteMotionGestureInputToGameMotionGestureInput__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun CompleteMotionGestureInputToGameMotionGestureInput__sset_instance(v: i64) i6
     ret 0;
 }
 fun CompleteMotionGestureInputToGameMotionGestureInput__clinit() i64 {
-    if ((CompleteMotionGestureInputToGameMotionGestureInput__sinit != 0)) {
+    if (CompleteMotionGestureInputToGameMotionGestureInput__sinit != 0) {
         ret 0;
     }
     CompleteMotionGestureInputToGameMotionGestureInput__sinit = 1;
@@ -41,7 +42,7 @@ fun CompleteMotionGestureInputToGameMotionGestureInput__clinit() i64 {
 }
 fun CompleteMotionGestureInputToGameMotionGestureInput__initFields(this: i64) i64 {
     CompleteMotionGestureInputToGameMotionGestureInput__uset_logUtil(this, LogUtil__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun CompleteMotionGestureInputToGameMotionGestureInput__initFields(this: i64) i6
 }
 fun CompleteMotionGestureInputToGameMotionGestureInput__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret CompleteMotionGestureInputToGameMotionGestureInput__initFields(this);
@@ -59,7 +60,7 @@ fun CompleteMotionGestureInputToGameMotionGestureInput__new_0() i64 {
     CompleteMotionGestureInputToGameMotionGestureInput__clinit();
     var this: i64 = jnew(jcid_CompleteMotionGestureInputToGameMotionGestureInput, jsize_CompleteMotionGestureInputToGameMotionGestureInput);
     CompleteMotionGestureInputToGameMotionGestureInput__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -67,148 +68,148 @@ fun CompleteMotionGestureInputToGameMotionGestureInput__new_0() i64 {
 }
 fun CompleteMotionGestureInputToGameMotionGestureInput__s_getInstance_0() i64 {
     CompleteMotionGestureInputToGameMotionGestureInput__clinit();
-    ret CompleteMotionGestureInputToGameMotionGestureInput__sget_instance();
+        ret CompleteMotionGestureInputToGameMotionGestureInput__sget_instance();
     ret 0;
     ret 0;
 }
 fun CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this: i64) i64 {
-    var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
-    if ((jexc != 0)) {
-        ret 0;
+        var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0) {
+    ret 0;
     }
-    for {
-        PreLogUtil__s_put_3__hSOS(jr_literal(?jls_bc866168afa6, "Compound Motion Gestures\0", 24), this, jgetf_INIT(l_commonStrings));
-        if ((jexc != 0)) {
-            brk;
-        }
-        var l_motionGestureConfiguration: i64 = MotionGestureConfigurationFactory__s_getInstance_0();
-        if ((jexc != 0)) {
-            brk;
-        }
-        var l_touchMotionGestureFactory: i64 = TouchMotionGestureFactory__s_getInstance_0();
-        if ((jexc != 0)) {
-            brk;
-        }
-        var l_list: i64 = BasicArrayListD__new_0();
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_add_1__hU(l_list, jgetf_DIAGONAL_DOWN_LEFT(l_touchMotionGestureFactory));
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0());
-        if ((jexc != 0)) {
-            brk;
-        }
-        l_list = BasicArrayListD__new_0();
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_add_1__hU(l_list, jgetf_DIAGONAL_DOWN_RIGHT(l_touchMotionGestureFactory));
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0());
-        if ((jexc != 0)) {
-            brk;
-        }
-        l_list = BasicArrayListD__new_0();
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_add_1__hU(l_list, jgetf_DIAGONAL_UP_LEFT(l_touchMotionGestureFactory));
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalUpLeftTouchInputToGameKeyEventAction__s_getInstance_0());
-        if ((jexc != 0)) {
-            brk;
-        }
-        l_list = BasicArrayListD__new_0();
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_add_1__hU(l_list, jgetf_DIAGONAL_UP_RIGHT(l_touchMotionGestureFactory));
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0());
-        if ((jexc != 0)) {
-            brk;
-        }
-        l_list = BasicArrayListD__new_0();
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_add_1__hU(l_list, jgetf_LEFT(l_touchMotionGestureFactory));
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, LeftTouchInputToGameKeyEventAction__s_getInstance_0());
-        if ((jexc != 0)) {
-            brk;
-        }
-        l_list = BasicArrayListD__new_0();
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_add_1__hU(l_list, jgetf_RIGHT(l_touchMotionGestureFactory));
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, RightTouchInputToGameKeyEventAction__s_getInstance_0());
-        if ((jexc != 0)) {
-            brk;
-        }
-        l_list = BasicArrayListD__new_0();
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_add_1__hU(l_list, jgetf_DOWN(l_touchMotionGestureFactory));
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DownTouchInputToGameKeyEventAction__s_getInstance_0());
-        if ((jexc != 0)) {
-            brk;
-        }
-        l_list = BasicArrayListD__new_0();
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_add_1__hU(l_list, jgetf_UP(l_touchMotionGestureFactory));
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, UpTouchInputToGameKeyEventAction__s_getInstance_0());
-        if ((jexc != 0)) {
-            brk;
-        }
-        l_list = BasicArrayListD__new_0();
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_add_1__hU(l_list, jgetf_RELEASED(l_touchMotionGestureFactory));
-        if ((jexc != 0)) {
-            brk;
-        }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, ReleaseTouchInputToGameKeyEventAction__s_getInstance_0());
-        if ((jexc != 0)) {
-            brk;
-        }
-        brk;
+        for {
+            PreLogUtil__s_put_3__hSOS(jr_literal(?jls_bc866168afa6, "Compound Motion Gestures\0", 24), this, jgetf_INIT(l_commonStrings));
+            if (jexc != 0) {
+    brk;
     }
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
-        var l_e: i64 = jexc;
-        jexc = 0;
-        jm_put_4__hSOSU(CompleteMotionGestureInputToGameMotionGestureInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
-        if ((jexc != 0)) {
-            ret 0;
-        }
+            var l_motionGestureConfiguration: i64 = MotionGestureConfigurationFactory__s_getInstance_0();
+            if (jexc != 0) {
+    brk;
     }
-    if ((jexc != 0)) {
-        ret 0;
+            var l_touchMotionGestureFactory: i64 = TouchMotionGestureFactory__s_getInstance_0();
+            if (jexc != 0) {
+    brk;
+    }
+            var l_list: i64 = BasicArrayListD__new_0();
+            if (jexc != 0) {
+    brk;
+    }
+            jm_add_1__hU(l_list, jgetf_DIAGONAL_DOWN_LEFT(l_touchMotionGestureFactory));
+            if (jexc != 0) {
+    brk;
+    }
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0());
+            if (jexc != 0) {
+    brk;
+    }
+            l_list = BasicArrayListD__new_0();
+            if (jexc != 0) {
+    brk;
+    }
+            jm_add_1__hU(l_list, jgetf_DIAGONAL_DOWN_RIGHT(l_touchMotionGestureFactory));
+            if (jexc != 0) {
+    brk;
+    }
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0());
+            if (jexc != 0) {
+    brk;
+    }
+            l_list = BasicArrayListD__new_0();
+            if (jexc != 0) {
+    brk;
+    }
+            jm_add_1__hU(l_list, jgetf_DIAGONAL_UP_LEFT(l_touchMotionGestureFactory));
+            if (jexc != 0) {
+    brk;
+    }
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalUpLeftTouchInputToGameKeyEventAction__s_getInstance_0());
+            if (jexc != 0) {
+    brk;
+    }
+            l_list = BasicArrayListD__new_0();
+            if (jexc != 0) {
+    brk;
+    }
+            jm_add_1__hU(l_list, jgetf_DIAGONAL_UP_RIGHT(l_touchMotionGestureFactory));
+            if (jexc != 0) {
+    brk;
+    }
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0());
+            if (jexc != 0) {
+    brk;
+    }
+            l_list = BasicArrayListD__new_0();
+            if (jexc != 0) {
+    brk;
+    }
+            jm_add_1__hU(l_list, jgetf_LEFT(l_touchMotionGestureFactory));
+            if (jexc != 0) {
+    brk;
+    }
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, LeftTouchInputToGameKeyEventAction__s_getInstance_0());
+            if (jexc != 0) {
+    brk;
+    }
+            l_list = BasicArrayListD__new_0();
+            if (jexc != 0) {
+    brk;
+    }
+            jm_add_1__hU(l_list, jgetf_RIGHT(l_touchMotionGestureFactory));
+            if (jexc != 0) {
+    brk;
+    }
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, RightTouchInputToGameKeyEventAction__s_getInstance_0());
+            if (jexc != 0) {
+    brk;
+    }
+            l_list = BasicArrayListD__new_0();
+            if (jexc != 0) {
+    brk;
+    }
+            jm_add_1__hU(l_list, jgetf_DOWN(l_touchMotionGestureFactory));
+            if (jexc != 0) {
+    brk;
+    }
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DownTouchInputToGameKeyEventAction__s_getInstance_0());
+            if (jexc != 0) {
+    brk;
+    }
+            l_list = BasicArrayListD__new_0();
+            if (jexc != 0) {
+    brk;
+    }
+            jm_add_1__hU(l_list, jgetf_UP(l_touchMotionGestureFactory));
+            if (jexc != 0) {
+    brk;
+    }
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, UpTouchInputToGameKeyEventAction__s_getInstance_0());
+            if (jexc != 0) {
+    brk;
+    }
+            l_list = BasicArrayListD__new_0();
+            if (jexc != 0) {
+    brk;
+    }
+            jm_add_1__hU(l_list, jgetf_RELEASED(l_touchMotionGestureFactory));
+            if (jexc != 0) {
+    brk;
+    }
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, ReleaseTouchInputToGameKeyEventAction__s_getInstance_0());
+            if (jexc != 0) {
+    brk;
+    }
+            brk;
+        }
+        if (jexc != 0 && (jr_catch(jcid_Exception))) {
+            var l_e: i64 = jexc;
+            jexc = 0;
+            jm_put_4__hSOSU(CompleteMotionGestureInputToGameMotionGestureInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
+            if (jexc != 0) {
+    ret 0;
+    }
+        }
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

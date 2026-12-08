@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.configuration.persistance
+
 # jclass GameConfigurationPersistanceSingleton extends KeyValuePersistance
 var GameConfigurationPersistanceSingleton__sinit: i64 = 0;
 var GameConfigurationPersistanceSingleton__sv_GAME_PERSISTANCE: i64 = 0;
@@ -29,7 +30,7 @@ fun GameConfigurationPersistanceSingleton__sset_GAME_PERSISTANCE(v: i64) i64 {
     ret 0;
 }
 fun GameConfigurationPersistanceSingleton__clinit() i64 {
-    if ((GameConfigurationPersistanceSingleton__sinit != 0)) {
+    if (GameConfigurationPersistanceSingleton__sinit != 0) {
         ret 0;
     }
     GameConfigurationPersistanceSingleton__sinit = 1;
@@ -44,16 +45,16 @@ fun GameConfigurationPersistanceSingleton__initFields(this: i64) i64 {
 }
 fun GameConfigurationPersistanceSingleton__s_getInstance_0() i64 {
     GameConfigurationPersistanceSingleton__clinit();
-    ret GameConfigurationPersistanceSingleton__sget_GAME_PERSISTANCE();
+        ret GameConfigurationPersistanceSingleton__sget_GAME_PERSISTANCE();
     ret 0;
     ret 0;
 }
 fun GameConfigurationPersistanceSingleton__init_0(this: i64) i64 {
-    KeyValuePersistance__init_1(this, jgetf_SAVED_GAME_CONFIGURATION_RECORD_ID(GamePersistanceStrings__s_getInstance_0()));
-    if ((jexc != 0)) {
-        ret 0;
+        KeyValuePersistance__init_1(this, jgetf_SAVED_GAME_CONFIGURATION_RECORD_ID(GamePersistanceStrings__s_getInstance_0()));
+        if (jexc != 0) {
+    ret 0;
     }
-    GameConfigurationPersistanceSingleton__initFields(this);
+        GameConfigurationPersistanceSingleton__initFields(this);
     ret 0;
     ret 0;
 }
@@ -61,7 +62,7 @@ fun GameConfigurationPersistanceSingleton__new_0() i64 {
     GameConfigurationPersistanceSingleton__clinit();
     var this: i64 = jnew(jcid_GameConfigurationPersistanceSingleton, jsize_GameConfigurationPersistanceSingleton);
     GameConfigurationPersistanceSingleton__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

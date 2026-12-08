@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.hardware
+
 # jclass NoHardware extends Object implements HardwareInterface
 var NoHardware__sinit: i64 = 0;
 var NoHardware__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun NoHardware__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun NoHardware__clinit() i64 {
-    if ((NoHardware__sinit != 0)) {
+    if (NoHardware__sinit != 0) {
         ret 0;
     }
     NoHardware__sinit = 1;
@@ -44,7 +45,7 @@ fun NoHardware__initFields(this: i64) i64 {
 }
 fun NoHardware__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret NoHardware__initFields(this);
@@ -54,7 +55,7 @@ fun NoHardware__new_0() i64 {
     NoHardware__clinit();
     var this: i64 = jnew(jcid_NoHardware, jsize_NoHardware);
     NoHardware__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,30 +63,30 @@ fun NoHardware__new_0() i64 {
 }
 fun NoHardware__s_getInstance_0() i64 {
     NoHardware__clinit();
-    ret NoHardware__sget_instance();
+        ret NoHardware__sget_instance();
     ret 0;
     ret 0;
 }
 fun NoHardware__m_getComponent_1__pI(this: i64, p_index: i64) i64 {
     var l_index: i64 = p_index;
-    ret NoHardwareComponent__s_getInstance_0();
+        ret NoHardwareComponent__s_getInstance_0();
     ret 0;
     ret 0;
 }
 fun NoHardware__m_toString_0(this: i64) i64 {
-    ret jr_literal(?jls_162a67b3d019, "No Hardware\0", 11);
+        ret jr_literal(?jls_162a67b3d019, "No Hardware\0", 11);
     ret 0;
     ret 0;
 }
 fun NoHardware__m_compareTo_1__pO(this: i64, p_hardwareInterface: i64) i64 {
     var l_hardwareInterface: i64 = p_hardwareInterface;
-    ret 1;
+        ret 1;
     ret 0;
     ret 0;
 }
 fun NoHardware__m_difference_1__pO(this: i64, p_hardwareInterface: i64) i64 {
     var l_hardwareInterface: i64 = p_hardwareInterface;
-    ret jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
+        ret jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
     ret 0;
     ret 0;
 }

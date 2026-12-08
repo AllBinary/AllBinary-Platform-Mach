@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.displayable.event
+
 # jclass DisplayChangeEventHandler extends BasicEventHandler
 var DisplayChangeEventHandler__sinit: i64 = 0;
 var DisplayChangeEventHandler__sv_SINGLETON: i64 = 0;
@@ -29,7 +30,7 @@ fun DisplayChangeEventHandler__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun DisplayChangeEventHandler__clinit() i64 {
-    if ((DisplayChangeEventHandler__sinit != 0)) {
+    if (DisplayChangeEventHandler__sinit != 0) {
         ret 0;
     }
     DisplayChangeEventHandler__sinit = 1;
@@ -44,13 +45,13 @@ fun DisplayChangeEventHandler__initFields(this: i64) i64 {
 }
 fun DisplayChangeEventHandler__s_getInstance_0() i64 {
     DisplayChangeEventHandler__clinit();
-    ret DisplayChangeEventHandler__sget_SINGLETON();
+        ret DisplayChangeEventHandler__sget_SINGLETON();
     ret 0;
     ret 0;
 }
 fun DisplayChangeEventHandler__init_0(this: i64) i64 {
     BasicEventHandler__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     DisplayChangeEventHandler__initFields(this);
@@ -61,7 +62,7 @@ fun DisplayChangeEventHandler__new_0() i64 {
     DisplayChangeEventHandler__clinit();
     var this: i64 = jnew(jcid_DisplayChangeEventHandler, jsize_DisplayChangeEventHandler);
     DisplayChangeEventHandler__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -70,10 +71,10 @@ fun DisplayChangeEventHandler__new_0() i64 {
 fun DisplayChangeEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-    var l_displayChangeEventListener: i64 = (l_eventListenerInterface);
-    jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener, l_eventObject);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_displayChangeEventListener: i64 = (l_eventListenerInterface);
+        jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener, l_eventObject);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

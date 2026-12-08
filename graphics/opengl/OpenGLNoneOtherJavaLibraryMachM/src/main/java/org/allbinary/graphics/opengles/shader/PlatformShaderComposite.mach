@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.opengles.shader
+
 # jclass PlatformShaderComposite extends ShaderComposite
 var PlatformShaderComposite__sinit: i64 = 0;
 fun PlatformShaderComposite__clinit() i64 {
-    if ((PlatformShaderComposite__sinit != 0)) {
+    if (PlatformShaderComposite__sinit != 0) {
         ret 0;
     }
     PlatformShaderComposite__sinit = 1;
@@ -37,11 +38,11 @@ fun PlatformShaderComposite__init_7(this: i64, p_requiresOpenGLVersion: i64, p_s
     var l_modelViewProjection: i64 = p_modelViewProjection;
     var l_colorOpenGLProcessor: i64 = p_colorOpenGLProcessor;
     var l_vertexOpenGLProcessor: i64 = p_vertexOpenGLProcessor;
-    ShaderComposite__init_8(this, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, NullOpenGLProcessorFactory__s_getInstance_0());
-    if ((jexc != 0)) {
-        ret 0;
+        ShaderComposite__init_8(this, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, NullOpenGLProcessorFactory__s_getInstance_0());
+        if (jexc != 0) {
+    ret 0;
     }
-    PlatformShaderComposite__initFields(this);
+        PlatformShaderComposite__initFields(this);
     ret 0;
     ret 0;
 }
@@ -49,7 +50,7 @@ fun PlatformShaderComposite__new_7(p_requiresOpenGLVersion: i64, p_shaderArray: 
     PlatformShaderComposite__clinit();
     var this: i64 = jnew(jcid_PlatformShaderComposite, jsize_PlatformShaderComposite);
     PlatformShaderComposite__init_7(this, p_requiresOpenGLVersion, p_shaderArray, p_compositeShaderUpdater, p_shaderInitializer, p_modelViewProjection, p_colorOpenGLProcessor, p_vertexOpenGLProcessor);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

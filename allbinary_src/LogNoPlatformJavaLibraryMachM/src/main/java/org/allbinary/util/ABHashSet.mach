@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.util
+
 # jclass ABHashSet extends HashSet
 var ABHashSet__sinit: i64 = 0;
 fun ABHashSet__clinit() i64 {
-    if ((ABHashSet__sinit != 0)) {
+    if (ABHashSet__sinit != 0) {
         ret 0;
     }
     ABHashSet__sinit = 1;
@@ -31,7 +32,7 @@ fun ABHashSet__initFields(this: i64) i64 {
 }
 fun ABHashSet__init_0(this: i64) i64 {
     HashSet__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret ABHashSet__initFields(this);
@@ -41,7 +42,7 @@ fun ABHashSet__new_0() i64 {
     ABHashSet__clinit();
     var this: i64 = jnew(jcid_ABHashSet, jsize_ABHashSet);
     ABHashSet__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

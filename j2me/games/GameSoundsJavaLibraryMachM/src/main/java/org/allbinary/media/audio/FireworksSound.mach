@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
+
 # jclass FireworksSound extends CompositeSound
 var FireworksSound__sinit: i64 = 0;
 var FireworksSound__sv_soundInterface: i64 = 0;
@@ -29,7 +30,7 @@ fun FireworksSound__sset_soundInterface(v: i64) i64 {
     ret 0;
 }
 fun FireworksSound__clinit() i64 {
-    if ((FireworksSound__sinit != 0)) {
+    if (FireworksSound__sinit != 0) {
         ret 0;
     }
     FireworksSound__sinit = 1;
@@ -43,11 +44,11 @@ fun FireworksSound__initFields(this: i64) i64 {
     ret 0;
 }
 fun FireworksSound__init_0(this: i64) i64 {
-    CompositeSound__init_1(this, jr_literal(?jls_a659b01a1e50, "resource:/wav/fireworks.wav\0", 27));
-    if ((jexc != 0)) {
-        ret 0;
+        CompositeSound__init_1(this, jr_literal(?jls_a659b01a1e50, "resource:/wav/fireworks.wav\0", 27));
+        if (jexc != 0) {
+    ret 0;
     }
-    FireworksSound__initFields(this);
+        FireworksSound__initFields(this);
     ret 0;
     ret 0;
 }
@@ -55,7 +56,7 @@ fun FireworksSound__new_0() i64 {
     FireworksSound__clinit();
     var this: i64 = jnew(jcid_FireworksSound, jsize_FireworksSound);
     FireworksSound__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -63,7 +64,7 @@ fun FireworksSound__new_0() i64 {
 }
 fun FireworksSound__s_getInstance_0() i64 {
     FireworksSound__clinit();
-    ret FireworksSound__sget_soundInterface();
+        ret FireworksSound__sget_soundInterface();
     ret 0;
     ret 0;
 }

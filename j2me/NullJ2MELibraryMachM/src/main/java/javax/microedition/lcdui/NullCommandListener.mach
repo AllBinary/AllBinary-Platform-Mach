@@ -1,5 +1,6 @@
 # Generated Code Do Not Modify
 # jpackage javax.microedition.lcdui
+
 # jclass NullCommandListener extends Object implements CommandListener
 var NullCommandListener__sinit: i64 = 0;
 var NullCommandListener__sv_NULL_COMMAND_LISTENER: i64 = 0;
@@ -15,7 +16,7 @@ fun NullCommandListener__sset_NULL_COMMAND_LISTENER(v: i64) i64 {
     ret 0;
 }
 fun NullCommandListener__clinit() i64 {
-    if ((NullCommandListener__sinit != 0)) {
+    if (NullCommandListener__sinit != 0) {
         ret 0;
     }
     NullCommandListener__sinit = 1;
@@ -30,7 +31,7 @@ fun NullCommandListener__initFields(this: i64) i64 {
 }
 fun NullCommandListener__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret NullCommandListener__initFields(this);
@@ -40,7 +41,7 @@ fun NullCommandListener__new_0() i64 {
     NullCommandListener__clinit();
     var this: i64 = jnew(jcid_NullCommandListener, jsize_NullCommandListener);
     NullCommandListener__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.control.validate
+
 # jclass ValidatorBase extends Object implements ValidatorBaseInterface
 var ValidatorBase__sinit: i64 = 0;
 var ValidatorBase__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun ValidatorBase__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun ValidatorBase__clinit() i64 {
-    if ((ValidatorBase__sinit != 0)) {
+    if (ValidatorBase__sinit != 0) {
         ret 0;
     }
     ValidatorBase__sinit = 1;
@@ -44,13 +45,13 @@ fun ValidatorBase__initFields(this: i64) i64 {
 }
 fun ValidatorBase__s_getInstance_0() i64 {
     ValidatorBase__clinit();
-    ret ValidatorBase__sget_instance();
+        ret ValidatorBase__sget_instance();
     ret 0;
     ret 0;
 }
 fun ValidatorBase__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ValidatorBase__initFields(this);
@@ -61,29 +62,29 @@ fun ValidatorBase__new_0() i64 {
     ValidatorBase__clinit();
     var this: i64 = jnew(jcid_ValidatorBase, jsize_ValidatorBase);
     ValidatorBase__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun ValidatorBase__m_isValid_0(this: i64) i64 {
-    ret jgetf_TRUE(BooleanFactory__s_getInstance_0());
+        ret jgetf_TRUE(BooleanFactory__s_getInstance_0());
     ret 0;
     ret 0;
 }
 fun ValidatorBase__m_validationInfo_0(this: i64) i64 {
-    ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+        ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     ret 0;
     ret 0;
 }
 fun ValidatorBase__m_toHashtable_0(this: i64) i64 {
-    ret jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
+        ret jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
     ret 0;
     ret 0;
 }
 fun ValidatorBase__m_toList_0(this: i64) i64 {
-    ret jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
+        ret jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
     ret 0;
     ret 0;
 }

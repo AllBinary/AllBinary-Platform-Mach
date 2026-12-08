@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.util.event
+
 # jclass EventStrings extends Object
 # jfield EventStrings PERFORMANCE_MESSAGE TOTAL_LISTENERS LISTENER_LABEL FIRE_EVENT
 var EventStrings__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun EventStrings__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun EventStrings__clinit() i64 {
-    if ((EventStrings__sinit != 0)) {
+    if (EventStrings__sinit != 0) {
         ret 0;
     }
     EventStrings__sinit = 1;
@@ -41,19 +42,19 @@ fun EventStrings__clinit() i64 {
 }
 fun EventStrings__initFields(this: i64) i64 {
     EventStrings__uset_PERFORMANCE_MESSAGE(this, jr_literal(?jls_03d8150c24e1, "Use Custom onEvent Methods for needed optimization\0", 50));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     EventStrings__uset_TOTAL_LISTENERS(this, jr_literal(?jls_1ee0afc871ed, "Total Listeners: \0", 17));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     EventStrings__uset_LISTENER_LABEL(this, jr_literal(?jls_04161ff8d1b0, " Listener: \0", 11));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     EventStrings__uset_FIRE_EVENT(this, jr_literal(?jls_484cf843ad55, "fireEvent\0", 9));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -61,7 +62,7 @@ fun EventStrings__initFields(this: i64) i64 {
 }
 fun EventStrings__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret EventStrings__initFields(this);
@@ -71,7 +72,7 @@ fun EventStrings__new_0() i64 {
     EventStrings__clinit();
     var this: i64 = jnew(jcid_EventStrings, jsize_EventStrings);
     EventStrings__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -79,7 +80,7 @@ fun EventStrings__new_0() i64 {
 }
 fun EventStrings__s_getInstance_0() i64 {
     EventStrings__clinit();
-    ret EventStrings__sget_instance();
+        ret EventStrings__sget_instance();
     ret 0;
     ret 0;
 }

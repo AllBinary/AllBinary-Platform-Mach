@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.animation
+
 # jclass IndexedAnimationBehaviorFactory extends AnimationBehaviorFactory
 # jfield IndexedAnimationBehaviorFactory frameDelayTime loopTotal
 var IndexedAnimationBehaviorFactory__sinit: i64 = 0;
 fun IndexedAnimationBehaviorFactory__clinit() i64 {
-    if ((IndexedAnimationBehaviorFactory__sinit != 0)) {
+    if (IndexedAnimationBehaviorFactory__sinit != 0) {
         ret 0;
     }
     IndexedAnimationBehaviorFactory__sinit = 1;
@@ -34,12 +35,12 @@ fun IndexedAnimationBehaviorFactory__init_2(this: i64, p_loopTotal: i64, p_frame
     var l_loopTotal: i64 = p_loopTotal;
     var l_frameDelayTime: i64 = p_frameDelayTime;
     AnimationBehaviorFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     IndexedAnimationBehaviorFactory__initFields(this);
-    IndexedAnimationBehaviorFactory__uset_loopTotal(this, l_loopTotal);
-    IndexedAnimationBehaviorFactory__uset_frameDelayTime(this, l_frameDelayTime);
+        IndexedAnimationBehaviorFactory__uset_loopTotal(this, l_loopTotal);
+        IndexedAnimationBehaviorFactory__uset_frameDelayTime(this, l_frameDelayTime);
     ret 0;
     ret 0;
 }
@@ -47,14 +48,14 @@ fun IndexedAnimationBehaviorFactory__new_2(p_loopTotal: i64, p_frameDelayTime: i
     IndexedAnimationBehaviorFactory__clinit();
     var this: i64 = jnew(jcid_IndexedAnimationBehaviorFactory, jsize_IndexedAnimationBehaviorFactory);
     IndexedAnimationBehaviorFactory__init_2(this, p_loopTotal, p_frameDelayTime);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun IndexedAnimationBehaviorFactory__m_getOrCreateInstance_0(this: i64) i64 {
-    ret IndexedAnimationBehavior__new_2(IndexedAnimationBehaviorFactory__uget_loopTotal(this), IndexedAnimationBehaviorFactory__uget_frameDelayTime(this));
+        ret IndexedAnimationBehavior__new_2(IndexedAnimationBehaviorFactory__uget_loopTotal(this), IndexedAnimationBehaviorFactory__uget_frameDelayTime(this));
     ret 0;
     ret 0;
 }

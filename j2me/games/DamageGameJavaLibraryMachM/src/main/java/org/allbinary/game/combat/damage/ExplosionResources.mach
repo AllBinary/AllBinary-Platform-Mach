@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.combat.damage
+
 # jclass ExplosionResources extends Object
 # jfield ExplosionResources EXPLOSION_90_RESOURCE EXPLOSION_60_RESOURCE HALF_EXPLOSION_RESOURCE THIRD_EXPLOSION_RESOURCE
 var ExplosionResources__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun ExplosionResources__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun ExplosionResources__clinit() i64 {
-    if ((ExplosionResources__sinit != 0)) {
+    if (ExplosionResources__sinit != 0) {
         ret 0;
     }
     ExplosionResources__sinit = 1;
@@ -41,19 +42,19 @@ fun ExplosionResources__clinit() i64 {
 }
 fun ExplosionResources__initFields(this: i64) i64 {
     ExplosionResources__uset_EXPLOSION_90_RESOURCE(this, jr_literal(?jls_97366a5dae27, "/explosion_sprite_90_by_90.png\0", 30));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ExplosionResources__uset_EXPLOSION_60_RESOURCE(this, jr_literal(?jls_f23609458640, "/explosion_sprite_60_by_60.png\0", 30));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ExplosionResources__uset_HALF_EXPLOSION_RESOURCE(this, jr_literal(?jls_353a02fd19f8, "/explosion_sprite_30_by_30.png\0", 30));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ExplosionResources__uset_THIRD_EXPLOSION_RESOURCE(this, jr_literal(?jls_0df8ab4fdb17, "/explosion_sprite_15_by_15.png\0", 30));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -61,13 +62,13 @@ fun ExplosionResources__initFields(this: i64) i64 {
 }
 fun ExplosionResources__s_getInstance_0() i64 {
     ExplosionResources__clinit();
-    ret ExplosionResources__sget_instance();
+        ret ExplosionResources__sget_instance();
     ret 0;
     ret 0;
 }
 fun ExplosionResources__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ExplosionResources__initFields(this);
@@ -78,7 +79,7 @@ fun ExplosionResources__new_0() i64 {
     ExplosionResources__clinit();
     var this: i64 = jnew(jcid_ExplosionResources, jsize_ExplosionResources);
     ExplosionResources__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

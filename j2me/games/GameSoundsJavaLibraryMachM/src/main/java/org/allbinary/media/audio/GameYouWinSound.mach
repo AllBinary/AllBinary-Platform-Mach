@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
+
 # jclass GameYouWinSound extends CompositeSound
 var GameYouWinSound__sinit: i64 = 0;
 var GameYouWinSound__sv_soundInterface: i64 = 0;
@@ -29,7 +30,7 @@ fun GameYouWinSound__sset_soundInterface(v: i64) i64 {
     ret 0;
 }
 fun GameYouWinSound__clinit() i64 {
-    if ((GameYouWinSound__sinit != 0)) {
+    if (GameYouWinSound__sinit != 0) {
         ret 0;
     }
     GameYouWinSound__sinit = 1;
@@ -43,11 +44,11 @@ fun GameYouWinSound__initFields(this: i64) i64 {
     ret 0;
 }
 fun GameYouWinSound__init_0(this: i64) i64 {
-    CompositeSound__init_1(this, jr_literal(?jls_0aa32632cda3, "resource:/wav/youwin.wav\0", 24));
-    if ((jexc != 0)) {
-        ret 0;
+        CompositeSound__init_1(this, jr_literal(?jls_0aa32632cda3, "resource:/wav/youwin.wav\0", 24));
+        if (jexc != 0) {
+    ret 0;
     }
-    GameYouWinSound__initFields(this);
+        GameYouWinSound__initFields(this);
     ret 0;
     ret 0;
 }
@@ -55,7 +56,7 @@ fun GameYouWinSound__new_0() i64 {
     GameYouWinSound__clinit();
     var this: i64 = jnew(jcid_GameYouWinSound, jsize_GameYouWinSound);
     GameYouWinSound__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -63,7 +64,7 @@ fun GameYouWinSound__new_0() i64 {
 }
 fun GameYouWinSound__s_getInstance_0() i64 {
     GameYouWinSound__clinit();
-    ret GameYouWinSound__sget_soundInterface();
+        ret GameYouWinSound__sget_soundInterface();
     ret 0;
     ret 0;
 }

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.layer
+
 # jclass LayerManagerNoDebug extends LayerManagerLoggingBase
 var LayerManagerNoDebug__sinit: i64 = 0;
 var LayerManagerNoDebug__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun LayerManagerNoDebug__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun LayerManagerNoDebug__clinit() i64 {
-    if ((LayerManagerNoDebug__sinit != 0)) {
+    if (LayerManagerNoDebug__sinit != 0) {
         ret 0;
     }
     LayerManagerNoDebug__sinit = 1;
@@ -44,7 +45,7 @@ fun LayerManagerNoDebug__initFields(this: i64) i64 {
 }
 fun LayerManagerNoDebug__init_0(this: i64) i64 {
     LayerManagerLoggingBase__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret LayerManagerNoDebug__initFields(this);
@@ -54,7 +55,7 @@ fun LayerManagerNoDebug__new_0() i64 {
     LayerManagerNoDebug__clinit();
     var this: i64 = jnew(jcid_LayerManagerNoDebug, jsize_LayerManagerNoDebug);
     LayerManagerNoDebug__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun LayerManagerNoDebug__new_0() i64 {
 }
 fun LayerManagerNoDebug__s_getInstance_0() i64 {
     LayerManagerNoDebug__clinit();
-    ret LayerManagerNoDebug__sget_instance();
+        ret LayerManagerNoDebug__sget_instance();
     ret 0;
     ret 0;
 }

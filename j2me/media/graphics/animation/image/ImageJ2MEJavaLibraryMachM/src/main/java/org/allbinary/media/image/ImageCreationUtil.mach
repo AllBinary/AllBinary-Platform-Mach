@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.image
+
 # jclass ImageCreationUtil extends Object
 var ImageCreationUtil__sinit: i64 = 0;
 var ImageCreationUtil__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun ImageCreationUtil__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun ImageCreationUtil__clinit() i64 {
-    if ((ImageCreationUtil__sinit != 0)) {
+    if (ImageCreationUtil__sinit != 0) {
         ret 0;
     }
     ImageCreationUtil__sinit = 1;
@@ -44,13 +45,13 @@ fun ImageCreationUtil__initFields(this: i64) i64 {
 }
 fun ImageCreationUtil__s_getInstance_0() i64 {
     ImageCreationUtil__clinit();
-    ret ImageCreationUtil__sget_instance();
+        ret ImageCreationUtil__sget_instance();
     ret 0;
     ret 0;
 }
 fun ImageCreationUtil__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ImageCreationUtil__initFields(this);
@@ -61,7 +62,7 @@ fun ImageCreationUtil__new_0() i64 {
     ImageCreationUtil__clinit();
     var this: i64 = jnew(jcid_ImageCreationUtil, jsize_ImageCreationUtil);
     ImageCreationUtil__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -70,11 +71,11 @@ fun ImageCreationUtil__new_0() i64 {
 fun ImageCreationUtil__m_createImageWH_2__pII(this: i64, p_width: i64, p_height: i64) i64 {
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
-    var l_image: i64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), l_width, l_height);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_image: i64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), l_width, l_height);
+        if (jexc != 0) {
+    ret 0;
     }
-    ret l_image;
+        ret l_image;
     ret 0;
     ret 0;
 }
@@ -83,11 +84,11 @@ fun ImageCreationUtil__m_createImage_4__pIIDD(this: i64, p_width: i64, p_height:
     var l_height: i64 = p_height;
     var l_maxScaleX: i64 = p_maxScaleX;
     var l_maxScaleY: i64 = p_maxScaleY;
-    var l_image: i64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_maxScaleX)))))) + 1)), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_maxScaleY)))))) + 1)));
-    if ((jexc != 0)) {
-        ret 0;
+        var l_image: i64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), ji(jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_width))) * jf(l_maxScaleX))))) + 1), ji(jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_height))) * jf(l_maxScaleY))))) + 1));
+        if (jexc != 0) {
+    ret 0;
     }
-    ret l_image;
+        ret l_image;
     ret 0;
     ret 0;
 }

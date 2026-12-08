@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.score
+
 # jclass HighScoreCommandsFactory extends HighScoreCommandsBaseFactory
 var HighScoreCommandsFactory__sinit: i64 = 0;
 var HighScoreCommandsFactory__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun HighScoreCommandsFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun HighScoreCommandsFactory__clinit() i64 {
-    if ((HighScoreCommandsFactory__sinit != 0)) {
+    if (HighScoreCommandsFactory__sinit != 0) {
         ret 0;
     }
     HighScoreCommandsFactory__sinit = 1;
@@ -44,16 +45,16 @@ fun HighScoreCommandsFactory__initFields(this: i64) i64 {
 }
 fun HighScoreCommandsFactory__s_getInstance_0() i64 {
     HighScoreCommandsFactory__clinit();
-    ret HighScoreCommandsFactory__sget_instance();
+        ret HighScoreCommandsFactory__sget_instance();
     ret 0;
     ret 0;
 }
 fun HighScoreCommandsFactory__init_0(this: i64) i64 {
-    HighScoreCommandsBaseFactory__init_1(this, jr_aput(jr_aput(jr_newArray(2), 0, jgetf_PERSONAL(HighScoreCommands__s_getInstance_0())), 1, jgetf_WORLD(HighScoreCommands__s_getInstance_0())));
-    if ((jexc != 0)) {
-        ret 0;
+        HighScoreCommandsBaseFactory__init_1(this, jr_aput(jr_aput(jr_newArray(2), 0, jgetf_PERSONAL(HighScoreCommands__s_getInstance_0())), 1, jgetf_WORLD(HighScoreCommands__s_getInstance_0())));
+        if (jexc != 0) {
+    ret 0;
     }
-    HighScoreCommandsFactory__initFields(this);
+        HighScoreCommandsFactory__initFields(this);
     ret 0;
     ret 0;
 }
@@ -61,7 +62,7 @@ fun HighScoreCommandsFactory__new_0() i64 {
     HighScoreCommandsFactory__clinit();
     var this: i64 = jnew(jcid_HighScoreCommandsFactory, jsize_HighScoreCommandsFactory);
     HighScoreCommandsFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.gesture.observer
+
 # jclass MotionEventFactory extends Object implements AllBinaryEventObjectFactoryInterface
 # jfield MotionEventFactory source id
 var MotionEventFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun MotionEventFactory__sset_index(v: i64) i64 {
     ret 0;
 }
 fun MotionEventFactory__clinit() i64 {
-    if ((MotionEventFactory__sinit != 0)) {
+    if (MotionEventFactory__sinit != 0) {
         ret 0;
     }
     MotionEventFactory__sinit = 1;
@@ -47,15 +48,15 @@ fun MotionEventFactory__init_2(this: i64, p_source: i64, p_id: i64) i64 {
     var l_source: i64 = p_source;
     var l_id: i64 = p_id;
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     MotionEventFactory__initFields(this);
-    MotionEventFactory__uset_source(this, l_source);
-    MotionEventFactory__uset_id(this, l_id);
-    MotionEventFactory__sset_index(jm_getId_0(jgetf_LAST_MOTION(TouchMotionGestureFactory__s_getInstance_0())));
-    if ((jexc != 0)) {
-        ret 0;
+        MotionEventFactory__uset_source(this, l_source);
+        MotionEventFactory__uset_id(this, l_id);
+        MotionEventFactory__sset_index(jm_getId_0(jgetf_LAST_MOTION(TouchMotionGestureFactory__s_getInstance_0())));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
@@ -64,26 +65,26 @@ fun MotionEventFactory__new_2(p_source: i64, p_id: i64) i64 {
     MotionEventFactory__clinit();
     var this: i64 = jnew(jcid_MotionEventFactory, jsize_MotionEventFactory);
     MotionEventFactory__init_2(this, p_source, p_id);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun MotionEventFactory__m_getInstance_0(this: i64) i64 {
-    var l_inputFactory: i64 = InputFactory__s_getInstance_0();
-    if ((jexc != 0)) {
-        ret 0;
+        var l_inputFactory: i64 = InputFactory__s_getInstance_0();
+        if (jexc != 0) {
+    ret 0;
     }
-    var l_input: i64 = jm_getInstanceById_1__hI(l_inputFactory, ji((MotionEventFactory__sset_index(ji((MotionEventFactory__sget_index() + 1))) - 1)));
-    if ((jexc != 0)) {
-        ret 0;
+        var l_input: i64 = jm_getInstanceById_1__hI(l_inputFactory, ji(MotionEventFactory__sset_index(ji(MotionEventFactory__sget_index() + 1)) - 1));
+        if (jexc != 0) {
+    ret 0;
     }
-    if (jt(jb((l_input == jgetf_NO_INPUT(l_inputFactory))))) {
-        ret MotionGestureEvent__new_3(MotionEventFactory__uget_source(this), MotionEventFactory__uget_id(this), jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()));
-    } or {
-        ret MotionGestureEvent__new_3(MotionEventFactory__uget_source(this), MotionEventFactory__uget_id(this), l_input);
-    }
+        if (jt(jb(l_input == jgetf_NO_INPUT(l_inputFactory)))) {
+            ret MotionGestureEvent__new_3(MotionEventFactory__uget_source(this), MotionEventFactory__uget_id(this), jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()));
+        } or {
+            ret MotionGestureEvent__new_3(MotionEventFactory__uget_source(this), MotionEventFactory__uget_id(this), l_input);
+        }
     ret 0;
     ret 0;
 }

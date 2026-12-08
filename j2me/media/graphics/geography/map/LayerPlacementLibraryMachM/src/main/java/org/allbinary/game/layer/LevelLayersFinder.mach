@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer
+
 # jclass LevelLayersFinder extends Object
 # jfield LevelLayersFinder enumerationUtil
 var LevelLayersFinder__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun LevelLayersFinder__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun LevelLayersFinder__clinit() i64 {
-    if ((LevelLayersFinder__sinit != 0)) {
+    if (LevelLayersFinder__sinit != 0) {
         ret 0;
     }
     LevelLayersFinder__sinit = 1;
@@ -41,7 +42,7 @@ fun LevelLayersFinder__clinit() i64 {
 }
 fun LevelLayersFinder__initFields(this: i64) i64 {
     LevelLayersFinder__uset_enumerationUtil(this, EnumerationUtil__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun LevelLayersFinder__initFields(this: i64) i64 {
 }
 fun LevelLayersFinder__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret LevelLayersFinder__initFields(this);
@@ -59,7 +60,7 @@ fun LevelLayersFinder__new_0() i64 {
     LevelLayersFinder__clinit();
     var this: i64 = jnew(jcid_LevelLayersFinder, jsize_LevelLayersFinder);
     LevelLayersFinder__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -67,51 +68,51 @@ fun LevelLayersFinder__new_0() i64 {
 }
 fun LevelLayersFinder__s_getInstance_0() i64 {
     LevelLayersFinder__clinit();
-    ret LevelLayersFinder__sget_instance();
+        ret LevelLayersFinder__sget_instance();
     ret 0;
     ret 0;
 }
 fun LevelLayersFinder__m_get_1__pO(this: i64, p_hashtable: i64) i64 {
     var l_hashtable: i64 = p_hashtable;
-    var l_smallIntegerSingletonFactory: i64 = SmallIntegerSingletonFactory__s_getInstance_0();
-    if ((jexc != 0)) {
-        ret 0;
+        var l_smallIntegerSingletonFactory: i64 = SmallIntegerSingletonFactory__s_getInstance_0();
+        if (jexc != 0) {
+    ret 0;
     }
-    var l_list: i64 = BasicArrayListD__new_0();
-    if ((jexc != 0)) {
-        ret 0;
+        var l_list: i64 = BasicArrayListD__new_0();
+        if (jexc != 0) {
+    ret 0;
     }
-    var l_enumeration: i64 = jm_keys_0(l_hashtable);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_enumeration: i64 = jm_keys_0(l_hashtable);
+        if (jexc != 0) {
+    ret 0;
     }
-    var l_layerHashtableCanBeNull: i64 = 0;
-    var l_integerCanBeNull: i64 = 0;
-    var l_cachedIntegerCanBeNull: i64 = 0;
-    for (jt(jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))) {
-        l_layerHashtableCanBeNull = jm_get_1__hO(l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration));
-        if ((jexc != 0)) {
-            brk;
-        }
-        l_integerCanBeNull = jm_get_1__hO(l_layerHashtableCanBeNull, Layer__sget_ID());
-        if ((jexc != 0)) {
-            brk;
-        }
-        l_cachedIntegerCanBeNull = jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull));
-        if ((jexc != 0)) {
-            brk;
-        }
-        if (jt(jnot(jm_contains_1__hO(l_list, l_cachedIntegerCanBeNull)))) {
-            jm_add_1__hO(l_list, l_cachedIntegerCanBeNull);
-            if ((jexc != 0)) {
-                brk;
+        var l_layerHashtableCanBeNull: i64 = 0;
+        var l_integerCanBeNull: i64 = 0;
+        var l_cachedIntegerCanBeNull: i64 = 0;
+        for (jt(jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))) {
+            l_layerHashtableCanBeNull = jm_get_1__hO(l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration));
+            if (jexc != 0) {
+    brk;
+    }
+            l_integerCanBeNull = jm_get_1__hO(l_layerHashtableCanBeNull, Layer__sget_ID());
+            if (jexc != 0) {
+    brk;
+    }
+            l_cachedIntegerCanBeNull = jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull));
+            if (jexc != 0) {
+    brk;
+    }
+            if (jt(jnot(jm_contains_1__hO(l_list, l_cachedIntegerCanBeNull)))) {
+                jm_add_1__hO(l_list, l_cachedIntegerCanBeNull);
+                if (jexc != 0) {
+    brk;
+    }
             }
         }
+        if (jexc != 0) {
+    ret 0;
     }
-    if ((jexc != 0)) {
-        ret 0;
-    }
-    ret l_list;
+        ret l_list;
     ret 0;
     ret 0;
 }

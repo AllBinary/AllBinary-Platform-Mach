@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics
+
 # jclass ScreenCaptureFactory extends Object
 var ScreenCaptureFactory__sinit: i64 = 0;
 var ScreenCaptureFactory__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun ScreenCaptureFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun ScreenCaptureFactory__clinit() i64 {
-    if ((ScreenCaptureFactory__sinit != 0)) {
+    if (ScreenCaptureFactory__sinit != 0) {
         ret 0;
     }
     ScreenCaptureFactory__sinit = 1;
@@ -44,7 +45,7 @@ fun ScreenCaptureFactory__initFields(this: i64) i64 {
 }
 fun ScreenCaptureFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret ScreenCaptureFactory__initFields(this);
@@ -54,7 +55,7 @@ fun ScreenCaptureFactory__new_0() i64 {
     ScreenCaptureFactory__clinit();
     var this: i64 = jnew(jcid_ScreenCaptureFactory, jsize_ScreenCaptureFactory);
     ScreenCaptureFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun ScreenCaptureFactory__new_0() i64 {
 }
 fun ScreenCaptureFactory__s_getInstance_0() i64 {
     ScreenCaptureFactory__clinit();
-    ret ScreenCaptureFactory__sget_instance();
+        ret ScreenCaptureFactory__sget_instance();
     ret 0;
     ret 0;
 }

@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.util
+
 # jclass ABVector extends Vector
 var ABVector__sinit: i64 = 0;
 fun ABVector__clinit() i64 {
-    if ((ABVector__sinit != 0)) {
+    if (ABVector__sinit != 0) {
         ret 0;
     }
     ABVector__sinit = 1;
@@ -31,7 +32,7 @@ fun ABVector__initFields(this: i64) i64 {
 }
 fun ABVector__init_0(this: i64) i64 {
     Vector__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret ABVector__initFields(this);
@@ -41,7 +42,7 @@ fun ABVector__new_0() i64 {
     ABVector__clinit();
     var this: i64 = jnew(jcid_ABVector, jsize_ABVector);
     ABVector__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

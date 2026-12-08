@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.ag.ai
+
 # jclass NumberOnOwnGroupSequenceAI extends SequenceAI
 # jfield NumberOnOwnGroupSequenceAI numberOnSameTeam
 var NumberOnOwnGroupSequenceAI__sinit: i64 = 0;
 fun NumberOnOwnGroupSequenceAI__clinit() i64 {
-    if ((NumberOnOwnGroupSequenceAI__sinit != 0)) {
+    if (NumberOnOwnGroupSequenceAI__sinit != 0) {
         ret 0;
     }
     NumberOnOwnGroupSequenceAI__sinit = 1;
@@ -35,12 +36,12 @@ fun NumberOnOwnGroupSequenceAI__init_4(this: i64, p_numberOnSameTeam: i64, p_art
     var l_artificialIntelligenceInterface: i64 = p_artificialIntelligenceInterface;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;
-    SequenceAI__init_3(this, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput);
-    if ((jexc != 0)) {
-        ret 0;
+        SequenceAI__init_3(this, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput);
+        if (jexc != 0) {
+    ret 0;
     }
-    NumberOnOwnGroupSequenceAI__initFields(this);
-    NumberOnOwnGroupSequenceAI__uset_numberOnSameTeam(this, l_numberOnSameTeam);
+        NumberOnOwnGroupSequenceAI__initFields(this);
+        NumberOnOwnGroupSequenceAI__uset_numberOnSameTeam(this, l_numberOnSameTeam);
     ret 0;
     ret 0;
 }
@@ -48,7 +49,7 @@ fun NumberOnOwnGroupSequenceAI__new_4(p_numberOnSameTeam: i64, p_artificialIntel
     NumberOnOwnGroupSequenceAI__clinit();
     var this: i64 = jnew(jcid_NumberOnOwnGroupSequenceAI, jsize_NumberOnOwnGroupSequenceAI);
     NumberOnOwnGroupSequenceAI__init_4(this, p_numberOnSameTeam, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -56,29 +57,29 @@ fun NumberOnOwnGroupSequenceAI__new_4(p_numberOnSameTeam: i64, p_artificialIntel
 }
 fun NumberOnOwnGroupSequenceAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
-    var l_layerInterface: i64 = jm_getOwnerLayerInterface_0(this);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_layerInterface: i64 = jm_getOwnerLayerInterface_0(this);
+        if (jexc != 0) {
+    ret 0;
     }
-    var l_index: i64 = jm_getIndex_0(this);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_index: i64 = jm_getIndex_0(this);
+        if (jexc != 0) {
+    ret 0;
     }
-    if (jt(jb((jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index)))) {
-        var l_size: i64 = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface);
-        if ((jexc != 0)) {
-            ret 0;
-        }
-        if (jt(jb((jm_intValue_0(jr_aget(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this), l_index)) > l_size)))) {
-            jm_next_0(this);
-            if ((jexc != 0)) {
-                ret 0;
+        if (jt(jb(jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index))) {
+            var l_size: i64 = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface);
+            if (jexc != 0) {
+    ret 0;
+    }
+            if (jt(jb(jm_intValue_0(jr_aget(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this), l_index)) > l_size))) {
+                jm_next_0(this);
+                if (jexc != 0) {
+    ret 0;
+    }
             }
         }
-    }
-    SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager);
-    if ((jexc != 0)) {
-        ret 0;
+        SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

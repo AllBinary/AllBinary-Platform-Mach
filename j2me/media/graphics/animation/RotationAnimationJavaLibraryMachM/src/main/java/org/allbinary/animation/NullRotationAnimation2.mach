@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.animation
+
 # jclass NullRotationAnimation2 extends NullRotationAnimation
 var NullRotationAnimation2__sinit: i64 = 0;
 fun NullRotationAnimation2__clinit() i64 {
-    if ((NullRotationAnimation2__sinit != 0)) {
+    if (NullRotationAnimation2__sinit != 0) {
         ret 0;
     }
     NullRotationAnimation2__sinit = 1;
@@ -30,11 +31,11 @@ fun NullRotationAnimation2__initFields(this: i64) i64 {
     ret 0;
 }
 fun NullRotationAnimation2__init_0(this: i64) i64 {
-    NullRotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), IndexedAnimationBehavior__new_2(1, 250));
-    if ((jexc != 0)) {
-        ret 0;
+        NullRotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), IndexedAnimationBehavior__new_2(1, 250));
+        if (jexc != 0) {
+    ret 0;
     }
-    NullRotationAnimation2__initFields(this);
+        NullRotationAnimation2__initFields(this);
     ret 0;
     ret 0;
 }
@@ -42,7 +43,7 @@ fun NullRotationAnimation2__new_0() i64 {
     NullRotationAnimation2__clinit();
     var this: i64 = jnew(jcid_NullRotationAnimation2, jsize_NullRotationAnimation2);
     NullRotationAnimation2__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

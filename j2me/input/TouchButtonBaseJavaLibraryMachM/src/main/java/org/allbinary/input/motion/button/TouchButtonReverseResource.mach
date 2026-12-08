@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.button
+
 # jclass TouchButtonReverseResource extends TouchButtonResource
 var TouchButtonReverseResource__sinit: i64 = 0;
 var TouchButtonReverseResource__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun TouchButtonReverseResource__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun TouchButtonReverseResource__clinit() i64 {
-    if ((TouchButtonReverseResource__sinit != 0)) {
+    if (TouchButtonReverseResource__sinit != 0) {
         ret 0;
     }
     TouchButtonReverseResource__sinit = 1;
@@ -44,16 +45,16 @@ fun TouchButtonReverseResource__initFields(this: i64) i64 {
 }
 fun TouchButtonReverseResource__s_getInstance_0() i64 {
     TouchButtonReverseResource__clinit();
-    ret TouchButtonReverseResource__sget_instance();
+        ret TouchButtonReverseResource__sget_instance();
     ret 0;
     ret 0;
 }
 fun TouchButtonReverseResource__init_0(this: i64) i64 {
-    TouchButtonResource__init_2(this, jr_literal(?jls_48c99975d470, "/touch_button_reverse_64_by_64.png\0", 34), jr_literal(?jls_21540fd577f3, "/touch_button_reverse_hint_64_by_64.png\0", 39));
-    if ((jexc != 0)) {
-        ret 0;
+        TouchButtonResource__init_2(this, jr_literal(?jls_48c99975d470, "/touch_button_reverse_64_by_64.png\0", 34), jr_literal(?jls_21540fd577f3, "/touch_button_reverse_hint_64_by_64.png\0", 39));
+        if (jexc != 0) {
+    ret 0;
     }
-    TouchButtonReverseResource__initFields(this);
+        TouchButtonReverseResource__initFields(this);
     ret 0;
     ret 0;
 }
@@ -61,7 +62,7 @@ fun TouchButtonReverseResource__new_0() i64 {
     TouchButtonReverseResource__clinit();
     var this: i64 = jnew(jcid_TouchButtonReverseResource, jsize_TouchButtonReverseResource);
     TouchButtonReverseResource__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

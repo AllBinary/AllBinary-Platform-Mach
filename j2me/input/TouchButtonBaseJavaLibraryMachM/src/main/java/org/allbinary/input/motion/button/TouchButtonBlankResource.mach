@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.button
+
 # jclass TouchButtonBlankResource extends TouchButtonResource
 var TouchButtonBlankResource__sinit: i64 = 0;
 var TouchButtonBlankResource__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun TouchButtonBlankResource__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun TouchButtonBlankResource__clinit() i64 {
-    if ((TouchButtonBlankResource__sinit != 0)) {
+    if (TouchButtonBlankResource__sinit != 0) {
         ret 0;
     }
     TouchButtonBlankResource__sinit = 1;
@@ -44,16 +45,16 @@ fun TouchButtonBlankResource__initFields(this: i64) i64 {
 }
 fun TouchButtonBlankResource__s_getInstance_0() i64 {
     TouchButtonBlankResource__clinit();
-    ret TouchButtonBlankResource__sget_instance();
+        ret TouchButtonBlankResource__sget_instance();
     ret 0;
     ret 0;
 }
 fun TouchButtonBlankResource__init_0(this: i64) i64 {
-    TouchButtonResource__init_2(this, jr_literal(?jls_59b3c6037fc1, "/touch_button_64_by_64.png\0", 26), jr_literal(?jls_e35a8525a6ca, "/touch_button_hint_64_by_64.png\0", 31));
-    if ((jexc != 0)) {
-        ret 0;
+        TouchButtonResource__init_2(this, jr_literal(?jls_59b3c6037fc1, "/touch_button_64_by_64.png\0", 26), jr_literal(?jls_e35a8525a6ca, "/touch_button_hint_64_by_64.png\0", 31));
+        if (jexc != 0) {
+    ret 0;
     }
-    TouchButtonBlankResource__initFields(this);
+        TouchButtonBlankResource__initFields(this);
     ret 0;
     ret 0;
 }
@@ -61,7 +62,7 @@ fun TouchButtonBlankResource__new_0() i64 {
     TouchButtonBlankResource__clinit();
     var this: i64 = jnew(jcid_TouchButtonBlankResource, jsize_TouchButtonBlankResource);
     TouchButtonBlankResource__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

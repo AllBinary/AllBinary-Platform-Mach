@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.security.licensing
+
 # jclass LockableFeatureFactory extends Object
 # jfield LockableFeatureFactory list
 var LockableFeatureFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun LockableFeatureFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun LockableFeatureFactory__clinit() i64 {
-    if ((LockableFeatureFactory__sinit != 0)) {
+    if (LockableFeatureFactory__sinit != 0) {
         ret 0;
     }
     LockableFeatureFactory__sinit = 1;
@@ -41,7 +42,7 @@ fun LockableFeatureFactory__clinit() i64 {
 }
 fun LockableFeatureFactory__initFields(this: i64) i64 {
     LockableFeatureFactory__uset_list(this, BasicArrayListD__new_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun LockableFeatureFactory__initFields(this: i64) i64 {
 }
 fun LockableFeatureFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret LockableFeatureFactory__initFields(this);
@@ -59,7 +60,7 @@ fun LockableFeatureFactory__new_0() i64 {
     LockableFeatureFactory__clinit();
     var this: i64 = jnew(jcid_LockableFeatureFactory, jsize_LockableFeatureFactory);
     LockableFeatureFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -67,12 +68,12 @@ fun LockableFeatureFactory__new_0() i64 {
 }
 fun LockableFeatureFactory__s_getInstance_0() i64 {
     LockableFeatureFactory__clinit();
-    ret LockableFeatureFactory__sget_instance();
+        ret LockableFeatureFactory__sget_instance();
     ret 0;
     ret 0;
 }
 fun LockableFeatureFactory__m_getList_0(this: i64) i64 {
-    ret LockableFeatureFactory__uget_list(this);
+        ret LockableFeatureFactory__uget_list(this);
     ret 0;
     ret 0;
 }

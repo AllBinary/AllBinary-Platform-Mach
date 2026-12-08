@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.configuration
+
 # jclass InGameOptionsForm extends CommandForm
 var InGameOptionsForm__sinit: i64 = 0;
 var InGameOptionsForm__sv_DISPLAY: i64 = 0;
@@ -53,7 +54,7 @@ fun InGameOptionsForm__sset_DEFAULT(v: i64) i64 {
     ret 0;
 }
 fun InGameOptionsForm__clinit() i64 {
-    if ((InGameOptionsForm__sinit != 0)) {
+    if (InGameOptionsForm__sinit != 0) {
         ret 0;
     }
     InGameOptionsForm__sinit = 1;
@@ -73,30 +74,30 @@ fun InGameOptionsForm__init_4(this: i64, p_commandListener: i64, p_title: i64, p
     var l_title: i64 = p_title;
     var l_backgrounBasicColor: i64 = p_backgrounBasicColor;
     var l_foregroundBasicColor: i64 = p_foregroundBasicColor;
-    CommandForm__init_4(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor);
-    if ((jexc != 0)) {
-        ret 0;
+        CommandForm__init_4(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor);
+        if (jexc != 0) {
+    ret 0;
     }
-    InGameOptionsForm__initFields(this);
-    jm_putF_3__hSOS(InGameOptionsForm__uget_logUtil(this), jgetf_START(InGameOptionsForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InGameOptionsForm__uget_commonStrings(this)));
-    if ((jexc != 0)) {
-        ret 0;
+        InGameOptionsForm__initFields(this);
+        jm_putF_3__hSOS(InGameOptionsForm__uget_logUtil(this), jgetf_START(InGameOptionsForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InGameOptionsForm__uget_commonStrings(this)));
+        if (jexc != 0) {
+    ret 0;
     }
-    var l_gameFeatureFormUtil: i64 = GameFeatureFormUtil__s_getInstance_0();
-    if ((jexc != 0)) {
-        ret 0;
+        var l_gameFeatureFormUtil: i64 = GameFeatureFormUtil__s_getInstance_0();
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE());
-    if ((jexc != 0)) {
-        ret 0;
+        jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE());
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE());
-    if ((jexc != 0)) {
-        ret 0;
+        jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE());
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_initCommands_1__hO(this, l_commandListener);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_initCommands_1__hO(this, l_commandListener);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
@@ -105,7 +106,7 @@ fun InGameOptionsForm__new_4(p_commandListener: i64, p_title: i64, p_backgrounBa
     InGameOptionsForm__clinit();
     var this: i64 = jnew(jcid_InGameOptionsForm, jsize_InGameOptionsForm);
     InGameOptionsForm__init_4(this, p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -113,21 +114,21 @@ fun InGameOptionsForm__new_4(p_commandListener: i64, p_title: i64, p_backgrounBa
 }
 fun InGameOptionsForm__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i64 {
     var l_cmdListener: i64 = p_cmdListener;
-    jm_removeAllCommands_0(this);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_removeAllCommands_0(this);
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()));
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_addCommand_1__hO(this, InGameOptionsForm__sget_DEFAULT());
-    if ((jexc != 0)) {
-        ret 0;
+        jm_addCommand_1__hO(this, InGameOptionsForm__sget_DEFAULT());
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_setCommandListener_1__hO(this, l_cmdListener);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

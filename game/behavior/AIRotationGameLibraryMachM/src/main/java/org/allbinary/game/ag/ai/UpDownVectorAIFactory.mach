@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.ag.ai
+
 # jclass UpDownVectorAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var UpDownVectorAIFactory__sinit: i64 = 0;
 fun UpDownVectorAIFactory__clinit() i64 {
-    if ((UpDownVectorAIFactory__sinit != 0)) {
+    if (UpDownVectorAIFactory__sinit != 0) {
         ret 0;
     }
     UpDownVectorAIFactory__sinit = 1;
@@ -31,7 +32,7 @@ fun UpDownVectorAIFactory__initFields(this: i64) i64 {
 }
 fun UpDownVectorAIFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret UpDownVectorAIFactory__initFields(this);
@@ -41,7 +42,7 @@ fun UpDownVectorAIFactory__new_0() i64 {
     UpDownVectorAIFactory__clinit();
     var this: i64 = jnew(jcid_UpDownVectorAIFactory, jsize_UpDownVectorAIFactory);
     UpDownVectorAIFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -51,7 +52,7 @@ fun UpDownVectorAIFactory__m_getInstance_3__pOOO(this: i64, p_hashtable: i64, p_
     var l_hashtable: i64 = p_hashtable;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;
-    ret UpDownVectorAI__new_2(l_ownerLayerInterface, l_gameInput);
+        ret UpDownVectorAI__new_2(l_ownerLayerInterface, l_gameInput);
     ret 0;
     ret 0;
 }

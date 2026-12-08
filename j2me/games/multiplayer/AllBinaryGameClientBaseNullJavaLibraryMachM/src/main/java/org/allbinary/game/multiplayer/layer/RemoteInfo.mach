@@ -6,6 +6,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.multiplayer.layer
+
 # jclass RemoteInfo extends Object
 var RemoteInfo__sinit: i64 = 0;
 var RemoteInfo__sv_NEW_PLAYER_ID: i64 = 0;
@@ -33,13 +34,13 @@ fun RemoteInfo__sset_REMOTE_INFO(v: i64) i64 {
     ret 0;
 }
 fun RemoteInfo__clinit() i64 {
-    if ((RemoteInfo__sinit != 0)) {
+    if (RemoteInfo__sinit != 0) {
         ret 0;
     }
     RemoteInfo__sinit = 1;
     Object__clinit();
     RemoteInfo__sv_NEW_PLAYER_ID = 0;
-    RemoteInfo__sv_REMOTE_INFO = RemoteInfo__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ((-1)), ((-1)), RemoteInfo__sget_NEW_PLAYER_ID());
+    RemoteInfo__sv_REMOTE_INFO = RemoteInfo__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), (-1), (-1), RemoteInfo__sget_NEW_PLAYER_ID());
     ret 0;
     ret 0;
 }
@@ -53,7 +54,7 @@ fun RemoteInfo__init_4(this: i64, p_username: i64, p_actorSessionId: i64, p_play
     var l_playerInputId: i64 = p_playerInputId;
     var l_id: i64 = p_id;
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     RemoteInfo__initFields(this);
@@ -64,7 +65,7 @@ fun RemoteInfo__new_4(p_username: i64, p_actorSessionId: i64, p_playerInputId: i
     RemoteInfo__clinit();
     var this: i64 = jnew(jcid_RemoteInfo, jsize_RemoteInfo);
     RemoteInfo__init_4(this, p_username, p_actorSessionId, p_playerInputId, p_id);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

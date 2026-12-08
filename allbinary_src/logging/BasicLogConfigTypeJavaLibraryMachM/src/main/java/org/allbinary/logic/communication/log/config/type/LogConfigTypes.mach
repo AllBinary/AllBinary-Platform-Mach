@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.communication.log.config.type
+
 # jclass LogConfigTypes extends Object
 var LogConfigTypes__sinit: i64 = 0;
 var LogConfigTypes__sv_LOGGING: i64 = 0;
@@ -29,7 +30,7 @@ fun LogConfigTypes__sset_LOGGING(v: i64) i64 {
     ret 0;
 }
 fun LogConfigTypes__clinit() i64 {
-    if ((LogConfigTypes__sinit != 0)) {
+    if (LogConfigTypes__sinit != 0) {
         ret 0;
     }
     LogConfigTypes__sinit = 1;
@@ -44,7 +45,7 @@ fun LogConfigTypes__initFields(this: i64) i64 {
 }
 fun LogConfigTypes__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     LogConfigTypes__initFields(this);
@@ -55,7 +56,7 @@ fun LogConfigTypes__new_0() i64 {
     LogConfigTypes__clinit();
     var this: i64 = jnew(jcid_LogConfigTypes, jsize_LogConfigTypes);
     LogConfigTypes__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

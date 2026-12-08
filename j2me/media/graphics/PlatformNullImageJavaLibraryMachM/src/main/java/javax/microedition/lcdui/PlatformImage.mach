@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage javax.microedition.lcdui
+
 # jclass PlatformImage extends Object
 var PlatformImage__sinit: i64 = 0;
 fun PlatformImage__clinit() i64 {
-    if ((PlatformImage__sinit != 0)) {
+    if (PlatformImage__sinit != 0) {
         ret 0;
     }
     PlatformImage__sinit = 1;
@@ -31,7 +32,7 @@ fun PlatformImage__initFields(this: i64) i64 {
 }
 fun PlatformImage__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret PlatformImage__initFields(this);
@@ -41,7 +42,7 @@ fun PlatformImage__new_0() i64 {
     PlatformImage__clinit();
     var this: i64 = jnew(jcid_PlatformImage, jsize_PlatformImage);
     PlatformImage__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -49,35 +50,35 @@ fun PlatformImage__new_0() i64 {
 }
 fun PlatformImage__m_getImage_1__pO(this: i64, p_graphicsSurface2: i64) i64 {
     var l_graphicsSurface2: i64 = p_graphicsSurface2;
-    ret NullImage__sget_NULL_IMAGE();
+        ret NullImage__sget_NULL_IMAGE();
     ret 0;
     ret 0;
 }
 fun PlatformImage__m_getSurfaceWidth_2__pOI(this: i64, p_graphicsSurface2: i64, p_width: i64) i64 {
     var l_graphicsSurface2: i64 = p_graphicsSurface2;
     var l_width: i64 = p_width;
-    ret l_width;
+        ret l_width;
     ret 0;
     ret 0;
 }
 fun PlatformImage__m_getSurfaceHeight_2__pOI(this: i64, p_graphicsSurface2: i64, p_height: i64) i64 {
     var l_graphicsSurface2: i64 = p_graphicsSurface2;
     var l_height: i64 = p_height;
-    ret l_height;
+        ret l_height;
     ret 0;
     ret 0;
 }
 fun PlatformImage__m_getWidth_2__pOI(this: i64, p_image: i64, p_width: i64) i64 {
     var l_image: i64 = p_image;
     var l_width: i64 = p_width;
-    ret l_width;
+        ret l_width;
     ret 0;
     ret 0;
 }
 fun PlatformImage__m_getHeight_2__pOI(this: i64, p_image: i64, p_height: i64) i64 {
     var l_image: i64 = p_image;
     var l_height: i64 = p_height;
-    ret l_height;
+        ret l_height;
     ret 0;
     ret 0;
 }
@@ -86,9 +87,9 @@ fun PlatformImage__m_getGraphics_4__pOIIO(this: i64, p_graphicsSurface: i64, p_w
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_image: i64 = p_image;
-    jthrow(RuntimeException__new_0());
-    if ((jexc != 0)) {
-        ret 0;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
@@ -143,7 +144,7 @@ fun PlatformImage__m_setRGB_8__pAIIIIIIO(this: i64, p_argb: i64, p_offset: i64, 
 }
 fun PlatformImage__m_getData_1__pO(this: i64, p_image: i64) i64 {
     var l_image: i64 = p_image;
-    ret jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0());
+        ret jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0());
     ret 0;
     ret 0;
 }

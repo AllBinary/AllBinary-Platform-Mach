@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.time
+
 # jclass GameTickTimeDelayHelperFactory extends Object
 var GameTickTimeDelayHelperFactory__sinit: i64 = 0;
 var GameTickTimeDelayHelperFactory__sv_instance: i64 = 0;
@@ -29,12 +30,12 @@ fun GameTickTimeDelayHelperFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun GameTickTimeDelayHelperFactory__clinit() i64 {
-    if ((GameTickTimeDelayHelperFactory__sinit != 0)) {
+    if (GameTickTimeDelayHelperFactory__sinit != 0) {
         ret 0;
     }
     GameTickTimeDelayHelperFactory__sinit = 1;
     Object__clinit();
-    GameTickTimeDelayHelperFactory__sv_instance = GameTickTimeDelayHelper__new_1(((-1)));
+    GameTickTimeDelayHelperFactory__sv_instance = GameTickTimeDelayHelper__new_1((-1));
     ret 0;
     ret 0;
 }
@@ -44,13 +45,13 @@ fun GameTickTimeDelayHelperFactory__initFields(this: i64) i64 {
 }
 fun GameTickTimeDelayHelperFactory__s_getInstance_0() i64 {
     GameTickTimeDelayHelperFactory__clinit();
-    ret GameTickTimeDelayHelperFactory__sget_instance();
+        ret GameTickTimeDelayHelperFactory__sget_instance();
     ret 0;
     ret 0;
 }
 fun GameTickTimeDelayHelperFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     GameTickTimeDelayHelperFactory__initFields(this);
@@ -61,7 +62,7 @@ fun GameTickTimeDelayHelperFactory__new_0() i64 {
     GameTickTimeDelayHelperFactory__clinit();
     var this: i64 = jnew(jcid_GameTickTimeDelayHelperFactory, jsize_GameTickTimeDelayHelperFactory);
     GameTickTimeDelayHelperFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

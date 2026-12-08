@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.paint
+
 # jclass NullLocationPaintable extends LocationPaintable
 var NullLocationPaintable__sinit: i64 = 0;
 var NullLocationPaintable__sv_instanceC: i64 = 0;
@@ -29,7 +30,7 @@ fun NullLocationPaintable__sset_instanceC(v: i64) i64 {
     ret 0;
 }
 fun NullLocationPaintable__clinit() i64 {
-    if ((NullLocationPaintable__sinit != 0)) {
+    if (NullLocationPaintable__sinit != 0) {
         ret 0;
     }
     NullLocationPaintable__sinit = 1;
@@ -44,7 +45,7 @@ fun NullLocationPaintable__initFields(this: i64) i64 {
 }
 fun NullLocationPaintable__init_0(this: i64) i64 {
     LocationPaintable__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret NullLocationPaintable__initFields(this);
@@ -54,7 +55,7 @@ fun NullLocationPaintable__new_0() i64 {
     NullLocationPaintable__clinit();
     var this: i64 = jnew(jcid_NullLocationPaintable, jsize_NullLocationPaintable);
     NullLocationPaintable__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun NullLocationPaintable__new_0() i64 {
 }
 fun NullLocationPaintable__s_getInstance_0() i64 {
     NullLocationPaintable__clinit();
-    ret NullLocationPaintable__sget_instanceC();
+        ret NullLocationPaintable__sget_instanceC();
     ret 0;
     ret 0;
 }

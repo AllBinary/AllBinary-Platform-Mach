@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.gyro.action
+
 # jclass LeftOrientationInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
 var LeftOrientationInputToGameKeyEventAction__sinit: i64 = 0;
 var LeftOrientationInputToGameKeyEventAction__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun LeftOrientationInputToGameKeyEventAction__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun LeftOrientationInputToGameKeyEventAction__clinit() i64 {
-    if ((LeftOrientationInputToGameKeyEventAction__sinit != 0)) {
+    if (LeftOrientationInputToGameKeyEventAction__sinit != 0) {
         ret 0;
     }
     LeftOrientationInputToGameKeyEventAction__sinit = 1;
@@ -44,22 +45,22 @@ fun LeftOrientationInputToGameKeyEventAction__initFields(this: i64) i64 {
 }
 fun LeftOrientationInputToGameKeyEventAction__s_getInstance_0() i64 {
     LeftOrientationInputToGameKeyEventAction__clinit();
-    if (jt(jb((LeftOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
-        LeftOrientationInputToGameKeyEventAction__sset_instance(LeftOrientationInputToGameKeyEventAction__new_0());
-        if ((jexc != 0)) {
-            ret 0;
-        }
+        if (jt(jb(LeftOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+            LeftOrientationInputToGameKeyEventAction__sset_instance(LeftOrientationInputToGameKeyEventAction__new_0());
+            if (jexc != 0) {
+    ret 0;
     }
-    ret LeftOrientationInputToGameKeyEventAction__sget_instance();
+        }
+        ret LeftOrientationInputToGameKeyEventAction__sget_instance();
     ret 0;
     ret 0;
 }
 fun LeftOrientationInputToGameKeyEventAction__init_0(this: i64) i64 {
-    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(?jls_4fd02f31d386, "Left Action\0", 11), jgetf_LEFT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
-    if ((jexc != 0)) {
-        ret 0;
+        GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(?jls_4fd02f31d386, "Left Action\0", 11), jgetf_LEFT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+        if (jexc != 0) {
+    ret 0;
     }
-    LeftOrientationInputToGameKeyEventAction__initFields(this);
+        LeftOrientationInputToGameKeyEventAction__initFields(this);
     ret 0;
     ret 0;
 }
@@ -67,7 +68,7 @@ fun LeftOrientationInputToGameKeyEventAction__new_0() i64 {
     LeftOrientationInputToGameKeyEventAction__clinit();
     var this: i64 = jnew(jcid_LeftOrientationInputToGameKeyEventAction, jsize_LeftOrientationInputToGameKeyEventAction);
     LeftOrientationInputToGameKeyEventAction__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

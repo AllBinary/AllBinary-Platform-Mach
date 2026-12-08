@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.paint
+
 # jclass ColorFillPaintable extends ColorFillBasePaintable
 # jfield ColorFillPaintable displayInfoSingleton
 var ColorFillPaintable__sinit: i64 = 0;
 fun ColorFillPaintable__clinit() i64 {
-    if ((ColorFillPaintable__sinit != 0)) {
+    if (ColorFillPaintable__sinit != 0) {
         ret 0;
     }
     ColorFillPaintable__sinit = 1;
@@ -28,7 +29,7 @@ fun ColorFillPaintable__clinit() i64 {
 }
 fun ColorFillPaintable__initFields(this: i64) i64 {
     ColorFillPaintable__uset_displayInfoSingleton(this, DisplayInfoSingleton__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -36,11 +37,11 @@ fun ColorFillPaintable__initFields(this: i64) i64 {
 }
 fun ColorFillPaintable__init_1(this: i64, p_basicColor: i64) i64 {
     var l_basicColor: i64 = p_basicColor;
-    ColorFillBasePaintable__init_1(this, l_basicColor);
-    if ((jexc != 0)) {
-        ret 0;
+        ColorFillBasePaintable__init_1(this, l_basicColor);
+        if (jexc != 0) {
+    ret 0;
     }
-    ColorFillPaintable__initFields(this);
+        ColorFillPaintable__initFields(this);
     ret 0;
     ret 0;
 }
@@ -48,7 +49,7 @@ fun ColorFillPaintable__new_1(p_basicColor: i64) i64 {
     ColorFillPaintable__clinit();
     var this: i64 = jnew(jcid_ColorFillPaintable, jsize_ColorFillPaintable);
     ColorFillPaintable__init_1(this, p_basicColor);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -56,13 +57,13 @@ fun ColorFillPaintable__new_1(p_basicColor: i64) i64 {
 }
 fun ColorFillPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
-    jm_setColor_1__hU(l_graphics, ColorFillPaintable__uget_colorP(this));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_setColor_1__hU(l_graphics, ColorFillPaintable__uget_colorP(this));
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_fillRect_4__hIIII(l_graphics, 0, 0, jm_getLastWidth_0(ColorFillPaintable__uget_displayInfoSingleton(this)), jm_getLastHeight_0(ColorFillPaintable__uget_displayInfoSingleton(this)));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_fillRect_4__hIIII(l_graphics, 0, 0, jm_getLastWidth_0(ColorFillPaintable__uget_displayInfoSingleton(this)), jm_getLastHeight_0(ColorFillPaintable__uget_displayInfoSingleton(this)));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

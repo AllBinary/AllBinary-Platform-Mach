@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.opengles.shader
+
 # jclass CompositeShaderUpdater extends ShaderUpdater
 # jfield CompositeShaderUpdater commonSeps
 var CompositeShaderUpdater__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun CompositeShaderUpdater__sset_instanceC(v: i64) i64 {
     ret 0;
 }
 fun CompositeShaderUpdater__clinit() i64 {
-    if ((CompositeShaderUpdater__sinit != 0)) {
+    if (CompositeShaderUpdater__sinit != 0) {
         ret 0;
     }
     CompositeShaderUpdater__sinit = 1;
@@ -41,7 +42,7 @@ fun CompositeShaderUpdater__clinit() i64 {
 }
 fun CompositeShaderUpdater__initFields(this: i64) i64 {
     CompositeShaderUpdater__uset_commonSeps(this, CommonSeps__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun CompositeShaderUpdater__initFields(this: i64) i64 {
 }
 fun CompositeShaderUpdater__s_getInstance_0() i64 {
     CompositeShaderUpdater__clinit();
-    ret CompositeShaderUpdater__sget_instanceC();
+        ret CompositeShaderUpdater__sget_instanceC();
     ret 0;
     ret 0;
 }
@@ -59,7 +60,7 @@ fun CompositeShaderUpdater__init_4(this: i64, p_uniformBlockArray: i64, p_unifor
     var l_attributeArray: i64 = p_attributeArray;
     var l_attributeHandleArray: i64 = p_attributeHandleArray;
     ShaderUpdater__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     CompositeShaderUpdater__initFields(this);
@@ -70,7 +71,7 @@ fun CompositeShaderUpdater__new_4(p_uniformBlockArray: i64, p_uniformArray: i64,
     CompositeShaderUpdater__clinit();
     var this: i64 = jnew(jcid_CompositeShaderUpdater, jsize_CompositeShaderUpdater);
     CompositeShaderUpdater__init_4(this, p_uniformBlockArray, p_uniformArray, p_attributeArray, p_attributeHandleArray);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

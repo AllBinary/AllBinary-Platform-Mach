@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.image.opengles
+
 # jclass OpenGLImageSpecificFactory extends Object
 # jfield OpenGLImageSpecificFactory updating
 var OpenGLImageSpecificFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun OpenGLImageSpecificFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun OpenGLImageSpecificFactory__clinit() i64 {
-    if ((OpenGLImageSpecificFactory__sinit != 0)) {
+    if (OpenGLImageSpecificFactory__sinit != 0) {
         ret 0;
     }
     OpenGLImageSpecificFactory__sinit = 1;
@@ -41,7 +42,7 @@ fun OpenGLImageSpecificFactory__clinit() i64 {
 }
 fun OpenGLImageSpecificFactory__initFields(this: i64) i64 {
     OpenGLImageSpecificFactory__uset_updating(this, 0);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun OpenGLImageSpecificFactory__initFields(this: i64) i64 {
 }
 fun OpenGLImageSpecificFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret OpenGLImageSpecificFactory__initFields(this);
@@ -59,7 +60,7 @@ fun OpenGLImageSpecificFactory__new_0() i64 {
     OpenGLImageSpecificFactory__clinit();
     var this: i64 = jnew(jcid_OpenGLImageSpecificFactory, jsize_OpenGLImageSpecificFactory);
     OpenGLImageSpecificFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -67,7 +68,7 @@ fun OpenGLImageSpecificFactory__new_0() i64 {
 }
 fun OpenGLImageSpecificFactory__s_getInstance_0() i64 {
     OpenGLImageSpecificFactory__clinit();
-    ret OpenGLImageSpecificFactory__sget_instance();
+        ret OpenGLImageSpecificFactory__sget_instance();
     ret 0;
     ret 0;
 }

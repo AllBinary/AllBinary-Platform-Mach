@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.platform.graphics
+
 # jclass PlatformBitmapBase extends Object
 # jfield PlatformBitmapBase alpha basicColor
 var PlatformBitmapBase__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun PlatformBitmapBase__sset_NULL_PLATFORM_BITMAP_BASE(v: i64) i64 {
     ret 0;
 }
 fun PlatformBitmapBase__clinit() i64 {
-    if ((PlatformBitmapBase__sinit != 0)) {
+    if (PlatformBitmapBase__sinit != 0) {
         ret 0;
     }
     PlatformBitmapBase__sinit = 1;
@@ -41,11 +42,11 @@ fun PlatformBitmapBase__clinit() i64 {
 }
 fun PlatformBitmapBase__initFields(this: i64) i64 {
     PlatformBitmapBase__uset_alpha(this, 255);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     PlatformBitmapBase__uset_basicColor(this, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0()));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -53,7 +54,7 @@ fun PlatformBitmapBase__initFields(this: i64) i64 {
 }
 fun PlatformBitmapBase__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret PlatformBitmapBase__initFields(this);
@@ -63,24 +64,24 @@ fun PlatformBitmapBase__new_0() i64 {
     PlatformBitmapBase__clinit();
     var this: i64 = jnew(jcid_PlatformBitmapBase, jsize_PlatformBitmapBase);
     PlatformBitmapBase__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun PlatformBitmapBase__m_getWidth_0(this: i64) i64 {
-    ret 0;
+        ret 0;
     ret 0;
     ret 0;
 }
 fun PlatformBitmapBase__m_getHeight_0(this: i64) i64 {
-    ret 0;
+        ret 0;
     ret 0;
     ret 0;
 }
 fun PlatformBitmapBase__m_getImage_0(this: i64) i64 {
-    ret NullImage__sget_NULL_IMAGE();
+        ret NullImage__sget_NULL_IMAGE();
     ret 0;
     ret 0;
 }

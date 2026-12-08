@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.resource
+
 # jclass ResourceInitialization extends Init
 var ResourceInitialization__sinit: i64 = 0;
 fun ResourceInitialization__clinit() i64 {
-    if ((ResourceInitialization__sinit != 0)) {
+    if (ResourceInitialization__sinit != 0) {
         ret 0;
     }
     ResourceInitialization__sinit = 1;
@@ -31,7 +32,7 @@ fun ResourceInitialization__initFields(this: i64) i64 {
 }
 fun ResourceInitialization__init_0(this: i64) i64 {
     Init__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret ResourceInitialization__initFields(this);
@@ -41,7 +42,7 @@ fun ResourceInitialization__new_0() i64 {
     ResourceInitialization__clinit();
     var this: i64 = jnew(jcid_ResourceInitialization, jsize_ResourceInitialization);
     ResourceInitialization__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

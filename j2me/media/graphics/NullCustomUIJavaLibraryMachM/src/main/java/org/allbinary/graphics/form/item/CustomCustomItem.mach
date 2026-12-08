@@ -1,10 +1,11 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.form.item
+
 # jclass CustomCustomItem extends ABCustomItem implements UpdateMyFontInterface
 # jfield CustomCustomItem updateMyFontProcessor myFontProcessor
 var CustomCustomItem__sinit: i64 = 0;
 fun CustomCustomItem__clinit() i64 {
-    if ((CustomCustomItem__sinit != 0)) {
+    if (CustomCustomItem__sinit != 0) {
         ret 0;
     }
     CustomCustomItem__sinit = 1;
@@ -14,11 +15,11 @@ fun CustomCustomItem__clinit() i64 {
 }
 fun CustomCustomItem__initFields(this: i64) i64 {
     CustomCustomItem__uset_updateMyFontProcessor(this, UpdateMyFontProcessor__new_1(this));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     CustomCustomItem__uset_myFontProcessor(this, CustomCustomItem__uget_updateMyFontProcessor(this));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -28,11 +29,11 @@ fun CustomCustomItem__init_3(this: i64, p_label: i64, p_backgroundBasicColor: i6
     var l_label: i64 = p_label;
     var l_backgroundBasicColor: i64 = p_backgroundBasicColor;
     var l_foregroundBasicColor: i64 = p_foregroundBasicColor;
-    ABCustomItem__init_3(this, l_label, l_backgroundBasicColor, l_foregroundBasicColor);
-    if ((jexc != 0)) {
-        ret 0;
+        ABCustomItem__init_3(this, l_label, l_backgroundBasicColor, l_foregroundBasicColor);
+        if (jexc != 0) {
+    ret 0;
     }
-    CustomCustomItem__initFields(this);
+        CustomCustomItem__initFields(this);
     ret 0;
     ret 0;
 }
@@ -40,7 +41,7 @@ fun CustomCustomItem__new_3(p_label: i64, p_backgroundBasicColor: i64, p_foregro
     CustomCustomItem__clinit();
     var this: i64 = jnew(jcid_CustomCustomItem, jsize_CustomCustomItem);
     CustomCustomItem__init_3(this, p_label, p_backgroundBasicColor, p_foregroundBasicColor);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

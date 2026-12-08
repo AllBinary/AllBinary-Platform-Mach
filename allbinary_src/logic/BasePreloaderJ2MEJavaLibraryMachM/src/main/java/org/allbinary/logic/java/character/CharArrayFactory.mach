@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.java.character
+
 # jclass CharArrayFactory extends Object
 # jfield CharArrayFactory zeroCharArray
 var CharArrayFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun CharArrayFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun CharArrayFactory__clinit() i64 {
-    if ((CharArrayFactory__sinit != 0)) {
+    if (CharArrayFactory__sinit != 0) {
         ret 0;
     }
     CharArrayFactory__sinit = 1;
@@ -41,7 +42,7 @@ fun CharArrayFactory__clinit() i64 {
 }
 fun CharArrayFactory__initFields(this: i64) i64 {
     CharArrayFactory__uset_zeroCharArray(this, jr_newArray(0));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun CharArrayFactory__initFields(this: i64) i64 {
 }
 fun CharArrayFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret CharArrayFactory__initFields(this);
@@ -59,7 +60,7 @@ fun CharArrayFactory__new_0() i64 {
     CharArrayFactory__clinit();
     var this: i64 = jnew(jcid_CharArrayFactory, jsize_CharArrayFactory);
     CharArrayFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -67,12 +68,12 @@ fun CharArrayFactory__new_0() i64 {
 }
 fun CharArrayFactory__s_getInstance_0() i64 {
     CharArrayFactory__clinit();
-    ret CharArrayFactory__sget_instance();
+        ret CharArrayFactory__sget_instance();
     ret 0;
     ret 0;
 }
 fun CharArrayFactory__m_getZeroCharArray_0(this: i64) i64 {
-    ret CharArrayFactory__uget_zeroCharArray(this);
+        ret CharArrayFactory__uget_zeroCharArray(this);
     ret 0;
     ret 0;
 }

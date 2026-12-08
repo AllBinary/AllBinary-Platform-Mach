@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.ag.layer.pickup.health
+
 # jclass HealLayerCircularStaticPool extends AllBinaryLayerCircularPool
 var HealLayerCircularStaticPool__sinit: i64 = 0;
 fun HealLayerCircularStaticPool__clinit() i64 {
-    if ((HealLayerCircularStaticPool__sinit != 0)) {
+    if (HealLayerCircularStaticPool__sinit != 0) {
         ret 0;
     }
     HealLayerCircularStaticPool__sinit = 1;
@@ -33,13 +34,13 @@ fun HealLayerCircularStaticPool__init_2(this: i64, p_allbinaryLayerFactoryInterf
     var l_allbinaryLayerFactoryInterface: i64 = p_allbinaryLayerFactoryInterface;
     var l_total: i64 = p_total;
     AllBinaryLayerCircularPool__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     HealLayerCircularStaticPool__initFields(this);
-    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total);
-    if ((jexc != 0)) {
-        ret 0;
+        AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
@@ -48,7 +49,7 @@ fun HealLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface: i64, p_
     HealLayerCircularStaticPool__clinit();
     var this: i64 = jnew(jcid_HealLayerCircularStaticPool, jsize_HealLayerCircularStaticPool);
     HealLayerCircularStaticPool__init_2(this, p_allbinaryLayerFactoryInterface, p_total);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -56,18 +57,18 @@ fun HealLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface: i64, p_
 }
 fun HealLayerCircularStaticPool__m_visit_1__pO(this: i64, p_sourceLayerInterface: i64) i64 {
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
-    var l_healLayer: i64 = jm_getNextInstance_0(this);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_healLayer: i64 = jm_getNextInstance_0(this);
+        if (jexc != 0) {
+    ret 0;
     }
-    var l_healthInterfaceCompositeInterface: i64 = l_sourceLayerInterface;
-    var l_healthInterface: i64 = jm_getHealthInterface_0(l_healthInterfaceCompositeInterface);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_healthInterfaceCompositeInterface: i64 = l_sourceLayerInterface;
+        var l_healthInterface: i64 = jm_getHealthInterface_0(l_healthInterfaceCompositeInterface);
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_visit_1__hO(l_healLayer, l_healthInterface);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_visit_1__hO(l_healLayer, l_healthInterface);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

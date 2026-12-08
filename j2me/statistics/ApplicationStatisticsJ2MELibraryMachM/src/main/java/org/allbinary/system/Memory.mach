@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.system
+
 # jclass Memory extends Object
 var Memory__sinit: i64 = 0;
 fun Memory__clinit() i64 {
-    if ((Memory__sinit != 0)) {
+    if (Memory__sinit != 0) {
         ret 0;
     }
     Memory__sinit = 1;
@@ -31,7 +32,7 @@ fun Memory__initFields(this: i64) i64 {
 }
 fun Memory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret Memory__initFields(this);
@@ -41,7 +42,7 @@ fun Memory__new_0() i64 {
     Memory__clinit();
     var this: i64 = jnew(jcid_Memory, jsize_Memory);
     Memory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -49,27 +50,27 @@ fun Memory__new_0() i64 {
 }
 fun Memory__s_getInfo_0() i64 {
     Memory__clinit();
-    var l_stringBuffer: i64 = StringMaker__new_0();
-    if ((jexc != 0)) {
-        ret 0;
+        var l_stringBuffer: i64 = StringMaker__new_0();
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_b5d461139e21, "Memory: Free: \0", 14));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_b5d461139e21, "Memory: Free: \0", 14));
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_appendlong_1__hL(l_stringBuffer, jm_freeMemory_0(Runtime__s_getRuntime_0()));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_appendlong_1__hL(l_stringBuffer, jm_freeMemory_0(Runtime__s_getRuntime_0()));
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_append_1__hS(l_stringBuffer, jr_literal(?jls_75af5173e523, " Total: \0", 8));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_append_1__hS(l_stringBuffer, jr_literal(?jls_75af5173e523, " Total: \0", 8));
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_appendlong_1__hL(l_stringBuffer, jm_totalMemory_0(Runtime__s_getRuntime_0()));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_appendlong_1__hL(l_stringBuffer, jm_totalMemory_0(Runtime__s_getRuntime_0()));
+        if (jexc != 0) {
+    ret 0;
     }
-    ret jm_toString_0(l_stringBuffer);
+        ret jm_toString_0(l_stringBuffer);
     ret 0;
     ret 0;
 }

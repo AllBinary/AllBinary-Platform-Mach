@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.gyro.action
+
 # jclass RollLeftOrientationInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
 var RollLeftOrientationInputToGameKeyEventAction__sinit: i64 = 0;
 var RollLeftOrientationInputToGameKeyEventAction__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun RollLeftOrientationInputToGameKeyEventAction__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun RollLeftOrientationInputToGameKeyEventAction__clinit() i64 {
-    if ((RollLeftOrientationInputToGameKeyEventAction__sinit != 0)) {
+    if (RollLeftOrientationInputToGameKeyEventAction__sinit != 0) {
         ret 0;
     }
     RollLeftOrientationInputToGameKeyEventAction__sinit = 1;
@@ -44,22 +45,22 @@ fun RollLeftOrientationInputToGameKeyEventAction__initFields(this: i64) i64 {
 }
 fun RollLeftOrientationInputToGameKeyEventAction__s_getInstance_0() i64 {
     RollLeftOrientationInputToGameKeyEventAction__clinit();
-    if (jt(jb((RollLeftOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
-        RollLeftOrientationInputToGameKeyEventAction__sset_instance(RollLeftOrientationInputToGameKeyEventAction__new_0());
-        if ((jexc != 0)) {
-            ret 0;
-        }
+        if (jt(jb(RollLeftOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+            RollLeftOrientationInputToGameKeyEventAction__sset_instance(RollLeftOrientationInputToGameKeyEventAction__new_0());
+            if (jexc != 0) {
+    ret 0;
     }
-    ret RollLeftOrientationInputToGameKeyEventAction__sget_instance();
+        }
+        ret RollLeftOrientationInputToGameKeyEventAction__sget_instance();
     ret 0;
     ret 0;
 }
 fun RollLeftOrientationInputToGameKeyEventAction__init_0(this: i64) i64 {
-    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(?jls_2072f97e34f6, "Roll Left Action\0", 16), jgetf_ROLL_LEFT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
-    if ((jexc != 0)) {
-        ret 0;
+        GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(?jls_2072f97e34f6, "Roll Left Action\0", 16), jgetf_ROLL_LEFT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+        if (jexc != 0) {
+    ret 0;
     }
-    RollLeftOrientationInputToGameKeyEventAction__initFields(this);
+        RollLeftOrientationInputToGameKeyEventAction__initFields(this);
     ret 0;
     ret 0;
 }
@@ -67,7 +68,7 @@ fun RollLeftOrientationInputToGameKeyEventAction__new_0() i64 {
     RollLeftOrientationInputToGameKeyEventAction__clinit();
     var this: i64 = jnew(jcid_RollLeftOrientationInputToGameKeyEventAction, jsize_RollLeftOrientationInputToGameKeyEventAction);
     RollLeftOrientationInputToGameKeyEventAction__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

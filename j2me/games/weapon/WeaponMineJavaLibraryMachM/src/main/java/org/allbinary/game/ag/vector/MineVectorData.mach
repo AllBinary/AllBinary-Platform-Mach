@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.ag.vector
+
 # jclass MineVectorData extends Object
 var MineVectorData__sinit: i64 = 0;
 var MineVectorData__sv_points: i64 = 0;
@@ -29,7 +30,7 @@ fun MineVectorData__sset_points(v: i64) i64 {
     ret 0;
 }
 fun MineVectorData__clinit() i64 {
-    if ((MineVectorData__sinit != 0)) {
+    if (MineVectorData__sinit != 0) {
         ret 0;
     }
     MineVectorData__sinit = 1;
@@ -44,7 +45,7 @@ fun MineVectorData__initFields(this: i64) i64 {
 }
 fun MineVectorData__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     MineVectorData__initFields(this);
@@ -55,7 +56,7 @@ fun MineVectorData__new_0() i64 {
     MineVectorData__clinit();
     var this: i64 = jnew(jcid_MineVectorData, jsize_MineVectorData);
     MineVectorData__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

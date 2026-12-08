@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.form.item.validation
+
 # jclass UsernameValidator extends TextFieldItemValidator
 var UsernameValidator__sinit: i64 = 0;
 fun UsernameValidator__clinit() i64 {
-    if ((UsernameValidator__sinit != 0)) {
+    if (UsernameValidator__sinit != 0) {
         ret 0;
     }
     UsernameValidator__sinit = 1;
@@ -34,11 +35,11 @@ fun UsernameValidator__init_4(this: i64, p_textFieldItem: i64, p_min: i64, p_max
     var l_min: i64 = p_min;
     var l_max: i64 = p_max;
     var l_allowOnEmpty: i64 = p_allowOnEmpty;
-    TextFieldItemValidator__init_4(this, l_textFieldItem, l_min, l_max, l_allowOnEmpty);
-    if ((jexc != 0)) {
-        ret 0;
+        TextFieldItemValidator__init_4(this, l_textFieldItem, l_min, l_max, l_allowOnEmpty);
+        if (jexc != 0) {
+    ret 0;
     }
-    UsernameValidator__initFields(this);
+        UsernameValidator__initFields(this);
     ret 0;
     ret 0;
 }
@@ -46,7 +47,7 @@ fun UsernameValidator__new_4(p_textFieldItem: i64, p_min: i64, p_max: i64, p_all
     UsernameValidator__clinit();
     var this: i64 = jnew(jcid_UsernameValidator, jsize_UsernameValidator);
     UsernameValidator__init_4(this, p_textFieldItem, p_min, p_max, p_allowOnEmpty);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

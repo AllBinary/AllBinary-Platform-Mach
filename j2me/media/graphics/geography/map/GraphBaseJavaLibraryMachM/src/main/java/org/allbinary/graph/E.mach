@@ -1,5 +1,6 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graph
+
 # jclass E extends Object
 var E__sinit: i64 = 0;
 var E__sv_e: i64 = 0;
@@ -15,7 +16,7 @@ fun E__sset_e(v: i64) i64 {
     ret 0;
 }
 fun E__clinit() i64 {
-    if ((E__sinit != 0)) {
+    if (E__sinit != 0) {
         ret 0;
     }
     E__sinit = 1;
@@ -30,7 +31,7 @@ fun E__initFields(this: i64) i64 {
 }
 fun E__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret E__initFields(this);
@@ -40,14 +41,14 @@ fun E__new_0() i64 {
     E__clinit();
     var this: i64 = jnew(jcid_E, jsize_E);
     E__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun E__m_newInstance_0(this: i64) i64 {
-    ret E__sget_e();
+        ret E__sget_e();
     ret 0;
     ret 0;
 }

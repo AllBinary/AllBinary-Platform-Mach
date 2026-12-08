@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input
+
 # jclass AllBinarySensor extends Object implements AllBinarySensorListener
 # jfield AllBinarySensor logUtil commonStrings
 var AllBinarySensor__sinit: i64 = 0;
@@ -42,7 +43,7 @@ fun AllBinarySensor__sset_max(v: i64) i64 {
     ret 0;
 }
 fun AllBinarySensor__clinit() i64 {
-    if ((AllBinarySensor__sinit != 0)) {
+    if (AllBinarySensor__sinit != 0) {
         ret 0;
     }
     AllBinarySensor__sinit = 1;
@@ -54,11 +55,11 @@ fun AllBinarySensor__clinit() i64 {
 }
 fun AllBinarySensor__initFields(this: i64) i64 {
     AllBinarySensor__uset_logUtil(this, LogUtil__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     AllBinarySensor__uset_commonStrings(this, CommonStrings__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -66,7 +67,7 @@ fun AllBinarySensor__initFields(this: i64) i64 {
 }
 fun AllBinarySensor__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     AllBinarySensor__initFields(this);
@@ -77,7 +78,7 @@ fun AllBinarySensor__new_0() i64 {
     AllBinarySensor__clinit();
     var this: i64 = jnew(jcid_AllBinarySensor, jsize_AllBinarySensor);
     AllBinarySensor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -94,33 +95,33 @@ fun AllBinarySensor__m_update_0(this: i64) i64 {
 fun AllBinarySensor__s_setMax_1__pI(p_max: i64) i64 {
     AllBinarySensor__clinit();
     var l_max: i64 = p_max;
-    AllBinarySensor__sset_max(l_max);
+        AllBinarySensor__sset_max(l_max);
     ret 0;
     ret 0;
 }
 fun AllBinarySensor__s_getMax_0() i64 {
     AllBinarySensor__clinit();
-    ret AllBinarySensor__sget_max();
+        ret AllBinarySensor__sget_max();
     ret 0;
     ret 0;
 }
 fun AllBinarySensor__m_getId_0(this: i64) i64 {
-    ret AllBinarySensor__s_getMax_0();
+        ret AllBinarySensor__s_getMax_0();
     ret 0;
     ret 0;
 }
 fun AllBinarySensor__m_shutdown_0(this: i64) i64 {
-    jm_putF_3__hSOS(AllBinarySensor__uget_logUtil(this), jgetf_START(AllBinarySensor__uget_commonStrings(this)), this, jr_literal(?jls_b7b397a19a62, "shutdown\0", 8));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_putF_3__hSOS(AllBinarySensor__uget_logUtil(this), jgetf_START(AllBinarySensor__uget_commonStrings(this)), this, jr_literal(?jls_b7b397a19a62, "shutdown\0", 8));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun AllBinarySensor__m_onSensorChange_0(this: i64) i64 {
-    ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinarySensor__uget_commonStrings(this)), this);
-    if ((jexc != 0)) {
-        ret 0;
+        ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinarySensor__uget_commonStrings(this)), this);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

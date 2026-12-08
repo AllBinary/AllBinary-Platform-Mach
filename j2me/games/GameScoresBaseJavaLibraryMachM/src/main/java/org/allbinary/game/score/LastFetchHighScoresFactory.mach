@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.score
+
 # jclass LastFetchHighScoresFactory extends Object
 # jfield LastFetchHighScoresFactory highScoresArray
 var LastFetchHighScoresFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun LastFetchHighScoresFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun LastFetchHighScoresFactory__clinit() i64 {
-    if ((LastFetchHighScoresFactory__sinit != 0)) {
+    if (LastFetchHighScoresFactory__sinit != 0) {
         ret 0;
     }
     LastFetchHighScoresFactory__sinit = 1;
@@ -41,7 +42,7 @@ fun LastFetchHighScoresFactory__clinit() i64 {
 }
 fun LastFetchHighScoresFactory__initFields(this: i64) i64 {
     LastFetchHighScoresFactory__uset_highScoresArray(this, jgetf_NO_HIGH_SCORES(NoHighScoresFactory__s_getInstance_0()));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun LastFetchHighScoresFactory__initFields(this: i64) i64 {
 }
 fun LastFetchHighScoresFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret LastFetchHighScoresFactory__initFields(this);
@@ -59,7 +60,7 @@ fun LastFetchHighScoresFactory__new_0() i64 {
     LastFetchHighScoresFactory__clinit();
     var this: i64 = jnew(jcid_LastFetchHighScoresFactory, jsize_LastFetchHighScoresFactory);
     LastFetchHighScoresFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -67,13 +68,13 @@ fun LastFetchHighScoresFactory__new_0() i64 {
 }
 fun LastFetchHighScoresFactory__s_getInstance_0() i64 {
     LastFetchHighScoresFactory__clinit();
-    if (jt(jb((LastFetchHighScoresFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
-        LastFetchHighScoresFactory__sset_instance(LastFetchHighScoresFactory__new_0());
-        if ((jexc != 0)) {
-            ret 0;
-        }
+        if (jt(jb(LastFetchHighScoresFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+            LastFetchHighScoresFactory__sset_instance(LastFetchHighScoresFactory__new_0());
+            if (jexc != 0) {
+    ret 0;
     }
-    ret LastFetchHighScoresFactory__sget_instance();
+        }
+        ret LastFetchHighScoresFactory__sget_instance();
     ret 0;
     ret 0;
 }

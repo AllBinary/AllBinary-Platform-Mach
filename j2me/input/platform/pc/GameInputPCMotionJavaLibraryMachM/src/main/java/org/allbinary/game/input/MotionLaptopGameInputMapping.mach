@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
+
 # jclass MotionLaptopGameInputMapping extends PCGameInputMapping
 var MotionLaptopGameInputMapping__sinit: i64 = 0;
 fun MotionLaptopGameInputMapping__clinit() i64 {
-    if ((MotionLaptopGameInputMapping__sinit != 0)) {
+    if (MotionLaptopGameInputMapping__sinit != 0) {
         ret 0;
     }
     MotionLaptopGameInputMapping__sinit = 1;
@@ -31,7 +32,7 @@ fun MotionLaptopGameInputMapping__initFields(this: i64) i64 {
 }
 fun MotionLaptopGameInputMapping__init_0(this: i64) i64 {
     PCGameInputMapping__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret MotionLaptopGameInputMapping__initFields(this);
@@ -41,14 +42,14 @@ fun MotionLaptopGameInputMapping__new_0() i64 {
     MotionLaptopGameInputMapping__clinit();
     var this: i64 = jnew(jcid_MotionLaptopGameInputMapping, jsize_MotionLaptopGameInputMapping);
     MotionLaptopGameInputMapping__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun MotionLaptopGameInputMapping__m_getDefault_0(this: i64) i64 {
-    ret jm_getInputMapping_0(MotionLaptopDefaultGameInputMapping__new_0());
+        ret jm_getInputMapping_0(MotionLaptopDefaultGameInputMapping__new_0());
     ret 0;
     ret 0;
 }

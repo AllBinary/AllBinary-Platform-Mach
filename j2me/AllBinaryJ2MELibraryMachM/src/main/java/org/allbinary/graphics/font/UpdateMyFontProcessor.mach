@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.font
+
 # jclass UpdateMyFontProcessor extends MyFontProcessor
 # jfield UpdateMyFontProcessor updateMeasurementProcessor
 var UpdateMyFontProcessor__sinit: i64 = 0;
 fun UpdateMyFontProcessor__clinit() i64 {
-    if ((UpdateMyFontProcessor__sinit != 0)) {
+    if (UpdateMyFontProcessor__sinit != 0) {
         ret 0;
     }
     UpdateMyFontProcessor__sinit = 1;
@@ -33,11 +34,11 @@ fun UpdateMyFontProcessor__initFields(this: i64) i64 {
 fun UpdateMyFontProcessor__init_1(this: i64, p_keyValueDrawCharArray: i64) i64 {
     var l_keyValueDrawCharArray: i64 = p_keyValueDrawCharArray;
     MyFontProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     UpdateMyFontProcessor__initFields(this);
-    UpdateMyFontProcessor__uset_updateMeasurementProcessor(this, l_keyValueDrawCharArray);
+        UpdateMyFontProcessor__uset_updateMeasurementProcessor(this, l_keyValueDrawCharArray);
     ret 0;
     ret 0;
 }
@@ -45,7 +46,7 @@ fun UpdateMyFontProcessor__new_1(p_keyValueDrawCharArray: i64) i64 {
     UpdateMyFontProcessor__clinit();
     var this: i64 = jnew(jcid_UpdateMyFontProcessor, jsize_UpdateMyFontProcessor);
     UpdateMyFontProcessor__init_1(this, p_keyValueDrawCharArray);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -53,9 +54,9 @@ fun UpdateMyFontProcessor__new_1(p_keyValueDrawCharArray: i64) i64 {
 }
 fun UpdateMyFontProcessor__m_process_1__pO(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
-    jm_updateMeasurement_1__hO(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_updateMeasurement_1__hO(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

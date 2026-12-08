@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.util
+
 # jclass ABStack extends Stack
 var ABStack__sinit: i64 = 0;
 fun ABStack__clinit() i64 {
-    if ((ABStack__sinit != 0)) {
+    if (ABStack__sinit != 0) {
         ret 0;
     }
     ABStack__sinit = 1;
@@ -31,7 +32,7 @@ fun ABStack__initFields(this: i64) i64 {
 }
 fun ABStack__init_0(this: i64) i64 {
     Stack__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret ABStack__initFields(this);
@@ -41,7 +42,7 @@ fun ABStack__new_0() i64 {
     ABStack__clinit();
     var this: i64 = jnew(jcid_ABStack, jsize_ABStack);
     ABStack__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

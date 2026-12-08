@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.security.licensing
+
 # jclass LicenseUtil extends Object
 var LicenseUtil__sinit: i64 = 0;
 var LicenseUtil__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun LicenseUtil__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun LicenseUtil__clinit() i64 {
-    if ((LicenseUtil__sinit != 0)) {
+    if (LicenseUtil__sinit != 0) {
         ret 0;
     }
     LicenseUtil__sinit = 1;
@@ -44,7 +45,7 @@ fun LicenseUtil__initFields(this: i64) i64 {
 }
 fun LicenseUtil__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret LicenseUtil__initFields(this);
@@ -54,7 +55,7 @@ fun LicenseUtil__new_0() i64 {
     LicenseUtil__clinit();
     var this: i64 = jnew(jcid_LicenseUtil, jsize_LicenseUtil);
     LicenseUtil__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun LicenseUtil__new_0() i64 {
 }
 fun LicenseUtil__s_getInstance_0() i64 {
     LicenseUtil__clinit();
-    ret LicenseUtil__sget_instance();
+        ret LicenseUtil__sget_instance();
     ret 0;
     ret 0;
 }
@@ -71,7 +72,7 @@ fun LicenseUtil__m_init_0(this: i64) i64 {
     ret 0;
 }
 fun LicenseUtil__m_isRunning_0(this: i64) i64 {
-    ret 0;
+        ret 0;
     ret 0;
     ret 0;
 }
@@ -82,7 +83,7 @@ fun LicenseUtil__m_setRunning_1__pZ(this: i64, p_running: i64) i64 {
 }
 fun LicenseUtil__m_shouldWait_1__pO(this: i64, p_commandListener: i64) i64 {
     var l_commandListener: i64 = p_commandListener;
-    ret jm_isRunning_0(this);
+        ret jm_isRunning_0(this);
     ret 0;
     ret 0;
 }

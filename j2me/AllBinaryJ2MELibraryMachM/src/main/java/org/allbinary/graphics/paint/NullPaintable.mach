@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.paint
+
 # jclass NullPaintable extends Paintable
 var NullPaintable__sinit: i64 = 0;
 var NullPaintable__sv_SINGLETON: i64 = 0;
@@ -29,7 +30,7 @@ fun NullPaintable__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun NullPaintable__clinit() i64 {
-    if ((NullPaintable__sinit != 0)) {
+    if (NullPaintable__sinit != 0) {
         ret 0;
     }
     NullPaintable__sinit = 1;
@@ -44,7 +45,7 @@ fun NullPaintable__initFields(this: i64) i64 {
 }
 fun NullPaintable__init_0(this: i64) i64 {
     Paintable__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     NullPaintable__initFields(this);
@@ -55,7 +56,7 @@ fun NullPaintable__new_0() i64 {
     NullPaintable__clinit();
     var this: i64 = jnew(jcid_NullPaintable, jsize_NullPaintable);
     NullPaintable__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -63,7 +64,7 @@ fun NullPaintable__new_0() i64 {
 }
 fun NullPaintable__s_getInstance_0() i64 {
     NullPaintable__clinit();
-    ret NullPaintable__sget_SINGLETON();
+        ret NullPaintable__sget_SINGLETON();
     ret 0;
     ret 0;
 }

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.canvas
+
 # jclass Processor extends Object
 var Processor__sinit: i64 = 0;
 var Processor__sv_SINGLETON: i64 = 0;
@@ -29,7 +30,7 @@ fun Processor__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun Processor__clinit() i64 {
-    if ((Processor__sinit != 0)) {
+    if (Processor__sinit != 0) {
         ret 0;
     }
     Processor__sinit = 1;
@@ -44,7 +45,7 @@ fun Processor__initFields(this: i64) i64 {
 }
 fun Processor__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret Processor__initFields(this);
@@ -54,7 +55,7 @@ fun Processor__new_0() i64 {
     Processor__clinit();
     var this: i64 = jnew(jcid_Processor, jsize_Processor);
     Processor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun Processor__new_0() i64 {
 }
 fun Processor__s_getInstance_0() i64 {
     Processor__clinit();
-    ret Processor__sget_SINGLETON();
+        ret Processor__sget_SINGLETON();
     ret 0;
     ret 0;
 }

@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.os.windows
+
 # jclass WindowsOS extends GenericOperatingSystem
 var WindowsOS__sinit: i64 = 0;
 fun WindowsOS__clinit() i64 {
-    if ((WindowsOS__sinit != 0)) {
+    if (WindowsOS__sinit != 0) {
         ret 0;
     }
     WindowsOS__sinit = 1;
@@ -31,11 +32,11 @@ fun WindowsOS__initFields(this: i64) i64 {
 }
 fun WindowsOS__init_0(this: i64) i64 {
     GenericOperatingSystem__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     WindowsOS__initFields(this);
-    WindowsOS__uset_scalable(this, 1);
+        WindowsOS__uset_scalable(this, 1);
     ret 0;
     ret 0;
 }
@@ -43,14 +44,14 @@ fun WindowsOS__new_0() i64 {
     WindowsOS__clinit();
     var this: i64 = jnew(jcid_WindowsOS, jsize_WindowsOS);
     WindowsOS__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun WindowsOS__m_isAutoHide_0(this: i64) i64 {
-    ret 1;
+        ret 1;
     ret 0;
     ret 0;
 }

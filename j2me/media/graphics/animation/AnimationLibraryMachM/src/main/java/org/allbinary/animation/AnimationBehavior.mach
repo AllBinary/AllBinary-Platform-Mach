@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.animation
+
 # jclass AnimationBehavior extends Object
 var AnimationBehavior__sinit: i64 = 0;
 var AnimationBehavior__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun AnimationBehavior__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun AnimationBehavior__clinit() i64 {
-    if ((AnimationBehavior__sinit != 0)) {
+    if (AnimationBehavior__sinit != 0) {
         ret 0;
     }
     AnimationBehavior__sinit = 1;
@@ -44,7 +45,7 @@ fun AnimationBehavior__initFields(this: i64) i64 {
 }
 fun AnimationBehavior__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret AnimationBehavior__initFields(this);
@@ -54,7 +55,7 @@ fun AnimationBehavior__new_0() i64 {
     AnimationBehavior__clinit();
     var this: i64 = jnew(jcid_AnimationBehavior, jsize_AnimationBehavior);
     AnimationBehavior__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun AnimationBehavior__new_0() i64 {
 }
 fun AnimationBehavior__s_getInstance_0() i64 {
     AnimationBehavior__clinit();
-    ret AnimationBehavior__sget_instance();
+        ret AnimationBehavior__sget_instance();
     ret 0;
     ret 0;
 }

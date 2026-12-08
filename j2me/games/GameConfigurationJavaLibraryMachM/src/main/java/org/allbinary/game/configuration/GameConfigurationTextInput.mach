@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.configuration
+
 # jclass GameConfigurationTextInput extends Object
 # jfield GameConfigurationTextInput label text
 var GameConfigurationTextInput__sinit: i64 = 0;
@@ -54,7 +55,7 @@ fun GameConfigurationTextInput__sset_SIMULATOR_PORT(v: i64) i64 {
     ret 0;
 }
 fun GameConfigurationTextInput__clinit() i64 {
-    if ((GameConfigurationTextInput__sinit != 0)) {
+    if (GameConfigurationTextInput__sinit != 0) {
         ret 0;
     }
     GameConfigurationTextInput__sinit = 1;
@@ -67,11 +68,11 @@ fun GameConfigurationTextInput__clinit() i64 {
 }
 fun GameConfigurationTextInput__initFields(this: i64) i64 {
     GameConfigurationTextInput__uset_label(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     GameConfigurationTextInput__uset_text(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -81,21 +82,21 @@ fun GameConfigurationTextInput__init_2(this: i64, p_label: i64, p_text: i64) i64
     var l_label: i64 = p_label;
     var l_text: i64 = p_text;
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     GameConfigurationTextInput__initFields(this);
-    jm_setText_1__hS(this, l_text);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_setText_1__hS(this, l_text);
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_setLabel_1__hS(this, l_label);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_setLabel_1__hS(this, l_label);
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_put_2__hOO(GameConfigurationTextInput__sget_hashtable(), jm_getLabel_0(this), this);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_put_2__hOO(GameConfigurationTextInput__sget_hashtable(), jm_getLabel_0(this), this);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
@@ -104,7 +105,7 @@ fun GameConfigurationTextInput__new_2(p_label: i64, p_text: i64) i64 {
     GameConfigurationTextInput__clinit();
     var this: i64 = jnew(jcid_GameConfigurationTextInput, jsize_GameConfigurationTextInput);
     GameConfigurationTextInput__init_2(this, p_label, p_text);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -113,46 +114,46 @@ fun GameConfigurationTextInput__new_2(p_label: i64, p_text: i64) i64 {
 fun GameConfigurationTextInput__s_update_1__pO(p_textField: i64) i64 {
     GameConfigurationTextInput__clinit();
     var l_textField: i64 = p_textField;
-    var l_anyType: i64 = jm_getLabel_0(l_textField);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_anyType: i64 = jm_getLabel_0(l_textField);
+        if (jexc != 0) {
+    ret 0;
     }
-    var l_gameConfigurationTextInput: i64 = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_gameConfigurationTextInput: i64 = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType);
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_setText_1__hS(l_gameConfigurationTextInput, jm_getString_0(l_textField));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_setText_1__hS(l_gameConfigurationTextInput, jm_getString_0(l_textField));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun GameConfigurationTextInput__m_setText_1__pS(this: i64, p_text: i64) i64 {
     var l_text: i64 = p_text;
-    GameConfigurationTextInput__uset_text(this, l_text);
+        GameConfigurationTextInput__uset_text(this, l_text);
     ret 0;
     ret 0;
 }
 fun GameConfigurationTextInput__m_getText_0(this: i64) i64 {
-    ret GameConfigurationTextInput__uget_text(this);
+        ret GameConfigurationTextInput__uget_text(this);
     ret 0;
     ret 0;
 }
 fun GameConfigurationTextInput__m_setLabel_1__pS(this: i64, p_label: i64) i64 {
     var l_label: i64 = p_label;
-    GameConfigurationTextInput__uset_label(this, l_label);
+        GameConfigurationTextInput__uset_label(this, l_label);
     ret 0;
     ret 0;
 }
 fun GameConfigurationTextInput__m_getLabel_0(this: i64) i64 {
-    ret GameConfigurationTextInput__uget_label(this);
+        ret GameConfigurationTextInput__uget_label(this);
     ret 0;
     ret 0;
 }
 fun GameConfigurationTextInput__s_getHashtable_0() i64 {
     GameConfigurationTextInput__clinit();
-    ret GameConfigurationTextInput__sget_hashtable();
+        ret GameConfigurationTextInput__sget_hashtable();
     ret 0;
     ret 0;
 }

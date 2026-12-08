@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.math
+
 # jclass J2SEMath extends Object
 var J2SEMath__sinit: i64 = 0;
 var J2SEMath__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun J2SEMath__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun J2SEMath__clinit() i64 {
-    if ((J2SEMath__sinit != 0)) {
+    if (J2SEMath__sinit != 0) {
         ret 0;
     }
     J2SEMath__sinit = 1;
@@ -44,7 +45,7 @@ fun J2SEMath__initFields(this: i64) i64 {
 }
 fun J2SEMath__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret J2SEMath__initFields(this);
@@ -54,7 +55,7 @@ fun J2SEMath__new_0() i64 {
     J2SEMath__clinit();
     var this: i64 = jnew(jcid_J2SEMath, jsize_J2SEMath);
     J2SEMath__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,37 +63,37 @@ fun J2SEMath__new_0() i64 {
 }
 fun J2SEMath__s_getInstance_0() i64 {
     J2SEMath__clinit();
-    ret J2SEMath__sget_instance();
+        ret J2SEMath__sget_instance();
     ret 0;
     ret 0;
 }
 fun J2SEMath__m_round_1__pD(this: i64, p_value: i64) i64 {
     var l_value: i64 = p_value;
-    ret jr_d2i(l_value);
+        ret jr_d2i(l_value);
     ret 0;
     ret 0;
 }
 fun J2SEMath__m_abs_1__pD(this: i64, p_value: i64) i64 {
     var l_value: i64 = p_value;
-    var jif1: i64 = 0;
-    if (jt((jb((jf(l_value) < jf(jd(0.0))))))) {
-        jif1 = jd((0.0 - jf(l_value)));
+        var jif_N65803: i64 = 0;
+    if (jt((jb(jf(l_value) < jf(jd(0.0)))))) {
+    jif_N65803 = jd(0.0 - jf(l_value));
     } or {
-        jif1 = l_value;
+    jif_N65803 = l_value;
     }
-    ret jif1;
+    ret jif_N65803;
     ret 0;
     ret 0;
 }
 fun J2SEMath__m_absdouble_1__pD(this: i64, p_value: i64) i64 {
     var l_value: i64 = p_value;
-    var jif1: i64 = 0;
-    if (jt((jb((jf(l_value) < jf(jd(0.0))))))) {
-        jif1 = jd((0.0 - jf(l_value)));
+        var jif_N65895: i64 = 0;
+    if (jt((jb(jf(l_value) < jf(jd(0.0)))))) {
+    jif_N65895 = jd(0.0 - jf(l_value));
     } or {
-        jif1 = l_value;
+    jif_N65895 = l_value;
     }
-    ret jif1;
+    ret jif_N65895;
     ret 0;
     ret 0;
 }

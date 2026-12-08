@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage javax.microedition.lcdui
+
 # jclass PreLoadPlatformImage extends PlatformImage
 var PreLoadPlatformImage__sinit: i64 = 0;
 var PreLoadPlatformImage__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun PreLoadPlatformImage__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun PreLoadPlatformImage__clinit() i64 {
-    if ((PreLoadPlatformImage__sinit != 0)) {
+    if (PreLoadPlatformImage__sinit != 0) {
         ret 0;
     }
     PreLoadPlatformImage__sinit = 1;
@@ -44,7 +45,7 @@ fun PreLoadPlatformImage__initFields(this: i64) i64 {
 }
 fun PreLoadPlatformImage__init_0(this: i64) i64 {
     PlatformImage__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret PreLoadPlatformImage__initFields(this);
@@ -54,7 +55,7 @@ fun PreLoadPlatformImage__new_0() i64 {
     PreLoadPlatformImage__clinit();
     var this: i64 = jnew(jcid_PreLoadPlatformImage, jsize_PreLoadPlatformImage);
     PreLoadPlatformImage__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun PreLoadPlatformImage__new_0() i64 {
 }
 fun PreLoadPlatformImage__s_getInstance_0() i64 {
     PreLoadPlatformImage__clinit();
-    ret PreLoadPlatformImage__sget_instance();
+        ret PreLoadPlatformImage__sget_instance();
     ret 0;
     ret 0;
 }

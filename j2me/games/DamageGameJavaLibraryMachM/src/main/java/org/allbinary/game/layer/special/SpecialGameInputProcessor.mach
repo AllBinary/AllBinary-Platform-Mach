@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer.special
+
 # jclass SpecialGameInputProcessor extends GameInputProcessor
 # jfield SpecialGameInputProcessor collidableDestroyableDamageableLayer
 var SpecialGameInputProcessor__sinit: i64 = 0;
 fun SpecialGameInputProcessor__clinit() i64 {
-    if ((SpecialGameInputProcessor__sinit != 0)) {
+    if (SpecialGameInputProcessor__sinit != 0) {
         ret 0;
     }
     SpecialGameInputProcessor__sinit = 1;
@@ -33,11 +34,11 @@ fun SpecialGameInputProcessor__initFields(this: i64) i64 {
 fun SpecialGameInputProcessor__init_1(this: i64, p_collidableDestroyableDamageableLayer: i64) i64 {
     var l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
     GameInputProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     SpecialGameInputProcessor__initFields(this);
-    SpecialGameInputProcessor__uset_collidableDestroyableDamageableLayer(this, l_collidableDestroyableDamageableLayer);
+        SpecialGameInputProcessor__uset_collidableDestroyableDamageableLayer(this, l_collidableDestroyableDamageableLayer);
     ret 0;
     ret 0;
 }
@@ -45,7 +46,7 @@ fun SpecialGameInputProcessor__new_1(p_collidableDestroyableDamageableLayer: i64
     SpecialGameInputProcessor__clinit();
     var this: i64 = jnew(jcid_SpecialGameInputProcessor, jsize_SpecialGameInputProcessor);
     SpecialGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

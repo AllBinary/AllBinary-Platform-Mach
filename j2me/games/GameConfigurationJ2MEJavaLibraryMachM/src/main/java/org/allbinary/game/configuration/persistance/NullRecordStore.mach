@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.configuration.persistance
+
 # jclass NullRecordStore extends RecordStore
 var NullRecordStore__sinit: i64 = 0;
 var NullRecordStore__sv_NULL_RECORD_STORE: i64 = 0;
@@ -29,7 +30,7 @@ fun NullRecordStore__sset_NULL_RECORD_STORE(v: i64) i64 {
     ret 0;
 }
 fun NullRecordStore__clinit() i64 {
-    if ((NullRecordStore__sinit != 0)) {
+    if (NullRecordStore__sinit != 0) {
         ret 0;
     }
     NullRecordStore__sinit = 1;
@@ -44,7 +45,7 @@ fun NullRecordStore__initFields(this: i64) i64 {
 }
 fun NullRecordStore__init_0(this: i64) i64 {
     RecordStore__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret NullRecordStore__initFields(this);
@@ -54,7 +55,7 @@ fun NullRecordStore__new_0() i64 {
     NullRecordStore__clinit();
     var this: i64 = jnew(jcid_NullRecordStore, jsize_NullRecordStore);
     NullRecordStore__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

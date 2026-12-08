@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.util
+
 # jclass ABHashMap extends HashMap
 var ABHashMap__sinit: i64 = 0;
 fun ABHashMap__clinit() i64 {
-    if ((ABHashMap__sinit != 0)) {
+    if (ABHashMap__sinit != 0) {
         ret 0;
     }
     ABHashMap__sinit = 1;
@@ -31,7 +32,7 @@ fun ABHashMap__initFields(this: i64) i64 {
 }
 fun ABHashMap__init_0(this: i64) i64 {
     HashMap__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret ABHashMap__initFields(this);
@@ -41,7 +42,7 @@ fun ABHashMap__new_0() i64 {
     ABHashMap__clinit();
     var this: i64 = jnew(jcid_ABHashMap, jsize_ABHashMap);
     ABHashMap__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

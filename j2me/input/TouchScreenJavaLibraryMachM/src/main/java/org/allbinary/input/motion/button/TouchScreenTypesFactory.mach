@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.button
+
 # jclass TouchScreenTypesFactory extends Object
 # jfield TouchScreenTypesFactory FINGER NOTOUCH STYLUS UNDEFINED
 var TouchScreenTypesFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun TouchScreenTypesFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun TouchScreenTypesFactory__clinit() i64 {
-    if ((TouchScreenTypesFactory__sinit != 0)) {
+    if (TouchScreenTypesFactory__sinit != 0) {
         ret 0;
     }
     TouchScreenTypesFactory__sinit = 1;
@@ -41,19 +42,19 @@ fun TouchScreenTypesFactory__clinit() i64 {
 }
 fun TouchScreenTypesFactory__initFields(this: i64) i64 {
     TouchScreenTypesFactory__uset_FINGER(this, TouchScreenType__new_1(jr_literal(?jls_7abecd3c46df, "Finger\0", 6)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     TouchScreenTypesFactory__uset_NOTOUCH(this, TouchScreenType__new_1(jr_literal(?jls_3b395cc3f664, "No Touch\0", 8)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     TouchScreenTypesFactory__uset_STYLUS(this, TouchScreenType__new_1(jr_literal(?jls_18bce6a796cb, "Stylus\0", 6)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     TouchScreenTypesFactory__uset_UNDEFINED(this, TouchScreenType__new_1(jr_literal(?jls_a3051736b99c, "Undefined\0", 9)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -61,7 +62,7 @@ fun TouchScreenTypesFactory__initFields(this: i64) i64 {
 }
 fun TouchScreenTypesFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret TouchScreenTypesFactory__initFields(this);
@@ -71,7 +72,7 @@ fun TouchScreenTypesFactory__new_0() i64 {
     TouchScreenTypesFactory__clinit();
     var this: i64 = jnew(jcid_TouchScreenTypesFactory, jsize_TouchScreenTypesFactory);
     TouchScreenTypesFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -79,7 +80,7 @@ fun TouchScreenTypesFactory__new_0() i64 {
 }
 fun TouchScreenTypesFactory__s_getInstance_0() i64 {
     TouchScreenTypesFactory__clinit();
-    ret TouchScreenTypesFactory__sget_instance();
+        ret TouchScreenTypesFactory__sget_instance();
     ret 0;
     ret 0;
 }

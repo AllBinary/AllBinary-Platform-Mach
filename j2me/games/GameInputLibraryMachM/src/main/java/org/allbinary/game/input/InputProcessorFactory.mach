@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
+
 # jclass InputProcessorFactory extends Object
 # jfield InputProcessorFactory inputProcessor
 var InputProcessorFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun InputProcessorFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun InputProcessorFactory__clinit() i64 {
-    if ((InputProcessorFactory__sinit != 0)) {
+    if (InputProcessorFactory__sinit != 0) {
         ret 0;
     }
     InputProcessorFactory__sinit = 1;
@@ -41,7 +42,7 @@ fun InputProcessorFactory__clinit() i64 {
 }
 fun InputProcessorFactory__initFields(this: i64) i64 {
     InputProcessorFactory__uset_inputProcessor(this, InputProcessor__new_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun InputProcessorFactory__initFields(this: i64) i64 {
 }
 fun InputProcessorFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret InputProcessorFactory__initFields(this);
@@ -59,7 +60,7 @@ fun InputProcessorFactory__new_0() i64 {
     InputProcessorFactory__clinit();
     var this: i64 = jnew(jcid_InputProcessorFactory, jsize_InputProcessorFactory);
     InputProcessorFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -67,12 +68,12 @@ fun InputProcessorFactory__new_0() i64 {
 }
 fun InputProcessorFactory__s_getInstance_0() i64 {
     InputProcessorFactory__clinit();
-    ret InputProcessorFactory__sget_instance();
+        ret InputProcessorFactory__sget_instance();
     ret 0;
     ret 0;
 }
 fun InputProcessorFactory__m_getInputProcessor_0(this: i64) i64 {
-    ret InputProcessorFactory__uget_inputProcessor(this);
+        ret InputProcessorFactory__uget_inputProcessor(this);
     ret 0;
     ret 0;
 }

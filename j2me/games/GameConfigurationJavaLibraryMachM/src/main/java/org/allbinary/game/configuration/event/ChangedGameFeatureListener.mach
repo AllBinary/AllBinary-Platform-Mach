@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.configuration.event
+
 # jclass ChangedGameFeatureListener extends BaseChangedGameFeatureListener
 var ChangedGameFeatureListener__sinit: i64 = 0;
 var ChangedGameFeatureListener__sv_gameFeatureListener: i64 = 0;
@@ -29,7 +30,7 @@ fun ChangedGameFeatureListener__sset_gameFeatureListener(v: i64) i64 {
     ret 0;
 }
 fun ChangedGameFeatureListener__clinit() i64 {
-    if ((ChangedGameFeatureListener__sinit != 0)) {
+    if (ChangedGameFeatureListener__sinit != 0) {
         ret 0;
     }
     ChangedGameFeatureListener__sinit = 1;
@@ -44,7 +45,7 @@ fun ChangedGameFeatureListener__initFields(this: i64) i64 {
 }
 fun ChangedGameFeatureListener__init_0(this: i64) i64 {
     BaseChangedGameFeatureListener__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret ChangedGameFeatureListener__initFields(this);
@@ -54,7 +55,7 @@ fun ChangedGameFeatureListener__new_0() i64 {
     ChangedGameFeatureListener__clinit();
     var this: i64 = jnew(jcid_ChangedGameFeatureListener, jsize_ChangedGameFeatureListener);
     ChangedGameFeatureListener__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,13 +63,13 @@ fun ChangedGameFeatureListener__new_0() i64 {
 }
 fun ChangedGameFeatureListener__s_getInstance_0() i64 {
     ChangedGameFeatureListener__clinit();
-    ret ChangedGameFeatureListener__sget_gameFeatureListener();
+        ret ChangedGameFeatureListener__sget_gameFeatureListener();
     ret 0;
     ret 0;
 }
 fun ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(this: i64, p_gameConfiguration: i64) i64 {
     var l_gameConfiguration: i64 = p_gameConfiguration;
-    ret jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration);
+        ret jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration);
     ret 0;
     ret 0;
 }

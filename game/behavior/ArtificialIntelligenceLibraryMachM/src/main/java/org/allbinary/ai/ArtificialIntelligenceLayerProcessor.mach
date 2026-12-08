@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.ai
+
 # jclass ArtificialIntelligenceLayerProcessor extends LayerProcessor
 var ArtificialIntelligenceLayerProcessor__sinit: i64 = 0;
 fun ArtificialIntelligenceLayerProcessor__clinit() i64 {
-    if ((ArtificialIntelligenceLayerProcessor__sinit != 0)) {
+    if (ArtificialIntelligenceLayerProcessor__sinit != 0) {
         ret 0;
     }
     ArtificialIntelligenceLayerProcessor__sinit = 1;
@@ -30,11 +31,11 @@ fun ArtificialIntelligenceLayerProcessor__initFields(this: i64) i64 {
     ret 0;
 }
 fun ArtificialIntelligenceLayerProcessor__init_0(this: i64) i64 {
-    LayerProcessor__init_1(this, ArtificialIntelligenceLayerManager__new_0());
-    if ((jexc != 0)) {
-        ret 0;
+        LayerProcessor__init_1(this, ArtificialIntelligenceLayerManager__new_0());
+        if (jexc != 0) {
+    ret 0;
     }
-    ArtificialIntelligenceLayerProcessor__initFields(this);
+        ArtificialIntelligenceLayerProcessor__initFields(this);
     ret 0;
     ret 0;
 }
@@ -42,7 +43,7 @@ fun ArtificialIntelligenceLayerProcessor__new_0() i64 {
     ArtificialIntelligenceLayerProcessor__clinit();
     var this: i64 = jnew(jcid_ArtificialIntelligenceLayerProcessor, jsize_ArtificialIntelligenceLayerProcessor);
     ArtificialIntelligenceLayerProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -52,21 +53,21 @@ fun ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI(this: i64, p_allBi
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     var l_layerInterface: i64 = p_layerInterface;
     var l_index: i64 = p_index;
-    var l_artificialIntelligenceCompositeInterface: i64 = l_layerInterface;
-    jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_artificialIntelligenceCompositeInterface: i64 = l_layerInterface;
+        jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO(this: i64, p_layerInterface: i64) i64 {
     var l_layerInterface: i64 = p_layerInterface;
-    if (jt(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_layerInterface))) {
-        ret 1;
-    } or {
-        ret 0;
-    }
+        if (jt(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_layerInterface))) {
+            ret 1;
+        } or {
+            ret 0;
+        }
     ret 0;
     ret 0;
 }

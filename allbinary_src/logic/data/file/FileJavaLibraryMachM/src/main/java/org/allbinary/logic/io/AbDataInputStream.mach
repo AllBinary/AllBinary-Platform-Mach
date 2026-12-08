@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.io
+
 # jclass AbDataInputStream extends DataInputStream
 var AbDataInputStream__sinit: i64 = 0;
 fun AbDataInputStream__clinit() i64 {
-    if ((AbDataInputStream__sinit != 0)) {
+    if (AbDataInputStream__sinit != 0) {
         ret 0;
     }
     AbDataInputStream__sinit = 1;
@@ -31,11 +32,11 @@ fun AbDataInputStream__initFields(this: i64) i64 {
 }
 fun AbDataInputStream__init_1(this: i64, p_out: i64) i64 {
     var l_out: i64 = p_out;
-    DataInputStream__init_1(this, l_out);
-    if ((jexc != 0)) {
-        ret 0;
+        DataInputStream__init_1(this, l_out);
+        if (jexc != 0) {
+    ret 0;
     }
-    AbDataInputStream__initFields(this);
+        AbDataInputStream__initFields(this);
     ret 0;
     ret 0;
 }
@@ -43,7 +44,7 @@ fun AbDataInputStream__new_1(p_out: i64) i64 {
     AbDataInputStream__clinit();
     var this: i64 = jnew(jcid_AbDataInputStream, jsize_AbDataInputStream);
     AbDataInputStream__init_1(this, p_out);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

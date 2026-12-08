@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.touch.action
+
 # jclass RightTouchInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
 var RightTouchInputToGameKeyEventAction__sinit: i64 = 0;
 var RightTouchInputToGameKeyEventAction__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun RightTouchInputToGameKeyEventAction__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun RightTouchInputToGameKeyEventAction__clinit() i64 {
-    if ((RightTouchInputToGameKeyEventAction__sinit != 0)) {
+    if (RightTouchInputToGameKeyEventAction__sinit != 0) {
         ret 0;
     }
     RightTouchInputToGameKeyEventAction__sinit = 1;
@@ -44,22 +45,22 @@ fun RightTouchInputToGameKeyEventAction__initFields(this: i64) i64 {
 }
 fun RightTouchInputToGameKeyEventAction__s_getInstance_0() i64 {
     RightTouchInputToGameKeyEventAction__clinit();
-    if (jt(jb((RightTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
-        RightTouchInputToGameKeyEventAction__sset_instance(RightTouchInputToGameKeyEventAction__new_0());
-        if ((jexc != 0)) {
-            ret 0;
-        }
+        if (jt(jb(RightTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+            RightTouchInputToGameKeyEventAction__sset_instance(RightTouchInputToGameKeyEventAction__new_0());
+            if (jexc != 0) {
+    ret 0;
     }
-    ret RightTouchInputToGameKeyEventAction__sget_instance();
+        }
+        ret RightTouchInputToGameKeyEventAction__sget_instance();
     ret 0;
     ret 0;
 }
 fun RightTouchInputToGameKeyEventAction__init_0(this: i64) i64 {
-    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(?jls_ffa8a668d8c9, "Right Action\0", 12), jgetf_RIGHT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
-    if ((jexc != 0)) {
-        ret 0;
+        GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(?jls_ffa8a668d8c9, "Right Action\0", 12), jgetf_RIGHT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+        if (jexc != 0) {
+    ret 0;
     }
-    RightTouchInputToGameKeyEventAction__initFields(this);
+        RightTouchInputToGameKeyEventAction__initFields(this);
     ret 0;
     ret 0;
 }
@@ -67,7 +68,7 @@ fun RightTouchInputToGameKeyEventAction__new_0() i64 {
     RightTouchInputToGameKeyEventAction__clinit();
     var this: i64 = jnew(jcid_RightTouchInputToGameKeyEventAction, jsize_RightTouchInputToGameKeyEventAction);
     RightTouchInputToGameKeyEventAction__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

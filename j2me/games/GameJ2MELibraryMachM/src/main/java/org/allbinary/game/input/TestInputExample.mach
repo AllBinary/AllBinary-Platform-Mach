@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
+
 # jclass TestInputExample extends Object implements TestInputInterface
 # jfield TestInputExample testValue
 var TestInputExample__sinit: i64 = 0;
 fun TestInputExample__clinit() i64 {
-    if ((TestInputExample__sinit != 0)) {
+    if (TestInputExample__sinit != 0) {
         ret 0;
     }
     TestInputExample__sinit = 1;
@@ -32,7 +33,7 @@ fun TestInputExample__initFields(this: i64) i64 {
 }
 fun TestInputExample__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret TestInputExample__initFields(this);
@@ -42,7 +43,7 @@ fun TestInputExample__new_0() i64 {
     TestInputExample__clinit();
     var this: i64 = jnew(jcid_TestInputExample, jsize_TestInputExample);
     TestInputExample__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -57,12 +58,12 @@ fun TestInputExample__m_down_0(this: i64) i64 {
     ret 0;
 }
 fun TestInputExample__m_left_0(this: i64) i64 {
-    TestInputExample__uset_testValue(this, ji((TestInputExample__uget_testValue(this) + 1)));
+        TestInputExample__uset_testValue(this, ji(TestInputExample__uget_testValue(this) + 1));
     ret 0;
     ret 0;
 }
 fun TestInputExample__m_right_0(this: i64) i64 {
-    TestInputExample__uset_testValue(this, ji((TestInputExample__uget_testValue(this) - 1)));
+        TestInputExample__uset_testValue(this, ji(TestInputExample__uget_testValue(this) - 1));
     ret 0;
     ret 0;
 }

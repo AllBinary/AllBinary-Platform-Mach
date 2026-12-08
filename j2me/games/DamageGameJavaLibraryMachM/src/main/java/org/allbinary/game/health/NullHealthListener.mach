@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.health
+
 # jclass NullHealthListener extends Object implements HealthListenerInterface
 var NullHealthListener__sinit: i64 = 0;
 var NullHealthListener__sv_NULL_HEALTH_LISTENER: i64 = 0;
@@ -29,7 +30,7 @@ fun NullHealthListener__sset_NULL_HEALTH_LISTENER(v: i64) i64 {
     ret 0;
 }
 fun NullHealthListener__clinit() i64 {
-    if ((NullHealthListener__sinit != 0)) {
+    if (NullHealthListener__sinit != 0) {
         ret 0;
     }
     NullHealthListener__sinit = 1;
@@ -44,7 +45,7 @@ fun NullHealthListener__initFields(this: i64) i64 {
 }
 fun NullHealthListener__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret NullHealthListener__initFields(this);
@@ -54,7 +55,7 @@ fun NullHealthListener__new_0() i64 {
     NullHealthListener__clinit();
     var this: i64 = jnew(jcid_NullHealthListener, jsize_NullHealthListener);
     NullHealthListener__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

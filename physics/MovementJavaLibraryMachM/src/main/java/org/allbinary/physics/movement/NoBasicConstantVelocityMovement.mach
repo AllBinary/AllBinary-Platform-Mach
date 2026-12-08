@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.physics.movement
+
 # jclass NoBasicConstantVelocityMovement extends BasicConstantVelocityMovement
 var NoBasicConstantVelocityMovement__sinit: i64 = 0;
 fun NoBasicConstantVelocityMovement__clinit() i64 {
-    if ((NoBasicConstantVelocityMovement__sinit != 0)) {
+    if (NoBasicConstantVelocityMovement__sinit != 0) {
         ret 0;
     }
     NoBasicConstantVelocityMovement__sinit = 1;
@@ -30,11 +31,11 @@ fun NoBasicConstantVelocityMovement__initFields(this: i64) i64 {
     ret 0;
 }
 fun NoBasicConstantVelocityMovement__init_0(this: i64) i64 {
-    BasicConstantVelocityMovement__init_2(this, BasicDecimal__sget_ZERO_BIGDECIMAL(), BasicVelocityProperties__new_0());
-    if ((jexc != 0)) {
-        ret 0;
+        BasicConstantVelocityMovement__init_2(this, BasicDecimal__sget_ZERO_BIGDECIMAL(), BasicVelocityProperties__new_0());
+        if (jexc != 0) {
+    ret 0;
     }
-    NoBasicConstantVelocityMovement__initFields(this);
+        NoBasicConstantVelocityMovement__initFields(this);
     ret 0;
     ret 0;
 }
@@ -42,7 +43,7 @@ fun NoBasicConstantVelocityMovement__new_0() i64 {
     NoBasicConstantVelocityMovement__clinit();
     var this: i64 = jnew(jcid_NoBasicConstantVelocityMovement, jsize_NoBasicConstantVelocityMovement);
     NoBasicConstantVelocityMovement__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

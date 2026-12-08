@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer.special
+
 # jclass SpecialGameInputFactory extends Object
 var SpecialGameInputFactory__sinit: i64 = 0;
 var SpecialGameInputFactory__sv_NO_SPECIAL_GAME_INPUT: i64 = 0;
@@ -29,7 +30,7 @@ fun SpecialGameInputFactory__sset_NO_SPECIAL_GAME_INPUT(v: i64) i64 {
     ret 0;
 }
 fun SpecialGameInputFactory__clinit() i64 {
-    if ((SpecialGameInputFactory__sinit != 0)) {
+    if (SpecialGameInputFactory__sinit != 0) {
         ret 0;
     }
     SpecialGameInputFactory__sinit = 1;
@@ -44,7 +45,7 @@ fun SpecialGameInputFactory__initFields(this: i64) i64 {
 }
 fun SpecialGameInputFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret SpecialGameInputFactory__initFields(this);
@@ -54,7 +55,7 @@ fun SpecialGameInputFactory__new_0() i64 {
     SpecialGameInputFactory__clinit();
     var this: i64 = jnew(jcid_SpecialGameInputFactory, jsize_SpecialGameInputFactory);
     SpecialGameInputFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

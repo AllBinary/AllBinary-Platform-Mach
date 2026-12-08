@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.util.event
+
 # jclass NullEventListener extends Object implements EventListenerInterface
 var NullEventListener__sinit: i64 = 0;
 var NullEventListener__sv_NULL_EVENT_LISTENER: i64 = 0;
@@ -29,7 +30,7 @@ fun NullEventListener__sset_NULL_EVENT_LISTENER(v: i64) i64 {
     ret 0;
 }
 fun NullEventListener__clinit() i64 {
-    if ((NullEventListener__sinit != 0)) {
+    if (NullEventListener__sinit != 0) {
         ret 0;
     }
     NullEventListener__sinit = 1;
@@ -44,7 +45,7 @@ fun NullEventListener__initFields(this: i64) i64 {
 }
 fun NullEventListener__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret NullEventListener__initFields(this);
@@ -54,7 +55,7 @@ fun NullEventListener__new_0() i64 {
     NullEventListener__clinit();
     var this: i64 = jnew(jcid_NullEventListener, jsize_NullEventListener);
     NullEventListener__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

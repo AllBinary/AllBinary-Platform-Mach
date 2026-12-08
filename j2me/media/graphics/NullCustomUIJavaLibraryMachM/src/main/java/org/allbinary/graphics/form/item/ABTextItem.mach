@@ -1,9 +1,10 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.form.item
+
 # jclass ABTextItem extends CustomCustomItem implements ABCustomItemInterface
 var ABTextItem__sinit: i64 = 0;
 fun ABTextItem__clinit() i64 {
-    if ((ABTextItem__sinit != 0)) {
+    if (ABTextItem__sinit != 0) {
         ret 0;
     }
     ABTextItem__sinit = 1;
@@ -21,11 +22,11 @@ fun ABTextItem__init_5(this: i64, p_label: i64, p_layout: i64, p_altText: i64, p
     var l_altText: i64 = p_altText;
     var l_backgroundBasicColor: i64 = p_backgroundBasicColor;
     var l_foregroundBasicColor: i64 = p_foregroundBasicColor;
-    CustomCustomItem__init_3(this, l_label, l_backgroundBasicColor, l_foregroundBasicColor);
-    if ((jexc != 0)) {
-        ret 0;
+        CustomCustomItem__init_3(this, l_label, l_backgroundBasicColor, l_foregroundBasicColor);
+        if (jexc != 0) {
+    ret 0;
     }
-    ABTextItem__initFields(this);
+        ABTextItem__initFields(this);
     ret 0;
     ret 0;
 }
@@ -33,7 +34,7 @@ fun ABTextItem__new_5(p_label: i64, p_layout: i64, p_altText: i64, p_backgroundB
     ABTextItem__clinit();
     var this: i64 = jnew(jcid_ABTextItem, jsize_ABTextItem);
     ABTextItem__init_5(this, p_label, p_layout, p_altText, p_backgroundBasicColor, p_foregroundBasicColor);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -52,22 +53,22 @@ fun ABTextItem__m_paintUnselected_3__pOII(this: i64, p_graphics: i64, p_x: i64, 
     ret 0;
 }
 fun ABTextItem__m_getLabelStringComponent_0(this: i64) i64 {
-    ret ABStringComponent__sget_NULL_STRING_COMPONENT();
+        ret ABStringComponent__sget_NULL_STRING_COMPONENT();
     ret 0;
     ret 0;
 }
 fun ABTextItem__m_getMinimumWidth_0(this: i64) i64 {
-    ret CustomCustomItem__m_getMinimumWidth_0(this);
+        ret CustomCustomItem__m_getMinimumWidth_0(this);
     ret 0;
     ret 0;
 }
 fun ABTextItem__m_getMinimumHeight_0(this: i64) i64 {
-    ret CustomCustomItem__m_getMinimumHeight_0(this);
+        ret CustomCustomItem__m_getMinimumHeight_0(this);
     ret 0;
     ret 0;
 }
 fun ABTextItem__m_getLabel_0(this: i64) i64 {
-    ret CustomCustomItem__m_getLabel_0(this);
+        ret CustomCustomItem__m_getLabel_0(this);
     ret 0;
     ret 0;
 }
@@ -75,9 +76,9 @@ fun ABTextItem__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-    CustomCustomItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y);
-    if ((jexc != 0)) {
-        ret 0;
+        CustomCustomItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

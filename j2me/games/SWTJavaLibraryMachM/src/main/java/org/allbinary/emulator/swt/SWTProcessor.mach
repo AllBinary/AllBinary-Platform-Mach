@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.emulator.swt
+
 # jclass SWTProcessor extends Object
 # jfield SWTProcessor runnable
 var SWTProcessor__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun SWTProcessor__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun SWTProcessor__clinit() i64 {
-    if ((SWTProcessor__sinit != 0)) {
+    if (SWTProcessor__sinit != 0) {
         ret 0;
     }
     SWTProcessor__sinit = 1;
@@ -41,7 +42,7 @@ fun SWTProcessor__clinit() i64 {
 }
 fun SWTProcessor__initFields(this: i64) i64 {
     SWTProcessor__uset_runnable(this, NullRunnable__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,13 +50,13 @@ fun SWTProcessor__initFields(this: i64) i64 {
 }
 fun SWTProcessor__s_getInstance_0() i64 {
     SWTProcessor__clinit();
-    ret SWTProcessor__sget_instance();
+        ret SWTProcessor__sget_instance();
     ret 0;
     ret 0;
 }
 fun SWTProcessor__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     SWTProcessor__initFields(this);
@@ -66,7 +67,7 @@ fun SWTProcessor__new_0() i64 {
     SWTProcessor__clinit();
     var this: i64 = jnew(jcid_SWTProcessor, jsize_SWTProcessor);
     SWTProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -74,9 +75,9 @@ fun SWTProcessor__new_0() i64 {
 }
 fun SWTProcessor__m_process_1__pO(this: i64, p_display: i64) i64 {
     var l_display: i64 = p_display;
-    jm_sleep_0(l_display);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_sleep_0(l_display);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

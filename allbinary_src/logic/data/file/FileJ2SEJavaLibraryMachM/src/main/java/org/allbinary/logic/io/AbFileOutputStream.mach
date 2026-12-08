@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.io
+
 # jclass AbFileOutputStream extends FileOutputStream
 var AbFileOutputStream__sinit: i64 = 0;
 fun AbFileOutputStream__clinit() i64 {
-    if ((AbFileOutputStream__sinit != 0)) {
+    if (AbFileOutputStream__sinit != 0) {
         ret 0;
     }
     AbFileOutputStream__sinit = 1;
@@ -32,7 +33,7 @@ fun AbFileOutputStream__initFields(this: i64) i64 {
 fun AbFileOutputStream__s_createFromAbFile_1__pO(p_file: i64) i64 {
     AbFileOutputStream__clinit();
     var l_file: i64 = p_file;
-    ret AbFileOutputStream__new_2(jm_getPath_0(l_file), 0);
+        ret AbFileOutputStream__new_2(jm_getPath_0(l_file), 0);
     ret 0;
     ret 0;
 }
@@ -40,14 +41,14 @@ fun AbFileOutputStream__s_createFromAbFileAppend_2__pOZ(p_file: i64, p_append: i
     AbFileOutputStream__clinit();
     var l_file: i64 = p_file;
     var l_append: i64 = p_append;
-    ret AbFileOutputStream__new_2(jm_getPath_0(l_file), l_append);
+        ret AbFileOutputStream__new_2(jm_getPath_0(l_file), l_append);
     ret 0;
     ret 0;
 }
 fun AbFileOutputStream__s_createFromFilePath_1__pS(p_name: i64) i64 {
     AbFileOutputStream__clinit();
     var l_name: i64 = p_name;
-    ret AbFileOutputStream__new_2(l_name, 0);
+        ret AbFileOutputStream__new_2(l_name, 0);
     ret 0;
     ret 0;
 }
@@ -55,18 +56,18 @@ fun AbFileOutputStream__s_createFromFilePathAppend_2__pSZ(p_name: i64, p_append:
     AbFileOutputStream__clinit();
     var l_name: i64 = p_name;
     var l_append: i64 = p_append;
-    ret AbFileOutputStream__new_2(l_name, l_append);
+        ret AbFileOutputStream__new_2(l_name, l_append);
     ret 0;
     ret 0;
 }
 fun AbFileOutputStream__init_2(this: i64, p_name: i64, p_append: i64) i64 {
     var l_name: i64 = p_name;
     var l_append: i64 = p_append;
-    FileOutputStream__init_2(this, l_name, l_append);
-    if ((jexc != 0)) {
-        ret 0;
+        FileOutputStream__init_2(this, l_name, l_append);
+        if (jexc != 0) {
+    ret 0;
     }
-    AbFileOutputStream__initFields(this);
+        AbFileOutputStream__initFields(this);
     ret 0;
     ret 0;
 }
@@ -74,7 +75,7 @@ fun AbFileOutputStream__new_2(p_name: i64, p_append: i64) i64 {
     AbFileOutputStream__clinit();
     var this: i64 = jnew(jcid_AbFileOutputStream, jsize_AbFileOutputStream);
     AbFileOutputStream__init_2(this, p_name, p_append);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.emulator.swt
+
 # jclass SWTRunnableProcessor extends SWTProcessor
 var SWTRunnableProcessor__sinit: i64 = 0;
 var SWTRunnableProcessor__sv_instanceR: i64 = 0;
@@ -29,7 +30,7 @@ fun SWTRunnableProcessor__sset_instanceR(v: i64) i64 {
     ret 0;
 }
 fun SWTRunnableProcessor__clinit() i64 {
-    if ((SWTRunnableProcessor__sinit != 0)) {
+    if (SWTRunnableProcessor__sinit != 0) {
         ret 0;
     }
     SWTRunnableProcessor__sinit = 1;
@@ -44,7 +45,7 @@ fun SWTRunnableProcessor__initFields(this: i64) i64 {
 }
 fun SWTRunnableProcessor__init_0(this: i64) i64 {
     SWTProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret SWTRunnableProcessor__initFields(this);
@@ -54,7 +55,7 @@ fun SWTRunnableProcessor__new_0() i64 {
     SWTRunnableProcessor__clinit();
     var this: i64 = jnew(jcid_SWTRunnableProcessor, jsize_SWTRunnableProcessor);
     SWTRunnableProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun SWTRunnableProcessor__new_0() i64 {
 }
 fun SWTRunnableProcessor__s_getInstance_0() i64 {
     SWTRunnableProcessor__clinit();
-    ret SWTRunnableProcessor__sget_instanceR();
+        ret SWTRunnableProcessor__sget_instanceR();
     ret 0;
     ret 0;
 }

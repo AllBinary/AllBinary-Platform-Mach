@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.gyro
+
 # jclass SingleSensorGameUpdateProcessor extends SensorGameUpdateProcessor
 var SingleSensorGameUpdateProcessor__sinit: i64 = 0;
 fun SingleSensorGameUpdateProcessor__clinit() i64 {
-    if ((SingleSensorGameUpdateProcessor__sinit != 0)) {
+    if (SingleSensorGameUpdateProcessor__sinit != 0) {
         ret 0;
     }
     SingleSensorGameUpdateProcessor__sinit = 1;
@@ -31,7 +32,7 @@ fun SingleSensorGameUpdateProcessor__initFields(this: i64) i64 {
 }
 fun SingleSensorGameUpdateProcessor__init_0(this: i64) i64 {
     SensorGameUpdateProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret SingleSensorGameUpdateProcessor__initFields(this);
@@ -41,7 +42,7 @@ fun SingleSensorGameUpdateProcessor__new_0() i64 {
     SingleSensorGameUpdateProcessor__clinit();
     var this: i64 = jnew(jcid_SingleSensorGameUpdateProcessor, jsize_SingleSensorGameUpdateProcessor);
     SingleSensorGameUpdateProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

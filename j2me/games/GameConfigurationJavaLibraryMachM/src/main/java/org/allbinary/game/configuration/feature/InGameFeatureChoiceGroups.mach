@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.configuration.feature
+
 # jclass InGameFeatureChoiceGroups extends Object
 # jfield InGameFeatureChoiceGroups hashtable
 var InGameFeatureChoiceGroups__sinit: i64 = 0;
@@ -42,7 +43,7 @@ fun InGameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsMultiple(v: i64) i64 
     ret 0;
 }
 fun InGameFeatureChoiceGroups__clinit() i64 {
-    if ((InGameFeatureChoiceGroups__sinit != 0)) {
+    if (InGameFeatureChoiceGroups__sinit != 0) {
         ret 0;
     }
     InGameFeatureChoiceGroups__sinit = 1;
@@ -54,7 +55,7 @@ fun InGameFeatureChoiceGroups__clinit() i64 {
 }
 fun InGameFeatureChoiceGroups__initFields(this: i64) i64 {
     InGameFeatureChoiceGroups__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -62,7 +63,7 @@ fun InGameFeatureChoiceGroups__initFields(this: i64) i64 {
 }
 fun InGameFeatureChoiceGroups__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     InGameFeatureChoiceGroups__initFields(this);
@@ -73,7 +74,7 @@ fun InGameFeatureChoiceGroups__new_0() i64 {
     InGameFeatureChoiceGroups__clinit();
     var this: i64 = jnew(jcid_InGameFeatureChoiceGroups, jsize_InGameFeatureChoiceGroups);
     InGameFeatureChoiceGroups__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -81,27 +82,27 @@ fun InGameFeatureChoiceGroups__new_0() i64 {
 }
 fun InGameFeatureChoiceGroups__s_getExclusiveInstance_0() i64 {
     InGameFeatureChoiceGroups__clinit();
-    ret InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive();
+        ret InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive();
     ret 0;
     ret 0;
 }
 fun InGameFeatureChoiceGroups__s_getMultipleInstance_0() i64 {
     InGameFeatureChoiceGroups__clinit();
-    ret InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple();
+        ret InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple();
     ret 0;
     ret 0;
 }
 fun InGameFeatureChoiceGroups__m_get_0(this: i64) i64 {
-    ret InGameFeatureChoiceGroups__uget_hashtable(this);
+        ret InGameFeatureChoiceGroups__uget_hashtable(this);
     ret 0;
     ret 0;
 }
 fun InGameFeatureChoiceGroups__m_add_2__pSO(this: i64, p_name: i64, p_list: i64) i64 {
     var l_name: i64 = p_name;
     var l_list: i64 = p_list;
-    jm_put_2__hSO(InGameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_put_2__hSO(InGameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.time
+
 # jclass NoTimeDelayHelper extends TimeDelayHelper
 var NoTimeDelayHelper__sinit: i64 = 0;
 var NoTimeDelayHelper__sv_SINGLETON: i64 = 0;
@@ -29,7 +30,7 @@ fun NoTimeDelayHelper__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun NoTimeDelayHelper__clinit() i64 {
-    if ((NoTimeDelayHelper__sinit != 0)) {
+    if (NoTimeDelayHelper__sinit != 0) {
         ret 0;
     }
     NoTimeDelayHelper__sinit = 1;
@@ -43,11 +44,11 @@ fun NoTimeDelayHelper__initFields(this: i64) i64 {
     ret 0;
 }
 fun NoTimeDelayHelper__init_0(this: i64) i64 {
-    TimeDelayHelper__init_1(this, 0);
-    if ((jexc != 0)) {
-        ret 0;
+        TimeDelayHelper__init_1(this, 0);
+        if (jexc != 0) {
+    ret 0;
     }
-    NoTimeDelayHelper__initFields(this);
+        NoTimeDelayHelper__initFields(this);
     ret 0;
     ret 0;
 }
@@ -55,33 +56,33 @@ fun NoTimeDelayHelper__new_0() i64 {
     NoTimeDelayHelper__clinit();
     var this: i64 = jnew(jcid_NoTimeDelayHelper, jsize_NoTimeDelayHelper);
     NoTimeDelayHelper__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun NoTimeDelayHelper__m_isTimeTNT_0(this: i64) i64 {
-    ret 1;
+        ret 1;
     ret 0;
     ret 0;
 }
 fun NoTimeDelayHelper__m_isTimeSinceTNT_1__pI(this: i64, p_delay: i64) i64 {
     var l_delay: i64 = p_delay;
-    ret 1;
+        ret 1;
     ret 0;
     ret 0;
 }
 fun NoTimeDelayHelper__m_isTime_1__pL(this: i64, p_currentTime: i64) i64 {
     var l_currentTime: i64 = p_currentTime;
-    ret 1;
+        ret 1;
     ret 0;
     ret 0;
 }
 fun NoTimeDelayHelper__m_isTimeSince_2__pIL(this: i64, p_delay: i64, p_currentTime: i64) i64 {
     var l_delay: i64 = p_delay;
     var l_currentTime: i64 = p_currentTime;
-    ret 1;
+        ret 1;
     ret 0;
     ret 0;
 }

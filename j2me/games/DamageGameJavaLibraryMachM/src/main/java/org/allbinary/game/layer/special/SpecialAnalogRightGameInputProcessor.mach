@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer.special
+
 # jclass SpecialAnalogRightGameInputProcessor extends SpecialGameInputProcessor
 var SpecialAnalogRightGameInputProcessor__sinit: i64 = 0;
 fun SpecialAnalogRightGameInputProcessor__clinit() i64 {
-    if ((SpecialAnalogRightGameInputProcessor__sinit != 0)) {
+    if (SpecialAnalogRightGameInputProcessor__sinit != 0) {
         ret 0;
     }
     SpecialAnalogRightGameInputProcessor__sinit = 1;
@@ -31,11 +32,11 @@ fun SpecialAnalogRightGameInputProcessor__initFields(this: i64) i64 {
 }
 fun SpecialAnalogRightGameInputProcessor__init_1(this: i64, p_collidableDestroyableDamageableLayer: i64) i64 {
     var l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
-    SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer);
-    if ((jexc != 0)) {
-        ret 0;
+        SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer);
+        if (jexc != 0) {
+    ret 0;
     }
-    SpecialAnalogRightGameInputProcessor__initFields(this);
+        SpecialAnalogRightGameInputProcessor__initFields(this);
     ret 0;
     ret 0;
 }
@@ -43,7 +44,7 @@ fun SpecialAnalogRightGameInputProcessor__new_1(p_collidableDestroyableDamageabl
     SpecialAnalogRightGameInputProcessor__clinit();
     var this: i64 = jnew(jcid_SpecialAnalogRightGameInputProcessor, jsize_SpecialAnalogRightGameInputProcessor);
     SpecialAnalogRightGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -53,9 +54,9 @@ fun SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI(this: i64, p_a
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     var l_xAnalogValue: i64 = p_xAnalogValue;
-    jm_rightAnalog_1__hI(SpecialAnalogRightGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_xAnalogValue);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_rightAnalog_1__hI(SpecialAnalogRightGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_xAnalogValue);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

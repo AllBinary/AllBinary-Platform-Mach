@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics
+
 # jclass RectangleFactory extends Object
 var RectangleFactory__sinit: i64 = 0;
 var RectangleFactory__sv_SINGLETON: i64 = 0;
@@ -41,7 +42,7 @@ fun RectangleFactory__sset_ARRAY_OF_ARRAYS(v: i64) i64 {
     ret 0;
 }
 fun RectangleFactory__clinit() i64 {
-    if ((RectangleFactory__sinit != 0)) {
+    if (RectangleFactory__sinit != 0) {
         ret 0;
     }
     RectangleFactory__sinit = 1;
@@ -57,7 +58,7 @@ fun RectangleFactory__initFields(this: i64) i64 {
 }
 fun RectangleFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret RectangleFactory__initFields(this);
@@ -67,7 +68,7 @@ fun RectangleFactory__new_0() i64 {
     RectangleFactory__clinit();
     var this: i64 = jnew(jcid_RectangleFactory, jsize_RectangleFactory);
     RectangleFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

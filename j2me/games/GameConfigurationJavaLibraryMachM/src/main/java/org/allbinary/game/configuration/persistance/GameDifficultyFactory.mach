@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.configuration.persistance
+
 # jclass GameDifficultyFactory extends Object
 # jfield GameDifficultyFactory level
 var GameDifficultyFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun GameDifficultyFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun GameDifficultyFactory__clinit() i64 {
-    if ((GameDifficultyFactory__sinit != 0)) {
+    if (GameDifficultyFactory__sinit != 0) {
         ret 0;
     }
     GameDifficultyFactory__sinit = 1;
@@ -41,7 +42,7 @@ fun GameDifficultyFactory__clinit() i64 {
 }
 fun GameDifficultyFactory__initFields(this: i64) i64 {
     GameDifficultyFactory__uset_level(this, 0);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun GameDifficultyFactory__initFields(this: i64) i64 {
 }
 fun GameDifficultyFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret GameDifficultyFactory__initFields(this);
@@ -59,7 +60,7 @@ fun GameDifficultyFactory__new_0() i64 {
     GameDifficultyFactory__clinit();
     var this: i64 = jnew(jcid_GameDifficultyFactory, jsize_GameDifficultyFactory);
     GameDifficultyFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -67,18 +68,18 @@ fun GameDifficultyFactory__new_0() i64 {
 }
 fun GameDifficultyFactory__s_getInstance_0() i64 {
     GameDifficultyFactory__clinit();
-    ret GameDifficultyFactory__sget_instance();
+        ret GameDifficultyFactory__sget_instance();
     ret 0;
     ret 0;
 }
 fun GameDifficultyFactory__m_setLevel_1__pI(this: i64, p_level: i64) i64 {
     var l_level: i64 = p_level;
-    GameDifficultyFactory__uset_level(this, l_level);
+        GameDifficultyFactory__uset_level(this, l_level);
     ret 0;
     ret 0;
 }
 fun GameDifficultyFactory__m_getLevel_0(this: i64) i64 {
-    ret GameDifficultyFactory__uget_level(this);
+        ret GameDifficultyFactory__uget_level(this);
     ret 0;
     ret 0;
 }

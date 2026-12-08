@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.tick
+
 # jclass TickableLayerManager extends LayerManager
 var TickableLayerManager__sinit: i64 = 0;
 fun TickableLayerManager__clinit() i64 {
-    if ((TickableLayerManager__sinit != 0)) {
+    if (TickableLayerManager__sinit != 0) {
         ret 0;
     }
     TickableLayerManager__sinit = 1;
@@ -30,11 +31,11 @@ fun TickableLayerManager__initFields(this: i64) i64 {
     ret 0;
 }
 fun TickableLayerManager__init_0(this: i64) i64 {
-    LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0());
-    if ((jexc != 0)) {
-        ret 0;
+        LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0());
+        if (jexc != 0) {
+    ret 0;
     }
-    TickableLayerManager__initFields(this);
+        TickableLayerManager__initFields(this);
     ret 0;
     ret 0;
 }
@@ -42,7 +43,7 @@ fun TickableLayerManager__new_0() i64 {
     TickableLayerManager__clinit();
     var this: i64 = jnew(jcid_TickableLayerManager, jsize_TickableLayerManager);
     TickableLayerManager__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

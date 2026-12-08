@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.animation.caption
+
 # jclass CaptionResources extends Object
 var CaptionResources__sinit: i64 = 0;
 var CaptionResources__sv_RESOURCE: i64 = 0;
@@ -29,7 +30,7 @@ fun CaptionResources__sset_RESOURCE(v: i64) i64 {
     ret 0;
 }
 fun CaptionResources__clinit() i64 {
-    if ((CaptionResources__sinit != 0)) {
+    if (CaptionResources__sinit != 0) {
         ret 0;
     }
     CaptionResources__sinit = 1;
@@ -44,7 +45,7 @@ fun CaptionResources__initFields(this: i64) i64 {
 }
 fun CaptionResources__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret CaptionResources__initFields(this);
@@ -54,7 +55,7 @@ fun CaptionResources__new_0() i64 {
     CaptionResources__clinit();
     var this: i64 = jnew(jcid_CaptionResources, jsize_CaptionResources);
     CaptionResources__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

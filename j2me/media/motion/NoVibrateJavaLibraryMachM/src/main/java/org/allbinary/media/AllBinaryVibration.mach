@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media
+
 # jclass AllBinaryVibration extends AllBinaryVibrationME
 var AllBinaryVibration__sinit: i64 = 0;
 var AllBinaryVibration__sv_VIBRATION: i64 = 0;
@@ -29,7 +30,7 @@ fun AllBinaryVibration__sset_VIBRATION(v: i64) i64 {
     ret 0;
 }
 fun AllBinaryVibration__clinit() i64 {
-    if ((AllBinaryVibration__sinit != 0)) {
+    if (AllBinaryVibration__sinit != 0) {
         ret 0;
     }
     AllBinaryVibration__sinit = 1;
@@ -44,7 +45,7 @@ fun AllBinaryVibration__initFields(this: i64) i64 {
 }
 fun AllBinaryVibration__init_0(this: i64) i64 {
     AllBinaryVibrationME__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     AllBinaryVibration__initFields(this);
@@ -55,7 +56,7 @@ fun AllBinaryVibration__new_0() i64 {
     AllBinaryVibration__clinit();
     var this: i64 = jnew(jcid_AllBinaryVibration, jsize_AllBinaryVibration);
     AllBinaryVibration__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -63,20 +64,20 @@ fun AllBinaryVibration__new_0() i64 {
 }
 fun AllBinaryVibration__s_getInstance_0() i64 {
     AllBinaryVibration__clinit();
-    ret AllBinaryVibration__sget_VIBRATION();
+        ret AllBinaryVibration__sget_VIBRATION();
     ret 0;
     ret 0;
 }
 fun AllBinaryVibration__s_init_0() i64 {
     AllBinaryVibration__clinit();
-    if (jt(jb((jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))) == 0)))) {
-        AllBinaryVibration__sset_VIBRATION(AllBinaryNoVibration__sget_NO_VIBRATION());
-    } or {
-        AllBinaryVibration__sset_VIBRATION(AllBinaryVibration__new_0());
-        if ((jexc != 0)) {
-            ret 0;
-        }
+        if (jt(jb(jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))) == 0))) {
+            AllBinaryVibration__sset_VIBRATION(AllBinaryNoVibration__sget_NO_VIBRATION());
+        } or {
+            AllBinaryVibration__sset_VIBRATION(AllBinaryVibration__new_0());
+            if (jexc != 0) {
+    ret 0;
     }
+        }
     ret 0;
     ret 0;
 }

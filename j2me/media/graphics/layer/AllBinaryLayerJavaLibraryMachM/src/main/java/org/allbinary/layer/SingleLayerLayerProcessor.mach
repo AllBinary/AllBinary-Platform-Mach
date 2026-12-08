@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.layer
+
 # jclass SingleLayerLayerProcessor extends LayerProcessor
 var SingleLayerLayerProcessor__sinit: i64 = 0;
 fun SingleLayerLayerProcessor__clinit() i64 {
-    if ((SingleLayerLayerProcessor__sinit != 0)) {
+    if (SingleLayerLayerProcessor__sinit != 0) {
         ret 0;
     }
     SingleLayerLayerProcessor__sinit = 1;
@@ -30,11 +31,11 @@ fun SingleLayerLayerProcessor__initFields(this: i64) i64 {
     ret 0;
 }
 fun SingleLayerLayerProcessor__init_0(this: i64) i64 {
-    LayerProcessor__init_1(this, SingleLayerLayerManager__new_0());
-    if ((jexc != 0)) {
-        ret 0;
+        LayerProcessor__init_1(this, SingleLayerLayerManager__new_0());
+        if (jexc != 0) {
+    ret 0;
     }
-    SingleLayerLayerProcessor__initFields(this);
+        SingleLayerLayerProcessor__initFields(this);
     ret 0;
     ret 0;
 }
@@ -42,7 +43,7 @@ fun SingleLayerLayerProcessor__new_0() i64 {
     SingleLayerLayerProcessor__clinit();
     var this: i64 = jnew(jcid_SingleLayerLayerProcessor, jsize_SingleLayerLayerProcessor);
     SingleLayerLayerProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -50,13 +51,13 @@ fun SingleLayerLayerProcessor__new_0() i64 {
 }
 fun SingleLayerLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
-    var l_layerManager: i64 = jm_getLayerManager_0(this);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_layerManager: i64 = jm_getLayerManager_0(this);
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

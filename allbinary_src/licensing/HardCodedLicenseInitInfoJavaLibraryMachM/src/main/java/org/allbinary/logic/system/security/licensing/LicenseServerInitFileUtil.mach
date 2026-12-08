@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.security.licensing
+
 # jclass LicenseServerInitFileUtil extends Object
 var LicenseServerInitFileUtil__sinit: i64 = 0;
 fun LicenseServerInitFileUtil__clinit() i64 {
-    if ((LicenseServerInitFileUtil__sinit != 0)) {
+    if (LicenseServerInitFileUtil__sinit != 0) {
         ret 0;
     }
     LicenseServerInitFileUtil__sinit = 1;
@@ -31,7 +32,7 @@ fun LicenseServerInitFileUtil__initFields(this: i64) i64 {
 }
 fun LicenseServerInitFileUtil__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret LicenseServerInitFileUtil__initFields(this);
@@ -41,7 +42,7 @@ fun LicenseServerInitFileUtil__new_0() i64 {
     LicenseServerInitFileUtil__clinit();
     var this: i64 = jnew(jcid_LicenseServerInitFileUtil, jsize_LicenseServerInitFileUtil);
     LicenseServerInitFileUtil__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

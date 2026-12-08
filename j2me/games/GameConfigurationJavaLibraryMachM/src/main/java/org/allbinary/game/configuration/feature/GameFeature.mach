@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.configuration.feature
+
 # jclass GameFeature extends Feature
 var GameFeature__sinit: i64 = 0;
 fun GameFeature__clinit() i64 {
-    if ((GameFeature__sinit != 0)) {
+    if (GameFeature__sinit != 0) {
         ret 0;
     }
     GameFeature__sinit = 1;
@@ -31,11 +32,11 @@ fun GameFeature__initFields(this: i64) i64 {
 }
 fun GameFeature__init_1(this: i64, p_name: i64) i64 {
     var l_name: i64 = p_name;
-    Feature__init_1(this, l_name);
-    if ((jexc != 0)) {
-        ret 0;
+        Feature__init_1(this, l_name);
+        if (jexc != 0) {
+    ret 0;
     }
-    GameFeature__initFields(this);
+        GameFeature__initFields(this);
     ret 0;
     ret 0;
 }
@@ -43,7 +44,7 @@ fun GameFeature__new_1(p_name: i64) i64 {
     GameFeature__clinit();
     var this: i64 = jnew(jcid_GameFeature, jsize_GameFeature);
     GameFeature__init_1(this, p_name);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

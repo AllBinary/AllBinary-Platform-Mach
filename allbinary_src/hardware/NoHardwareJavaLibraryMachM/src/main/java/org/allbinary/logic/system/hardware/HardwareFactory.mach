@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.hardware
+
 # jclass HardwareFactory extends Object
 # jfield HardwareFactory SINGLETON
 var HardwareFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun HardwareFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun HardwareFactory__clinit() i64 {
-    if ((HardwareFactory__sinit != 0)) {
+    if (HardwareFactory__sinit != 0) {
         ret 0;
     }
     HardwareFactory__sinit = 1;
@@ -41,7 +42,7 @@ fun HardwareFactory__clinit() i64 {
 }
 fun HardwareFactory__initFields(this: i64) i64 {
     HardwareFactory__uset_SINGLETON(this, NoHardware__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,13 +50,13 @@ fun HardwareFactory__initFields(this: i64) i64 {
 }
 fun HardwareFactory__s_getInstance_0() i64 {
     HardwareFactory__clinit();
-    ret HardwareFactory__sget_instance();
+        ret HardwareFactory__sget_instance();
     ret 0;
     ret 0;
 }
 fun HardwareFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     HardwareFactory__initFields(this);
@@ -66,7 +67,7 @@ fun HardwareFactory__new_0() i64 {
     HardwareFactory__clinit();
     var this: i64 = jnew(jcid_HardwareFactory, jsize_HardwareFactory);
     HardwareFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -74,20 +75,20 @@ fun HardwareFactory__new_0() i64 {
 }
 fun HardwareFactory__m_getInstance_1__pO(this: i64, p_os: i64) i64 {
     var l_os: i64 = p_os;
-    for {
-        ret HardwareFactory__uget_SINGLETON(this);
-        brk;
-    }
-    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
-        var l_e: i64 = jexc;
-        jexc = 0;
-        jthrow(l_e);
-        if ((jexc != 0)) {
-            ret 0;
+        for {
+            ret HardwareFactory__uget_SINGLETON(this);
+            brk;
         }
+        if (jexc != 0 && (jr_catch(jcid_Exception))) {
+            var l_e: i64 = jexc;
+            jexc = 0;
+            jthrow(l_e);
+            if (jexc != 0) {
+    ret 0;
     }
-    if ((jexc != 0)) {
-        ret 0;
+        }
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

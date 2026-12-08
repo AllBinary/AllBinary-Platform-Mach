@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
+
 # jclass GameBeginSound extends CompositeSound
 var GameBeginSound__sinit: i64 = 0;
 var GameBeginSound__sv_soundInterface: i64 = 0;
@@ -29,7 +30,7 @@ fun GameBeginSound__sset_soundInterface(v: i64) i64 {
     ret 0;
 }
 fun GameBeginSound__clinit() i64 {
-    if ((GameBeginSound__sinit != 0)) {
+    if (GameBeginSound__sinit != 0) {
         ret 0;
     }
     GameBeginSound__sinit = 1;
@@ -43,11 +44,11 @@ fun GameBeginSound__initFields(this: i64) i64 {
     ret 0;
 }
 fun GameBeginSound__init_0(this: i64) i64 {
-    CompositeSound__init_1(this, jr_literal(?jls_8bf7b83b9ef2, "resource:/wav/begin.wav\0", 23));
-    if ((jexc != 0)) {
-        ret 0;
+        CompositeSound__init_1(this, jr_literal(?jls_8bf7b83b9ef2, "resource:/wav/begin.wav\0", 23));
+        if (jexc != 0) {
+    ret 0;
     }
-    GameBeginSound__initFields(this);
+        GameBeginSound__initFields(this);
     ret 0;
     ret 0;
 }
@@ -55,7 +56,7 @@ fun GameBeginSound__new_0() i64 {
     GameBeginSound__clinit();
     var this: i64 = jnew(jcid_GameBeginSound, jsize_GameBeginSound);
     GameBeginSound__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -63,7 +64,7 @@ fun GameBeginSound__new_0() i64 {
 }
 fun GameBeginSound__s_getInstance_0() i64 {
     GameBeginSound__clinit();
-    ret GameBeginSound__sget_soundInterface();
+        ret GameBeginSound__sget_soundInterface();
     ret 0;
     ret 0;
 }

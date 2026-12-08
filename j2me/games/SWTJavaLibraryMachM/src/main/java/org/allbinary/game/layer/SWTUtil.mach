@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer
+
 # jclass SWTUtil extends Object
 var SWTUtil__sinit: i64 = 0;
 var SWTUtil__sv_isSWT: i64 = 0;
@@ -41,7 +42,7 @@ fun SWTUtil__sset_SWT(v: i64) i64 {
     ret 0;
 }
 fun SWTUtil__clinit() i64 {
-    if ((SWTUtil__sinit != 0)) {
+    if (SWTUtil__sinit != 0) {
         ret 0;
     }
     SWTUtil__sinit = 1;
@@ -57,7 +58,7 @@ fun SWTUtil__initFields(this: i64) i64 {
 }
 fun SWTUtil__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret SWTUtil__initFields(this);
@@ -67,7 +68,7 @@ fun SWTUtil__new_0() i64 {
     SWTUtil__clinit();
     var this: i64 = jnew(jcid_SWTUtil, jsize_SWTUtil);
     SWTUtil__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

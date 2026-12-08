@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.midlet
+
 # jclass LicenseLevelUtil extends Object
 var LicenseLevelUtil__sinit: i64 = 0;
 var LicenseLevelUtil__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun LicenseLevelUtil__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun LicenseLevelUtil__clinit() i64 {
-    if ((LicenseLevelUtil__sinit != 0)) {
+    if (LicenseLevelUtil__sinit != 0) {
         ret 0;
     }
     LicenseLevelUtil__sinit = 1;
@@ -44,7 +45,7 @@ fun LicenseLevelUtil__initFields(this: i64) i64 {
 }
 fun LicenseLevelUtil__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret LicenseLevelUtil__initFields(this);
@@ -54,7 +55,7 @@ fun LicenseLevelUtil__new_0() i64 {
     LicenseLevelUtil__clinit();
     var this: i64 = jnew(jcid_LicenseLevelUtil, jsize_LicenseLevelUtil);
     LicenseLevelUtil__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,14 +63,14 @@ fun LicenseLevelUtil__new_0() i64 {
 }
 fun LicenseLevelUtil__s_getInstance_0() i64 {
     LicenseLevelUtil__clinit();
-    ret LicenseLevelUtil__sget_instance();
+        ret LicenseLevelUtil__sget_instance();
     ret 0;
     ret 0;
 }
 fun LicenseLevelUtil__m_getMaxLevel_2__pII(this: i64, p_maxLevel: i64, p_demoLevel: i64) i64 {
     var l_maxLevel: i64 = p_maxLevel;
     var l_demoLevel: i64 = p_demoLevel;
-    ret l_demoLevel;
+        ret l_demoLevel;
     ret 0;
     ret 0;
 }

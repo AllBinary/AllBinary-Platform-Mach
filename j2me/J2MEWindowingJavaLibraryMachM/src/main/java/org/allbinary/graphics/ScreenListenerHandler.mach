@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics
+
 # jclass ScreenListenerHandler extends Object
 # jfield ScreenListenerHandler screenListenerInterface
 var ScreenListenerHandler__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun ScreenListenerHandler__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun ScreenListenerHandler__clinit() i64 {
-    if ((ScreenListenerHandler__sinit != 0)) {
+    if (ScreenListenerHandler__sinit != 0) {
         ret 0;
     }
     ScreenListenerHandler__sinit = 1;
@@ -41,7 +42,7 @@ fun ScreenListenerHandler__clinit() i64 {
 }
 fun ScreenListenerHandler__initFields(this: i64) i64 {
     ScreenListenerHandler__uset_screenListenerInterface(this, ScreenEmptyListener__new_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun ScreenListenerHandler__initFields(this: i64) i64 {
 }
 fun ScreenListenerHandler__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret ScreenListenerHandler__initFields(this);
@@ -59,7 +60,7 @@ fun ScreenListenerHandler__new_0() i64 {
     ScreenListenerHandler__clinit();
     var this: i64 = jnew(jcid_ScreenListenerHandler, jsize_ScreenListenerHandler);
     ScreenListenerHandler__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -67,29 +68,29 @@ fun ScreenListenerHandler__new_0() i64 {
 }
 fun ScreenListenerHandler__s_getInstance_0() i64 {
     ScreenListenerHandler__clinit();
-    ret ScreenListenerHandler__sget_instance();
+        ret ScreenListenerHandler__sget_instance();
     ret 0;
     ret 0;
 }
 fun ScreenListenerHandler__m_setListener_1__pO(this: i64, p_screenListenerInterface: i64) i64 {
     var l_screenListenerInterface: i64 = p_screenListenerInterface;
-    ScreenListenerHandler__uset_screenListenerInterface(this, l_screenListenerInterface);
+        ScreenListenerHandler__uset_screenListenerInterface(this, l_screenListenerInterface);
     ret 0;
     ret 0;
 }
 fun ScreenListenerHandler__m_fireWithState_1__pZ(this: i64, p_isFullScreen: i64) i64 {
     var l_isFullScreen: i64 = p_isFullScreen;
-    jm_onFullScreen_1__hZ(ScreenListenerHandler__uget_screenListenerInterface(this), l_isFullScreen);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_onFullScreen_1__hZ(ScreenListenerHandler__uget_screenListenerInterface(this), l_isFullScreen);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun ScreenListenerHandler__m_fire_0(this: i64) i64 {
-    jm_onFullScreenDisplay_0(ScreenListenerHandler__uget_screenListenerInterface(this));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_onFullScreenDisplay_0(ScreenListenerHandler__uget_screenListenerInterface(this));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

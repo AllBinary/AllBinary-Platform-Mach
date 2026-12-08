@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
+
 # jclass NullPlayerGameInputComposite extends Object implements PlayerGameInputCompositeInterface
 var NullPlayerGameInputComposite__sinit: i64 = 0;
 var NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE: i64 = 0;
@@ -29,7 +30,7 @@ fun NullPlayerGameInputComposite__sset_NULL_PLAYER_GAME_INPUT_COMPOSITE(v: i64) 
     ret 0;
 }
 fun NullPlayerGameInputComposite__clinit() i64 {
-    if ((NullPlayerGameInputComposite__sinit != 0)) {
+    if (NullPlayerGameInputComposite__sinit != 0) {
         ret 0;
     }
     NullPlayerGameInputComposite__sinit = 1;
@@ -44,7 +45,7 @@ fun NullPlayerGameInputComposite__initFields(this: i64) i64 {
 }
 fun NullPlayerGameInputComposite__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret NullPlayerGameInputComposite__initFields(this);
@@ -54,14 +55,14 @@ fun NullPlayerGameInputComposite__new_0() i64 {
     NullPlayerGameInputComposite__clinit();
     var this: i64 = jnew(jcid_NullPlayerGameInputComposite, jsize_NullPlayerGameInputComposite);
     NullPlayerGameInputComposite__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun NullPlayerGameInputComposite__m_getName_0(this: i64) i64 {
-    ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+        ret jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     ret 0;
     ret 0;
 }
@@ -75,7 +76,7 @@ fun NullPlayerGameInputComposite__m_initInputProcessors_0(this: i64) i64 {
     ret 0;
 }
 fun NullPlayerGameInputComposite__m_getPlayerGameInput_0(this: i64) i64 {
-    ret NoPlayerGameInput__s_getInstance_0();
+        ret NoPlayerGameInput__s_getInstance_0();
     ret 0;
     ret 0;
 }

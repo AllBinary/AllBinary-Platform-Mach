@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.content
+
 # jclass NotificationUtil extends Object
 var NotificationUtil__sinit: i64 = 0;
 var NotificationUtil__sv_SINGLETON: i64 = 0;
@@ -29,7 +30,7 @@ fun NotificationUtil__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun NotificationUtil__clinit() i64 {
-    if ((NotificationUtil__sinit != 0)) {
+    if (NotificationUtil__sinit != 0) {
         ret 0;
     }
     NotificationUtil__sinit = 1;
@@ -44,7 +45,7 @@ fun NotificationUtil__initFields(this: i64) i64 {
 }
 fun NotificationUtil__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret NotificationUtil__initFields(this);
@@ -54,7 +55,7 @@ fun NotificationUtil__new_0() i64 {
     NotificationUtil__clinit();
     var this: i64 = jnew(jcid_NotificationUtil, jsize_NotificationUtil);
     NotificationUtil__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun NotificationUtil__new_0() i64 {
 }
 fun NotificationUtil__s_getInstance_0() i64 {
     NotificationUtil__clinit();
-    ret NotificationUtil__sget_SINGLETON();
+        ret NotificationUtil__sget_SINGLETON();
     ret 0;
     ret 0;
 }

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.physics.acceleration
+
 # jclass GravityUtil extends Object
 # jfield GravityUtil GAME_GRAVITY_VELOCITY MAX_GAME_VELOCITY
 var GravityUtil__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun GravityUtil__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun GravityUtil__clinit() i64 {
-    if ((GravityUtil__sinit != 0)) {
+    if (GravityUtil__sinit != 0) {
         ret 0;
     }
     GravityUtil__sinit = 1;
@@ -41,11 +42,11 @@ fun GravityUtil__clinit() i64 {
 }
 fun GravityUtil__initFields(this: i64) i64 {
     GravityUtil__uset_GAME_GRAVITY_VELOCITY(this, 1800);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     GravityUtil__uset_MAX_GAME_VELOCITY(this, 18000);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -53,7 +54,7 @@ fun GravityUtil__initFields(this: i64) i64 {
 }
 fun GravityUtil__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret GravityUtil__initFields(this);
@@ -63,7 +64,7 @@ fun GravityUtil__new_0() i64 {
     GravityUtil__clinit();
     var this: i64 = jnew(jcid_GravityUtil, jsize_GravityUtil);
     GravityUtil__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -71,16 +72,16 @@ fun GravityUtil__new_0() i64 {
 }
 fun GravityUtil__s_getInstance_0() i64 {
     GravityUtil__clinit();
-    ret GravityUtil__sget_instance();
+        ret GravityUtil__sget_instance();
     ret 0;
     ret 0;
 }
 fun GravityUtil__m_process_2__pOI(this: i64, p_velocityProperties: i64, p_customGravity: i64) i64 {
     var l_velocityProperties: i64 = p_velocityProperties;
     var l_customGravity: i64 = p_customGravity;
-    jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

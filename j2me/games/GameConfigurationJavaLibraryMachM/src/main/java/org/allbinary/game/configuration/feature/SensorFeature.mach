@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.configuration.feature
+
 # jclass SensorFeature extends Feature
 var SensorFeature__sinit: i64 = 0;
 fun SensorFeature__clinit() i64 {
-    if ((SensorFeature__sinit != 0)) {
+    if (SensorFeature__sinit != 0) {
         ret 0;
     }
     SensorFeature__sinit = 1;
@@ -31,11 +32,11 @@ fun SensorFeature__initFields(this: i64) i64 {
 }
 fun SensorFeature__init_1(this: i64, p_name: i64) i64 {
     var l_name: i64 = p_name;
-    Feature__init_1(this, l_name);
-    if ((jexc != 0)) {
-        ret 0;
+        Feature__init_1(this, l_name);
+        if (jexc != 0) {
+    ret 0;
     }
-    SensorFeature__initFields(this);
+        SensorFeature__initFields(this);
     ret 0;
     ret 0;
 }
@@ -43,7 +44,7 @@ fun SensorFeature__new_1(p_name: i64) i64 {
     SensorFeature__clinit();
     var this: i64 = jnew(jcid_SensorFeature, jsize_SensorFeature);
     SensorFeature__init_1(this, p_name);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

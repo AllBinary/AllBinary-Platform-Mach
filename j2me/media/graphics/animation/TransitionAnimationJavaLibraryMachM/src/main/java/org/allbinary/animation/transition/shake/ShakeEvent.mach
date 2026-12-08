@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.animation.transition.shake
+
 # jclass ShakeEvent extends Object
 var ShakeEvent__sinit: i64 = 0;
 fun ShakeEvent__clinit() i64 {
-    if ((ShakeEvent__sinit != 0)) {
+    if (ShakeEvent__sinit != 0) {
         ret 0;
     }
     ShakeEvent__sinit = 1;
@@ -31,7 +32,7 @@ fun ShakeEvent__initFields(this: i64) i64 {
 }
 fun ShakeEvent__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ShakeEvent__initFields(this);
@@ -42,7 +43,7 @@ fun ShakeEvent__new_0() i64 {
     ShakeEvent__clinit();
     var this: i64 = jnew(jcid_ShakeEvent, jsize_ShakeEvent);
     ShakeEvent__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

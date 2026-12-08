@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
+
 # jclass SecondaryPlayerQueueFactory extends Object
 var SecondaryPlayerQueueFactory__sinit: i64 = 0;
 var SecondaryPlayerQueueFactory__sv_SINGLETON: i64 = 0;
@@ -29,7 +30,7 @@ fun SecondaryPlayerQueueFactory__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun SecondaryPlayerQueueFactory__clinit() i64 {
-    if ((SecondaryPlayerQueueFactory__sinit != 0)) {
+    if (SecondaryPlayerQueueFactory__sinit != 0) {
         ret 0;
     }
     SecondaryPlayerQueueFactory__sinit = 1;
@@ -44,7 +45,7 @@ fun SecondaryPlayerQueueFactory__initFields(this: i64) i64 {
 }
 fun SecondaryPlayerQueueFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret SecondaryPlayerQueueFactory__initFields(this);
@@ -54,7 +55,7 @@ fun SecondaryPlayerQueueFactory__new_0() i64 {
     SecondaryPlayerQueueFactory__clinit();
     var this: i64 = jnew(jcid_SecondaryPlayerQueueFactory, jsize_SecondaryPlayerQueueFactory);
     SecondaryPlayerQueueFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun SecondaryPlayerQueueFactory__new_0() i64 {
 }
 fun SecondaryPlayerQueueFactory__s_getInstance_0() i64 {
     SecondaryPlayerQueueFactory__clinit();
-    ret SecondaryPlayerQueueFactory__sget_SINGLETON();
+        ret SecondaryPlayerQueueFactory__sget_SINGLETON();
     ret 0;
     ret 0;
 }

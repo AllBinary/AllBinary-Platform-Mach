@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.tracking
+
 # jclass GenericTrackingLayerCircularStaticPool extends AllBinaryLayerCircularPool
 var GenericTrackingLayerCircularStaticPool__sinit: i64 = 0;
 var GenericTrackingLayerCircularStaticPool__sv_SINGLETON: i64 = 0;
@@ -29,7 +30,7 @@ fun GenericTrackingLayerCircularStaticPool__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun GenericTrackingLayerCircularStaticPool__clinit() i64 {
-    if ((GenericTrackingLayerCircularStaticPool__sinit != 0)) {
+    if (GenericTrackingLayerCircularStaticPool__sinit != 0) {
         ret 0;
     }
     GenericTrackingLayerCircularStaticPool__sinit = 1;
@@ -44,7 +45,7 @@ fun GenericTrackingLayerCircularStaticPool__initFields(this: i64) i64 {
 }
 fun GenericTrackingLayerCircularStaticPool__init_0(this: i64) i64 {
     AllBinaryLayerCircularPool__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     GenericTrackingLayerCircularStaticPool__initFields(this);
@@ -55,7 +56,7 @@ fun GenericTrackingLayerCircularStaticPool__new_0() i64 {
     GenericTrackingLayerCircularStaticPool__clinit();
     var this: i64 = jnew(jcid_GenericTrackingLayerCircularStaticPool, jsize_GenericTrackingLayerCircularStaticPool);
     GenericTrackingLayerCircularStaticPool__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -63,7 +64,7 @@ fun GenericTrackingLayerCircularStaticPool__new_0() i64 {
 }
 fun GenericTrackingLayerCircularStaticPool__s_getInstance_0() i64 {
     GenericTrackingLayerCircularStaticPool__clinit();
-    ret GenericTrackingLayerCircularStaticPool__sget_SINGLETON();
+        ret GenericTrackingLayerCircularStaticPool__sget_SINGLETON();
     ret 0;
     ret 0;
 }

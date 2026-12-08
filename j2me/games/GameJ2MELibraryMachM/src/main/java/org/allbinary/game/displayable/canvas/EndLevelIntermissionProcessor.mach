@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.displayable.canvas
+
 # jclass EndLevelIntermissionProcessor extends Processor
 # jfield EndLevelIntermissionProcessor gameCanvas
 var EndLevelIntermissionProcessor__sinit: i64 = 0;
 fun EndLevelIntermissionProcessor__clinit() i64 {
-    if ((EndLevelIntermissionProcessor__sinit != 0)) {
+    if (EndLevelIntermissionProcessor__sinit != 0) {
         ret 0;
     }
     EndLevelIntermissionProcessor__sinit = 1;
@@ -33,11 +34,11 @@ fun EndLevelIntermissionProcessor__initFields(this: i64) i64 {
 fun EndLevelIntermissionProcessor__init_1(this: i64, p_gameCanvas: i64) i64 {
     var l_gameCanvas: i64 = p_gameCanvas;
     Processor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     EndLevelIntermissionProcessor__initFields(this);
-    EndLevelIntermissionProcessor__uset_gameCanvas(this, l_gameCanvas);
+        EndLevelIntermissionProcessor__uset_gameCanvas(this, l_gameCanvas);
     ret 0;
     ret 0;
 }
@@ -45,16 +46,16 @@ fun EndLevelIntermissionProcessor__new_1(p_gameCanvas: i64) i64 {
     EndLevelIntermissionProcessor__clinit();
     var this: i64 = jnew(jcid_EndLevelIntermissionProcessor, jsize_EndLevelIntermissionProcessor);
     EndLevelIntermissionProcessor__init_1(this, p_gameCanvas);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun EndLevelIntermissionProcessor__m_process_0(this: i64) i64 {
-    jm_processEndLevelIntermissionGameState_0(EndLevelIntermissionProcessor__uget_gameCanvas(this));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_processEndLevelIntermissionGameState_0(EndLevelIntermissionProcessor__uget_gameCanvas(this));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

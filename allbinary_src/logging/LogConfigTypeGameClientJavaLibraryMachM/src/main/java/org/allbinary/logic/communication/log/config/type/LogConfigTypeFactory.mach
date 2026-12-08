@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.communication.log.config.type
+
 # jclass LogConfigTypeFactory extends Object
 # jfield LogConfigTypeFactory NO_DESCRIPTION OS FACTORYERROR
 var LogConfigTypeFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun LogConfigTypeFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun LogConfigTypeFactory__clinit() i64 {
-    if ((LogConfigTypeFactory__sinit != 0)) {
+    if (LogConfigTypeFactory__sinit != 0) {
         ret 0;
     }
     LogConfigTypeFactory__sinit = 1;
@@ -41,15 +42,15 @@ fun LogConfigTypeFactory__clinit() i64 {
 }
 fun LogConfigTypeFactory__initFields(this: i64) i64 {
     LogConfigTypeFactory__uset_NO_DESCRIPTION(this, jr_literal(?jls_43d5f0f4eddd, "No Description\0", 14));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     LogConfigTypeFactory__uset_OS(this, LogConfigType__new_2(jr_literal(?jls_ecd878a3210f, "Operating System\0", 16), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     LogConfigTypeFactory__uset_FACTORYERROR(this, LogConfigType__new_2(jr_literal(?jls_649272b8c484, "Factory Error\0", 13), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -57,23 +58,23 @@ fun LogConfigTypeFactory__initFields(this: i64) i64 {
 }
 fun LogConfigTypeFactory__s_getInstance_0() i64 {
     LogConfigTypeFactory__clinit();
-    ret LogConfigTypeFactory__sget_instance();
+        ret LogConfigTypeFactory__sget_instance();
     ret 0;
     ret 0;
 }
 fun LogConfigTypeFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     LogConfigTypeFactory__initFields(this);
-    jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this));
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_FACTORYERROR(this));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_FACTORYERROR(this));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
@@ -82,7 +83,7 @@ fun LogConfigTypeFactory__new_0() i64 {
     LogConfigTypeFactory__clinit();
     var this: i64 = jnew(jcid_LogConfigTypeFactory, jsize_LogConfigTypeFactory);
     LogConfigTypeFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

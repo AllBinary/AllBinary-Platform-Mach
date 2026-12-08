@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.canvas
+
 # jclass GameStatisticsFactory extends BaseGameStatistics
 # jfield GameStatisticsFactory stringBuffer
 var GameStatisticsFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun GameStatisticsFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun GameStatisticsFactory__clinit() i64 {
-    if ((GameStatisticsFactory__sinit != 0)) {
+    if (GameStatisticsFactory__sinit != 0) {
         ret 0;
     }
     GameStatisticsFactory__sinit = 1;
@@ -41,7 +42,7 @@ fun GameStatisticsFactory__clinit() i64 {
 }
 fun GameStatisticsFactory__initFields(this: i64) i64 {
     GameStatisticsFactory__uset_stringBuffer(this, StringMaker__new_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun GameStatisticsFactory__initFields(this: i64) i64 {
 }
 fun GameStatisticsFactory__init_0(this: i64) i64 {
     BaseGameStatistics__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret GameStatisticsFactory__initFields(this);
@@ -59,7 +60,7 @@ fun GameStatisticsFactory__new_0() i64 {
     GameStatisticsFactory__clinit();
     var this: i64 = jnew(jcid_GameStatisticsFactory, jsize_GameStatisticsFactory);
     GameStatisticsFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -67,31 +68,31 @@ fun GameStatisticsFactory__new_0() i64 {
 }
 fun GameStatisticsFactory__s_getInstance_0() i64 {
     GameStatisticsFactory__clinit();
-    ret GameStatisticsFactory__sget_instance();
+        ret GameStatisticsFactory__sget_instance();
     ret 0;
     ret 0;
 }
 fun GameStatisticsFactory__m_add_1__pS(this: i64, p_string: i64) i64 {
     var l_string: i64 = p_string;
-    if (jt(jb((jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)) > 12000)))) {
-        jm_delete_2__hII(GameStatisticsFactory__uget_stringBuffer(this), 0, jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)));
-        if ((jexc != 0)) {
-            ret 0;
-        }
-        jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), jr_literal(?jls_2e4fa4162584, "Old Stats Cleared\0", 17));
-        if ((jexc != 0)) {
-            ret 0;
-        }
+        if (jt(jb(jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)) > 12000))) {
+            jm_delete_2__hII(GameStatisticsFactory__uget_stringBuffer(this), 0, jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)));
+            if (jexc != 0) {
+    ret 0;
     }
-    jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), l_string);
-    if ((jexc != 0)) {
-        ret 0;
+            jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), jr_literal(?jls_2e4fa4162584, "Old Stats Cleared\0", 17));
+            if (jexc != 0) {
+    ret 0;
+    }
+        }
+        jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), l_string);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun GameStatisticsFactory__m_toString_0(this: i64) i64 {
-    ret jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BaseGameStatistics__m_toString_0(this)), jm_toString_0(GameStatisticsFactory__uget_stringBuffer(this))));
+        ret jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BaseGameStatistics__m_toString_0(this)), jm_toString_0(GameStatisticsFactory__uget_stringBuffer(this))));
     ret 0;
     ret 0;
 }

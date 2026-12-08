@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.displayable.canvas
+
 # jclass BaseMenuBehavior extends Object
 var BaseMenuBehavior__sinit: i64 = 0;
 var BaseMenuBehavior__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun BaseMenuBehavior__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun BaseMenuBehavior__clinit() i64 {
-    if ((BaseMenuBehavior__sinit != 0)) {
+    if (BaseMenuBehavior__sinit != 0) {
         ret 0;
     }
     BaseMenuBehavior__sinit = 1;
@@ -44,7 +45,7 @@ fun BaseMenuBehavior__initFields(this: i64) i64 {
 }
 fun BaseMenuBehavior__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret BaseMenuBehavior__initFields(this);
@@ -54,7 +55,7 @@ fun BaseMenuBehavior__new_0() i64 {
     BaseMenuBehavior__clinit();
     var this: i64 = jnew(jcid_BaseMenuBehavior, jsize_BaseMenuBehavior);
     BaseMenuBehavior__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun BaseMenuBehavior__new_0() i64 {
 }
 fun BaseMenuBehavior__s_getInstance_0() i64 {
     BaseMenuBehavior__clinit();
-    ret BaseMenuBehavior__sget_instance();
+        ret BaseMenuBehavior__sget_instance();
     ret 0;
     ret 0;
 }
@@ -74,9 +75,9 @@ fun BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO(this: i64, p_allBinaryGameCa
 }
 fun BaseMenuBehavior__m_initSpecialPaint_1__pO(this: i64, p_allBinaryGameCanvas: i64) i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
-    jm_setNonBotPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0());
-    if ((jexc != 0)) {
-        ret 0;
+        jm_setNonBotPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0());
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
