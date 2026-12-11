@@ -81,18 +81,18 @@ fun HashtableUtil__m_putAll_2__pOO(this: i64, p_fromHashtable: i64, p_hashtable:
     }
         var l_keyCanBeNull: i64 = 0;
         var l_valueCanBeNull: i64 = 0;
-        for (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
-            l_keyCanBeNull = jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration);
+        for (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
+            l_keyCanBeNull = jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration);
             if (jexc != 0) {
     brk;
     }
-            l_valueCanBeNull = jm_get_1__hO(l_hashtable, l_keyCanBeNull);
+            l_valueCanBeNull = jm_get_1__hO__xAny(l_hashtable, l_keyCanBeNull);
             if (jexc != 0) {
     brk;
     }
             if (jt(jb(l_valueCanBeNull == 0))) {
             } or {
-                jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
+                jm_put_2__hOO__xAny_Any(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
                 if (jexc != 0) {
     brk;
     }
@@ -115,8 +115,8 @@ fun HashtableUtil__m_getKeysAsArray_1__pO(this: i64, p_hashtable: i64) i64 {
         if (jexc != 0) {
     ret 0;
     }
-        for (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
-            jr_aset(l_objectArray, jr_postinc(?l_index), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+        for (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
+            jr_aset(l_objectArray, jr_postinc(?l_index), jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
             if (jexc != 0) {
     brk;
     }
@@ -138,8 +138,8 @@ fun HashtableUtil__m_getKeysAsList_1__pO(this: i64, p_hashtable: i64) i64 {
         if (jexc != 0) {
     ret 0;
     }
-        for (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
-            jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+        for (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
+            jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
             if (jexc != 0) {
     brk;
     }

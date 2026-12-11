@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.image.opengles
+
 # jclass OpenGLESGL10ImageFactory extends OpenGLImageFactory
 var OpenGLESGL10ImageFactory__sinit: i64 = 0;
 fun OpenGLESGL10ImageFactory__clinit() i64 {
-    if ((OpenGLESGL10ImageFactory__sinit != 0)) {
+    if (OpenGLESGL10ImageFactory__sinit != 0) {
         ret 0;
     }
     OpenGLESGL10ImageFactory__sinit = 1;
@@ -31,7 +32,7 @@ fun OpenGLESGL10ImageFactory__initFields(this: i64) i64 {
 }
 fun OpenGLESGL10ImageFactory__init_0(this: i64) i64 {
     OpenGLImageFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret OpenGLESGL10ImageFactory__initFields(this);
@@ -41,7 +42,7 @@ fun OpenGLESGL10ImageFactory__new_0() i64 {
     OpenGLESGL10ImageFactory__clinit();
     var this: i64 = jnew(jcid_OpenGLESGL10ImageFactory, jsize_OpenGLESGL10ImageFactory);
     OpenGLESGL10ImageFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -51,7 +52,7 @@ fun OpenGLESGL10ImageFactory__m_getInstance_3__pOOO(this: i64, p_image: i64, p_b
     var l_image: i64 = p_image;
     var l_bitmapFactory: i64 = p_bitmapFactory;
     var l_textureFactory: i64 = p_textureFactory;
-    ret OpenGLESGL10Image__new_3(l_image, l_bitmapFactory, l_textureFactory);
+        ret OpenGLESGL10Image__new_3(l_image, l_bitmapFactory, l_textureFactory);
     ret 0;
     ret 0;
 }

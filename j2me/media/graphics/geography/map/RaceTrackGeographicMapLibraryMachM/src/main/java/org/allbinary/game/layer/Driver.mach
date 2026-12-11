@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer
+
 # jclass Driver extends Object
 # jfield Driver turnSpeed trackPathSelectionSkill aggression
 var Driver__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun Driver__sset_NULL_DRIVER(v: i64) i64 {
     ret 0;
 }
 fun Driver__clinit() i64 {
-    if ((Driver__sinit != 0)) {
+    if (Driver__sinit != 0) {
         ret 0;
     }
     Driver__sinit = 1;
@@ -41,11 +42,11 @@ fun Driver__clinit() i64 {
 }
 fun Driver__initFields(this: i64) i64 {
     Driver__uset_turnSpeed(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     Driver__uset_trackPathSelectionSkill(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0));
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -56,19 +57,19 @@ fun Driver__init_3(this: i64, p_turnSpeed: i64, p_trackPathSelectionSkill: i64, 
     var l_trackPathSelectionSkill: i64 = p_trackPathSelectionSkill;
     var l_aggression: i64 = p_aggression;
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     Driver__initFields(this);
-    jm_setTurnSpeed_1__hO(this, l_turnSpeed);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_setTurnSpeed_1__hO__xInteger(this, l_turnSpeed);
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_setTrackPathSelectionSkill_1__hO(this, l_trackPathSelectionSkill);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_setTrackPathSelectionSkill_1__hO__xInteger(this, l_trackPathSelectionSkill);
+        if (jexc != 0) {
+    ret 0;
     }
-    Driver__uset_aggression(this, l_aggression);
+        Driver__uset_aggression(this, l_aggression);
     ret 0;
     ret 0;
 }
@@ -76,42 +77,42 @@ fun Driver__new_3(p_turnSpeed: i64, p_trackPathSelectionSkill: i64, p_aggression
     Driver__clinit();
     var this: i64 = jnew(jcid_Driver, jsize_Driver);
     Driver__init_3(this, p_turnSpeed, p_trackPathSelectionSkill, p_aggression);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun Driver__m_getTurnSpeed_0(this: i64) i64 {
-    ret Driver__uget_turnSpeed(this);
+        ret Driver__uget_turnSpeed(this);
     ret 0;
     ret 0;
 }
 fun Driver__m_setTurnSpeed_1__pO(this: i64, p_turnSpeed: i64) i64 {
     var l_turnSpeed: i64 = p_turnSpeed;
-    Driver__uset_turnSpeed(this, l_turnSpeed);
+        Driver__uset_turnSpeed(this, l_turnSpeed);
     ret 0;
     ret 0;
 }
 fun Driver__m_getTrackPathSelectionSkill_0(this: i64) i64 {
-    ret Driver__uget_trackPathSelectionSkill(this);
+        ret Driver__uget_trackPathSelectionSkill(this);
     ret 0;
     ret 0;
 }
 fun Driver__m_setTrackPathSelectionSkill_1__pO(this: i64, p_trackPathSelectionSkill: i64) i64 {
     var l_trackPathSelectionSkill: i64 = p_trackPathSelectionSkill;
-    Driver__uset_trackPathSelectionSkill(this, l_trackPathSelectionSkill);
+        Driver__uset_trackPathSelectionSkill(this, l_trackPathSelectionSkill);
     ret 0;
     ret 0;
 }
 fun Driver__m_getAggression_0(this: i64) i64 {
-    ret Driver__uget_aggression(this);
+        ret Driver__uget_aggression(this);
     ret 0;
     ret 0;
 }
 fun Driver__m_setAggression_1__pO(this: i64, p_aggression: i64) i64 {
     var l_aggression: i64 = p_aggression;
-    Driver__uset_aggression(this, l_aggression);
+        Driver__uset_aggression(this, l_aggression);
     ret 0;
     ret 0;
 }

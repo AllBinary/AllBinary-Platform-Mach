@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.font
+
 # jclass FontDebugFactory extends Object
 var FontDebugFactory__sinit: i64 = 0;
 var FontDebugFactory__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun FontDebugFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun FontDebugFactory__clinit() i64 {
-    if ((FontDebugFactory__sinit != 0)) {
+    if (FontDebugFactory__sinit != 0) {
         ret 0;
     }
     FontDebugFactory__sinit = 1;
@@ -44,7 +45,7 @@ fun FontDebugFactory__initFields(this: i64) i64 {
 }
 fun FontDebugFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret FontDebugFactory__initFields(this);
@@ -54,7 +55,7 @@ fun FontDebugFactory__new_0() i64 {
     FontDebugFactory__clinit();
     var this: i64 = jnew(jcid_FontDebugFactory, jsize_FontDebugFactory);
     FontDebugFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,16 +63,16 @@ fun FontDebugFactory__new_0() i64 {
 }
 fun FontDebugFactory__s_getInstance_0() i64 {
     FontDebugFactory__clinit();
-    ret FontDebugFactory__sget_instance();
+        ret FontDebugFactory__sget_instance();
     ret 0;
     ret 0;
 }
 fun FontDebugFactory__m_setFont_2__pOO(this: i64, p_font: i64, p_graphics: i64) i64 {
     var l_font: i64 = p_font;
     var l_graphics: i64 = p_graphics;
-    jm_setFont_1__hO(l_graphics, l_font);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_setFont_1__hO__xFont(l_graphics, l_font);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

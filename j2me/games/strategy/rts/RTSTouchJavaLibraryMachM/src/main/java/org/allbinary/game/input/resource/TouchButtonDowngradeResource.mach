@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input.resource
+
 # jclass TouchButtonDowngradeResource extends TouchButtonResource
 var TouchButtonDowngradeResource__sinit: i64 = 0;
 var TouchButtonDowngradeResource__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun TouchButtonDowngradeResource__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun TouchButtonDowngradeResource__clinit() i64 {
-    if ((TouchButtonDowngradeResource__sinit != 0)) {
+    if (TouchButtonDowngradeResource__sinit != 0) {
         ret 0;
     }
     TouchButtonDowngradeResource__sinit = 1;
@@ -44,16 +45,16 @@ fun TouchButtonDowngradeResource__initFields(this: i64) i64 {
 }
 fun TouchButtonDowngradeResource__s_getInstance_0() i64 {
     TouchButtonDowngradeResource__clinit();
-    ret TouchButtonDowngradeResource__sget_instance();
+        ret TouchButtonDowngradeResource__sget_instance();
     ret 0;
     ret 0;
 }
 fun TouchButtonDowngradeResource__init_0(this: i64) i64 {
-    TouchButtonResource__init_2(this, jr_literal(?jls_15cf1333e212, "/touch_button_downgrade_64_by_64.png\0", 36), jr_literal(?jls_191f9d72036b, "/touch_button_downgrade_hint_64_by_64.png\0", 41));
-    if ((jexc != 0)) {
-        ret 0;
+        TouchButtonResource__init_2(this, jr_literal(?jls_15cf1333e212, "/touch_button_downgrade_64_by_64.png\0", 36), jr_literal(?jls_191f9d72036b, "/touch_button_downgrade_hint_64_by_64.png\0", 41));
+        if (jexc != 0) {
+    ret 0;
     }
-    TouchButtonDowngradeResource__initFields(this);
+        TouchButtonDowngradeResource__initFields(this);
     ret 0;
     ret 0;
 }
@@ -61,7 +62,7 @@ fun TouchButtonDowngradeResource__new_0() i64 {
     TouchButtonDowngradeResource__clinit();
     var this: i64 = jnew(jcid_TouchButtonDowngradeResource, jsize_TouchButtonDowngradeResource);
     TouchButtonDowngradeResource__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.image.opengles
+
 # jclass OpenGLImageCacheFactory extends Object
 var OpenGLImageCacheFactory__sinit: i64 = 0;
 var OpenGLImageCacheFactory__sv_IMAGE_CACHE: i64 = 0;
@@ -29,7 +30,7 @@ fun OpenGLImageCacheFactory__sset_IMAGE_CACHE(v: i64) i64 {
     ret 0;
 }
 fun OpenGLImageCacheFactory__clinit() i64 {
-    if ((OpenGLImageCacheFactory__sinit != 0)) {
+    if (OpenGLImageCacheFactory__sinit != 0) {
         ret 0;
     }
     OpenGLImageCacheFactory__sinit = 1;
@@ -44,7 +45,7 @@ fun OpenGLImageCacheFactory__initFields(this: i64) i64 {
 }
 fun OpenGLImageCacheFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret OpenGLImageCacheFactory__initFields(this);
@@ -54,7 +55,7 @@ fun OpenGLImageCacheFactory__new_0() i64 {
     OpenGLImageCacheFactory__clinit();
     var this: i64 = jnew(jcid_OpenGLImageCacheFactory, jsize_OpenGLImageCacheFactory);
     OpenGLImageCacheFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun OpenGLImageCacheFactory__new_0() i64 {
 }
 fun OpenGLImageCacheFactory__s_getInstance_0() i64 {
     OpenGLImageCacheFactory__clinit();
-    ret OpenGLImageCacheFactory__sget_IMAGE_CACHE();
+        ret OpenGLImageCacheFactory__sget_IMAGE_CACHE();
     ret 0;
     ret 0;
 }

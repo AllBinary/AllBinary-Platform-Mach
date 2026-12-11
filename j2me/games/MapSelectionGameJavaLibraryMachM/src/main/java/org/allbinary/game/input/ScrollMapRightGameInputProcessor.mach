@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
+
 # jclass ScrollMapRightGameInputProcessor extends ScrollMapGameInputProcessor
 var ScrollMapRightGameInputProcessor__sinit: i64 = 0;
 fun ScrollMapRightGameInputProcessor__clinit() i64 {
-    if ((ScrollMapRightGameInputProcessor__sinit != 0)) {
+    if (ScrollMapRightGameInputProcessor__sinit != 0) {
         ret 0;
     }
     ScrollMapRightGameInputProcessor__sinit = 1;
@@ -31,11 +32,11 @@ fun ScrollMapRightGameInputProcessor__initFields(this: i64) i64 {
 }
 fun ScrollMapRightGameInputProcessor__init_1(this: i64, p_scrollMapPlayerGameInput: i64) i64 {
     var l_scrollMapPlayerGameInput: i64 = p_scrollMapPlayerGameInput;
-    ScrollMapGameInputProcessor__init_1(this, l_scrollMapPlayerGameInput);
-    if ((jexc != 0)) {
-        ret 0;
+        ScrollMapGameInputProcessor__init_1(this, l_scrollMapPlayerGameInput);
+        if (jexc != 0) {
+    ret 0;
     }
-    ScrollMapRightGameInputProcessor__initFields(this);
+        ScrollMapRightGameInputProcessor__initFields(this);
     ret 0;
     ret 0;
 }
@@ -43,7 +44,7 @@ fun ScrollMapRightGameInputProcessor__new_1(p_scrollMapPlayerGameInput: i64) i64
     ScrollMapRightGameInputProcessor__clinit();
     var this: i64 = jnew(jcid_ScrollMapRightGameInputProcessor, jsize_ScrollMapRightGameInputProcessor);
     ScrollMapRightGameInputProcessor__init_1(this, p_scrollMapPlayerGameInput);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -52,9 +53,9 @@ fun ScrollMapRightGameInputProcessor__new_1(p_scrollMapPlayerGameInput: i64) i64
 fun ScrollMapRightGameInputProcessor__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
-    jm_right_0(ScrollMapRightGameInputProcessor__uget_scrollMapPlayerGameInput(this));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_right_0(ScrollMapRightGameInputProcessor__uget_scrollMapPlayerGameInput(this));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

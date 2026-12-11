@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
+
 # jclass SelectedRTSLayersPlayerGameInputProcessor extends GameInputProcessor
 # jfield SelectedRTSLayersPlayerGameInputProcessor selectedRTSLayersPlayerGameInput
 var SelectedRTSLayersPlayerGameInputProcessor__sinit: i64 = 0;
 fun SelectedRTSLayersPlayerGameInputProcessor__clinit() i64 {
-    if ((SelectedRTSLayersPlayerGameInputProcessor__sinit != 0)) {
+    if (SelectedRTSLayersPlayerGameInputProcessor__sinit != 0) {
         ret 0;
     }
     SelectedRTSLayersPlayerGameInputProcessor__sinit = 1;
@@ -33,11 +34,11 @@ fun SelectedRTSLayersPlayerGameInputProcessor__initFields(this: i64) i64 {
 fun SelectedRTSLayersPlayerGameInputProcessor__init_1(this: i64, p_selectedRTSLayersPlayerGameInput: i64) i64 {
     var l_selectedRTSLayersPlayerGameInput: i64 = p_selectedRTSLayersPlayerGameInput;
     GameInputProcessor__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     SelectedRTSLayersPlayerGameInputProcessor__initFields(this);
-    SelectedRTSLayersPlayerGameInputProcessor__uset_selectedRTSLayersPlayerGameInput(this, l_selectedRTSLayersPlayerGameInput);
+        SelectedRTSLayersPlayerGameInputProcessor__uset_selectedRTSLayersPlayerGameInput(this, l_selectedRTSLayersPlayerGameInput);
     ret 0;
     ret 0;
 }
@@ -45,7 +46,7 @@ fun SelectedRTSLayersPlayerGameInputProcessor__new_1(p_selectedRTSLayersPlayerGa
     SelectedRTSLayersPlayerGameInputProcessor__clinit();
     var this: i64 = jnew(jcid_SelectedRTSLayersPlayerGameInputProcessor, jsize_SelectedRTSLayersPlayerGameInputProcessor);
     SelectedRTSLayersPlayerGameInputProcessor__init_1(this, p_selectedRTSLayersPlayerGameInput);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

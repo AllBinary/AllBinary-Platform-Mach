@@ -142,7 +142,7 @@ fun VectorExplosionGenerator__m_getInstance_3__pAIO(this: i64, p_points: i64, p_
         if (jexc != 0) {
     ret 0;
     }
-        var l_newPoints: i64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList));
+        var l_newPoints: i64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList));
         if (jexc != 0) {
     ret 0;
     }
@@ -176,7 +176,7 @@ fun VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this: i64, p_poin
                 if (jexc != 0) {
     brk;
     }
-                jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList);
+                jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList);
                 if (jexc != 0) {
     brk;
     }
@@ -237,12 +237,12 @@ fun VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this: i64, p_tempB
             if (jexc != 0) {
     brk;
     }
-            l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI(l_sectionBasicArrayList, l_howMuch);
+            l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int(l_sectionBasicArrayList, l_howMuch);
             if (jexc != 0) {
     brk;
     }
             if (jt(jb(l_type == VectorExplosionGenerator__uget_ROTATION(this)))) {
-                l_sectionBasicArrayList = jm_getInstanceList_2__hOI(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch);
+                l_sectionBasicArrayList = jm_getInstanceList_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch);
                 if (jexc != 0) {
     brk;
     }

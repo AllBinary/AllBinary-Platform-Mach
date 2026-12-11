@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.opengles.shader
+
 # jclass NullShaderComposite extends ShaderComposite
 var NullShaderComposite__sinit: i64 = 0;
 var NullShaderComposite__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun NullShaderComposite__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun NullShaderComposite__clinit() i64 {
-    if ((NullShaderComposite__sinit != 0)) {
+    if (NullShaderComposite__sinit != 0) {
         ret 0;
     }
     NullShaderComposite__sinit = 1;
@@ -44,7 +45,7 @@ fun NullShaderComposite__initFields(this: i64) i64 {
 }
 fun NullShaderComposite__s_getInstance_0() i64 {
     NullShaderComposite__clinit();
-    ret NullShaderComposite__sget_instance();
+        ret NullShaderComposite__sget_instance();
     ret 0;
     ret 0;
 }
@@ -57,14 +58,14 @@ fun NullShaderComposite__init_8(this: i64, p_requiresOpenGLVersion: i64, p_shade
     var l_colorOpenGLProcessor: i64 = p_colorOpenGLProcessor;
     var l_vertexOpenGLProcessor: i64 = p_vertexOpenGLProcessor;
     var l_disableProgramShaderOpenGLProcessor: i64 = p_disableProgramShaderOpenGLProcessor;
-    ShaderComposite__init_8(this, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, l_disableProgramShaderOpenGLProcessor);
-    if ((jexc != 0)) {
-        ret 0;
+        ShaderComposite__init_8(this, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, l_disableProgramShaderOpenGLProcessor);
+        if (jexc != 0) {
+    ret 0;
     }
-    NullShaderComposite__initFields(this);
-    NullShaderComposite__uset_useProgramShaderOpenGLProcessor(this, NullOpenGLProcessorFactory__s_getInstance_0());
-    if ((jexc != 0)) {
-        ret 0;
+        NullShaderComposite__initFields(this);
+        NullShaderComposite__uset_useProgramShaderOpenGLProcessor(this, NullOpenGLProcessorFactory__s_getInstance_0());
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
@@ -73,12 +74,13 @@ fun NullShaderComposite__new_8(p_requiresOpenGLVersion: i64, p_shaderArray: i64,
     NullShaderComposite__clinit();
     var this: i64 = jnew(jcid_NullShaderComposite, jsize_NullShaderComposite);
     NullShaderComposite__init_8(this, p_requiresOpenGLVersion, p_shaderArray, p_compositeShaderUpdater, p_shaderInitializer, p_modelViewProjection, p_colorOpenGLProcessor, p_vertexOpenGLProcessor, p_disableProgramShaderOpenGLProcessor);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
+
 # jclass NullShaderComposite_1 extends NullShaderComposite
 # jfield NullShaderComposite_1 jouter
 # jouter NullShaderComposite_1 NullShaderComposite
@@ -94,11 +96,11 @@ fun NullShaderComposite_1__new_9(p_jouter: i64, a1: i64, a2: i64, a3: i64, a4: i
     var this: i64 = jnew(jcid_NullShaderComposite_1, jsize_NullShaderComposite_1);
     NullShaderComposite_1__uset_jouter(this, p_jouter);
     NullShaderComposite__init_8(this, a1, a2, a3, a4, a5, a6, a7, a8);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     NullShaderComposite_1__initFields(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

@@ -64,7 +64,7 @@ fun CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vector: i64,
         if (jexc != 0) {
     ret 0;
     }
-        var l_size: i64 = jm_getSize_1__hO(l_vectorUtil, l_vector);
+        var l_size: i64 = jm_getSize_1__hO__xAny(l_vectorUtil, l_vector);
         if (jexc != 0) {
     ret 0;
     }
@@ -88,21 +88,21 @@ fun CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vector: i64,
         var l_command: i64 = 0;
         {
             var l_index: i64 = 0;
-            var jfirst_N73682: u1 = jtrue;
+            var jfirst_N73813: u1 = jtrue;
             for {
-                if (!jfirst_N73682) {
+                if (!jfirst_N73813) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73682 = jfalse;
+                jfirst_N73813 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
-            l_command = jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index);
+            l_command = jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index);
             if (jexc != 0) {
     brk;
     }
             if (jt(jb(jm_getPriority_0(l_command) < l_priorityLimit))) {
-                var l_aBoolean: i64 = jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command);
+                var l_aBoolean: i64 = jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command);
                 if (jexc != 0) {
     brk;
     }
@@ -111,7 +111,7 @@ fun CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vector: i64,
                     if (jexc != 0) {
     brk;
     }
-                    jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this), l_textItem);
+                    jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(this), l_textItem);
                     if (jexc != 0) {
     brk;
     }
@@ -129,12 +129,12 @@ fun CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vector: i64,
         var l_size2: i64 = jr_alen(l_textItemArray);
         {
             var l_index: i64 = 0;
-            var jfirst_N74217: u1 = jtrue;
+            var jfirst_N74348: u1 = jtrue;
             for {
-                if (!jfirst_N74217) {
+                if (!jfirst_N74348) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74217 = jfalse;
+                jfirst_N74348 = jfalse;
                 if (!jt(jb(l_index < l_size2))) {
                     brk;
                 }

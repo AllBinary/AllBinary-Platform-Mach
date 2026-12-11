@@ -13,6 +13,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.rts.technology.event
+
 # jclass TechEventHandler extends BasicEventHandler
 var TechEventHandler__sinit: i64 = 0;
 var TechEventHandler__sv_eventHandler: i64 = 0;
@@ -28,7 +29,7 @@ fun TechEventHandler__sset_eventHandler(v: i64) i64 {
     ret 0;
 }
 fun TechEventHandler__clinit() i64 {
-    if ((TechEventHandler__sinit != 0)) {
+    if (TechEventHandler__sinit != 0) {
         ret 0;
     }
     TechEventHandler__sinit = 1;
@@ -43,7 +44,7 @@ fun TechEventHandler__initFields(this: i64) i64 {
 }
 fun TechEventHandler__init_0(this: i64) i64 {
     BasicEventHandler__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     TechEventHandler__initFields(this);
@@ -54,7 +55,7 @@ fun TechEventHandler__new_0() i64 {
     TechEventHandler__clinit();
     var this: i64 = jnew(jcid_TechEventHandler, jsize_TechEventHandler);
     TechEventHandler__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,17 +63,17 @@ fun TechEventHandler__new_0() i64 {
 }
 fun TechEventHandler__s_getInstance_0() i64 {
     TechEventHandler__clinit();
-    ret TechEventHandler__sget_eventHandler();
+        ret TechEventHandler__sget_eventHandler();
     ret 0;
     ret 0;
 }
 fun TechEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-    var l_techEventListenerInterface: i64 = (l_eventListenerInterface);
-    jm_onTechEvent_1__hO(l_techEventListenerInterface, l_eventObject);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_techEventListenerInterface: i64 = (l_eventListenerInterface);
+        jm_onTechEvent_1__hO__xAllBinaryEventObject(l_techEventListenerInterface, l_eventObject);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

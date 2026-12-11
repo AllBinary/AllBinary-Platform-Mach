@@ -73,7 +73,7 @@ fun PathFindingThreadPool__new_3(p_poolName: i64, p_numThreads: i64, p_priority:
 }
 fun PathFindingThreadPool__m_runTaskWithPriority_1__pO(this: i64, p_task: i64) i64 {
     var l_task: i64 = p_task;
-        ThreadPool__m_runTaskWithPriority_1__hO(this, l_task);
+        ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task);
         if (jexc != 0) {
     ret 0;
     }
@@ -82,7 +82,7 @@ fun PathFindingThreadPool__m_runTaskWithPriority_1__pO(this: i64, p_task: i64) i
 }
 fun PathFindingThreadPool__m_runTask_1__pO(this: i64, p_task: i64) i64 {
     var l_task: i64 = p_task;
-        ThreadPool__m_runTask_1__hO(this, l_task);
+        ThreadPool__m_runTask_1__hO__xRunnable(this, l_task);
         if (jexc != 0) {
     ret 0;
     }

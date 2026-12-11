@@ -13,6 +13,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer
+
 # jclass AdvancedRTSLayerUtil extends Object
 var AdvancedRTSLayerUtil__sinit: i64 = 0;
 var AdvancedRTSLayerUtil__sv_instance: i64 = 0;
@@ -28,7 +29,7 @@ fun AdvancedRTSLayerUtil__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun AdvancedRTSLayerUtil__clinit() i64 {
-    if ((AdvancedRTSLayerUtil__sinit != 0)) {
+    if (AdvancedRTSLayerUtil__sinit != 0) {
         ret 0;
     }
     AdvancedRTSLayerUtil__sinit = 1;
@@ -43,7 +44,7 @@ fun AdvancedRTSLayerUtil__initFields(this: i64) i64 {
 }
 fun AdvancedRTSLayerUtil__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret AdvancedRTSLayerUtil__initFields(this);
@@ -53,7 +54,7 @@ fun AdvancedRTSLayerUtil__new_0() i64 {
     AdvancedRTSLayerUtil__clinit();
     var this: i64 = jnew(jcid_AdvancedRTSLayerUtil, jsize_AdvancedRTSLayerUtil);
     AdvancedRTSLayerUtil__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -61,21 +62,21 @@ fun AdvancedRTSLayerUtil__new_0() i64 {
 }
 fun AdvancedRTSLayerUtil__s_getInstance_0() i64 {
     AdvancedRTSLayerUtil__clinit();
-    ret AdvancedRTSLayerUtil__sget_instance();
+        ret AdvancedRTSLayerUtil__sget_instance();
     ret 0;
     ret 0;
 }
 fun AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(this: i64, p_baseRaceTrackGeographicMap: i64) i64 {
     var l_baseRaceTrackGeographicMap: i64 = p_baseRaceTrackGeographicMap;
-    var l_hashtable: i64 = jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_hashtable: i64 = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap);
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_put_2__hUU(l_hashtable, WorkWaypoint__sget_ID(), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 50));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_put_2__hUU(l_hashtable, WorkWaypoint__sget_ID(), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 50));
+        if (jexc != 0) {
+    ret 0;
     }
-    ret l_hashtable;
+        ret l_hashtable;
     ret 0;
     ret 0;
 }

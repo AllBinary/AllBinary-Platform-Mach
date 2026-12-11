@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer
+
 # jclass SensorAction extends Object
 # jfield SensorAction name
 var SensorAction__sinit: i64 = 0;
 fun SensorAction__clinit() i64 {
-    if ((SensorAction__sinit != 0)) {
+    if (SensorAction__sinit != 0) {
         ret 0;
     }
     SensorAction__sinit = 1;
@@ -33,11 +34,11 @@ fun SensorAction__initFields(this: i64) i64 {
 fun SensorAction__init_1(this: i64, p_name: i64) i64 {
     var l_name: i64 = p_name;
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     SensorAction__initFields(this);
-    SensorAction__uset_name(this, l_name);
+        SensorAction__uset_name(this, l_name);
     ret 0;
     ret 0;
 }
@@ -45,7 +46,7 @@ fun SensorAction__new_1(p_name: i64) i64 {
     SensorAction__clinit();
     var this: i64 = jnew(jcid_SensorAction, jsize_SensorAction);
     SensorAction__init_1(this, p_name);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

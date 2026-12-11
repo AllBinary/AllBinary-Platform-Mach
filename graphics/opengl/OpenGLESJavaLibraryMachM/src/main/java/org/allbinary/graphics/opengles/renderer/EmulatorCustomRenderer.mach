@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.opengles.renderer
+
 # jclass EmulatorCustomRenderer extends Object
 # jfield EmulatorCustomRenderer logUtil commonStrings renderStrings
 var EmulatorCustomRenderer__sinit: i64 = 0;
 fun EmulatorCustomRenderer__clinit() i64 {
-    if ((EmulatorCustomRenderer__sinit != 0)) {
+    if (EmulatorCustomRenderer__sinit != 0) {
         ret 0;
     }
     EmulatorCustomRenderer__sinit = 1;
@@ -28,15 +29,15 @@ fun EmulatorCustomRenderer__clinit() i64 {
 }
 fun EmulatorCustomRenderer__initFields(this: i64) i64 {
     EmulatorCustomRenderer__uset_logUtil(this, LogUtil__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     EmulatorCustomRenderer__uset_commonStrings(this, CommonStrings__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     EmulatorCustomRenderer__uset_renderStrings(this, RendererStrings__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -44,7 +45,7 @@ fun EmulatorCustomRenderer__initFields(this: i64) i64 {
 }
 fun EmulatorCustomRenderer__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret EmulatorCustomRenderer__initFields(this);
@@ -54,7 +55,7 @@ fun EmulatorCustomRenderer__new_0() i64 {
     EmulatorCustomRenderer__clinit();
     var this: i64 = jnew(jcid_EmulatorCustomRenderer, jsize_EmulatorCustomRenderer);
     EmulatorCustomRenderer__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -63,44 +64,44 @@ fun EmulatorCustomRenderer__new_0() i64 {
 fun EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO(this: i64, p_gl: i64, p_eglConfig: i64) i64 {
     var l_gl: i64 = p_gl;
     var l_eglConfig: i64 = p_eglConfig;
-    jm_putF_3__hSOS(EmulatorCustomRenderer__uget_logUtil(this), jgetf_START(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_putF_3__hSOS(EmulatorCustomRenderer__uget_logUtil(this), jgetf_START(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)));
+        if (jexc != 0) {
+    ret 0;
     }
-    var l_initEmulatorFactory: i64 = InitEmulatorFactory__s_getInstance_0();
-    if ((jexc != 0)) {
-        ret 0;
+        var l_initEmulatorFactory: i64 = InitEmulatorFactory__s_getInstance_0();
+        if (jexc != 0) {
+    ret 0;
     }
-    if (jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory)))) {
-        for {
-            var l_WAIT_FOR_EMULATOR: i64 = jr_literal(?jls_bdfa363c986a, "Waiting on Emulator Initialization\0", 34);
-            for (jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory)))) {
-                PreLogUtil__s_put_3__hSOS(l_WAIT_FOR_EMULATOR, this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)));
-                if ((jexc != 0)) {
-                    brk;
+        if (jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory)))) {
+            for {
+                var l_WAIT_FOR_EMULATOR: i64 = jr_literal(?jls_bdfa363c986a, "Waiting on Emulator Initialization\0", 34);
+                for (jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory)))) {
+                    PreLogUtil__s_put_3__hSOS(l_WAIT_FOR_EMULATOR, this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)));
+                    if (jexc != 0) {
+    brk;
+    }
+                    Thread__s_sleep_1__hI(180);
+                    if (jexc != 0) {
+    brk;
+    }
                 }
-                Thread__s_sleep_1__hI(180);
-                if ((jexc != 0)) {
-                    brk;
-                }
-            }
-            if ((jexc != 0)) {
+                if (jexc != 0) {
+    brk;
+    }
                 brk;
             }
-            brk;
-        }
-        if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
-            var l_e: i64 = jexc;
-            jexc = 0;
-            jm_put_4__hSOSU(EmulatorCustomRenderer__uget_logUtil(this), jgetf_EXCEPTION(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)), l_e);
-            if ((jexc != 0)) {
-                ret 0;
-            }
-        }
-        if ((jexc != 0)) {
-            ret 0;
-        }
+            if (jexc != 0 && (jr_catch(jcid_Exception))) {
+                var l_e: i64 = jexc;
+                jexc = 0;
+                jm_put_4__hSOSU(EmulatorCustomRenderer__uget_logUtil(this), jgetf_EXCEPTION(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)), l_e);
+                if (jexc != 0) {
+    ret 0;
     }
+            }
+            if (jexc != 0) {
+    ret 0;
+    }
+        }
     ret 0;
     ret 0;
 }

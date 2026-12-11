@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer.capital
+
 # jclass Capital extends Object
 # jfield Capital value
 var Capital__sinit: i64 = 0;
 fun Capital__clinit() i64 {
-    if ((Capital__sinit != 0)) {
+    if (Capital__sinit != 0) {
         ret 0;
     }
     Capital__sinit = 1;
@@ -32,7 +33,7 @@ fun Capital__initFields(this: i64) i64 {
 }
 fun Capital__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     Capital__initFields(this);
@@ -43,26 +44,26 @@ fun Capital__new_0() i64 {
     Capital__clinit();
     var this: i64 = jnew(jcid_Capital, jsize_Capital);
     Capital__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun Capital__m_getTotalMoney_0(this: i64) i64 {
-    ret Capital__uget_value(this);
+        ret Capital__uget_value(this);
     ret 0;
     ret 0;
 }
 fun Capital__m_removeMoney_1__pI(this: i64, p_points: i64) i64 {
     var l_points: i64 = p_points;
-    Capital__uset_value(this, ji((Capital__uget_value(this) - l_points)));
+        Capital__uset_value(this, ji(Capital__uget_value(this) - l_points));
     ret 0;
     ret 0;
 }
 fun Capital__m_addMoney_1__pI(this: i64, p_points: i64) i64 {
     var l_points: i64 = p_points;
-    Capital__uset_value(this, ji((Capital__uget_value(this) + l_points)));
+        Capital__uset_value(this, ji(Capital__uget_value(this) + l_points));
     ret 0;
     ret 0;
 }

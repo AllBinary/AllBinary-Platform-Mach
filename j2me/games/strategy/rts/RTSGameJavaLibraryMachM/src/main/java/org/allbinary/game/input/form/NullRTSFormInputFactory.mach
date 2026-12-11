@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input.form
+
 # jclass NullRTSFormInputFactory extends Object
 var NullRTSFormInputFactory__sinit: i64 = 0;
 var NullRTSFormInputFactory__sv_SINGLETON: i64 = 0;
@@ -29,7 +30,7 @@ fun NullRTSFormInputFactory__sset_SINGLETON(v: i64) i64 {
     ret 0;
 }
 fun NullRTSFormInputFactory__clinit() i64 {
-    if ((NullRTSFormInputFactory__sinit != 0)) {
+    if (NullRTSFormInputFactory__sinit != 0) {
         ret 0;
     }
     NullRTSFormInputFactory__sinit = 1;
@@ -44,7 +45,7 @@ fun NullRTSFormInputFactory__initFields(this: i64) i64 {
 }
 fun NullRTSFormInputFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret NullRTSFormInputFactory__initFields(this);
@@ -54,7 +55,7 @@ fun NullRTSFormInputFactory__new_0() i64 {
     NullRTSFormInputFactory__clinit();
     var this: i64 = jnew(jcid_NullRTSFormInputFactory, jsize_NullRTSFormInputFactory);
     NullRTSFormInputFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun NullRTSFormInputFactory__new_0() i64 {
 }
 fun NullRTSFormInputFactory__s_getInstance_0() i64 {
     NullRTSFormInputFactory__clinit();
-    ret NullRTSFormInputFactory__sget_SINGLETON();
+        ret NullRTSFormInputFactory__sget_SINGLETON();
     ret 0;
     ret 0;
 }

@@ -553,7 +553,7 @@ fun BasicArrayList__m_isEmpty_0(this: i64) i64 {
 }
 fun BasicArrayList__m_contains_1__pO(this: i64, p_anyType: i64) i64 {
     var l_anyType: i64 = p_anyType;
-        ret jb(jm_indexOf_1__hO(this, l_anyType) >= 0);
+        ret jb(jm_indexOf_1__hO__xAny(this, l_anyType) >= 0);
     ret 0;
     ret 0;
 }
@@ -606,7 +606,7 @@ fun BasicArrayList__m_clone_0(this: i64) i64 {
             if (jexc != 0) {
     brk;
     }
-            jm_add_1__hO(l_list, l_anyType);
+            jm_add_1__hO__xAny(l_list, l_anyType);
             if (jexc != 0) {
     brk;
     }

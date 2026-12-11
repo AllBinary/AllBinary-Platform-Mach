@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.displayable.screen
+
 # jclass FullScreenPaintableFactory extends Object
 # jfield FullScreenPaintableFactory paintable
 var FullScreenPaintableFactory__sinit: i64 = 0;
@@ -30,7 +31,7 @@ fun FullScreenPaintableFactory__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun FullScreenPaintableFactory__clinit() i64 {
-    if ((FullScreenPaintableFactory__sinit != 0)) {
+    if (FullScreenPaintableFactory__sinit != 0) {
         ret 0;
     }
     FullScreenPaintableFactory__sinit = 1;
@@ -41,7 +42,7 @@ fun FullScreenPaintableFactory__clinit() i64 {
 }
 fun FullScreenPaintableFactory__initFields(this: i64) i64 {
     FullScreenPaintableFactory__uset_paintable(this, FullScreenPaintable__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -49,7 +50,7 @@ fun FullScreenPaintableFactory__initFields(this: i64) i64 {
 }
 fun FullScreenPaintableFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret FullScreenPaintableFactory__initFields(this);
@@ -59,7 +60,7 @@ fun FullScreenPaintableFactory__new_0() i64 {
     FullScreenPaintableFactory__clinit();
     var this: i64 = jnew(jcid_FullScreenPaintableFactory, jsize_FullScreenPaintableFactory);
     FullScreenPaintableFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -67,7 +68,7 @@ fun FullScreenPaintableFactory__new_0() i64 {
 }
 fun FullScreenPaintableFactory__s_getInstance_0() i64 {
     FullScreenPaintableFactory__clinit();
-    ret FullScreenPaintableFactory__sget_instance();
+        ret FullScreenPaintableFactory__sget_instance();
     ret 0;
     ret 0;
 }

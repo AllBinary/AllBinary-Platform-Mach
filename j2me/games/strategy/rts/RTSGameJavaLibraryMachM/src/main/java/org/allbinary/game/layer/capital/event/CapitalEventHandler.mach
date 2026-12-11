@@ -13,10 +13,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer.capital.event
+
 # jclass CapitalEventHandler extends BasicEventHandler
 var CapitalEventHandler__sinit: i64 = 0;
 fun CapitalEventHandler__clinit() i64 {
-    if ((CapitalEventHandler__sinit != 0)) {
+    if (CapitalEventHandler__sinit != 0) {
         ret 0;
     }
     CapitalEventHandler__sinit = 1;
@@ -30,7 +31,7 @@ fun CapitalEventHandler__initFields(this: i64) i64 {
 }
 fun CapitalEventHandler__init_0(this: i64) i64 {
     BasicEventHandler__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     CapitalEventHandler__initFields(this);
@@ -41,7 +42,7 @@ fun CapitalEventHandler__new_0() i64 {
     CapitalEventHandler__clinit();
     var this: i64 = jnew(jcid_CapitalEventHandler, jsize_CapitalEventHandler);
     CapitalEventHandler__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -50,10 +51,10 @@ fun CapitalEventHandler__new_0() i64 {
 fun CapitalEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-    var l_capitalEventListenerInterface: i64 = (l_eventListenerInterface);
-    jm_onCapitalChangeEvent_1__hO(l_capitalEventListenerInterface, l_eventObject);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_capitalEventListenerInterface: i64 = (l_eventListenerInterface);
+        jm_onCapitalChangeEvent_1__hO__xCapitalEvent(l_capitalEventListenerInterface, l_eventObject);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

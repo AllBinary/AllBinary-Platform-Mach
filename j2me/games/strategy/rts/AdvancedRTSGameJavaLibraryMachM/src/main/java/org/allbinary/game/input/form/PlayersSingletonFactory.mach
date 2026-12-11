@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input.form
+
 # jclass PlayersSingletonFactory extends Object
 var PlayersSingletonFactory__sinit: i64 = 0;
 var PlayersSingletonFactory__sv_total: i64 = 0;
@@ -29,7 +30,7 @@ fun PlayersSingletonFactory__sset_total(v: i64) i64 {
     ret 0;
 }
 fun PlayersSingletonFactory__clinit() i64 {
-    if ((PlayersSingletonFactory__sinit != 0)) {
+    if (PlayersSingletonFactory__sinit != 0) {
         ret 0;
     }
     PlayersSingletonFactory__sinit = 1;
@@ -43,7 +44,7 @@ fun PlayersSingletonFactory__initFields(this: i64) i64 {
 }
 fun PlayersSingletonFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret PlayersSingletonFactory__initFields(this);
@@ -53,7 +54,7 @@ fun PlayersSingletonFactory__new_0() i64 {
     PlayersSingletonFactory__clinit();
     var this: i64 = jnew(jcid_PlayersSingletonFactory, jsize_PlayersSingletonFactory);
     PlayersSingletonFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;

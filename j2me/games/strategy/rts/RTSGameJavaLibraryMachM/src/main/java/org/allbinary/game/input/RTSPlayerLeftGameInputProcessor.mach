@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
+
 # jclass RTSPlayerLeftGameInputProcessor extends RTSPlayerGameInputProcessor
 var RTSPlayerLeftGameInputProcessor__sinit: i64 = 0;
 fun RTSPlayerLeftGameInputProcessor__clinit() i64 {
-    if ((RTSPlayerLeftGameInputProcessor__sinit != 0)) {
+    if (RTSPlayerLeftGameInputProcessor__sinit != 0) {
         ret 0;
     }
     RTSPlayerLeftGameInputProcessor__sinit = 1;
@@ -31,11 +32,11 @@ fun RTSPlayerLeftGameInputProcessor__initFields(this: i64) i64 {
 }
 fun RTSPlayerLeftGameInputProcessor__init_1(this: i64, p_rtsPlayerGameInput: i64) i64 {
     var l_rtsPlayerGameInput: i64 = p_rtsPlayerGameInput;
-    RTSPlayerGameInputProcessor__init_1(this, l_rtsPlayerGameInput);
-    if ((jexc != 0)) {
-        ret 0;
+        RTSPlayerGameInputProcessor__init_1(this, l_rtsPlayerGameInput);
+        if (jexc != 0) {
+    ret 0;
     }
-    RTSPlayerLeftGameInputProcessor__initFields(this);
+        RTSPlayerLeftGameInputProcessor__initFields(this);
     ret 0;
     ret 0;
 }
@@ -43,7 +44,7 @@ fun RTSPlayerLeftGameInputProcessor__new_1(p_rtsPlayerGameInput: i64) i64 {
     RTSPlayerLeftGameInputProcessor__clinit();
     var this: i64 = jnew(jcid_RTSPlayerLeftGameInputProcessor, jsize_RTSPlayerLeftGameInputProcessor);
     RTSPlayerLeftGameInputProcessor__init_1(this, p_rtsPlayerGameInput);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -52,9 +53,9 @@ fun RTSPlayerLeftGameInputProcessor__new_1(p_rtsPlayerGameInput: i64) i64 {
 fun RTSPlayerLeftGameInputProcessor__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
-    jm_left_0(RTSPlayerLeftGameInputProcessor__uget_rtsPlayerGameInput(this));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_left_0(RTSPlayerLeftGameInputProcessor__uget_rtsPlayerGameInput(this));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

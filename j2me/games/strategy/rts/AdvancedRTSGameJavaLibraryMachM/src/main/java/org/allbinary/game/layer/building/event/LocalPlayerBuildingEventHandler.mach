@@ -13,6 +13,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer.building.event
+
 # jclass LocalPlayerBuildingEventHandler extends BasicEventHandler
 var LocalPlayerBuildingEventHandler__sinit: i64 = 0;
 var LocalPlayerBuildingEventHandler__sv_eventHandler: i64 = 0;
@@ -28,7 +29,7 @@ fun LocalPlayerBuildingEventHandler__sset_eventHandler(v: i64) i64 {
     ret 0;
 }
 fun LocalPlayerBuildingEventHandler__clinit() i64 {
-    if ((LocalPlayerBuildingEventHandler__sinit != 0)) {
+    if (LocalPlayerBuildingEventHandler__sinit != 0) {
         ret 0;
     }
     LocalPlayerBuildingEventHandler__sinit = 1;
@@ -43,7 +44,7 @@ fun LocalPlayerBuildingEventHandler__initFields(this: i64) i64 {
 }
 fun LocalPlayerBuildingEventHandler__init_0(this: i64) i64 {
     BasicEventHandler__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     LocalPlayerBuildingEventHandler__initFields(this);
@@ -54,7 +55,7 @@ fun LocalPlayerBuildingEventHandler__new_0() i64 {
     LocalPlayerBuildingEventHandler__clinit();
     var this: i64 = jnew(jcid_LocalPlayerBuildingEventHandler, jsize_LocalPlayerBuildingEventHandler);
     LocalPlayerBuildingEventHandler__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,17 +63,17 @@ fun LocalPlayerBuildingEventHandler__new_0() i64 {
 }
 fun LocalPlayerBuildingEventHandler__s_getInstance_0() i64 {
     LocalPlayerBuildingEventHandler__clinit();
-    ret LocalPlayerBuildingEventHandler__sget_eventHandler();
+        ret LocalPlayerBuildingEventHandler__sget_eventHandler();
     ret 0;
     ret 0;
 }
 fun LocalPlayerBuildingEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-    var l_buildingEventListenerInterface: i64 = (l_eventListenerInterface);
-    jm_onBuildingEvent_1__hO(l_buildingEventListenerInterface, l_eventObject);
-    if ((jexc != 0)) {
-        ret 0;
+        var l_buildingEventListenerInterface: i64 = (l_eventListenerInterface);
+        jm_onBuildingEvent_1__hO__xRTSLayerEvent(l_buildingEventListenerInterface, l_eventObject);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

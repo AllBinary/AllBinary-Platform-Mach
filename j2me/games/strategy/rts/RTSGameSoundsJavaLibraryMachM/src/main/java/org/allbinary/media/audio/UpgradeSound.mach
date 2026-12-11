@@ -13,6 +13,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
+
 # jclass UpgradeSound extends CompositeSound
 var UpgradeSound__sinit: i64 = 0;
 var UpgradeSound__sv_soundInterface: i64 = 0;
@@ -28,7 +29,7 @@ fun UpgradeSound__sset_soundInterface(v: i64) i64 {
     ret 0;
 }
 fun UpgradeSound__clinit() i64 {
-    if ((UpgradeSound__sinit != 0)) {
+    if (UpgradeSound__sinit != 0) {
         ret 0;
     }
     UpgradeSound__sinit = 1;
@@ -42,11 +43,11 @@ fun UpgradeSound__initFields(this: i64) i64 {
     ret 0;
 }
 fun UpgradeSound__init_0(this: i64) i64 {
-    CompositeSound__init_1(this, jr_literal(?jls_bf95de215ca2, "resource:/wav/upgrade.wav\0", 25));
-    if ((jexc != 0)) {
-        ret 0;
+        CompositeSound__init_1(this, jr_literal(?jls_bf95de215ca2, "resource:/wav/upgrade.wav\0", 25));
+        if (jexc != 0) {
+    ret 0;
     }
-    UpgradeSound__initFields(this);
+        UpgradeSound__initFields(this);
     ret 0;
     ret 0;
 }
@@ -54,7 +55,7 @@ fun UpgradeSound__new_0() i64 {
     UpgradeSound__clinit();
     var this: i64 = jnew(jcid_UpgradeSound, jsize_UpgradeSound);
     UpgradeSound__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun UpgradeSound__new_0() i64 {
 }
 fun UpgradeSound__s_getInstance_0() i64 {
     UpgradeSound__clinit();
-    ret UpgradeSound__sget_soundInterface();
+        ret UpgradeSound__sget_soundInterface();
     ret 0;
     ret 0;
 }

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.graphics.geography.map
+
 # jclass SimpleGeographicMapCellPositionFactory extends Object implements GeographicMapCellPositionFactoryInterface
 var SimpleGeographicMapCellPositionFactory__sinit: i64 = 0;
 var SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION: i64 = 0;
@@ -29,12 +30,12 @@ fun SimpleGeographicMapCellPositionFactory__sset_NULL_GEOGRAPHIC_MAP_CELL_POSITI
     ret 0;
 }
 fun SimpleGeographicMapCellPositionFactory__clinit() i64 {
-    if ((SimpleGeographicMapCellPositionFactory__sinit != 0)) {
+    if (SimpleGeographicMapCellPositionFactory__sinit != 0) {
         ret 0;
     }
     SimpleGeographicMapCellPositionFactory__sinit = 1;
     Object__clinit();
-    SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = GeographicMapCellPosition__new_6(((-1)), ((-1)), ((-1)), ((-1)), ((-1)), ((-1)));
+    SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = GeographicMapCellPosition__new_6((-1), (-1), (-1), (-1), (-1), (-1));
     ret 0;
     ret 0;
 }
@@ -44,7 +45,7 @@ fun SimpleGeographicMapCellPositionFactory__initFields(this: i64) i64 {
 }
 fun SimpleGeographicMapCellPositionFactory__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret SimpleGeographicMapCellPositionFactory__initFields(this);
@@ -54,7 +55,7 @@ fun SimpleGeographicMapCellPositionFactory__new_0() i64 {
     SimpleGeographicMapCellPositionFactory__clinit();
     var this: i64 = jnew(jcid_SimpleGeographicMapCellPositionFactory, jsize_SimpleGeographicMapCellPositionFactory);
     SimpleGeographicMapCellPositionFactory__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -68,7 +69,7 @@ fun SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII(this: i64,
     var l_rows: i64 = p_rows;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
-    ret GeographicMapCellPosition__new_6(l_i_column, l_i_row, l_columns, l_rows, l_width, l_height);
+        ret GeographicMapCellPosition__new_6(l_i_column, l_i_row, l_columns, l_rows, l_width, l_height);
     ret 0;
     ret 0;
 }

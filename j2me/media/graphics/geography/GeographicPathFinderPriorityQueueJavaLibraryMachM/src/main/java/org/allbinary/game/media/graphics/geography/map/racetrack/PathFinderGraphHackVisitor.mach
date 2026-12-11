@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.media.graphics.geography.map.racetrack
+
 # jclass PathFinderGraphHackVisitor extends BasePathFinderGraphVisitor
 var PathFinderGraphHackVisitor__sinit: i64 = 0;
 fun PathFinderGraphHackVisitor__clinit() i64 {
-    if ((PathFinderGraphHackVisitor__sinit != 0)) {
+    if (PathFinderGraphHackVisitor__sinit != 0) {
         ret 0;
     }
     PathFinderGraphHackVisitor__sinit = 1;
@@ -34,11 +35,11 @@ fun PathFinderGraphHackVisitor__init_4(this: i64, p_geographicMapInterface: i64,
     var l_edgeMinimum: i64 = p_edgeMinimum;
     var l_minPathWeight: i64 = p_minPathWeight;
     var l_maxPathWeight: i64 = p_maxPathWeight;
-    BasePathFinderGraphVisitor__init_4(this, l_geographicMapInterface, l_edgeMinimum, l_minPathWeight, l_maxPathWeight);
-    if ((jexc != 0)) {
-        ret 0;
+        BasePathFinderGraphVisitor__init_4(this, l_geographicMapInterface, l_edgeMinimum, l_minPathWeight, l_maxPathWeight);
+        if (jexc != 0) {
+    ret 0;
     }
-    PathFinderGraphHackVisitor__initFields(this);
+        PathFinderGraphHackVisitor__initFields(this);
     ret 0;
     ret 0;
 }
@@ -46,7 +47,7 @@ fun PathFinderGraphHackVisitor__new_4(p_geographicMapInterface: i64, p_edgeMinim
     PathFinderGraphHackVisitor__clinit();
     var this: i64 = jnew(jcid_PathFinderGraphHackVisitor, jsize_PathFinderGraphHackVisitor);
     PathFinderGraphHackVisitor__init_4(this, p_geographicMapInterface, p_edgeMinimum, p_minPathWeight, p_maxPathWeight);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -56,17 +57,17 @@ fun PathFinderGraphHackVisitor__m_visit_3__pOOO(this: i64, p_graph: i64, p_start
     var l_graph: i64 = p_graph;
     var l_startPathFindingNodeList: i64 = p_startPathFindingNodeList;
     var l_endPathFindingNodeList: i64 = p_endPathFindingNodeList;
-    jm_fixStart_2__hOO(this, l_graph, l_startPathFindingNodeList);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_fixStart_2__hOO__xAny_BasicArrayList(this, l_graph, l_startPathFindingNodeList);
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_fixEnd_2__hOO(this, l_graph, l_endPathFindingNodeList);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_fixEnd_2__hOO__xAny_BasicArrayList(this, l_graph, l_endPathFindingNodeList);
+        if (jexc != 0) {
+    ret 0;
     }
-    jm_fixOverPassEdges_1__hO(this, l_graph);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_fixOverPassEdges_1__hO__xAny(this, l_graph);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
@@ -102,7 +103,7 @@ fun PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(this: i64, p_pathLis
 }
 fun PathFinderGraphHackVisitor__m_isValid_1__pO(this: i64, p_graphPath: i64) i64 {
     var l_graphPath: i64 = p_graphPath;
-    ret 0;
+        ret 0;
     ret 0;
     ret 0;
 }

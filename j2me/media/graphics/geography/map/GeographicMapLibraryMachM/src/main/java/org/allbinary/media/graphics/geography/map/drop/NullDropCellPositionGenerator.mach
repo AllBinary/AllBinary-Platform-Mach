@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.graphics.geography.map.drop
+
 # jclass NullDropCellPositionGenerator extends BaseDropCellPositionGenerator
 var NullDropCellPositionGenerator__sinit: i64 = 0;
 var NullDropCellPositionGenerator__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun NullDropCellPositionGenerator__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun NullDropCellPositionGenerator__clinit() i64 {
-    if ((NullDropCellPositionGenerator__sinit != 0)) {
+    if (NullDropCellPositionGenerator__sinit != 0) {
         ret 0;
     }
     NullDropCellPositionGenerator__sinit = 1;
@@ -44,7 +45,7 @@ fun NullDropCellPositionGenerator__initFields(this: i64) i64 {
 }
 fun NullDropCellPositionGenerator__init_0(this: i64) i64 {
     BaseDropCellPositionGenerator__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret NullDropCellPositionGenerator__initFields(this);
@@ -54,7 +55,7 @@ fun NullDropCellPositionGenerator__new_0() i64 {
     NullDropCellPositionGenerator__clinit();
     var this: i64 = jnew(jcid_NullDropCellPositionGenerator, jsize_NullDropCellPositionGenerator);
     NullDropCellPositionGenerator__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun NullDropCellPositionGenerator__new_0() i64 {
 }
 fun NullDropCellPositionGenerator__s_getInstance_0() i64 {
     NullDropCellPositionGenerator__clinit();
-    ret NullDropCellPositionGenerator__sget_instance();
+        ret NullDropCellPositionGenerator__sget_instance();
     ret 0;
     ret 0;
 }

@@ -13,6 +13,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
+
 # jclass DowngradeSound extends CompositeSound
 var DowngradeSound__sinit: i64 = 0;
 var DowngradeSound__sv_soundInterface: i64 = 0;
@@ -28,7 +29,7 @@ fun DowngradeSound__sset_soundInterface(v: i64) i64 {
     ret 0;
 }
 fun DowngradeSound__clinit() i64 {
-    if ((DowngradeSound__sinit != 0)) {
+    if (DowngradeSound__sinit != 0) {
         ret 0;
     }
     DowngradeSound__sinit = 1;
@@ -42,11 +43,11 @@ fun DowngradeSound__initFields(this: i64) i64 {
     ret 0;
 }
 fun DowngradeSound__init_0(this: i64) i64 {
-    CompositeSound__init_1(this, jr_literal(?jls_dcecccce9311, "resource:/wav/downgrade.wav\0", 27));
-    if ((jexc != 0)) {
-        ret 0;
+        CompositeSound__init_1(this, jr_literal(?jls_dcecccce9311, "resource:/wav/downgrade.wav\0", 27));
+        if (jexc != 0) {
+    ret 0;
     }
-    DowngradeSound__initFields(this);
+        DowngradeSound__initFields(this);
     ret 0;
     ret 0;
 }
@@ -54,7 +55,7 @@ fun DowngradeSound__new_0() i64 {
     DowngradeSound__clinit();
     var this: i64 = jnew(jcid_DowngradeSound, jsize_DowngradeSound);
     DowngradeSound__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun DowngradeSound__new_0() i64 {
 }
 fun DowngradeSound__s_getInstance_0() i64 {
     DowngradeSound__clinit();
-    ret DowngradeSound__sget_soundInterface();
+        ret DowngradeSound__sget_soundInterface();
     ret 0;
     ret 0;
 }

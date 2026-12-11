@@ -13,6 +13,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
+
 # jclass SelectBuildingSound extends CompositeSound
 var SelectBuildingSound__sinit: i64 = 0;
 var SelectBuildingSound__sv_soundInterface: i64 = 0;
@@ -28,7 +29,7 @@ fun SelectBuildingSound__sset_soundInterface(v: i64) i64 {
     ret 0;
 }
 fun SelectBuildingSound__clinit() i64 {
-    if ((SelectBuildingSound__sinit != 0)) {
+    if (SelectBuildingSound__sinit != 0) {
         ret 0;
     }
     SelectBuildingSound__sinit = 1;
@@ -42,11 +43,11 @@ fun SelectBuildingSound__initFields(this: i64) i64 {
     ret 0;
 }
 fun SelectBuildingSound__init_0(this: i64) i64 {
-    CompositeSound__init_1(this, jr_literal(?jls_8607aea50dfc, "resource:/wav/select_building.wav\0", 33));
-    if ((jexc != 0)) {
-        ret 0;
+        CompositeSound__init_1(this, jr_literal(?jls_8607aea50dfc, "resource:/wav/select_building.wav\0", 33));
+        if (jexc != 0) {
+    ret 0;
     }
-    SelectBuildingSound__initFields(this);
+        SelectBuildingSound__initFields(this);
     ret 0;
     ret 0;
 }
@@ -54,7 +55,7 @@ fun SelectBuildingSound__new_0() i64 {
     SelectBuildingSound__clinit();
     var this: i64 = jnew(jcid_SelectBuildingSound, jsize_SelectBuildingSound);
     SelectBuildingSound__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun SelectBuildingSound__new_0() i64 {
 }
 fun SelectBuildingSound__s_getInstance_0() i64 {
     SelectBuildingSound__clinit();
-    ret SelectBuildingSound__sget_soundInterface();
+        ret SelectBuildingSound__sget_soundInterface();
     ret 0;
     ret 0;
 }

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.image.opengles
+
 # jclass OpenGLESImageDraw extends Object
 var OpenGLESImageDraw__sinit: i64 = 0;
 var OpenGLESImageDraw__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun OpenGLESImageDraw__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun OpenGLESImageDraw__clinit() i64 {
-    if ((OpenGLESImageDraw__sinit != 0)) {
+    if (OpenGLESImageDraw__sinit != 0) {
         ret 0;
     }
     OpenGLESImageDraw__sinit = 1;
@@ -44,7 +45,7 @@ fun OpenGLESImageDraw__initFields(this: i64) i64 {
 }
 fun OpenGLESImageDraw__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret OpenGLESImageDraw__initFields(this);
@@ -54,7 +55,7 @@ fun OpenGLESImageDraw__new_0() i64 {
     OpenGLESImageDraw__clinit();
     var this: i64 = jnew(jcid_OpenGLESImageDraw, jsize_OpenGLESImageDraw);
     OpenGLESImageDraw__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun OpenGLESImageDraw__new_0() i64 {
 }
 fun OpenGLESImageDraw__s_getInstance_0() i64 {
     OpenGLESImageDraw__clinit();
-    ret OpenGLESImageDraw__sget_instance();
+        ret OpenGLESImageDraw__sget_instance();
     ret 0;
     ret 0;
 }

@@ -14,6 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer.waypoint
+
 # jclass WaypointInfoHudPaintableSingleton extends Object
 var WaypointInfoHudPaintableSingleton__sinit: i64 = 0;
 var WaypointInfoHudPaintableSingleton__sv_instance: i64 = 0;
@@ -29,7 +30,7 @@ fun WaypointInfoHudPaintableSingleton__sset_instance(v: i64) i64 {
     ret 0;
 }
 fun WaypointInfoHudPaintableSingleton__clinit() i64 {
-    if ((WaypointInfoHudPaintableSingleton__sinit != 0)) {
+    if (WaypointInfoHudPaintableSingleton__sinit != 0) {
         ret 0;
     }
     WaypointInfoHudPaintableSingleton__sinit = 1;
@@ -44,7 +45,7 @@ fun WaypointInfoHudPaintableSingleton__initFields(this: i64) i64 {
 }
 fun WaypointInfoHudPaintableSingleton__init_0(this: i64) i64 {
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret WaypointInfoHudPaintableSingleton__initFields(this);
@@ -54,7 +55,7 @@ fun WaypointInfoHudPaintableSingleton__new_0() i64 {
     WaypointInfoHudPaintableSingleton__clinit();
     var this: i64 = jnew(jcid_WaypointInfoHudPaintableSingleton, jsize_WaypointInfoHudPaintableSingleton);
     WaypointInfoHudPaintableSingleton__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -62,7 +63,7 @@ fun WaypointInfoHudPaintableSingleton__new_0() i64 {
 }
 fun WaypointInfoHudPaintableSingleton__s_getInstance_0() i64 {
     WaypointInfoHudPaintableSingleton__clinit();
-    ret WaypointInfoHudPaintableSingleton__sget_instance();
+        ret WaypointInfoHudPaintableSingleton__sget_instance();
     ret 0;
     ret 0;
 }

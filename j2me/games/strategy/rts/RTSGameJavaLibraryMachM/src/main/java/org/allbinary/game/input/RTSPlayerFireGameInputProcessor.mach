@@ -14,10 +14,11 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
+
 # jclass RTSPlayerFireGameInputProcessor extends RTSPlayerGameInputProcessor
 var RTSPlayerFireGameInputProcessor__sinit: i64 = 0;
 fun RTSPlayerFireGameInputProcessor__clinit() i64 {
-    if ((RTSPlayerFireGameInputProcessor__sinit != 0)) {
+    if (RTSPlayerFireGameInputProcessor__sinit != 0) {
         ret 0;
     }
     RTSPlayerFireGameInputProcessor__sinit = 1;
@@ -31,11 +32,11 @@ fun RTSPlayerFireGameInputProcessor__initFields(this: i64) i64 {
 }
 fun RTSPlayerFireGameInputProcessor__init_1(this: i64, p_rtsPlayerGameInput: i64) i64 {
     var l_rtsPlayerGameInput: i64 = p_rtsPlayerGameInput;
-    RTSPlayerGameInputProcessor__init_1(this, l_rtsPlayerGameInput);
-    if ((jexc != 0)) {
-        ret 0;
+        RTSPlayerGameInputProcessor__init_1(this, l_rtsPlayerGameInput);
+        if (jexc != 0) {
+    ret 0;
     }
-    RTSPlayerFireGameInputProcessor__initFields(this);
+        RTSPlayerFireGameInputProcessor__initFields(this);
     ret 0;
     ret 0;
 }
@@ -43,7 +44,7 @@ fun RTSPlayerFireGameInputProcessor__new_1(p_rtsPlayerGameInput: i64) i64 {
     RTSPlayerFireGameInputProcessor__clinit();
     var this: i64 = jnew(jcid_RTSPlayerFireGameInputProcessor, jsize_RTSPlayerFireGameInputProcessor);
     RTSPlayerFireGameInputProcessor__init_1(this, p_rtsPlayerGameInput);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
@@ -52,9 +53,9 @@ fun RTSPlayerFireGameInputProcessor__new_1(p_rtsPlayerGameInput: i64) i64 {
 fun RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
-    jm_addForRemoval_1__hO(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_addForRemoval_1__hO__xGameKeyEvent(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;

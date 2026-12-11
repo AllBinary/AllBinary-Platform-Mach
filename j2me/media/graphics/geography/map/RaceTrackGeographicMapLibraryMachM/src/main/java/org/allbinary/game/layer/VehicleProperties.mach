@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer
+
 # jclass VehicleProperties extends Object
 # jfield VehicleProperties velocityProperties vehicleFrictionProperties
 var VehicleProperties__sinit: i64 = 0;
 fun VehicleProperties__clinit() i64 {
-    if ((VehicleProperties__sinit != 0)) {
+    if (VehicleProperties__sinit != 0) {
         ret 0;
     }
     VehicleProperties__sinit = 1;
@@ -34,12 +35,12 @@ fun VehicleProperties__init_2(this: i64, p_velocityProperties: i64, p_vehicleFri
     var l_velocityProperties: i64 = p_velocityProperties;
     var l_vehicleFrictionProperties: i64 = p_vehicleFrictionProperties;
     Object__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     VehicleProperties__initFields(this);
-    VehicleProperties__uset_velocityProperties(this, l_velocityProperties);
-    VehicleProperties__uset_vehicleFrictionProperties(this, l_vehicleFrictionProperties);
+        VehicleProperties__uset_velocityProperties(this, l_velocityProperties);
+        VehicleProperties__uset_vehicleFrictionProperties(this, l_vehicleFrictionProperties);
     ret 0;
     ret 0;
 }
@@ -47,25 +48,25 @@ fun VehicleProperties__new_2(p_velocityProperties: i64, p_vehicleFrictionPropert
     VehicleProperties__clinit();
     var this: i64 = jnew(jcid_VehicleProperties, jsize_VehicleProperties);
     VehicleProperties__init_2(this, p_velocityProperties, p_vehicleFrictionProperties);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun VehicleProperties__m_getVehicleFrictionProperties_0(this: i64) i64 {
-    ret VehicleProperties__uget_vehicleFrictionProperties(this);
+        ret VehicleProperties__uget_vehicleFrictionProperties(this);
     ret 0;
     ret 0;
 }
 fun VehicleProperties__m_setVehicleFrictionProperties_1__pO(this: i64, p_vehicleFrictionProperties: i64) i64 {
     var l_vehicleFrictionProperties: i64 = p_vehicleFrictionProperties;
-    VehicleProperties__uset_vehicleFrictionProperties(this, l_vehicleFrictionProperties);
+        VehicleProperties__uset_vehicleFrictionProperties(this, l_vehicleFrictionProperties);
     ret 0;
     ret 0;
 }
 fun VehicleProperties__m_getVelocityProperties_0(this: i64) i64 {
-    ret VehicleProperties__uget_velocityProperties(this);
+        ret VehicleProperties__uget_velocityProperties(this);
     ret 0;
     ret 0;
 }

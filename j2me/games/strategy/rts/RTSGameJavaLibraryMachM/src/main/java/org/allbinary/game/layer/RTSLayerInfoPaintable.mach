@@ -14,11 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.layer
+
 # jclass RTSLayerInfoPaintable extends InitUpdatePaintable
 # jfield RTSLayerInfoPaintable initUpdatePaintable
 var RTSLayerInfoPaintable__sinit: i64 = 0;
 fun RTSLayerInfoPaintable__clinit() i64 {
-    if ((RTSLayerInfoPaintable__sinit != 0)) {
+    if (RTSLayerInfoPaintable__sinit != 0) {
         ret 0;
     }
     RTSLayerInfoPaintable__sinit = 1;
@@ -28,7 +29,7 @@ fun RTSLayerInfoPaintable__clinit() i64 {
 }
 fun RTSLayerInfoPaintable__initFields(this: i64) i64 {
     RTSLayerInfoPaintable__uset_initUpdatePaintable(this, NullInitUpdatePaintable__s_getInstance_0());
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret 0;
@@ -36,7 +37,7 @@ fun RTSLayerInfoPaintable__initFields(this: i64) i64 {
 }
 fun RTSLayerInfoPaintable__init_0(this: i64) i64 {
     InitUpdatePaintable__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     RTSLayerInfoPaintable__initFields(this);
@@ -47,42 +48,42 @@ fun RTSLayerInfoPaintable__new_0() i64 {
     RTSLayerInfoPaintable__clinit();
     var this: i64 = jnew(jcid_RTSLayerInfoPaintable, jsize_RTSLayerInfoPaintable);
     RTSLayerInfoPaintable__init_0(this);
-    if ((jexc != 0)) {
+    if (jexc != 0) {
         ret 0;
     }
     ret this;
     ret 0;
 }
 fun RTSLayerInfoPaintable__m_update_0(this: i64) i64 {
-    jm_update_0(RTSLayerInfoPaintable__uget_initUpdatePaintable(this));
-    if ((jexc != 0)) {
-        ret 0;
+        jm_update_0(RTSLayerInfoPaintable__uget_initUpdatePaintable(this));
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun RTSLayerInfoPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
-    jm_paint_1__hO(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_paint_1__hO__xGraphics(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics);
+        if (jexc != 0) {
+    ret 0;
     }
     ret 0;
     ret 0;
 }
 fun RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO(this: i64, p_hudPaintable: i64) i64 {
     var l_hudPaintable: i64 = p_hudPaintable;
-    RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable);
+        RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable);
     ret 0;
     ret 0;
 }
 fun RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO(this: i64, p_hudPaintable: i64) i64 {
     var l_hudPaintable: i64 = p_hudPaintable;
-    jm_updateSelectionInfo_0(l_hudPaintable);
-    if ((jexc != 0)) {
-        ret 0;
+        jm_updateSelectionInfo_0(l_hudPaintable);
+        if (jexc != 0) {
+    ret 0;
     }
-    RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable);
+        RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable);
     ret 0;
     ret 0;
 }

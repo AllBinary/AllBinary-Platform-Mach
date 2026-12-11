@@ -79,7 +79,7 @@ fun BasicPopupMenuPaintable__init_3(this: i64, p_rectangle: i64, p_backgroundBas
     ret 0;
     }
         }
-        jm_init_1__hO(this, l_rectangle);
+        jm_init_1__hO__xRectangle(this, l_rectangle);
         if (jexc != 0) {
     ret 0;
     }
@@ -110,23 +110,23 @@ fun BasicPopupMenuPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i6
         if (jexc != 0) {
     ret 0;
     }
-        jm_updateMeasurement_2__hOS(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this));
+        jm_updateMeasurement_2__hOS__xGraphics_String(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this));
         if (jexc != 0) {
     ret 0;
     }
         var l_BORDER: i64 = 0;
         if (jt(jb(jt(J2MEUtil__s_isHTML_0()) || jt(l_isOpenGL)))) {
-            l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO(l_font), 2);
+            l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font), 2);
             if (jexc != 0) {
     ret 0;
     }
         } or (jt(jb(jt(jb(jt(AndroidUtil__s_isAndroid_0()) || jt(J2MEUtil__s_isJ2SE_0()))) || jt(SWTUtil__sget_isSWT())))) {
-            l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO(l_font);
+            l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font);
             if (jexc != 0) {
     ret 0;
     }
         } or {
-            l_BORDER = ji(MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * 2);
+            l_BORDER = ji(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * 2);
             if (jexc != 0) {
     ret 0;
     }
@@ -199,7 +199,7 @@ fun BasicPopupMenuPaintable__m_init_1__pO(this: i64, p_rectangle: i64) i64 {
 }
 fun BasicPopupMenuPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
-        jm_process_1__hO(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) {
     ret 0;
     }
@@ -223,7 +223,7 @@ fun BasicPopupMenuPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
         if (jexc != 0) {
     ret 0;
     }
-        jm_paintXY_3__hOII(BasicPopupMenuPaintable__uget_animationInterface(this), l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__xGraphics_int_int(BasicPopupMenuPaintable__uget_animationInterface(this), l_graphics, l_x, l_y);
         if (jexc != 0) {
     ret 0;
     }
@@ -231,7 +231,7 @@ fun BasicPopupMenuPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
         if (jexc != 0) {
     ret 0;
     }
-        jm_paintVerticle_5__hOSIII(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this), ji(l_x + BasicPopupMenuPaintable__uget_BORDER(this)), ji(l_y + BasicPopupMenuPaintable__uget_offset(this)), 0);
+        jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this), ji(l_x + BasicPopupMenuPaintable__uget_BORDER(this)), ji(l_y + BasicPopupMenuPaintable__uget_offset(this)), 0);
         if (jexc != 0) {
     ret 0;
     }
