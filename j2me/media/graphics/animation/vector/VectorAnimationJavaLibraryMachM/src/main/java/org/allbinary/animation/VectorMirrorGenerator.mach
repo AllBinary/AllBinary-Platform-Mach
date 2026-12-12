@@ -77,7 +77,7 @@ fun VectorMirrorGenerator__new_0() i64 {
     ret this;
     ret 0;
 }
-fun VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i64, p_width: i64) i64 {
+fun VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int(this: i64, p_points: i64, p_width: i64) i64 {
     var l_points: i64 = p_points;
     var l_width: i64 = p_width;
         for {
@@ -95,12 +95,12 @@ fun VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i64, p_widt
     }
             {
                 var l_frame: i64 = 0;
-                var jfirst_N68710: u1 = jtrue;
+                var jfirst_N67442: u1 = jtrue;
                 for {
-                    if (!jfirst_N68710) {
+                    if (!jfirst_N67442) {
                         l_frame = ji(l_frame + 1);
                     }
-                    jfirst_N68710 = jfalse;
+                    jfirst_N67442 = jfalse;
                     if (!jt(jb(l_frame < l_size))) {
                         brk;
                     }
@@ -115,16 +115,16 @@ fun VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i64, p_widt
     }
                 {
                     var l_index: i64 = 0;
-                    var jfirst_N68828: u1 = jtrue;
+                    var jfirst_N67560: u1 = jtrue;
                     for {
-                        if (!jfirst_N68828) {
+                        if (!jfirst_N67560) {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N68828 = jfalse;
+                        jfirst_N67560 = jfalse;
                         if (!jt(jb(l_index < l_size2))) {
                             brk;
                         }
-                    jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1)));
+                    jm_add_1__hU__xGPoint(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1)));
                     if (jexc != 0) {
     brk;
     }
@@ -144,12 +144,12 @@ fun VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i64, p_widt
     }
             {
                 var l_index: i64 = 0;
-                var jfirst_N69097: u1 = jtrue;
+                var jfirst_N67829: u1 = jtrue;
                 for {
-                    if (!jfirst_N69097) {
+                    if (!jfirst_N67829) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69097 = jfalse;
+                    jfirst_N67829 = jfalse;
                     if (!jt(jb(l_index < jr_alen(l_points)))) {
                         brk;
                     }
@@ -166,7 +166,11 @@ fun VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i64, p_widt
             if (jexc != 0) {
     brk;
     }
-            ret l_newPoints;
+            val jreturn_N68064: i64 = l_newPoints;
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N68064;
             brk;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {
@@ -188,7 +192,7 @@ fun VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i64, p_widt
     ret 0;
     ret 0;
 }
-fun VectorMirrorGenerator__m_getInstance_2__pOI(this: i64, p_pointBasicArrayList: i64, p_width: i64) i64 {
+fun VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int(this: i64, p_pointBasicArrayList: i64, p_width: i64) i64 {
     var l_pointBasicArrayList: i64 = p_pointBasicArrayList;
     var l_width: i64 = p_width;
         var l_graphicsPipe: i64 = BasicGraphicsPipeline__new_1(l_pointBasicArrayList);

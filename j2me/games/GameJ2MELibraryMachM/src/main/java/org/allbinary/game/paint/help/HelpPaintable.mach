@@ -79,7 +79,7 @@ fun HelpPaintable__new_3(p_title: i64, p_backgroundBasicColor: i64, p_basicColor
     ret this;
     ret 0;
 }
-fun HelpPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 {
+fun HelpPaintable__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if (jexc != 0) {
@@ -96,12 +96,12 @@ fun HelpPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 {
         var l_size: i64 = jr_alen(HelpPaintable__uget_inputInfo(this));
         {
             var l_index: i64 = 0;
-            var jfirst_N70491: u1 = jtrue;
+            var jfirst_N69596: u1 = jtrue;
             for {
-                if (!jfirst_N70491) {
+                if (!jfirst_N69596) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70491 = jfalse;
+                jfirst_N69596 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -121,7 +121,7 @@ fun HelpPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 {
     ret 0;
     ret 0;
 }
-fun HelpPaintable__m_setInputInfoP_1__pA(this: i64, p_inputInfo: i64) i64 {
+fun HelpPaintable__m_setInputInfoP_1__pA__xStringA(this: i64, p_inputInfo: i64) i64 {
     var l_inputInfo: i64 = p_inputInfo;
         HelpPaintable__uset_inputInfo(this, l_inputInfo);
         HelpPaintable__uset_beginWidthArray(this, jr_newArray(jr_alen(HelpPaintable__uget_inputInfo(this))));
@@ -132,7 +132,7 @@ fun HelpPaintable__m_setInputInfoP_1__pA(this: i64, p_inputInfo: i64) i64 {
     ret 0;
     ret 0;
 }
-fun HelpPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+fun HelpPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
         jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) {
@@ -153,12 +153,12 @@ fun HelpPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
         var l_size: i64 = jr_alen(HelpPaintable__uget_inputInfo(this));
         {
             var l_index: i64 = 0;
-            var jfirst_N71179: u1 = jtrue;
+            var jfirst_N70284: u1 = jtrue;
             for {
-                if (!jfirst_N71179) {
+                if (!jfirst_N70284) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71179 = jfalse;
+                jfirst_N70284 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }

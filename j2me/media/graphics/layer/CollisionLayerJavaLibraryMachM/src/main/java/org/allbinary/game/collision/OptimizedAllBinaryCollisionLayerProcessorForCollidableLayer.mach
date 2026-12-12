@@ -49,7 +49,7 @@ fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0() i64 {
     ret this;
     ret 0;
 }
-fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_startIndex: i64) i64 {
+fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_startIndex: i64) i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     var l_layerInterface: i64 = p_layerInterface;
     var l_startIndex: i64 = p_startIndex;
@@ -71,12 +71,12 @@ fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
             var l_collidableBase2: i64 = 0;
             {
                 var l_index: i64 = ji(l_startIndex + 1);
-                var jfirst_N70569: u1 = jtrue;
+                var jfirst_N72467: u1 = jtrue;
                 for {
-                    if (!jfirst_N70569) {
+                    if (!jfirst_N72467) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70569 = jfalse;
+                    jfirst_N72467 = jfalse;
                     if (!jt(jb(l_index < l_size))) {
                         brk;
                     }
@@ -107,7 +107,7 @@ fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
     ret 0;
     ret 0;
 }
-fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(this: i64, p_layerInterface: i64) i64 {
+fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer(this: i64, p_layerInterface: i64) i64 {
     var l_layerInterface: i64 = p_layerInterface;
         if (jt(jm_implmentsCollidableInterface_0(l_layerInterface))) {
             ret 1;

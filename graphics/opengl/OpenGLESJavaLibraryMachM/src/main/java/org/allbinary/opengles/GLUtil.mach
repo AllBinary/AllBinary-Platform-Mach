@@ -153,7 +153,7 @@ fun GLUtil__m_makeFloatBuffer4_4__pDDDD(this: i64, p_p_a: i64, p_p_b: i64, p_p_c
     ret 0;
     ret 0;
 }
-fun GLUtil__m_makeFloatBuffer_1__pO(this: i64, p_byteBuffer: i64) i64 {
+fun GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer(this: i64, p_byteBuffer: i64) i64 {
     var l_byteBuffer: i64 = p_byteBuffer;
         var l_b: i64 = ByteBuffer__s_allocateDirect_1__hU(ji(jm_limit_0(l_byteBuffer) * GLUtil__uget_BYTES_PER_FLOAT(this)));
         if (jexc != 0) {
@@ -191,14 +191,14 @@ fun GLUtil__m_makeFloatBuffer_1__pO(this: i64, p_byteBuffer: i64) i64 {
     ret 0;
     ret 0;
 }
-fun GLUtil__m_position_2__pOI(this: i64, p_buffer: i64, p_newPosition: i64) i64 {
+fun GLUtil__m_position_2__pOI__xBuffer_int(this: i64, p_buffer: i64, p_newPosition: i64) i64 {
     var l_buffer: i64 = p_buffer;
     var l_newPosition: i64 = p_newPosition;
         ret jm_position_1__hI(l_buffer, l_newPosition);
     ret 0;
     ret 0;
 }
-fun GLUtil__m_rotateUVs_4__pADDD(this: i64, p_uvs: i64, p_angleDegrees: i64, p_pivotU: i64, p_pivotV: i64) i64 {
+fun GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float(this: i64, p_uvs: i64, p_angleDegrees: i64, p_pivotU: i64, p_pivotV: i64) i64 {
     var l_uvs: i64 = p_uvs;
     var l_angleDegrees: i64 = p_angleDegrees;
     var l_pivotU: i64 = p_pivotU;
@@ -217,12 +217,12 @@ fun GLUtil__m_rotateUVs_4__pADDD(this: i64, p_uvs: i64, p_angleDegrees: i64, p_p
     }
         {
             var l_i: i64 = 0;
-            var jfirst_N67646: u1 = jtrue;
+            var jfirst_N67505: u1 = jtrue;
             for {
-                if (!jfirst_N67646) {
+                if (!jfirst_N67505) {
                     l_i = ji(l_i + 2);
                 }
-                jfirst_N67646 = jfalse;
+                jfirst_N67505 = jfalse;
                 if (!jt(jb(l_i < jr_alen(l_uvs)))) {
                     brk;
                 }

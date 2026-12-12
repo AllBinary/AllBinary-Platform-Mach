@@ -70,7 +70,7 @@ fun HighScoresPaintable__new_0() i64 {
     ret this;
     ret 0;
 }
-fun HighScoresPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 {
+fun HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if (jexc != 0) {
@@ -87,7 +87,7 @@ fun HighScoresPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i
     ret 0;
     ret 0;
 }
-fun HighScoresPaintable__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 {
+fun HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 {
     var l_eventObject: i64 = p_eventObject;
         var l_colorChangeEvent: i64 = l_eventObject;
         HighScoresPaintable__uset_basicColor(this, jm_getBasicColorP_0(l_colorChangeEvent));
@@ -97,7 +97,7 @@ fun HighScoresPaintable__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 {
     ret 0;
     ret 0;
 }
-fun HighScoresPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+fun HighScoresPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
         jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) {
@@ -196,7 +196,7 @@ fun HighScoresPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
     ret 0;
     ret 0;
 }
-fun HighScoresPaintable__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 {
+fun HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 {
     var l_basicColor: i64 = p_basicColor;
         HighScoresPaintable__uset_basicColor(this, l_basicColor);
     ret 0;
@@ -207,7 +207,7 @@ fun HighScoresPaintable__m_getBasicColorP_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun HighScoresPaintable__m_setHighScores_1__pO(this: i64, p_highScores: i64) i64 {
+fun HighScoresPaintable__m_setHighScores_1__pO__xHighScores(this: i64, p_highScores: i64) i64 {
     var l_highScores: i64 = p_highScores;
         HighScoresPaintable__uset_highScores(this, l_highScores);
     ret 0;

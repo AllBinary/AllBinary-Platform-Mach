@@ -59,7 +59,7 @@ fun MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0(this: i6
     ret 0;
     ret 0;
 }
-fun MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(this: i64, p_list: i64) i64 {
+fun MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList(this: i64, p_list: i64) i64 {
     var l_list: i64 = p_list;
         MotionGestureToMotionGestureActionAssociation__uset_list(this, l_list);
     ret 0;
@@ -70,13 +70,13 @@ fun MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0(this: i6
     ret 0;
     ret 0;
 }
-fun MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO(this: i64, p_commandAction: i64) i64 {
+fun MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent(this: i64, p_commandAction: i64) i64 {
     var l_commandAction: i64 = p_commandAction;
         MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this, l_commandAction);
     ret 0;
     ret 0;
 }
-fun MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO(this: i64, p_aList: i64) i64 {
+fun MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList(this: i64, p_aList: i64) i64 {
     var l_aList: i64 = p_aList;
         var l_size: i64 = jm_size_0(l_aList);
         if (jexc != 0) {
@@ -87,12 +87,12 @@ fun MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_
         }
         {
             var l_i: i64 = ji(l_size - 1);
-            var jfirst_N67100: u1 = jtrue;
+            var jfirst_N66750: u1 = jtrue;
             for {
-                if (!jfirst_N67100) {
+                if (!jfirst_N66750) {
                     l_i = ji(l_i - 1);
                 }
-                jfirst_N67100 = jfalse;
+                jfirst_N66750 = jfalse;
                 if (!jt(jb(l_i >= 0))) {
                     brk;
                 }

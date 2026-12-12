@@ -88,7 +88,7 @@ fun GameFeatureUtil__s_getInstance_0() i64 {
     ret 0;
     ret 0;
 }
-fun GameFeatureUtil__m_setDefault_1__pO(this: i64, p_choiceGroup: i64) i64 {
+fun GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup(this: i64, p_choiceGroup: i64) i64 {
     var l_choiceGroup: i64 = p_choiceGroup;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if (jexc != 0) {
@@ -101,7 +101,7 @@ fun GameFeatureUtil__m_setDefault_1__pO(this: i64, p_choiceGroup: i64) i64 {
         if (jexc != 0) {
     ret 0;
     }
-        var l_total: i64 = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return);
+        var l_total: i64 = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return);
         if (jexc != 0) {
     ret 0;
     }
@@ -123,12 +123,12 @@ fun GameFeatureUtil__m_setDefault_1__pO(this: i64, p_choiceGroup: i64) i64 {
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N75207: u1 = jtrue;
+            var jfirst_N78227: u1 = jtrue;
             for {
-                if (!jfirst_N75207) {
+                if (!jfirst_N78227) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N75207 = jfalse;
+                jfirst_N78227 = jfalse;
                 if (!jt(jb(l_index < jr_alen(l_selectedArray_return)))) {
                     brk;
                 }
@@ -195,7 +195,7 @@ fun GameFeatureUtil__m_setDefault_1__pO(this: i64, p_choiceGroup: i64) i64 {
     ret 0;
     ret 0;
 }
-fun GameFeatureUtil__m_updateMultiple_1__pO(this: i64, p_choiceGroup: i64) i64 {
+fun GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup(this: i64, p_choiceGroup: i64) i64 {
     var l_choiceGroup: i64 = p_choiceGroup;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if (jexc != 0) {
@@ -208,7 +208,7 @@ fun GameFeatureUtil__m_updateMultiple_1__pO(this: i64, p_choiceGroup: i64) i64 {
         if (jexc != 0) {
     ret 0;
     }
-        var l_total: i64 = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return);
+        var l_total: i64 = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return);
         if (jexc != 0) {
     ret 0;
     }
@@ -230,12 +230,12 @@ fun GameFeatureUtil__m_updateMultiple_1__pO(this: i64, p_choiceGroup: i64) i64 {
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N76309: u1 = jtrue;
+            var jfirst_N79329: u1 = jtrue;
             for {
-                if (!jfirst_N76309) {
+                if (!jfirst_N79329) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N76309 = jfalse;
+                jfirst_N79329 = jfalse;
                 if (!jt(jb(l_index < jr_alen(l_selectedArray_return)))) {
                     brk;
                 }
@@ -294,7 +294,7 @@ fun GameFeatureUtil__m_updateMultiple_1__pO(this: i64, p_choiceGroup: i64) i64 {
     ret 0;
     ret 0;
 }
-fun GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this: i64, p_choiceGroup: i64) i64 {
+fun GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup(this: i64, p_choiceGroup: i64) i64 {
     var l_choiceGroup: i64 = p_choiceGroup;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if (jexc != 0) {
@@ -307,7 +307,7 @@ fun GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this: i64, p_choiceGr
         if (jexc != 0) {
     ret 0;
     }
-        var l_total: i64 = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return);
+        var l_total: i64 = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return);
         if (jexc != 0) {
     ret 0;
     }
@@ -325,12 +325,12 @@ fun GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this: i64, p_choiceGr
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N77365: u1 = jtrue;
+            var jfirst_N80385: u1 = jtrue;
             for {
-                if (!jfirst_N77365) {
+                if (!jfirst_N80385) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77365 = jfalse;
+                jfirst_N80385 = jfalse;
                 if (!jt(jb(l_index < jr_alen(l_selectedArray_return)))) {
                     brk;
                 }
@@ -426,12 +426,12 @@ fun GameFeatureUtil__m_updateExclusive_1__pS(this: i64, p_selectedChoiceLabel: i
         var l_size: i64 = jr_alen(l_objectArray);
         {
             var l_index: i64 = 0;
-            var jfirst_N78590: u1 = jtrue;
+            var jfirst_N81610: u1 = jtrue;
             for {
-                if (!jfirst_N78590) {
+                if (!jfirst_N81610) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78590 = jfalse;
+                jfirst_N81610 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -455,7 +455,7 @@ fun GameFeatureUtil__m_updateExclusive_1__pS(this: i64, p_selectedChoiceLabel: i
     ret 0;
     ret 0;
 }
-fun GameFeatureUtil__m_updateExclusiveList_2__pOO(this: i64, p_gameFeature: i64, p_list: i64) i64 {
+fun GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList(this: i64, p_gameFeature: i64, p_list: i64) i64 {
     var l_gameFeature: i64 = p_gameFeature;
     var l_list: i64 = p_list;
         if (jt(jm_contains_1__hO__xFeature(l_list, l_gameFeature))) {
@@ -473,12 +473,12 @@ fun GameFeatureUtil__m_updateExclusiveList_2__pOO(this: i64, p_gameFeature: i64,
     }
             {
                 var l_index: i64 = 0;
-                var jfirst_N79033: u1 = jtrue;
+                var jfirst_N82053: u1 = jtrue;
                 for {
-                    if (!jfirst_N79033) {
+                    if (!jfirst_N82053) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N79033 = jfalse;
+                    jfirst_N82053 = jfalse;
                     if (!jt(jb(l_index < l_size))) {
                         brk;
                     }

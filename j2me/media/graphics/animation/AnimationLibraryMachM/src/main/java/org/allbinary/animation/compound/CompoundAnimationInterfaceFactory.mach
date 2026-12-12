@@ -63,12 +63,12 @@ fun CompoundAnimationInterfaceFactory__m_getInstance_1__pI(this: i64, p_instance
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N67160: u1 = jtrue;
+            var jfirst_N66682: u1 = jtrue;
             for {
-                if (!jfirst_N67160) {
+                if (!jfirst_N66682) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67160 = jfalse;
+                jfirst_N66682 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -81,7 +81,7 @@ fun CompoundAnimationInterfaceFactory__m_getInstance_1__pI(this: i64, p_instance
         if (jexc != 0) {
     ret 0;
     }
-        ret jm_createAnimation_1__hA(this, l_animationInterfaceArray);
+        ret jm_createAnimation_1__hA__xAnimationA(this, l_animationInterfaceArray);
     ret 0;
     ret 0;
 }
@@ -91,7 +91,7 @@ fun CompoundAnimationInterfaceFactory__m_createArray_1__pI(this: i64, p_size: i6
     ret 0;
     ret 0;
 }
-fun CompoundAnimationInterfaceFactory__m_createAnimation_1__pA(this: i64, p_animationInterfaceArray: i64) i64 {
+fun CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this: i64, p_animationInterfaceArray: i64) i64 {
     var l_animationInterfaceArray: i64 = p_animationInterfaceArray;
         ret jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
     ret 0;
@@ -102,17 +102,17 @@ fun CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterf
     ret 0;
     ret 0;
 }
-fun CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) i64 {
+fun CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: i64, p_scaleProperties: i64) i64 {
     var l_scaleProperties: i64 = p_scaleProperties;
         var l_size: i64 = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this));
         {
             var l_index: i64 = 0;
-            var jfirst_N67688: u1 = jtrue;
+            var jfirst_N67210: u1 = jtrue;
             for {
-                if (!jfirst_N67688) {
+                if (!jfirst_N67210) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67688 = jfalse;
+                jfirst_N67210 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }

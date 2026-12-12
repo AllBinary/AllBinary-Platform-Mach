@@ -71,7 +71,7 @@ fun CollidableCompositeLayer__init_4(this: i64, p_name: i64, p_layerInfo: i64, p
     }
         CollidableCompositeLayer__initFields(this);
         if (jt(jb(l_collidableBaseBehaviorFactory != CollidableNeverCollideBehaviorFactory__s_getInstance_0()))) {
-            jm_setCollidableInferface_1__hU(this, jm_createBehavior_0(l_collidableBaseBehaviorFactory));
+            jm_setCollidableInferface_1__hU__xCollidableBaseBehavior(this, jm_createBehavior_0(l_collidableBaseBehaviorFactory));
             if (jexc != 0) {
     ret 0;
     }
@@ -103,7 +103,7 @@ fun CollidableCompositeLayer__m_getCollidableInferface_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun CollidableCompositeLayer__m_setCollidableInferface_1__pO(this: i64, p_collidableInferface: i64) i64 {
+fun CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this: i64, p_collidableInferface: i64) i64 {
     var l_collidableInferface: i64 = p_collidableInferface;
         CollidableCompositeLayer__uset_collidableInferface(this, l_collidableInferface);
     ret 0;
@@ -114,7 +114,7 @@ fun CollidableCompositeLayer__m_implmentsCollidableInterface_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun CollidableCompositeLayer__m_toStringAppend_1__pO(this: i64, p_stringBuffer: i64) i64 {
+fun CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker(this: i64, p_stringBuffer: i64) i64 {
     var l_stringBuffer: i64 = p_stringBuffer;
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if (jexc != 0) {

@@ -80,7 +80,7 @@ fun UpKeyEventHandlerBase__new_0() i64 {
     ret this;
     ret 0;
 }
-fun UpKeyEventHandlerBase__m_addListener_1__pO(this: i64, p_playerGameInput: i64) i64 {
+fun UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput(this: i64, p_playerGameInput: i64) i64 {
     var l_playerGameInput: i64 = p_playerGameInput;
         if (jt(jnot(jm_contains_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput)))) {
             jm_add_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput);
@@ -103,7 +103,7 @@ fun UpKeyEventHandlerBase__m_removeAllListeners_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this: i64, p_eventListenerInterface: i64) i64 {
+fun UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this: i64, p_eventListenerInterface: i64) i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
         if (jexc != 0) {
@@ -116,7 +116,7 @@ fun UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this: i64, p_eve
     ret 0;
     ret 0;
 }
-fun UpKeyEventHandlerBase__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) i64 {
+fun UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface(this: i64, p_eventListenerInterface: i64) i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
         if (jexc != 0) {
@@ -129,13 +129,13 @@ fun UpKeyEventHandlerBase__m_removeListener_1__pO(this: i64, p_eventListenerInte
     ret 0;
     ret 0;
 }
-fun UpKeyEventHandlerBase__m_fireEventForInteger_1__pO(this: i64, p_eventObject: i64) i64 {
+fun UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger(this: i64, p_eventObject: i64) i64 {
     var l_eventObject: i64 = p_eventObject;
         {
             var l_index: i64 = jm_size_0(UpKeyEventHandlerBase__uget_list(this));
-            var jfirst_N68218: u1 = jtrue;
+            var jfirst_N67669: u1 = jtrue;
             for {
-                jfirst_N68218 = jfalse;
+                jfirst_N67669 = jfalse;
                 if (!jt(jb(jr_predec(?l_index) >= 0))) {
                     brk;
                 }
@@ -199,7 +199,7 @@ fun UpKeyEventHandlerBase__m_fireEventForInteger_1__pO(this: i64, p_eventObject:
     ret 0;
     ret 0;
 }
-fun UpKeyEventHandlerBase__m_processForInteger_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
+fun UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         var l_upKeyEventListenerInterface: i64 = l_eventListenerInterface;
@@ -229,12 +229,12 @@ fun UpKeyEventHandlerBase__m_toString_0(this: i64) i64 {
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N69328: u1 = jtrue;
+            var jfirst_N68779: u1 = jtrue;
             for {
-                if (!jfirst_N69328) {
+                if (!jfirst_N68779) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69328 = jfalse;
+                jfirst_N68779 = jfalse;
                 if (!jt(jb(l_index < jm_size_0(UpKeyEventHandlerBase__uget_list(this))))) {
                     brk;
                 }

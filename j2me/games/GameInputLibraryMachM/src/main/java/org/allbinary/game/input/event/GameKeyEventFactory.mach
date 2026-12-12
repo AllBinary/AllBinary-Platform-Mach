@@ -106,17 +106,17 @@ fun GameKeyEventFactory__m_init_0(this: i64) i64 {
     }
         {
             var l_index: i64 = GameKeyEventFactory__uget_MAX_SOURCES(this);
-            var jfirst_N68434: u1 = jtrue;
+            var jfirst_N67244: u1 = jtrue;
             for {
-                jfirst_N68434 = jfalse;
+                jfirst_N67244 = jfalse;
                 if (!jt(jb(jr_predec(?l_index) >= 0))) {
                     brk;
                 }
             {
                 var l_index2: i64 = l_size;
-                var jfirst_N68442: u1 = jtrue;
+                var jfirst_N67252: u1 = jtrue;
                 for {
-                    jfirst_N68442 = jfalse;
+                    jfirst_N67252 = jfalse;
                     if (!jt(jb(jr_predec(?l_index2) >= 0))) {
                         brk;
                     }
@@ -137,7 +137,7 @@ fun GameKeyEventFactory__m_init_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun GameKeyEventFactory__m_getInstanceForKey_2__pOI(this: i64, p_anyType: i64, p_key: i64) i64 {
+fun GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int(this: i64, p_anyType: i64, p_key: i64) i64 {
     var l_anyType: i64 = p_anyType;
     var l_key: i64 = p_key;
         var l_gameKeyEvent: i64 = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), l_key);
@@ -148,7 +148,7 @@ fun GameKeyEventFactory__m_getInstanceForKey_2__pOI(this: i64, p_anyType: i64, p
     ret 0;
     ret 0;
 }
-fun GameKeyEventFactory__m_getInstanceForInput_2__pOO(this: i64, p_anyType: i64, p_input: i64) i64 {
+fun GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input(this: i64, p_anyType: i64, p_input: i64) i64 {
     var l_anyType: i64 = p_anyType;
     var l_input: i64 = p_input;
         var l_gameKeyEvent: i64 = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), jm_getId_0(l_input));

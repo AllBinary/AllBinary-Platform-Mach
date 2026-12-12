@@ -74,24 +74,24 @@ fun OpenGLImageCache__new_0() i64 {
     ret this;
     ret 0;
 }
-fun OpenGLImageCache__m_addListener_1__pO(this: i64, p_renderer: i64) i64 {
+fun OpenGLImageCache__m_addListener_1__pO__xAny(this: i64, p_renderer: i64) i64 {
     var l_renderer: i64 = p_renderer;
         OpenGLImageCache__uset_renderer(this, l_renderer);
     ret 0;
     ret 0;
 }
-fun OpenGLImageCache__m_update_1__pO(this: i64, p_gl: i64) i64 {
+fun OpenGLImageCache__m_update_1__pO__xGL10(this: i64, p_gl: i64) i64 {
     var l_gl: i64 = p_gl;
         OpenGLImageCache__uset_gl(this, l_gl);
         {
             {
                 var l_index: i64 = ji(jm_size_0(OpenGLImageCache__uget_list(this)) - 1);
-                var jfirst_N77471: u1 = jtrue;
+                var jfirst_N74097: u1 = jtrue;
                 for {
-                    if (!jfirst_N77471) {
+                    if (!jfirst_N74097) {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N77471 = jfalse;
+                    jfirst_N74097 = jfalse;
                     if (!jt(jb(l_index >= 0))) {
                         brk;
                     }
@@ -147,7 +147,7 @@ fun OpenGLImageCache__m_createImage_3__pSII(this: i64, p_caller: i64, p_width: i
     ret 0;
     ret 0;
 }
-fun OpenGLImageCache__m_createImageFromInputStream_2__pOO(this: i64, p_key: i64, p_inputStream: i64) i64 {
+fun OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream(this: i64, p_key: i64, p_inputStream: i64) i64 {
     var l_key: i64 = p_key;
     var l_inputStream: i64 = p_inputStream;
         var l_cachedImage: i64 = jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(this), l_key);
@@ -175,7 +175,7 @@ fun OpenGLImageCache__m_getGlP_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun OpenGLImageCache__m_init_1__pO(this: i64, p_image: i64) i64 {
+fun OpenGLImageCache__m_init_1__pO__xImage(this: i64, p_image: i64) i64 {
     var l_image: i64 = p_image;
         for {
             {

@@ -114,12 +114,12 @@ fun StringUtil__m_count_2__pSC(this: i64, p_string: i64, p_aChar: i64) i64 {
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N66891: u1 = jtrue;
+            var jfirst_N66515: u1 = jtrue;
             for {
-                if (!jfirst_N66891) {
+                if (!jfirst_N66515) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66891 = jfalse;
+                jfirst_N66515 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -135,7 +135,7 @@ fun StringUtil__m_count_2__pSC(this: i64, p_string: i64, p_aChar: i64) i64 {
     ret 0;
     ret 0;
 }
-fun StringUtil__m_toString_1__pO(this: i64, p_anyType: i64) i64 {
+fun StringUtil__m_toString_1__pO__xAny(this: i64, p_anyType: i64) i64 {
     var l_anyType: i64 = p_anyType;
         if (jt(jb(l_anyType != 0))) {
             ret jm_toString_0(l_anyType);

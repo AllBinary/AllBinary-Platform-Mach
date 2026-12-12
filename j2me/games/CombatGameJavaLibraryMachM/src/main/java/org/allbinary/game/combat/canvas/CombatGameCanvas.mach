@@ -79,7 +79,7 @@ fun CombatGameCanvas__m_CombatGameCanvas_init_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun CombatGameCanvas__m_initApp_1__pO(this: i64, p_abeClientInformation: i64) i64 {
+fun CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(this: i64, p_abeClientInformation: i64) i64 {
     var l_abeClientInformation: i64 = p_abeClientInformation;
         jm_CombatGameCanvas_init_0(this);
         if (jexc != 0) {
@@ -143,9 +143,9 @@ fun CombatGameCanvas__m_processPlayingGame_0(this: i64) i64 {
     }
         {
             var l_index: i64 = jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
-            var jfirst_N84425: u1 = jtrue;
+            var jfirst_N90463: u1 = jtrue;
             for {
-                jfirst_N84425 = jfalse;
+                jfirst_N90463 = jfalse;
                 if (!jt(jb(jr_predec(?l_index) >= 0))) {
                     brk;
                 }
@@ -168,9 +168,9 @@ fun CombatGameCanvas__m_cleanupGame_0(this: i64) i64 {
     }
         {
             var l_index: i64 = jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
-            var jfirst_N84620: u1 = jtrue;
+            var jfirst_N90658: u1 = jtrue;
             for {
-                jfirst_N84620 = jfalse;
+                jfirst_N90658 = jfalse;
                 if (!jt(jb(jr_predec(?l_index) >= 0))) {
                     brk;
                 }

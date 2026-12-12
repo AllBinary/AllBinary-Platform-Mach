@@ -65,7 +65,7 @@ fun BasicConstantVelocityMovement__new_2(p_basicDecimal: i64, p_velocityProperti
     ret this;
     ret 0;
 }
-fun BasicConstantVelocityMovement__m_init_3__pOII(this: i64, p_speedBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) i64 {
+fun BasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(this: i64, p_speedBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) i64 {
     var l_speedBasicDecimal: i64 = p_speedBasicDecimal;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
@@ -74,14 +74,14 @@ fun BasicConstantVelocityMovement__m_init_3__pOII(this: i64, p_speedBasicDecimal
         if (jexc != 0) {
     ret 0;
     }
-        jm_setVelocityWithBigDecimal_3__hOUU(BasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
+        jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle(BasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
         if (jexc != 0) {
     ret 0;
     }
     ret 0;
     ret 0;
 }
-fun BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this: i64, p_layer: i64, p_radius: i64, p_angle: i64, p_otherAngle: i64) i64 {
+fun BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(this: i64, p_layer: i64, p_radius: i64, p_angle: i64, p_otherAngle: i64) i64 {
     var l_layer: i64 = p_layer;
     var l_radius: i64 = p_radius;
     var l_angle: i64 = p_angle;
@@ -109,7 +109,7 @@ fun BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this: i64, p_lay
     ret 0;
     ret 0;
 }
-fun BasicConstantVelocityMovement__m_process_1__pO(this: i64, p_layer: i64) i64 {
+fun BasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this: i64, p_layer: i64) i64 {
     var l_layer: i64 = p_layer;
         jm_moveDXYZ_3__hIII(l_layer, jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(this))), jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(this))), jm_getScaled_0(jm_getVelocityZBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(this))));
         if (jexc != 0) {
@@ -136,13 +136,13 @@ fun BasicConstantVelocityMovement__m_getVelocityProperties_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicConstantVelocityMovement__m_setVelocityProperties_1__pO(this: i64, p_velocityProperties: i64) i64 {
+fun BasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties(this: i64, p_velocityProperties: i64) i64 {
     var l_velocityProperties: i64 = p_velocityProperties;
         BasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties);
     ret 0;
     ret 0;
 }
-fun BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO(this: i64, p_speedBasicDecimal: i64) i64 {
+fun BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal(this: i64, p_speedBasicDecimal: i64) i64 {
     var l_speedBasicDecimal: i64 = p_speedBasicDecimal;
         BasicConstantVelocityMovement__uset_speedBasicDecimal(this, l_speedBasicDecimal);
     ret 0;

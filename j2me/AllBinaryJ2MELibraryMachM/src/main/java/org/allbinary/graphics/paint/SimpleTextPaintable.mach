@@ -78,7 +78,7 @@ fun SimpleTextPaintable__new_2(p_text: i64, p_basicColor: i64) i64 {
     ret this;
     ret 0;
 }
-fun SimpleTextPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 {
+fun SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if (jexc != 0) {
@@ -99,7 +99,7 @@ fun SimpleTextPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i
     ret 0;
     ret 0;
 }
-fun SimpleTextPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+fun SimpleTextPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
         jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) {
@@ -120,7 +120,7 @@ fun SimpleTextPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
     ret 0;
     ret 0;
 }
-fun SimpleTextPaintable__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 {
+fun SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 {
     var l_basicColor: i64 = p_basicColor;
         SimpleTextPaintable__uset_basicColor(this, l_basicColor);
     ret 0;

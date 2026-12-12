@@ -73,7 +73,7 @@ fun StringMaker__m_appendchar_1__pC(this: i64, p_c: i64) i64 {
     ret 0;
     ret 0;
 }
-fun StringMaker__m_appendCharArray_3__pAII(this: i64, p_charArray: i64, p_start: i64, p_end: i64) i64 {
+fun StringMaker__m_appendCharArray_3__pAII__xcharA_int_int(this: i64, p_charArray: i64, p_start: i64, p_end: i64) i64 {
     var l_charArray: i64 = p_charArray;
     var l_start: i64 = p_start;
     var l_end: i64 = p_end;
@@ -83,12 +83,12 @@ fun StringMaker__m_appendCharArray_3__pAII(this: i64, p_charArray: i64, p_start:
     }
         {
             var l_index: i64 = l_start;
-            var jfirst_N67312: u1 = jtrue;
+            var jfirst_N66354: u1 = jtrue;
             for {
-                if (!jfirst_N67312) {
+                if (!jfirst_N66354) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67312 = jfalse;
+                jfirst_N66354 = jfalse;
                 if (!jt(jb(l_index < l_end))) {
                     brk;
                 }
@@ -236,13 +236,13 @@ fun StringMaker__m_ensureCapacity_1__pI(this: i64, p_minSize: i64) i64 {
 fun StringMaker__m_min_2__pII(this: i64, p_value: i64, p_value2: i64) i64 {
     var l_value: i64 = p_value;
     var l_value2: i64 = p_value2;
-        var jif_N69180: i64 = 0;
+        var jif_N68222: i64 = 0;
     if (jt((jb(l_value <= l_value2)))) {
-    jif_N69180 = l_value;
+    jif_N68222 = l_value;
     } or {
-    jif_N69180 = l_value2;
+    jif_N68222 = l_value2;
     }
-    ret jif_N69180;
+    ret jif_N68222;
     ret 0;
     ret 0;
 }

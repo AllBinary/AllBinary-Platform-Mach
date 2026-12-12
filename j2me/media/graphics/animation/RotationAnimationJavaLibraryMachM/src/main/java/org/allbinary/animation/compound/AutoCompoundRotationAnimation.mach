@@ -121,7 +121,7 @@ fun AutoCompoundRotationAnimation__m_nextRotation_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun AutoCompoundRotationAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) i64 {
+fun AutoCompoundRotationAnimation__m_setSequence_1__pA__xintA(this: i64, p_sequence: i64) i64 {
     var l_sequence: i64 = p_sequence;
     ret 0;
     ret 0;
@@ -131,7 +131,7 @@ fun AutoCompoundRotationAnimation__m_getSequence_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun AutoCompoundRotationAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 {
+fun AutoCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -142,7 +142,7 @@ fun AutoCompoundRotationAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64,
     ret 0;
     ret 0;
 }
-fun AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) i64 {
+fun AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -208,7 +208,7 @@ fun AutoCompoundRotationAnimation__m_setAnimation_1__pI(this: i64, p_index: i64)
     ret 0;
     ret 0;
 }
-fun AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO(this: i64, p_direction: i64) i64 {
+fun AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this: i64, p_direction: i64) i64 {
     var l_direction: i64 = p_direction;
         jm_setFrameByDirection_1__hO__xDirection(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_direction);
         if (jexc != 0) {
@@ -217,7 +217,7 @@ fun AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO(this: i64, p_dire
     ret 0;
     ret 0;
 }
-fun AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO(this: i64, p_angle: i64) i64 {
+fun AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this: i64, p_angle: i64) i64 {
     var l_angle: i64 = p_angle;
         jm_setFrameToAngle_1__hO__xAngle(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_angle);
         if (jexc != 0) {
@@ -226,7 +226,7 @@ fun AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO(this: i64, p_angle: i
     ret 0;
     ret 0;
 }
-fun AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO(this: i64, p_newAngle: i64) i64 {
+fun AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this: i64, p_newAngle: i64) i64 {
     var l_newAngle: i64 = p_newAngle;
         jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle));
         if (jexc != 0) {
@@ -254,19 +254,19 @@ fun AutoCompoundRotationAnimation__m_getAnimationInterfaceArray_0(this: i64) i64
     ret 0;
     ret 0;
 }
-fun AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA(this: i64, p_animationInterfaceArray: i64) i64 {
+fun AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA(this: i64, p_animationInterfaceArray: i64) i64 {
     var l_animationInterfaceArray: i64 = p_animationInterfaceArray;
         AutoCompoundRotationAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray);
     ret 0;
     ret 0;
 }
-fun AutoCompoundRotationAnimation__m_set_1__pO(this: i64, p_gl: i64) i64 {
+fun AutoCompoundRotationAnimation__m_set_1__pO__xGL(this: i64, p_gl: i64) i64 {
     var l_gl: i64 = p_gl;
         {
             var l_index: i64 = jr_alen(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this));
-            var jfirst_N71643: u1 = jtrue;
+            var jfirst_N71036: u1 = jtrue;
             for {
-                jfirst_N71643 = jfalse;
+                jfirst_N71036 = jfalse;
                 if (!jt(jb(jr_predec(?l_index) >= 0))) {
                     brk;
                 }

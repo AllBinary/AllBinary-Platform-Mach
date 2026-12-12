@@ -58,12 +58,12 @@ fun FileWrapperUtil__s_wrapFiles_1__pA(p_files: i64) i64 {
     }
             {
                 var l_index: i64 = ji(jr_alen(l_files) - 1);
-                var jfirst_N67319: u1 = jtrue;
+                var jfirst_N66317: u1 = jtrue;
                 for {
-                    if (!jfirst_N67319) {
+                    if (!jfirst_N66317) {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N67319 = jfalse;
+                    jfirst_N66317 = jfalse;
                     if (!jt(jb(l_index >= 0))) {
                         brk;
                     }
@@ -76,7 +76,11 @@ fun FileWrapperUtil__s_wrapFiles_1__pA(p_files: i64) i64 {
             if (jexc != 0) {
     brk;
     }
-            ret l_abFileArray;
+            val jreturn_N66484: i64 = l_abFileArray;
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N66484;
             brk;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {
@@ -98,7 +102,11 @@ fun FileWrapperUtil__s_wrapFile_1__pO(p_file: i64) i64 {
     FileWrapperUtil__clinit();
     var l_file: i64 = p_file;
         for {
-            ret AbFile__new_1(l_file);
+            val jreturn_N66676: i64 = AbFile__new_1(l_file);
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N66676;
             brk;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {

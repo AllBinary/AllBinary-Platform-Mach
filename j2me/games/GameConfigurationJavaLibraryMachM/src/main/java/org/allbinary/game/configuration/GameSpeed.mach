@@ -66,7 +66,7 @@ fun GameSpeed__m_getSpeed_0(this: i64) i64 {
         if (jexc != 0) {
     ret 0;
     }
-        ret (ji(ji(jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)) - jm_intValue_0(jm_getValue_0(l_speedGameConfiguration))) + 1));
+        ret (ji(jlsub(jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)), jm_intValue_0(jm_getValue_0(l_speedGameConfiguration))) + 1));
     ret 0;
     ret 0;
 }
@@ -75,7 +75,7 @@ fun GameSpeed__m_getDelay_0(this: i64) i64 {
         if (jexc != 0) {
     ret 0;
     }
-        ret ji(19 * (ji(jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)) - jm_intValue_0(jm_getValue_0(l_speedGameConfiguration)))));
+        ret ji(19 * (jlsub(jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)), jm_intValue_0(jm_getValue_0(l_speedGameConfiguration)))));
     ret 0;
     ret 0;
 }

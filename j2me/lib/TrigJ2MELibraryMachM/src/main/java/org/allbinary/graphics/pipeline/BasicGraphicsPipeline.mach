@@ -56,7 +56,7 @@ fun BasicGraphicsPipeline__new_1(p_points: i64) i64 {
     ret this;
     ret 0;
 }
-fun BasicGraphicsPipeline__m_setInitMatrix_1__pO(this: i64, p_points: i64) i64 {
+fun BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList(this: i64, p_points: i64) i64 {
     var l_points: i64 = p_points;
         BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_points);
     ret 0;
@@ -84,12 +84,12 @@ fun BasicGraphicsPipeline__m_translate_2__pII(this: i64, p_x: i64, p_y: i64) i64
         var l_secondPoint: i64 = 0;
         {
             var l_index: i64 = 0;
-            var jfirst_N67185: u1 = jtrue;
+            var jfirst_N66786: u1 = jtrue;
             for {
-                if (!jfirst_N67185) {
+                if (!jfirst_N66786) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67185 = jfalse;
+                jfirst_N66786 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -98,7 +98,7 @@ fun BasicGraphicsPipeline__m_translate_2__pII(this: i64, p_x: i64, p_y: i64) i64
     brk;
     }
             if (jt(jb(jm_getX_0(l_secondPoint) != 1000))) {
-                jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji(jm_getX_0(l_secondPoint) + l_x), ji(jm_getY_0(l_secondPoint) + l_y)));
+                jm_add_1__hU__xGPoint(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji(jm_getX_0(l_secondPoint) + l_x), ji(jm_getY_0(l_secondPoint) + l_y)));
                 if (jexc != 0) {
     brk;
     }
@@ -117,7 +117,7 @@ fun BasicGraphicsPipeline__m_translate_2__pII(this: i64, p_x: i64, p_y: i64) i64
     ret 0;
     ret 0;
 }
-fun BasicGraphicsPipeline__m_rotateToAngle_1__pO(this: i64, p_angle: i64) i64 {
+fun BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle(this: i64, p_angle: i64) i64 {
     var l_angle: i64 = p_angle;
         jm_rotate_1__hI(this, jm_getValue_0(l_angle));
         if (jexc != 0) {
@@ -149,12 +149,12 @@ fun BasicGraphicsPipeline__m_rotate_1__pI(this: i64, p_angle: i64) i64 {
         var l_cos: i64 = 0;
         {
             var l_index: i64 = 0;
-            var jfirst_N68031: u1 = jtrue;
+            var jfirst_N67632: u1 = jtrue;
             for {
-                if (!jfirst_N68031) {
+                if (!jfirst_N67632) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68031 = jfalse;
+                jfirst_N67632 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -226,12 +226,12 @@ fun BasicGraphicsPipeline__m_mirror_1__pI(this: i64, p_width: i64) i64 {
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N69012: u1 = jtrue;
+            var jfirst_N68613: u1 = jtrue;
             for {
-                if (!jfirst_N69012) {
+                if (!jfirst_N68613) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69012 = jfalse;
+                jfirst_N68613 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }

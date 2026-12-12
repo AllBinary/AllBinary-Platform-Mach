@@ -71,7 +71,7 @@ fun AllBinaryLayerManager__m_getLayerProcessorArray_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun AllBinaryLayerManager__m_setLayerProcessorArray_1__pA(this: i64, p_layerProcessorArray: i64) i64 {
+fun AllBinaryLayerManager__m_setLayerProcessorArray_1__pA__xLayerProcessorA(this: i64, p_layerProcessorArray: i64) i64 {
     var l_layerProcessorArray: i64 = p_layerProcessorArray;
         AllBinaryLayerManager__uset_basicLayerProcessorArray(this, l_layerProcessorArray);
     ret 0;
@@ -81,12 +81,12 @@ fun AllBinaryLayerManager__m_log_0(this: i64) i64 {
         var l_size: i64 = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
         {
             var l_index: i64 = 0;
-            var jfirst_N70008: u1 = jtrue;
+            var jfirst_N71944: u1 = jtrue;
             for {
-                if (!jfirst_N70008) {
+                if (!jfirst_N71944) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70008 = jfalse;
+                jfirst_N71944 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -102,7 +102,7 @@ fun AllBinaryLayerManager__m_log_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun AllBinaryLayerManager__m_append_1__pO(this: i64, p_layerInterface: i64) i64 {
+fun AllBinaryLayerManager__m_append_1__pO__xAllBinaryLayer(this: i64, p_layerInterface: i64) i64 {
     var l_layerInterface: i64 = p_layerInterface;
         if (jt(jnot(jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface)))) {
             jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface);
@@ -117,7 +117,7 @@ fun AllBinaryLayerManager__m_append_1__pO(this: i64, p_layerInterface: i64) i64 
     ret 0;
     ret 0;
 }
-fun AllBinaryLayerManager__m_appendAt_2__pOI(this: i64, p_layerInterface: i64, p_index: i64) i64 {
+fun AllBinaryLayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(this: i64, p_layerInterface: i64, p_index: i64) i64 {
     var l_layerInterface: i64 = p_layerInterface;
     var l_index: i64 = p_index;
         if (jt(jnot(jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface)))) {
@@ -133,7 +133,7 @@ fun AllBinaryLayerManager__m_appendAt_2__pOI(this: i64, p_layerInterface: i64, p
     ret 0;
     ret 0;
 }
-fun AllBinaryLayerManager__m_appendProcessors_1__pO(this: i64, p_layerInterface: i64) i64 {
+fun AllBinaryLayerManager__m_appendProcessors_1__pO__xAllBinaryLayer(this: i64, p_layerInterface: i64) i64 {
     var l_layerInterface: i64 = p_layerInterface;
         jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface);
         if (jexc != 0) {
@@ -146,9 +146,9 @@ fun AllBinaryLayerManager__m_appendProcessors_1__pO(this: i64, p_layerInterface:
         var l_layerProcessorInterface: i64 = 0;
         {
             var l_index: i64 = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
-            var jfirst_N70619: u1 = jtrue;
+            var jfirst_N72555: u1 = jtrue;
             for {
-                jfirst_N70619 = jfalse;
+                jfirst_N72555 = jfalse;
                 if (!jt(jb(jr_predec(?l_index) >= 0))) {
                     brk;
                 }
@@ -170,7 +170,7 @@ fun AllBinaryLayerManager__m_appendProcessors_1__pO(this: i64, p_layerInterface:
     ret 0;
     ret 0;
 }
-fun AllBinaryLayerManager__m_remove_1__pO(this: i64, p_layerInterface: i64) i64 {
+fun AllBinaryLayerManager__m_remove_1__pO__xAllBinaryLayer(this: i64, p_layerInterface: i64) i64 {
     var l_layerInterface: i64 = p_layerInterface;
         jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface);
         if (jexc != 0) {
@@ -183,9 +183,9 @@ fun AllBinaryLayerManager__m_remove_1__pO(this: i64, p_layerInterface: i64) i64 
         var l_layerProcessorInterface: i64 = 0;
         {
             var l_index: i64 = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
-            var jfirst_N70987: u1 = jtrue;
+            var jfirst_N72923: u1 = jtrue;
             for {
-                jfirst_N70987 = jfalse;
+                jfirst_N72923 = jfalse;
                 if (!jt(jb(jr_predec(?l_index) >= 0))) {
                     brk;
                 }
@@ -214,12 +214,12 @@ fun AllBinaryLayerManager__m_process_0(this: i64) i64 {
         var l_size: i64 = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
         {
             var l_index: i64 = 0;
-            var jfirst_N71317: u1 = jtrue;
+            var jfirst_N73253: u1 = jtrue;
             for {
-                if (!jfirst_N71317) {
+                if (!jfirst_N73253) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71317 = jfalse;
+                jfirst_N73253 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -244,12 +244,12 @@ fun AllBinaryLayerManager__m_cleanup_0(this: i64) i64 {
         var l_size: i64 = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
         {
             var l_index: i64 = 0;
-            var jfirst_N71574: u1 = jtrue;
+            var jfirst_N73510: u1 = jtrue;
             for {
-                if (!jfirst_N71574) {
+                if (!jfirst_N73510) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71574 = jfalse;
+                jfirst_N73510 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }

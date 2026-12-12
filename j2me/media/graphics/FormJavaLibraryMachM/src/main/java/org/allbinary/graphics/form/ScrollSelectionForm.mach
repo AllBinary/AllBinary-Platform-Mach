@@ -122,7 +122,11 @@ fun ScrollSelectionForm__s_createForm_6__pSAOIOO(p_title: i64, p_items: i64, p_f
     var l_foregroundBasicColor: i64 = p_foregroundBasicColor;
         for {
             if (jt(jb(l_formPaintableFactory == ItemPaintableFactory__s_getInstance_0()))) {
-                ret ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, (-3), l_backgroundBasicColor, l_foregroundBasicColor);
+                val jreturn_N84621: i64 = ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, (-3), l_backgroundBasicColor, l_foregroundBasicColor);
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N84621;
             } or {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if (jexc != 0) {
@@ -136,7 +140,11 @@ fun ScrollSelectionForm__s_createForm_6__pSAOIOO(p_title: i64, p_items: i64, p_f
                 if (jexc != 0) {
     brk;
     }
-                ret PaintableForm__s_getNullPaintableForm_0();
+                val jreturn_N84590: i64 = PaintableForm__s_getNullPaintableForm_0();
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N84590;
             }
             brk;
         }
@@ -221,7 +229,7 @@ fun ScrollSelectionForm__new_7(p_title: i64, p_items: i64, p_formPaintableFactor
     ret this;
     ret 0;
 }
-fun ScrollSelectionForm__m_init_2__pOO(this: i64, p_rectangle: i64, p_formType: i64) i64 {
+fun ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType(this: i64, p_rectangle: i64, p_formType: i64) i64 {
     var l_rectangle: i64 = p_rectangle;
     var l_formType: i64 = p_formType;
         PaintableForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType);
@@ -269,7 +277,7 @@ fun ScrollSelectionForm__m_init_2__pOO(this: i64, p_rectangle: i64, p_formType: 
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_x: i64, p_y: i64) i64 {
+fun ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_x: i64, p_y: i64) i64 {
     var l_graphics: i64 = p_graphics;
     var l_index: i64 = p_index;
     var l_item: i64 = p_item;
@@ -283,7 +291,7 @@ fun ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII(this: i64, p_graphics: 
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_paintItemVertical_5__pOIOII(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_x: i64, p_y: i64) i64 {
+fun ScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_x: i64, p_y: i64) i64 {
     var l_graphics: i64 = p_graphics;
     var l_index: i64 = p_index;
     var l_item: i64 = p_item;
@@ -297,7 +305,7 @@ fun ScrollSelectionForm__m_paintItemVertical_5__pOIOII(this: i64, p_graphics: i6
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_x: i64, p_y: i64) i64 {
+fun ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_x: i64, p_y: i64) i64 {
     var l_graphics: i64 = p_graphics;
     var l_index: i64 = p_index;
     var l_item: i64 = p_item;
@@ -307,7 +315,7 @@ fun ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII(this: i64, p_graphi
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 {
+fun ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 {
     var l_index: i64 = p_index;
     var l_item: i64 = p_item;
     var l_dx: i64 = p_dx;
@@ -316,7 +324,7 @@ fun ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII(this: i
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 {
+fun ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 {
     var l_index: i64 = p_index;
     var l_item: i64 = p_item;
     var l_dx: i64 = p_dx;
@@ -325,7 +333,7 @@ fun ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII(this: i64
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 {
+fun ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 {
     var l_index: i64 = p_index;
     var l_item: i64 = p_item;
     var l_dx: i64 = p_dx;
@@ -334,13 +342,13 @@ fun ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII(thi
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_append_1__pO(this: i64, p_item: i64) i64 {
+fun ScrollSelectionForm__m_append_1__pO__xABCustomItem(this: i64, p_item: i64) i64 {
     var l_item: i64 = p_item;
         ret PaintableForm__m_append_1__hO__xABCustomItem(this, l_item);
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_getSelectedItem_1__pO(this: i64, p_point: i64) i64 {
+fun ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint(this: i64, p_point: i64) i64 {
     var l_point: i64 = p_point;
         var l_index: i64 = jm_getSelectedIndexForPoint_1__hO__xGPoint(this, l_point);
         if (jexc != 0) {
@@ -354,7 +362,7 @@ fun ScrollSelectionForm__m_getSelectedItem_1__pO(this: i64, p_point: i64) i64 {
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_getItemIndex_1__pO(this: i64, p_item: i64) i64 {
+fun ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem(this: i64, p_item: i64) i64 {
     var l_item: i64 = p_item;
         var l_nextItem: i64 = 0;
         var l_size: i64 = jm_size_0(this);
@@ -363,12 +371,12 @@ fun ScrollSelectionForm__m_getItemIndex_1__pO(this: i64, p_item: i64) i64 {
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N84409: u1 = jtrue;
+            var jfirst_N88583: u1 = jtrue;
             for {
-                if (!jfirst_N84409) {
+                if (!jfirst_N88583) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N84409 = jfalse;
+                jfirst_N88583 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -393,7 +401,7 @@ fun ScrollSelectionForm__m_getStartIndex_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this: i64, p_point: i64) i64 {
+fun ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint(this: i64, p_point: i64) i64 {
     var l_point: i64 = p_point;
         var l_start: i64 = jm_getStartIndex_0(this);
         if (jexc != 0) {
@@ -453,12 +461,12 @@ fun ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this: i64, p_point: i6
         var l_diffX: i64 = 0;
         {
             var l_index: i64 = l_start;
-            var jfirst_N85371: u1 = jtrue;
+            var jfirst_N89545: u1 = jtrue;
             for {
-                if (!jfirst_N85371) {
+                if (!jfirst_N89545) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N85371 = jfalse;
+                jfirst_N89545 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -591,7 +599,7 @@ fun ScrollSelectionForm__m_processInputKey_1__pI(this: i64, p_gameKeyCode: i64) 
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_isInForm_1__pO(this: i64, p_point: i64) i64 {
+fun ScrollSelectionForm__m_isInForm_1__pO__xGPoint(this: i64, p_point: i64) i64 {
     var l_point: i64 = p_point;
         if (jt(jm_isInside_6__hUUIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this), ScrollSelectionForm__uget_x(this), ji(ScrollSelectionForm__uget_y(this) - ScrollSelectionForm__uget_halfBorder(this)), ji(jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this)), ji(jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this)), jm_getX_0(l_point), jm_getY_0(l_point)))) {
             jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM());
@@ -604,7 +612,7 @@ fun ScrollSelectionForm__m_isInForm_1__pO(this: i64, p_point: i64) i64 {
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_paintItem_5__pOIOII(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_x: i64, p_y: i64) i64 {
+fun ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_x: i64, p_y: i64) i64 {
     var l_graphics: i64 = p_graphics;
     var l_index: i64 = p_index;
     var l_item: i64 = p_item;
@@ -635,7 +643,7 @@ fun ScrollSelectionForm__m_paintItem_5__pOIOII(this: i64, p_graphics: i64, p_ind
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_x: i64, p_y: i64) i64 {
+fun ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_x: i64, p_y: i64) i64 {
     var l_graphics: i64 = p_graphics;
     var l_index: i64 = p_index;
     var l_item: i64 = p_item;
@@ -653,7 +661,7 @@ fun ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(this: i64, p_graphics: 
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_getDiffX_1__pO(this: i64, p_item: i64) i64 {
+fun ScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem(this: i64, p_item: i64) i64 {
     var l_item: i64 = p_item;
         ret 0;
     ret 0;
@@ -669,7 +677,7 @@ fun ScrollSelectionForm__m_getDy_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun ScrollSelectionForm__m_setButtonBasicColor_1__pO(this: i64, p_buttonBasicColor: i64) i64 {
+fun ScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor(this: i64, p_buttonBasicColor: i64) i64 {
     var l_buttonBasicColor: i64 = p_buttonBasicColor;
         ScrollSelectionForm__uset_buttonBasicColor(this, l_buttonBasicColor);
     ret 0;

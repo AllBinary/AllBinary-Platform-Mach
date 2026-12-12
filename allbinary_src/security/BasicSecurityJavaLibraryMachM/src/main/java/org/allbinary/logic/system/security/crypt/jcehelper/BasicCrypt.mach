@@ -82,10 +82,14 @@ fun BasicCrypt__new_1(p_keyAsString: i64) i64 {
     ret this;
     ret 0;
 }
-fun BasicCrypt__m_encrypt_1__pA(this: i64, p_array: i64) i64 {
+fun BasicCrypt__m_encrypt_1__pA__xbyteA(this: i64, p_array: i64) i64 {
     var l_array: i64 = p_array;
         for {
-            ret jm_mutilate_1__hA(this, l_array);
+            val jreturn_N66872: i64 = jm_mutilate_1__hA__xbyteA(this, l_array);
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N66872;
             brk;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {
@@ -103,10 +107,14 @@ fun BasicCrypt__m_encrypt_1__pA(this: i64, p_array: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicCrypt__m_decrypt_1__pA(this: i64, p_array: i64) i64 {
+fun BasicCrypt__m_decrypt_1__pA__xbyteA(this: i64, p_array: i64) i64 {
     var l_array: i64 = p_array;
         for {
-            ret jm_mutilate_1__hA(this, l_array);
+            val jreturn_N67088: i64 = jm_mutilate_1__hA__xbyteA(this, l_array);
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N67088;
             brk;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {
@@ -124,17 +132,17 @@ fun BasicCrypt__m_decrypt_1__pA(this: i64, p_array: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicCrypt__m_mutilate_1__pA(this: i64, p_array: i64) i64 {
+fun BasicCrypt__m_mutilate_1__pA__xbyteA(this: i64, p_array: i64) i64 {
     var l_array: i64 = p_array;
         var l_value: i64 = 0;
         {
             var l_index: i64 = 0;
-            var jfirst_N67760: u1 = jtrue;
+            var jfirst_N67319: u1 = jtrue;
             for {
-                if (!jfirst_N67760) {
+                if (!jfirst_N67319) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67760 = jfalse;
+                jfirst_N67319 = jfalse;
                 if (!jt(jb(l_index < jr_alen(BasicCrypt__uget_key(this))))) {
                     brk;
                 }
@@ -142,7 +150,7 @@ fun BasicCrypt__m_mutilate_1__pA(this: i64, p_array: i64) i64 {
             if (jexc != 0) {
     brk;
     }
-            l_array = jm_xor_2__hAI(BasicCrypt__uget_byteUtil(this), l_array, l_value);
+            l_array = jm_xor_2__hAI__xbyteA_byte(BasicCrypt__uget_byteUtil(this), l_array, l_value);
             if (jexc != 0) {
     brk;
     }

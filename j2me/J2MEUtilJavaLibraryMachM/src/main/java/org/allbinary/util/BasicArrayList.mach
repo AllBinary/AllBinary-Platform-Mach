@@ -59,7 +59,7 @@ fun BasicArrayList__new_1(p_objectArray: i64) i64 {
     ret this;
     ret 0;
 }
-fun BasicArrayList__m_addAt_2__pIO(this: i64, p_index: i64, p_element: i64) i64 {
+fun BasicArrayList__m_addAt_2__pIO__xint_Any(this: i64, p_index: i64, p_element: i64) i64 {
     var l_index: i64 = p_index;
     var l_element: i64 = p_element;
         if (jt(jb(jt(jb(l_index > BasicArrayList__uget_currentIndex(this))) || jt(jb(l_index < 0))))) {
@@ -75,7 +75,7 @@ fun BasicArrayList__m_addAt_2__pIO(this: i64, p_index: i64, p_element: i64) i64 
             if (jexc != 0) {
     ret 0;
     }
-            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE());
+            jm_append_1__hO(l_stringBuffer, BasicArrayList__sget_SIZE());
             if (jexc != 0) {
     ret 0;
     }
@@ -104,7 +104,7 @@ fun BasicArrayList__m_addAt_2__pIO(this: i64, p_index: i64, p_element: i64) i64 
     ret 0;
     ret 0;
 }
-fun BasicArrayList__m_add_1__pO(this: i64, p_anyType: i64) i64 {
+fun BasicArrayList__m_add_1__pO__xAny(this: i64, p_anyType: i64) i64 {
     var l_anyType: i64 = p_anyType;
         jm_ensureCapacity_1__hI(this, ji(BasicArrayList__uget_currentIndex(this) + 1));
         if (jexc != 0) {
@@ -133,7 +133,7 @@ fun BasicArrayList__m_removeAt_1__pI(this: i64, p_index: i64) i64 {
             if (jexc != 0) {
     ret 0;
     }
-            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE());
+            jm_append_1__hO(l_stringBuffer, BasicArrayList__sget_SIZE());
             if (jexc != 0) {
     ret 0;
     }
@@ -165,17 +165,17 @@ fun BasicArrayList__m_removeAt_1__pI(this: i64, p_index: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicArrayList__m_remove_1__pO(this: i64, p_anyType: i64) i64 {
+fun BasicArrayList__m_remove_1__pO__xAny(this: i64, p_anyType: i64) i64 {
     var l_anyType: i64 = p_anyType;
         if (jt(jb(l_anyType == 0))) {
             {
                 var l_index: i64 = 0;
-                var jfirst_N69308: u1 = jtrue;
+                var jfirst_N68532: u1 = jtrue;
                 for {
-                    if (!jfirst_N69308) {
+                    if (!jfirst_N68532) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69308 = jfalse;
+                    jfirst_N68532 = jfalse;
                     if (!jt(jb(l_index < BasicArrayList__uget_currentIndex(this)))) {
                         brk;
                     }
@@ -201,12 +201,12 @@ fun BasicArrayList__m_remove_1__pO(this: i64, p_anyType: i64) i64 {
         } or {
             {
                 var l_index: i64 = 0;
-                var jfirst_N68906: u1 = jtrue;
+                var jfirst_N68130: u1 = jtrue;
                 for {
-                    if (!jfirst_N68906) {
+                    if (!jfirst_N68130) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68906 = jfalse;
+                    jfirst_N68130 = jfalse;
                     if (!jt(jb(l_index < BasicArrayList__uget_currentIndex(this)))) {
                         brk;
                     }
@@ -234,7 +234,7 @@ fun BasicArrayList__m_remove_1__pO(this: i64, p_anyType: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicArrayList__m_removeAll2_1__pO(this: i64, p_list: i64) i64 {
+fun BasicArrayList__m_removeAll2_1__pO__xBasicArrayList(this: i64, p_list: i64) i64 {
     var l_list: i64 = p_list;
         var l_result: i64 = 1;
         var l_size: i64 = jm_size_0(l_list);
@@ -243,16 +243,16 @@ fun BasicArrayList__m_removeAll2_1__pO(this: i64, p_list: i64) i64 {
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N69795: u1 = jtrue;
+            var jfirst_N69019: u1 = jtrue;
             for {
-                if (!jfirst_N69795) {
+                if (!jfirst_N69019) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69795 = jfalse;
+                jfirst_N69019 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
-            if (jt(jm_remove_1__hO(this, jm_get_1__hI(l_list, l_index)))) {
+            if (jt(jm_remove_1__hO__xAny(this, jm_get_1__hI(l_list, l_index)))) {
             } or {
                 l_result = 0;
             }
@@ -265,7 +265,7 @@ fun BasicArrayList__m_removeAll2_1__pO(this: i64, p_list: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicArrayList__m_addAll2_1__pO(this: i64, p_list: i64) i64 {
+fun BasicArrayList__m_addAll2_1__pO__xBasicArrayList(this: i64, p_list: i64) i64 {
     var l_list: i64 = p_list;
         jm_ensureCapacity_1__hU(this, ji(BasicArrayList__uget_currentIndex(this) + jgetf_currentIndex(l_list)));
         if (jexc != 0) {
@@ -274,12 +274,12 @@ fun BasicArrayList__m_addAll2_1__pO(this: i64, p_list: i64) i64 {
         var l_listSize: i64 = jgetf_currentIndex(l_list);
         {
             var l_index: i64 = 0;
-            var jfirst_N70110: u1 = jtrue;
+            var jfirst_N69334: u1 = jtrue;
             for {
-                if (!jfirst_N70110) {
+                if (!jfirst_N69334) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70110 = jfalse;
+                jfirst_N69334 = jfalse;
                 if (!jt(jb(l_index < l_listSize))) {
                     brk;
                 }
@@ -296,17 +296,17 @@ fun BasicArrayList__m_addAll2_1__pO(this: i64, p_list: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicArrayList__m_addAllList_1__pO(this: i64, p_list: i64) i64 {
+fun BasicArrayList__m_addAllList_1__pO__xBasicArrayList(this: i64, p_list: i64) i64 {
     var l_list: i64 = p_list;
         var l_newObjectArray: i64 = jm_toArray_0(l_list);
         if (jexc != 0) {
     ret 0;
     }
-        ret jm_addAll_1__hA(this, l_newObjectArray);
+        ret jm_addAll_1__hA__xAnyA(this, l_newObjectArray);
     ret 0;
     ret 0;
 }
-fun BasicArrayList__m_addAll_1__pA(this: i64, p_newObjectArray: i64) i64 {
+fun BasicArrayList__m_addAll_1__pA__xAnyA(this: i64, p_newObjectArray: i64) i64 {
     var l_newObjectArray: i64 = p_newObjectArray;
         var l_numSize: i64 = jr_alen(l_newObjectArray);
         jm_ensureCapacity_1__hI(this, ji(BasicArrayList__uget_currentIndex(this) + l_numSize));
@@ -349,17 +349,17 @@ fun BasicArrayList__m_trimToSize_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicArrayList__m_indexOf_1__pO(this: i64, p_anyType: i64) i64 {
+fun BasicArrayList__m_indexOf_1__pO__xAny(this: i64, p_anyType: i64) i64 {
     var l_anyType: i64 = p_anyType;
         if (jt(jb(l_anyType == 0))) {
             {
                 var l_i: i64 = 0;
-                var jfirst_N71421: u1 = jtrue;
+                var jfirst_N70645: u1 = jtrue;
                 for {
-                    if (!jfirst_N71421) {
+                    if (!jfirst_N70645) {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N71421 = jfalse;
+                    jfirst_N70645 = jfalse;
                     if (!jt(jb(l_i < BasicArrayList__uget_currentIndex(this)))) {
                         brk;
                     }
@@ -374,12 +374,12 @@ fun BasicArrayList__m_indexOf_1__pO(this: i64, p_anyType: i64) i64 {
         } or {
             {
                 var l_i: i64 = 0;
-                var jfirst_N71272: u1 = jtrue;
+                var jfirst_N70496: u1 = jtrue;
                 for {
-                    if (!jfirst_N71272) {
+                    if (!jfirst_N70496) {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N71272 = jfalse;
+                    jfirst_N70496 = jfalse;
                     if (!jt(jb(l_i < BasicArrayList__uget_currentIndex(this)))) {
                         brk;
                     }
@@ -396,17 +396,17 @@ fun BasicArrayList__m_indexOf_1__pO(this: i64, p_anyType: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicArrayList__m_lastIndexOf_1__pO(this: i64, p_anyType: i64) i64 {
+fun BasicArrayList__m_lastIndexOf_1__pO__xAny(this: i64, p_anyType: i64) i64 {
     var l_anyType: i64 = p_anyType;
         if (jt(jb(l_anyType == 0))) {
             {
                 var l_i: i64 = ji(BasicArrayList__uget_currentIndex(this) - 1);
-                var jfirst_N71814: u1 = jtrue;
+                var jfirst_N71038: u1 = jtrue;
                 for {
-                    if (!jfirst_N71814) {
+                    if (!jfirst_N71038) {
                         l_i = ji(l_i - 1);
                     }
-                    jfirst_N71814 = jfalse;
+                    jfirst_N71038 = jfalse;
                     if (!jt(jb(l_i >= 0))) {
                         brk;
                     }
@@ -421,12 +421,12 @@ fun BasicArrayList__m_lastIndexOf_1__pO(this: i64, p_anyType: i64) i64 {
         } or {
             {
                 var l_i: i64 = ji(BasicArrayList__uget_currentIndex(this) - 1);
-                var jfirst_N71656: u1 = jtrue;
+                var jfirst_N70880: u1 = jtrue;
                 for {
-                    if (!jfirst_N71656) {
+                    if (!jfirst_N70880) {
                         l_i = ji(l_i - 1);
                     }
-                    jfirst_N71656 = jfalse;
+                    jfirst_N70880 = jfalse;
                     if (!jt(jb(l_i >= 0))) {
                         brk;
                     }
@@ -458,7 +458,7 @@ fun BasicArrayList__m_get_1__pI(this: i64, p_index: i64) i64 {
             if (jexc != 0) {
     ret 0;
     }
-            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE());
+            jm_append_1__hO(l_stringBuffer, BasicArrayList__sget_SIZE());
             if (jexc != 0) {
     ret 0;
     }
@@ -475,7 +475,7 @@ fun BasicArrayList__m_get_1__pI(this: i64, p_index: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicArrayList__m_set_2__pIO(this: i64, p_index: i64, p_element: i64) i64 {
+fun BasicArrayList__m_set_2__pIO__xint_Any(this: i64, p_index: i64, p_element: i64) i64 {
     var l_index: i64 = p_index;
     var l_element: i64 = p_element;
         if (jt(jb(l_index >= BasicArrayList__uget_currentIndex(this)))) {
@@ -491,7 +491,7 @@ fun BasicArrayList__m_set_2__pIO(this: i64, p_index: i64, p_element: i64) i64 {
             if (jexc != 0) {
     ret 0;
     }
-            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE());
+            jm_append_1__hO(l_stringBuffer, BasicArrayList__sget_SIZE());
             if (jexc != 0) {
     ret 0;
     }
@@ -519,12 +519,12 @@ fun BasicArrayList__m_set_2__pIO(this: i64, p_index: i64, p_element: i64) i64 {
 fun BasicArrayList__m_clear_0(this: i64) i64 {
         {
             var l_i: i64 = 0;
-            var jfirst_N72856: u1 = jtrue;
+            var jfirst_N72080: u1 = jtrue;
             for {
-                if (!jfirst_N72856) {
+                if (!jfirst_N72080) {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N72856 = jfalse;
+                jfirst_N72080 = jfalse;
                 if (!jt(jb(l_i < BasicArrayList__uget_currentIndex(this)))) {
                     brk;
                 }
@@ -551,7 +551,7 @@ fun BasicArrayList__m_isEmpty_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicArrayList__m_contains_1__pO(this: i64, p_anyType: i64) i64 {
+fun BasicArrayList__m_contains_1__pO__xAny(this: i64, p_anyType: i64) i64 {
     var l_anyType: i64 = p_anyType;
         ret jb(jm_indexOf_1__hO__xAny(this, l_anyType) >= 0);
     ret 0;
@@ -562,10 +562,10 @@ fun BasicArrayList__m_toArray_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicArrayList__m_toArrayType_1__pA(this: i64, p_objectArray: i64) i64 {
+fun BasicArrayList__m_toArrayType_1__pA__xAnyA(this: i64, p_objectArray: i64) i64 {
     var l_objectArray: i64 = p_objectArray;
         if (jt(jb(jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this)))) {
-            ret jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classNameOf(l_objectArray));
+            ret jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classObject(jclass(l_objectArray)));
         }
         jr_arraycopy(BasicArrayList__uget_objectArray(this), 0, l_objectArray, 0, BasicArrayList__uget_currentIndex(this));
         if (jexc != 0) {
@@ -593,12 +593,12 @@ fun BasicArrayList__m_clone_0(this: i64) i64 {
         var l_anyType: i64 = 0;
         {
             var l_index: i64 = 0;
-            var jfirst_N73795: u1 = jtrue;
+            var jfirst_N73019: u1 = jtrue;
             for {
-                if (!jfirst_N73795) {
+                if (!jfirst_N73019) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73795 = jfalse;
+                jfirst_N73019 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -630,12 +630,12 @@ fun BasicArrayList__m_toString_0(this: i64) i64 {
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N74097: u1 = jtrue;
+            var jfirst_N73321: u1 = jtrue;
             for {
-                if (!jfirst_N74097) {
+                if (!jfirst_N73321) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74097 = jfalse;
+                jfirst_N73321 = jfalse;
                 if (!jt(jb(l_index < BasicArrayList__uget_currentIndex(this)))) {
                     brk;
                 }

@@ -132,7 +132,7 @@ fun TitleAnimation__m_isComplete_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun TitleAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) i64 {
+fun TitleAnimation__m_setSequence_1__pA__xintA(this: i64, p_sequence: i64) i64 {
     var l_sequence: i64 = p_sequence;
     ret 0;
     ret 0;
@@ -156,12 +156,12 @@ fun TitleAnimation__m_setFrame_1__pI(this: i64, p_frame: i64) i64 {
     var l_frame: i64 = p_frame;
         {
             var l_index: i64 = 0;
-            var jfirst_N71363: u1 = jtrue;
+            var jfirst_N70842: u1 = jtrue;
             for {
-                if (!jfirst_N71363) {
+                if (!jfirst_N70842) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71363 = jfalse;
+                jfirst_N70842 = jfalse;
                 if (!jt(jb(l_index < TitleAnimation__uget_sizeP(this)))) {
                     brk;
                 }
@@ -204,12 +204,12 @@ fun TitleAnimation__m_reset_0(this: i64) i64 {
 fun TitleAnimation__m_previousFrame_0(this: i64) i64 {
         {
             var l_index: i64 = 0;
-            var jfirst_N71755: u1 = jtrue;
+            var jfirst_N71234: u1 = jtrue;
             for {
-                if (!jfirst_N71755) {
+                if (!jfirst_N71234) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71755 = jfalse;
+                jfirst_N71234 = jfalse;
                 if (!jt(jb(l_index < TitleAnimation__uget_sizeP(this)))) {
                     brk;
                 }
@@ -225,7 +225,7 @@ fun TitleAnimation__m_previousFrame_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun TitleAnimation__m_paintFrameXY_4__pOIII(this: i64, p_graphics: i64, p_frame: i64, p_x: i64, p_y: i64) i64 {
+fun TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int(this: i64, p_graphics: i64, p_frame: i64, p_x: i64, p_y: i64) i64 {
     var l_graphics: i64 = p_graphics;
     var l_frame: i64 = p_frame;
     var l_x: i64 = p_x;
@@ -241,7 +241,7 @@ fun TitleAnimation__m_paintFrameXY_4__pOIII(this: i64, p_graphics: i64, p_frame:
     ret 0;
     ret 0;
 }
-fun TitleAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_ax: i64, p_ay: i64) i64 {
+fun TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_ax: i64, p_ay: i64) i64 {
     var l_graphics: i64 = p_graphics;
     var l_ax: i64 = p_ax;
     var l_ay: i64 = p_ay;
@@ -256,12 +256,12 @@ fun TitleAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_ax: i64, p_a
         var l_deltaY: i64 = 0;
         {
             var l_index: i64 = 0;
-            var jfirst_N72338: u1 = jtrue;
+            var jfirst_N71817: u1 = jtrue;
             for {
-                if (!jfirst_N72338) {
+                if (!jfirst_N71817) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72338 = jfalse;
+                jfirst_N71817 = jfalse;
                 if (!jt(jb(l_index < TitleAnimation__uget_sizeP(this)))) {
                     brk;
                 }

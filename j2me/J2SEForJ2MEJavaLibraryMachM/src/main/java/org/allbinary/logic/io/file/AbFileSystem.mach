@@ -112,11 +112,11 @@ fun AbFileSystem__m_readAsString_1__pS(this: i64, p_fileName: i64) i64 {
         if (jexc != 0) {
     ret 0;
     }
-        ret jm_readAsString_2__hSA(this, l_fileName, l_bytes);
+        ret jm_readAsString_2__hSA__xString_byteA(this, l_fileName, l_bytes);
     ret 0;
     ret 0;
 }
-fun AbFileSystem__m_readAsString_2__pSA(this: i64, p_fileName: i64, p_bytes: i64) i64 {
+fun AbFileSystem__m_readAsString_2__pSA__xString_byteA(this: i64, p_fileName: i64, p_bytes: i64) i64 {
     var l_fileName: i64 = p_fileName;
     var l_bytes: i64 = p_bytes;
         var l_closeable: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
@@ -129,12 +129,16 @@ fun AbFileSystem__m_readAsString_2__pSA(this: i64, p_fileName: i64, p_bytes: i64
     brk;
     }
             l_closeable = l_idFile;
-            var l_size: i64 = jm_read_1__hA(l_idFile, l_bytes);
+            var l_size: i64 = jm_read_1__hA__xbyteA(l_idFile, l_bytes);
             if (jexc != 0) {
     brk;
     }
             if (jt(jb(l_size > 0))) {
-                ret jr_newString3(l_bytes, 0, l_size);
+                val jreturn_N68642: i64 = jr_newString3(l_bytes, 0, l_size);
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N68642;
             }
             brk;
         }
@@ -147,14 +151,14 @@ fun AbFileSystem__m_readAsString_2__pSA(this: i64, p_fileName: i64, p_bytes: i64
     }
         }
         {
-            var jsave_N70581: i64 = jexc;
+            var jsave_N68437: i64 = jexc;
             jexc = 0;
             jm_close_1__hO__xAny(this, l_closeable);
             if (jexc != 0) {
     ret 0;
     }
             if (jexc == 0) {
-    jexc = jsave_N70581;
+    jexc = jsave_N68437;
     }
         }
         if (jexc != 0) {
@@ -164,7 +168,7 @@ fun AbFileSystem__m_readAsString_2__pSA(this: i64, p_fileName: i64, p_bytes: i64
     ret 0;
     ret 0;
 }
-fun AbFileSystem__m_close_1__pO(this: i64, p_closeable: i64) i64 {
+fun AbFileSystem__m_close_1__pO__xAny(this: i64, p_closeable: i64) i64 {
     var l_closeable: i64 = p_closeable;
         for {
             if (jt(jb(l_closeable != 0))) {
@@ -174,7 +178,11 @@ fun AbFileSystem__m_close_1__pO(this: i64, p_closeable: i64) i64 {
     brk;
     }
             }
-            ret 1;
+            val jreturn_N69009: i64 = 1;
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N69009;
             brk;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {

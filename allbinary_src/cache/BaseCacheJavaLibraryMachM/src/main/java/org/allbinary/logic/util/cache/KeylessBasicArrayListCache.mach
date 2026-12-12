@@ -70,7 +70,11 @@ fun KeylessBasicArrayListCache__m_get_0(this: i64) i64 {
             if (jexc != 0) {
     brk;
     }
-            ret l_list;
+            val jreturn_N67174: i64 = l_list;
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N67174;
             brk;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {
@@ -96,12 +100,12 @@ fun KeylessBasicArrayListCache__m_clear_0(this: i64) i64 {
         var l_basicArrayList: i64 = 0;
         {
             var l_index: i64 = ji(jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1);
-            var jfirst_N68422: u1 = jtrue;
+            var jfirst_N67390: u1 = jtrue;
             for {
-                if (!jfirst_N68422) {
+                if (!jfirst_N67390) {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68422 = jfalse;
+                jfirst_N67390 = jfalse;
                 if (!jt(jb(l_index >= 0))) {
                     brk;
                 }
@@ -138,12 +142,12 @@ fun KeylessBasicArrayListCache__m_log_0(this: i64) i64 {
         var l_basicArrayList: i64 = 0;
         {
             var l_index: i64 = ji(jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1);
-            var jfirst_N68816: u1 = jtrue;
+            var jfirst_N67784: u1 = jtrue;
             for {
-                if (!jfirst_N68816) {
+                if (!jfirst_N67784) {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68816 = jfalse;
+                jfirst_N67784 = jfalse;
                 if (!jt(jb(l_index >= 0))) {
                     brk;
                 }

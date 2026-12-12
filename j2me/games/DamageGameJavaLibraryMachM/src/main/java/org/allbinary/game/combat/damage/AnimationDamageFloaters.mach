@@ -48,16 +48,16 @@ fun AnimationDamageFloaters__init_4(this: i64, p_layerInterface: i64, p_animatio
         AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray);
         {
             var l_index: i64 = ji(jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1);
-            var jfirst_N71420: u1 = jtrue;
+            var jfirst_N72755: u1 = jtrue;
             for {
-                if (!jfirst_N71420) {
+                if (!jfirst_N72755) {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N71420 = jfalse;
+                jfirst_N72755 = jfalse;
                 if (!jt(jb(l_index >= 0))) {
                     brk;
                 }
-            jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji(jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1));
+            jm_setFrame_1__hU(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji(jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1));
             if (jexc != 0) {
     brk;
     }
@@ -103,7 +103,7 @@ fun AnimationDamageFloaters__m_add_1__pI(this: i64, p_damage: i64) i64 {
     ret 0;
     ret 0;
 }
-fun AnimationDamageFloaters__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+fun AnimationDamageFloaters__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
         for {
             var l_viewPosition: i64 = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this));
@@ -120,12 +120,12 @@ fun AnimationDamageFloaters__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
     }
             {
                 var l_index: i64 = 0;
-                var jfirst_N72148: u1 = jtrue;
+                var jfirst_N73483: u1 = jtrue;
                 for {
-                    if (!jfirst_N72148) {
+                    if (!jfirst_N73483) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N72148 = jfalse;
+                    jfirst_N73483 = jfalse;
                     if (!jt(jb(l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this))))) {
                         brk;
                     }

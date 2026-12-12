@@ -73,13 +73,13 @@ fun StreamUtil__new_0() i64 {
     ret this;
     ret 0;
 }
-fun StreamUtil__m_get_3__pOOA(this: i64, p_inputStream: i64, p_outputStream: i64, p_buffer: i64) i64 {
+fun StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA(this: i64, p_inputStream: i64, p_outputStream: i64, p_buffer: i64) i64 {
     var l_inputStream: i64 = p_inputStream;
     var l_outputStream: i64 = p_outputStream;
     var l_buffer: i64 = p_buffer;
         var l_len: i64 = 0;
         for (jt(1)) {
-            l_len = jm_read_3__hAII(l_inputStream, l_buffer, 0, jr_alen(l_buffer));
+            l_len = jm_read_3__hAII__xbyteA_int_int(l_inputStream, l_buffer, 0, jr_alen(l_buffer));
             if (jexc != 0) {
     brk;
     }
@@ -87,7 +87,7 @@ fun StreamUtil__m_get_3__pOOA(this: i64, p_inputStream: i64, p_outputStream: i64
             } or {
                 brk;
             }
-            jm_write_3__hAII(l_outputStream, l_buffer, 0, l_len);
+            jm_write_3__hAII__xbyteA_int_int(l_outputStream, l_buffer, 0, l_len);
             if (jexc != 0) {
     brk;
     }
@@ -99,17 +99,21 @@ fun StreamUtil__m_get_3__pOOA(this: i64, p_inputStream: i64, p_outputStream: i64
     ret 0;
     ret 0;
 }
-fun StreamUtil__m_getByteArray_3__pOOA(this: i64, p_inputStream: i64, p_outputStream2: i64, p_byteArray: i64) i64 {
+fun StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA(this: i64, p_inputStream: i64, p_outputStream2: i64, p_byteArray: i64) i64 {
     var l_inputStream: i64 = p_inputStream;
     var l_outputStream2: i64 = p_outputStream2;
     var l_byteArray: i64 = p_byteArray;
         var l_outputStream: i64 = l_outputStream2;
         for {
-            jm_get_3__hOOA(this, l_inputStream, l_outputStream, l_byteArray);
+            jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(this, l_inputStream, l_outputStream, l_byteArray);
             if (jexc != 0) {
     brk;
     }
-            ret jm_toByteArray_0(l_outputStream);
+            val jreturn_N67967: i64 = jm_toByteArray_0(l_outputStream);
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N67967;
             brk;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {
@@ -121,14 +125,14 @@ fun StreamUtil__m_getByteArray_3__pOOA(this: i64, p_inputStream: i64, p_outputSt
     }
         }
         {
-            var jsave_N69233: i64 = jexc;
+            var jsave_N67884: i64 = jexc;
             jexc = 0;
             jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream);
             if (jexc != 0) {
     ret 0;
     }
             if (jexc == 0) {
-    jexc = jsave_N69233;
+    jexc = jsave_N67884;
     }
         }
         if (jexc != 0) {
@@ -137,7 +141,7 @@ fun StreamUtil__m_getByteArray_3__pOOA(this: i64, p_inputStream: i64, p_outputSt
     ret 0;
     ret 0;
 }
-fun StreamUtil__m_close_1__pO(this: i64, p_closeable: i64) i64 {
+fun StreamUtil__m_close_1__pO__xCloseable(this: i64, p_closeable: i64) i64 {
     var l_closeable: i64 = p_closeable;
         for {
             if (jt(jb(l_closeable != 0))) {
@@ -146,7 +150,11 @@ fun StreamUtil__m_close_1__pO(this: i64, p_closeable: i64) i64 {
     brk;
     }
             }
-            ret 1;
+            val jreturn_N68214: i64 = 1;
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N68214;
             brk;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {

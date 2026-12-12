@@ -55,12 +55,12 @@ fun KeyPressesAI__init_3(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64
         var l_size: i64 = jr_alen(l_objectArray);
         {
             var l_index: i64 = 0;
-            var jfirst_N71134: u1 = jtrue;
+            var jfirst_N72327: u1 = jtrue;
             for {
-                if (!jfirst_N71134) {
+                if (!jfirst_N72327) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71134 = jfalse;
+                jfirst_N72327 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -86,21 +86,21 @@ fun KeyPressesAI__new_3(p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInpu
     ret this;
     ret 0;
 }
-fun KeyPressesAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 {
+fun KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         if (jt(KeyPressesAI__uget_on(this))) {
             {
                 var l_index: i64 = 0;
-                var jfirst_N71417: u1 = jtrue;
+                var jfirst_N72610: u1 = jtrue;
                 for {
-                    if (!jfirst_N71417) {
+                    if (!jfirst_N72610) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71417 = jfalse;
+                    jfirst_N72610 = jfalse;
                     if (!jt(jb(l_index < jr_alen(KeyPressesAI__uget_keys(this))))) {
                         brk;
                     }
-                BasicAI__m_processKeyAI_1__hI(this, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(this), l_index)));
+                BasicAI__m_processKeyAI_1__hU(this, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(this), l_index)));
                 if (jexc != 0) {
     brk;
     }

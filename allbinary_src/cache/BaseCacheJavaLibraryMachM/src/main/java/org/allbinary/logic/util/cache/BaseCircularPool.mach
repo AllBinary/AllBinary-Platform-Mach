@@ -70,7 +70,7 @@ fun BaseCircularPool__m_getNextInstance_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BaseCircularPool__m_init_1__pO(this: i64, p_allBinaryObjectFactoryInterface: i64) i64 {
+fun BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface(this: i64, p_allBinaryObjectFactoryInterface: i64) i64 {
     var l_allBinaryObjectFactoryInterface: i64 = p_allBinaryObjectFactoryInterface;
         jm_setIndex_1__hI(BaseCircularPool__uget_circularIndexUtil(this), 0);
         if (jexc != 0) {
@@ -82,12 +82,12 @@ fun BaseCircularPool__m_init_1__pO(this: i64, p_allBinaryObjectFactoryInterface:
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N66710: u1 = jtrue;
+            var jfirst_N66300: u1 = jtrue;
             for {
-                if (!jfirst_N66710) {
+                if (!jfirst_N66300) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66710 = jfalse;
+                jfirst_N66300 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }

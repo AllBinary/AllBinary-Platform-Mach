@@ -109,16 +109,16 @@ fun MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI(this: i64, p_range: i64
     ret 0;
     ret 0;
 }
-fun MyRandomFactory__m_shuffle_1__pA(this: i64, p_intArray: i64) i64 {
+fun MyRandomFactory__m_shuffle_1__pA__xintA(this: i64, p_intArray: i64) i64 {
     var l_intArray: i64 = p_intArray;
-        jm_shuffleTotal_2__hAI(this, l_intArray, ji(jr_alen(l_intArray) * 7));
+        jm_shuffleTotal_2__hAI__xintA_int(this, l_intArray, ji(jr_alen(l_intArray) * 7));
         if (jexc != 0) {
     ret 0;
     }
     ret 0;
     ret 0;
 }
-fun MyRandomFactory__m_shuffleTotal_2__pAI(this: i64, p_intArray: i64, p_shuffleTotal: i64) i64 {
+fun MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int(this: i64, p_intArray: i64, p_shuffleTotal: i64) i64 {
     var l_intArray: i64 = p_intArray;
     var l_shuffleTotal: i64 = p_shuffleTotal;
         var l_size: i64 = jr_alen(l_intArray);
@@ -127,12 +127,12 @@ fun MyRandomFactory__m_shuffleTotal_2__pAI(this: i64, p_intArray: i64, p_shuffle
         var l_value: i64 = 0;
         {
             var l_index: i64 = 0;
-            var jfirst_N68038: u1 = jtrue;
+            var jfirst_N67186: u1 = jtrue;
             for {
-                if (!jfirst_N68038) {
+                if (!jfirst_N67186) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68038 = jfalse;
+                jfirst_N67186 = jfalse;
                 if (!jt(jb(l_index < l_shuffleTotal))) {
                     brk;
                 }
@@ -164,17 +164,17 @@ fun MyRandomFactory__m_shuffleTotal_2__pAI(this: i64, p_intArray: i64, p_shuffle
     ret 0;
     ret 0;
 }
-fun MyRandomFactory__m_shuffle2_2__pAA(this: i64, p_intArray: i64, p_intArray2: i64) i64 {
+fun MyRandomFactory__m_shuffle2_2__pAA__xintA_intA(this: i64, p_intArray: i64, p_intArray2: i64) i64 {
     var l_intArray: i64 = p_intArray;
     var l_intArray2: i64 = p_intArray2;
-        jm_shuffle2Total_3__hAAI(this, l_intArray, l_intArray2, ji(jr_alen(l_intArray) * 7));
+        jm_shuffle2Total_3__hAAI__xintA_intA_int(this, l_intArray, l_intArray2, ji(jr_alen(l_intArray) * 7));
         if (jexc != 0) {
     ret 0;
     }
     ret 0;
     ret 0;
 }
-fun MyRandomFactory__m_shuffle2Total_3__pAAI(this: i64, p_intArray: i64, p_intArray2: i64, p_shuffleTotal: i64) i64 {
+fun MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(this: i64, p_intArray: i64, p_intArray2: i64, p_shuffleTotal: i64) i64 {
     var l_intArray: i64 = p_intArray;
     var l_intArray2: i64 = p_intArray2;
     var l_shuffleTotal: i64 = p_shuffleTotal;
@@ -185,12 +185,12 @@ fun MyRandomFactory__m_shuffle2Total_3__pAAI(this: i64, p_intArray: i64, p_intAr
         var l_value2: i64 = 0;
         {
             var l_index: i64 = 0;
-            var jfirst_N68683: u1 = jtrue;
+            var jfirst_N67831: u1 = jtrue;
             for {
-                if (!jfirst_N68683) {
+                if (!jfirst_N67831) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68683 = jfalse;
+                jfirst_N67831 = jfalse;
                 if (!jt(jb(l_index < l_shuffleTotal))) {
                     brk;
                 }
@@ -252,12 +252,12 @@ fun MyRandomFactory__s_main_1__pA(p_args: i64) i64 {
         var l_size2: i64 = 100;
         {
             var l_index: i64 = 0;
-            var jfirst_N69370: u1 = jtrue;
+            var jfirst_N68518: u1 = jtrue;
             for {
-                if (!jfirst_N69370) {
+                if (!jfirst_N68518) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69370 = jfalse;
+                jfirst_N68518 = jfalse;
                 if (!jt(jb(l_index < l_size2))) {
                     brk;
                 }
@@ -289,12 +289,12 @@ fun MyRandomFactory__s_main_1__pA(p_args: i64) i64 {
         var l_size: i64 = jr_alen(l_intArray);
         {
             var l_index: i64 = 0;
-            var jfirst_N69761: u1 = jtrue;
+            var jfirst_N68909: u1 = jtrue;
             for {
-                if (!jfirst_N69761) {
+                if (!jfirst_N68909) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69761 = jfalse;
+                jfirst_N68909 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -311,18 +311,18 @@ fun MyRandomFactory__s_main_1__pA(p_args: i64) i64 {
         if (jexc != 0) {
     ret 0;
     }
-        jm_shuffle2_2__hAA(l_randomFactory, l_intArray, l_intArray2);
+        jm_shuffle2_2__hAA__xintA_intA(l_randomFactory, l_intArray, l_intArray2);
         if (jexc != 0) {
     ret 0;
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N69948: u1 = jtrue;
+            var jfirst_N69096: u1 = jtrue;
             for {
-                if (!jfirst_N69948) {
+                if (!jfirst_N69096) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69948 = jfalse;
+                jfirst_N69096 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -345,12 +345,12 @@ fun MyRandomFactory__s_main_1__pA(p_args: i64) i64 {
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N70182: u1 = jtrue;
+            var jfirst_N69330: u1 = jtrue;
             for {
-                if (!jfirst_N70182) {
+                if (!jfirst_N69330) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70182 = jfalse;
+                jfirst_N69330 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -370,24 +370,24 @@ fun MyRandomFactory__s_main_1__pA(p_args: i64) i64 {
         var l_found: i64 = 0;
         {
             var l_index: i64 = 0;
-            var jfirst_N70400: u1 = jtrue;
+            var jfirst_N69548: u1 = jtrue;
             for {
-                if (!jfirst_N70400) {
+                if (!jfirst_N69548) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70400 = jfalse;
+                jfirst_N69548 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
             l_found = 0;
             {
                 var l_index2: i64 = 0;
-                var jfirst_N70429: u1 = jtrue;
+                var jfirst_N69577: u1 = jtrue;
                 for {
-                    if (!jfirst_N70429) {
+                    if (!jfirst_N69577) {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N70429 = jfalse;
+                    jfirst_N69577 = jfalse;
                     if (!jt(jb(l_index2 < l_size))) {
                         brk;
                     }

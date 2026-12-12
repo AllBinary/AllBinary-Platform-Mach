@@ -68,7 +68,7 @@ fun VectorAnimationUtil__new_0() i64 {
     ret this;
     ret 0;
 }
-fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI(this: i64, p_vector: i64, p_pointsPerFrame: i64) i64 {
+fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int(this: i64, p_vector: i64, p_pointsPerFrame: i64) i64 {
     var l_vector: i64 = p_vector;
     var l_pointsPerFrame: i64 = p_pointsPerFrame;
         var l_size: i64 = jm_size_0(l_vector);
@@ -83,12 +83,12 @@ fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame
         var l_framePoints: i64 = 0;
         {
             var l_index: i64 = 0;
-            var jfirst_N66680: u1 = jtrue;
+            var jfirst_N66393: u1 = jtrue;
             for {
-                if (!jfirst_N66680) {
+                if (!jfirst_N66393) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66680 = jfalse;
+                jfirst_N66393 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -102,12 +102,12 @@ fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame
     }
             {
                 var l_pointIndex: i64 = 0;
-                var jfirst_N66784: u1 = jtrue;
+                var jfirst_N66497: u1 = jtrue;
                 for {
-                    if (!jfirst_N66784) {
+                    if (!jfirst_N66497) {
                         l_pointIndex = ji(l_pointIndex + 1);
                     }
-                    jfirst_N66784 = jfalse;
+                    jfirst_N66497 = jfalse;
                     if (!jt(jb(l_pointIndex < jr_alen(l_framePoints)))) {
                         brk;
                     }
@@ -133,7 +133,7 @@ fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame
     ret 0;
     ret 0;
 }
-fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this: i64, p_vector: i64) i64 {
+fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList(this: i64, p_vector: i64) i64 {
     var l_vector: i64 = p_vector;
         var l_size: i64 = jm_size_0(l_vector);
         if (jexc != 0) {
@@ -147,12 +147,12 @@ fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this: i64, 
         var l_framePoints: i64 = 0;
         {
             var l_index: i64 = 0;
-            var jfirst_N67376: u1 = jtrue;
+            var jfirst_N67089: u1 = jtrue;
             for {
-                if (!jfirst_N67376) {
+                if (!jfirst_N67089) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67376 = jfalse;
+                jfirst_N67089 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -170,12 +170,12 @@ fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this: i64, 
     }
             {
                 var l_pointIndex: i64 = 0;
-                var jfirst_N67548: u1 = jtrue;
+                var jfirst_N67261: u1 = jtrue;
                 for {
-                    if (!jfirst_N67548) {
+                    if (!jfirst_N67261) {
                         l_pointIndex = ji(l_pointIndex + 1);
                     }
-                    jfirst_N67548 = jfalse;
+                    jfirst_N67261 = jfalse;
                     if (!jt(jb(l_pointIndex < jr_alen(l_framePoints)))) {
                         brk;
                     }
@@ -201,7 +201,7 @@ fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this: i64, 
     ret 0;
     ret 0;
 }
-fun VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO(this: i64, p_list: i64) i64 {
+fun VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList(this: i64, p_list: i64) i64 {
     var l_list: i64 = p_list;
         var l_points: i64 = jr_newArray2(jm_size_0(l_list), 2);
         if (jexc != 0) {
@@ -213,12 +213,12 @@ fun VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO(this: i64, 
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N68045: u1 = jtrue;
+            var jfirst_N67758: u1 = jtrue;
             for {
-                if (!jfirst_N68045) {
+                if (!jfirst_N67758) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68045 = jfalse;
+                jfirst_N67758 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }

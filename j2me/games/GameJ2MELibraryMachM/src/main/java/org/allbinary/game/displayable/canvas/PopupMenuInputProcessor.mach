@@ -67,7 +67,7 @@ fun PopupMenuInputProcessor__new_4(p_gameKeyEventList: i64, p_playerInputId: i64
     ret this;
     ret 0;
 }
-fun PopupMenuInputProcessor__m_init_1__pO(this: i64, p_rectangle: i64) i64 {
+fun PopupMenuInputProcessor__m_init_1__pO__xRectangle(this: i64, p_rectangle: i64) i64 {
     var l_rectangle: i64 = p_rectangle;
         PopupMenuInputProcessor__uset_rectangle(this, l_rectangle);
     ret 0;
@@ -108,12 +108,12 @@ fun PopupMenuInputProcessor__m_processInputList_0(this: i64) i64 {
             var l_gameKeyEvent: i64 = 0;
             {
                 var l_index: i64 = 0;
-                var jfirst_N82819: u1 = jtrue;
+                var jfirst_N88769: u1 = jtrue;
                 for {
-                    if (!jfirst_N82819) {
+                    if (!jfirst_N88769) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N82819 = jfalse;
+                    jfirst_N88769 = jfalse;
                     if (!jt(jb(l_index < l_size))) {
                         brk;
                     }
@@ -140,9 +140,17 @@ fun PopupMenuInputProcessor__m_processInputList_0(this: i64) i64 {
     brk;
     }
             if (jt(jb(jt(jb(l_size > 0)) || jt(jb(l_motionInputsIndex >= 0))))) {
-                ret 1;
+                val jreturn_N89087: i64 = 1;
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N89087;
             } or {
-                ret (-1);
+                val jreturn_N89067: i64 = (-1);
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N89067;
             }
             brk;
         }
@@ -184,7 +192,7 @@ fun PopupMenuInputProcessor__m_processMotionInputs_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun PopupMenuInputProcessor__m_processMotionInput_1__pO(this: i64, p_motionGestureEvent: i64) i64 {
+fun PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this: i64, p_motionGestureEvent: i64) i64 {
     var l_motionGestureEvent: i64 = p_motionGestureEvent;
         if (jt(jb(l_motionGestureEvent == 0))) {
             jm_putF_3__hSOS(PopupMenuInputProcessor__uget_logUtil(this), jr_literal(?jls_09d50c50aa2d, "Exception: Bug\0", 14), this, jgetf_PROCESS_MOTION_INPUT(PopupMenuInputProcessor__uget_gameInputStrings(this)));

@@ -113,7 +113,7 @@ fun CommandForm__new_4(p_commandListener: i64, p_formTitle: i64, p_backgrounBasi
     ret this;
     ret 0;
 }
-fun CommandForm__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i64 {
+fun CommandForm__m_initCommands_1__pO__xCommandListener(this: i64, p_cmdListener: i64) i64 {
     var l_cmdListener: i64 = p_cmdListener;
     ret 0;
     ret 0;
@@ -147,7 +147,7 @@ fun CommandForm__m_getSourceId_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun CommandForm__m_addCommand_1__pO(this: i64, p_command: i64) i64 {
+fun CommandForm__m_addCommand_1__pO__xCommand(this: i64, p_command: i64) i64 {
     var l_command: i64 = p_command;
         jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command);
         if (jexc != 0) {
@@ -167,12 +167,12 @@ fun CommandForm__m_removeAllCommands_0(this: i64) i64 {
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N77903: u1 = jtrue;
+            var jfirst_N73825: u1 = jtrue;
             for {
-                if (!jfirst_N77903) {
+                if (!jfirst_N73825) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77903 = jfalse;
+                jfirst_N73825 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }

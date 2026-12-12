@@ -73,13 +73,17 @@ fun GameOptionsFormFactory__s_getInstance_0() i64 {
     ret 0;
     ret 0;
 }
-fun GameOptionsFormFactory__m_init_4__pOSOO(this: i64, p_commandListener: i64, p_title: i64, p_backgrounBasicColor: i64, p_foregroundBasicColor: i64) i64 {
+fun GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor(this: i64, p_commandListener: i64, p_title: i64, p_backgrounBasicColor: i64, p_foregroundBasicColor: i64) i64 {
     var l_commandListener: i64 = p_commandListener;
     var l_title: i64 = p_title;
     var l_backgrounBasicColor: i64 = p_backgrounBasicColor;
     var l_foregroundBasicColor: i64 = p_foregroundBasicColor;
         for {
-            ret GameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor);
+            val jreturn_N71873: i64 = GameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor);
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N71873;
             brk;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {

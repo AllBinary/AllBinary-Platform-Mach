@@ -120,7 +120,7 @@ fun BooleanUtil__m_isStringBoolean_1__pS(this: i64, p_booleanString: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BooleanUtil__m_toStringFromBooleanArray_1__pA(this: i64, p_booleanArray: i64) i64 {
+fun BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(this: i64, p_booleanArray: i64) i64 {
     var l_booleanArray: i64 = p_booleanArray;
         var l_stringMaker: i64 = StringMaker__new_0();
         if (jexc != 0) {
@@ -129,12 +129,12 @@ fun BooleanUtil__m_toStringFromBooleanArray_1__pA(this: i64, p_booleanArray: i64
         var l_size: i64 = jr_alen(l_booleanArray);
         {
             var l_index: i64 = 0;
-            var jfirst_N67537: u1 = jtrue;
+            var jfirst_N67151: u1 = jtrue;
             for {
-                if (!jfirst_N67537) {
+                if (!jfirst_N67151) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67537 = jfalse;
+                jfirst_N67151 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }

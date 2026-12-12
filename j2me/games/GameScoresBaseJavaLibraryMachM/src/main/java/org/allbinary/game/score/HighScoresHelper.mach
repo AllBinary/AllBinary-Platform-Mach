@@ -57,9 +57,9 @@ fun HighScoresHelper__new_0() i64 {
     ret this;
     ret 0;
 }
-fun HighScoresHelper__m_setHighScoresArray_1__pA(this: i64, p_highScoresArrayP: i64) i64 {
+fun HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA(this: i64, p_highScoresArrayP: i64) i64 {
     var l_highScoresArrayP: i64 = p_highScoresArrayP;
-        HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP);
+        HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this, l_highScoresArrayP);
         if (jexc != 0) {
     ret 0;
     }
@@ -106,12 +106,12 @@ fun HighScoresHelper__m_isAnyHighScores_0(this: i64) i64 {
         var l_highScores: i64 = 0;
         {
             var l_index: i64 = ji(jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) - 1);
-            var jfirst_N67266: u1 = jtrue;
+            var jfirst_N66933: u1 = jtrue;
             for {
-                if (!jfirst_N67266) {
+                if (!jfirst_N66933) {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67266 = jfalse;
+                jfirst_N66933 = jfalse;
                 if (!jt(jb(l_index >= 0))) {
                     brk;
                 }

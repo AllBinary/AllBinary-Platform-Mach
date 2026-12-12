@@ -102,7 +102,11 @@ fun SolarisOperatingSystemFactory__m_getOperatingSystemInstance_0(this: i64) i64
     }
                 }
             }
-            ret l_operatingSystemInterface;
+            val jreturn_N67511: i64 = l_operatingSystemInterface;
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N67511;
             brk;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {

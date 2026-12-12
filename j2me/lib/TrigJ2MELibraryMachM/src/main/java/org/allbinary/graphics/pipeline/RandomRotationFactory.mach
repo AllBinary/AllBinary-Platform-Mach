@@ -76,7 +76,7 @@ fun RandomRotationFactory__s_getInstance_0() i64 {
     ret 0;
     ret 0;
 }
-fun RandomRotationFactory__m_getInstanceList_2__pOI(this: i64, p_vector: i64, p_howMuch: i64) i64 {
+fun RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int(this: i64, p_vector: i64, p_howMuch: i64) i64 {
     var l_vector: i64 = p_vector;
     var l_howMuch: i64 = p_howMuch;
         var l_graphicsPipe: i64 = BasicGraphicsPipeline__new_1(l_vector);
@@ -87,7 +87,7 @@ fun RandomRotationFactory__m_getInstanceList_2__pOI(this: i64, p_vector: i64, p_
         if (jexc != 0) {
     ret 0;
     }
-        jm_rotateToAngle_1__hU(l_graphicsPipe, jm_getAt_1__hI(RandomRotationFactory__uget_angleFactory(this), jm_getNextRandomAngle_1__hI(this, l_howMuch)));
+        jm_rotateToAngle_1__hU__xAngle(l_graphicsPipe, jm_getAt_1__hI(RandomRotationFactory__uget_angleFactory(this), jm_getNextRandomAngle_1__hI(this, l_howMuch)));
         if (jexc != 0) {
     ret 0;
     }

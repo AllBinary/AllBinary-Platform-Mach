@@ -89,7 +89,7 @@ fun AbCrypt__m_init_1__pS(this: i64, p_keyAsString: i64) i64 {
             if (jexc != 0) {
     brk;
     }
-            var l_keySpec: i64 = jm_getInstance_2__hSA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key);
+            var l_keySpec: i64 = jm_getInstance_2__hSA__xString_byteA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key);
             if (jexc != 0) {
     brk;
     }
@@ -125,10 +125,14 @@ fun AbCrypt__m_init_1__pS(this: i64, p_keyAsString: i64) i64 {
     ret 0;
     ret 0;
 }
-fun AbCrypt__m_encrypt_1__pA(this: i64, p_array: i64) i64 {
+fun AbCrypt__m_encrypt_1__pA__xbyteA(this: i64, p_array: i64) i64 {
     var l_array: i64 = p_array;
         for {
-            ret jm_encrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array);
+            val jreturn_N67657: i64 = jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array);
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N67657;
             brk;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {
@@ -146,10 +150,14 @@ fun AbCrypt__m_encrypt_1__pA(this: i64, p_array: i64) i64 {
     ret 0;
     ret 0;
 }
-fun AbCrypt__m_decrypt_1__pA(this: i64, p_array: i64) i64 {
+fun AbCrypt__m_decrypt_1__pA__xbyteA(this: i64, p_array: i64) i64 {
     var l_array: i64 = p_array;
         for {
-            ret jm_decrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array);
+            val jreturn_N67881: i64 = jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array);
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N67881;
             brk;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {

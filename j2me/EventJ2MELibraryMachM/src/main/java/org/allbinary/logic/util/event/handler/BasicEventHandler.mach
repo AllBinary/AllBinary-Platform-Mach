@@ -74,7 +74,7 @@ fun BasicEventHandler__m_removeAllListeners_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicEventHandler__m_addListeners_1__pO(this: i64, p_vector: i64) i64 {
+fun BasicEventHandler__m_addListeners_1__pO__xBasicArrayList(this: i64, p_vector: i64) i64 {
     var l_vector: i64 = p_vector;
         var l_eventListenerInterface: i64 = 0;
         var l_size: i64 = jm_size_0(l_vector);
@@ -83,12 +83,12 @@ fun BasicEventHandler__m_addListeners_1__pO(this: i64, p_vector: i64) i64 {
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N68515: u1 = jtrue;
+            var jfirst_N67478: u1 = jtrue;
             for {
-                if (!jfirst_N68515) {
+                if (!jfirst_N67478) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68515 = jfalse;
+                jfirst_N67478 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -108,7 +108,7 @@ fun BasicEventHandler__m_addListeners_1__pO(this: i64, p_vector: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicEventHandler__m_removeListeners_1__pO(this: i64, p_vector: i64) i64 {
+fun BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList(this: i64, p_vector: i64) i64 {
     var l_vector: i64 = p_vector;
         var l_eventListenerInterface: i64 = 0;
         var l_size: i64 = jm_size_0(l_vector);
@@ -117,12 +117,12 @@ fun BasicEventHandler__m_removeListeners_1__pO(this: i64, p_vector: i64) i64 {
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N68815: u1 = jtrue;
+            var jfirst_N67778: u1 = jtrue;
             for {
-                if (!jfirst_N68815) {
+                if (!jfirst_N67778) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68815 = jfalse;
+                jfirst_N67778 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -142,7 +142,7 @@ fun BasicEventHandler__m_removeListeners_1__pO(this: i64, p_vector: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicEventHandler__m_addListenerSingleThreaded_1__pO(this: i64, p_eventListenerInterface: i64) i64 {
+fun BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface(this: i64, p_eventListenerInterface: i64) i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         if (jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
             jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
@@ -153,7 +153,7 @@ fun BasicEventHandler__m_addListenerSingleThreaded_1__pO(this: i64, p_eventListe
     ret 0;
     ret 0;
 }
-fun BasicEventHandler__m_addListenerInterface_1__pO(this: i64, p_eventListenerInterface: i64) i64 {
+fun BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface(this: i64, p_eventListenerInterface: i64) i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         if (jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
             jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
@@ -164,7 +164,7 @@ fun BasicEventHandler__m_addListenerInterface_1__pO(this: i64, p_eventListenerIn
     ret 0;
     ret 0;
 }
-fun BasicEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64, p_eventListenerInterface: i64) i64 {
+fun BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this: i64, p_eventListenerInterface: i64) i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
         if (jexc != 0) {
@@ -173,7 +173,7 @@ fun BasicEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64, p_eventLi
     ret 0;
     ret 0;
 }
-fun BasicEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) i64 {
+fun BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: i64, p_eventListenerInterface: i64) i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
         if (jexc != 0) {
@@ -182,7 +182,7 @@ fun BasicEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterfac
     ret 0;
     ret 0;
 }
-fun BasicEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) i64 {
+fun BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 {
     var l_eventObject: i64 = p_eventObject;
         var l_eventListenerInterface: i64 = 0;
         var l_index: i64 = 0;
@@ -217,7 +217,7 @@ fun BasicEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
+fun BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         jm_onEvent_1__hO__xAllBinaryEventObject(l_eventListenerInterface, l_eventObject);

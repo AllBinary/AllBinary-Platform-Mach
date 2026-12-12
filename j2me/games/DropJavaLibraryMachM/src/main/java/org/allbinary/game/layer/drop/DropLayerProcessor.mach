@@ -68,7 +68,7 @@ fun DropLayerProcessor__s_getInstance_0() i64 {
     ret 0;
     ret 0;
 }
-fun DropLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 {
+fun DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         var l_list: i64 = jm_getList_0(this);
         if (jexc != 0) {
@@ -82,12 +82,12 @@ fun DropLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64)
         var l_dropLayerInterface: i64 = 0;
         {
             var l_index: i64 = 0;
-            var jfirst_N70131: u1 = jtrue;
+            var jfirst_N72019: u1 = jtrue;
             for {
-                if (!jfirst_N70131) {
+                if (!jfirst_N72019) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70131 = jfalse;
+                jfirst_N72019 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -100,7 +100,7 @@ fun DropLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64)
             if (jexc != 0) {
     brk;
     }
-            jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface));
+            jm_append_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface);
             if (jexc != 0) {
     brk;
     }

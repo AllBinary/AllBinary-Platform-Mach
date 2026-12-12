@@ -120,23 +120,23 @@ fun CellPositionFactory__m_init_2__pII(this: i64, p_columns: i64, p_rows: i64) i
         CellPositionFactory__uset_rows(this, l_rows);
         {
             var l_column: i64 = 0;
-            var jfirst_N68153: u1 = jtrue;
+            var jfirst_N67145: u1 = jtrue;
             for {
-                if (!jfirst_N68153) {
+                if (!jfirst_N67145) {
                     l_column = ji(l_column + 1);
                 }
-                jfirst_N68153 = jfalse;
+                jfirst_N67145 = jfalse;
                 if (!jt(jb(l_column < l_columns))) {
                     brk;
                 }
             {
                 var l_row: i64 = 0;
-                var jfirst_N68161: u1 = jtrue;
+                var jfirst_N67153: u1 = jtrue;
                 for {
-                    if (!jfirst_N68161) {
+                    if (!jfirst_N67153) {
                         l_row = ji(l_row + 1);
                     }
-                    jfirst_N68161 = jfalse;
+                    jfirst_N67153 = jfalse;
                     if (!jt(jb(l_row < l_rows))) {
                         brk;
                     }
@@ -161,7 +161,11 @@ fun CellPositionFactory__m_getInstanceColRow_2__pII(this: i64, p_i_column: i64, 
     var l_i_column: i64 = p_i_column;
     var l_i_row: i64 = p_i_row;
         for {
-            ret jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row);
+            val jreturn_N67397: i64 = jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row);
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N67397;
             brk;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {

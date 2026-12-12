@@ -113,7 +113,7 @@ fun ImageCopyUtil__new_0() i64 {
     ret this;
     ret 0;
 }
-fun ImageCopyUtil__m_createImageForRotation_1__pO(this: i64, p_originalImage: i64) i64 {
+fun ImageCopyUtil__m_createImageForRotation_1__pO__xImage(this: i64, p_originalImage: i64) i64 {
     var l_originalImage: i64 = p_originalImage;
         if (jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))))) {
             var l_image: i64 = l_originalImage;
@@ -128,7 +128,7 @@ fun ImageCopyUtil__m_createImageForRotation_1__pO(this: i64, p_originalImage: i6
     ret 0;
     ret 0;
 }
-fun ImageCopyUtil__m_createImage_1__pO(this: i64, p_originalImage: i64) i64 {
+fun ImageCopyUtil__m_createImage_1__pO__xImage(this: i64, p_originalImage: i64) i64 {
     var l_originalImage: i64 = p_originalImage;
         if (jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this)))))) {
             jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)));
@@ -172,7 +172,7 @@ fun ImageCopyUtil__m_createImage_1__pO(this: i64, p_originalImage: i64) i64 {
     ret 0;
     ret 0;
 }
-fun ImageCopyUtil__m_createImageWH_4__pOIIZ(this: i64, p_originalImage: i64, p_width: i64, p_height: i64, p_mutable: i64) i64 {
+fun ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean(this: i64, p_originalImage: i64, p_width: i64, p_height: i64, p_mutable: i64) i64 {
     var l_originalImage: i64 = p_originalImage;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
@@ -263,7 +263,7 @@ fun ImageCopyUtil__m_createImageWH_4__pOIIZ(this: i64, p_originalImage: i64, p_w
     ret 0;
     ret 0;
 }
-fun ImageCopyUtil__m_createImage2_4__pOIIZ(this: i64, p_originalImage: i64, p_width: i64, p_height: i64, p_mutable: i64) i64 {
+fun ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean(this: i64, p_originalImage: i64, p_width: i64, p_height: i64, p_mutable: i64) i64 {
     var l_originalImage: i64 = p_originalImage;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
@@ -312,7 +312,7 @@ fun ImageCopyUtil__m_createImage2_4__pOIIZ(this: i64, p_originalImage: i64, p_wi
     }
             } or {
                 l_image = l_originalImage;
-                var l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU(SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image));
+                var l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU__xImage(SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image));
                 if (jexc != 0) {
     ret 0;
     }
@@ -421,7 +421,7 @@ fun ImageCopyUtil__m_createImage2_4__pOIIZ(this: i64, p_originalImage: i64, p_wi
     ret 0;
     ret 0;
 }
-fun ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p_canvasScale: i64, p_resize: i64) i64 {
+fun ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this: i64, p_originalImage: i64, p_canvasScale: i64, p_resize: i64) i64 {
     var l_originalImage: i64 = p_originalImage;
     var l_canvasScale: i64 = p_canvasScale;
     var l_resize: i64 = p_resize;
@@ -484,16 +484,16 @@ fun ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p
     }
             {
                 var l_i: i64 = 0;
-                var jfirst_N91554: u1 = jtrue;
+                var jfirst_N93255: u1 = jtrue;
                 for {
-                    if (!jfirst_N91554) {
+                    if (!jfirst_N93255) {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N91554 = jfalse;
+                    jfirst_N93255 = jfalse;
                     if (!jt(jb(l_i < l_height))) {
                         brk;
                     }
-                jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(l_i * l_width)));
+                jm_getPixels_5__hIIIAI__xint_int_int_intA_int(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(l_i * l_width)));
                 if (jexc != 0) {
     brk;
     }
@@ -504,23 +504,23 @@ fun ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p
     }
             {
                 var l_index: i64 = l_halfWidthDelta;
-                var jfirst_N91704: u1 = jtrue;
+                var jfirst_N93405: u1 = jtrue;
                 for {
-                    if (!jfirst_N91704) {
+                    if (!jfirst_N93405) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N91704 = jfalse;
+                    jfirst_N93405 = jfalse;
                     if (!jt(jb(l_index < l_width))) {
                         brk;
                     }
                 {
                     var l_index2: i64 = l_halfHeightDelta;
-                    var jfirst_N91712: u1 = jtrue;
+                    var jfirst_N93413: u1 = jtrue;
                     for {
-                        if (!jfirst_N91712) {
+                        if (!jfirst_N93413) {
                             l_index2 = ji(l_index2 + 1);
                         }
-                        jfirst_N91712 = jfalse;
+                        jfirst_N93413 = jfalse;
                         if (!jt(jb(l_index2 < l_height))) {
                             brk;
                         }
@@ -538,7 +538,7 @@ fun ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p
             if (jexc != 0) {
     ret 0;
     }
-            jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0);
+            jm_setPixels_5__hIIIAI__xint_int_int_intA_int(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0);
             if (jexc != 0) {
     ret 0;
     }
@@ -575,16 +575,16 @@ fun ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p
     }
             {
                 var l_i: i64 = 0;
-                var jfirst_N90400: u1 = jtrue;
+                var jfirst_N92101: u1 = jtrue;
                 for {
-                    if (!jfirst_N90400) {
+                    if (!jfirst_N92101) {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N90400 = jfalse;
+                    jfirst_N92101 = jfalse;
                     if (!jt(jb(l_i < l_height))) {
                         brk;
                     }
-                jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(l_i * l_width)));
+                jm_getPixels_5__hIIIAI__xint_int_int_intA_int(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(l_i * l_width)));
                 if (jexc != 0) {
     brk;
     }
@@ -595,23 +595,23 @@ fun ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p
     }
             {
                 var l_index: i64 = l_halfWidthDelta;
-                var jfirst_N90550: u1 = jtrue;
+                var jfirst_N92251: u1 = jtrue;
                 for {
-                    if (!jfirst_N90550) {
+                    if (!jfirst_N92251) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N90550 = jfalse;
+                    jfirst_N92251 = jfalse;
                     if (!jt(jb(l_index < l_width))) {
                         brk;
                     }
                 {
                     var l_index2: i64 = l_halfHeightDelta;
-                    var jfirst_N90558: u1 = jtrue;
+                    var jfirst_N92259: u1 = jtrue;
                     for {
-                        if (!jfirst_N90558) {
+                        if (!jfirst_N92259) {
                             l_index2 = ji(l_index2 + 1);
                         }
-                        jfirst_N90558 = jfalse;
+                        jfirst_N92259 = jfalse;
                         if (!jt(jb(l_index2 < l_height))) {
                             brk;
                         }
@@ -629,7 +629,7 @@ fun ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p
             if (jexc != 0) {
     ret 0;
     }
-            jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0);
+            jm_setPixels_5__hIIIAI__xint_int_int_intA_int(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0);
             if (jexc != 0) {
     ret 0;
     }

@@ -80,7 +80,7 @@ fun DrawVerticalStringUtil__s_getInstance_0() i64 {
     ret 0;
     ret 0;
 }
-fun DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: i64, p_graphics: i64, p_string: i64) i64 {
+fun DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String(this: i64, p_graphics: i64, p_string: i64) i64 {
     var l_graphics: i64 = p_graphics;
     var l_string: i64 = p_string;
         var l_openGLFeatureUtil: i64 = OpenGLFeatureUtil__s_getInstance_0();
@@ -116,12 +116,12 @@ fun DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: i64, p_graphics: i6
     }
         {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N69181: u1 = jtrue;
+            var jfirst_N68277: u1 = jtrue;
             for {
-                if (!jfirst_N69181) {
+                if (!jfirst_N68277) {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N69181 = jfalse;
+                jfirst_N68277 = jfalse;
                 if (!jt(jb(l_index >= 0))) {
                     brk;
                 }
@@ -144,7 +144,7 @@ fun DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: i64, p_graphics: i6
     ret 0;
     ret 0;
 }
-fun DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: i64, p_graphics: i64, p_string: i64, p_x: i64, p_y: i64, p_anchor: i64) i64 {
+fun DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int(this: i64, p_graphics: i64, p_string: i64, p_x: i64, p_y: i64, p_anchor: i64) i64 {
     var l_graphics: i64 = p_graphics;
     var l_string: i64 = p_string;
     var l_x: i64 = p_x;
@@ -157,12 +157,12 @@ fun DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: i64, p_graphics: i64
         var l_aChar: i64 = 0;
         {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N69573: u1 = jtrue;
+            var jfirst_N68669: u1 = jtrue;
             for {
-                if (!jfirst_N69573) {
+                if (!jfirst_N68669) {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N69573 = jfalse;
+                jfirst_N68669 = jfalse;
                 if (!jt(jb(l_index >= 0))) {
                     brk;
                 }
@@ -182,7 +182,7 @@ fun DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: i64, p_graphics: i64
     ret 0;
     ret 0;
 }
-fun DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this: i64, p_graphics: i64, p_string: i64, p_offset: i64, p_length: i64, p_x: i64, p_y: i64) i64 {
+fun DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(this: i64, p_graphics: i64, p_string: i64, p_offset: i64, p_length: i64, p_x: i64, p_y: i64) i64 {
     var l_graphics: i64 = p_graphics;
     var l_string: i64 = p_string;
     var l_offset: i64 = p_offset;
@@ -214,7 +214,7 @@ fun DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this: i64, p_graphics:
     ret 0;
     ret 0;
 }
-fun DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: i64, p_graphics: i64, p_stringArray: i64, p_maxWidth: i64, p_x: i64, p_y: i64) i64 {
+fun DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int(this: i64, p_graphics: i64, p_stringArray: i64, p_maxWidth: i64, p_x: i64, p_y: i64) i64 {
     var l_graphics: i64 = p_graphics;
     var l_stringArray: i64 = p_stringArray;
     var l_maxWidth: i64 = p_maxWidth;
@@ -223,12 +223,12 @@ fun DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: i64, p_graphics:
         var l_extraLines: i64 = 0;
         {
             var l_index: i64 = 0;
-            var jfirst_N70517: u1 = jtrue;
+            var jfirst_N69613: u1 = jtrue;
             for {
-                if (!jfirst_N70517) {
+                if (!jfirst_N69613) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70517 = jfalse;
+                jfirst_N69613 = jfalse;
                 if (!jt(jb(l_index < jr_alen(l_stringArray)))) {
                     brk;
                 }

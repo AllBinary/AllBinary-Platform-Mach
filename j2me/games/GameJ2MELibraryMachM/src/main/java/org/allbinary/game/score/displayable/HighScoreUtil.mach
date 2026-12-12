@@ -91,7 +91,7 @@ fun HighScoreUtil__new_7(p_highScoresFactoryInterface: i64, p_highScoresHelper: 
     ret this;
     ret 0;
 }
-fun HighScoreUtil__m_setHighScoresArray_1__pA(this: i64, p_highScoresArray: i64) i64 {
+fun HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA(this: i64, p_highScoresArray: i64) i64 {
     var l_highScoresArray: i64 = p_highScoresArray;
         HighScoreUtil__uset_highScoresArray(this, l_highScoresArray);
         HighScoreUtil__uset_firstTime(this, 0);
@@ -136,12 +136,12 @@ fun HighScoreUtil__m_saveHighScore_0(this: i64) i64 {
         var l_highScoresAsString: i64 = 0;
         {
             var l_index: i64 = 0;
-            var jfirst_N80081: u1 = jtrue;
+            var jfirst_N84418: u1 = jtrue;
             for {
-                if (!jfirst_N80081) {
+                if (!jfirst_N84418) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N80081 = jfalse;
+                jfirst_N84418 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -173,7 +173,7 @@ fun HighScoreUtil__m_saveHighScore_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun HighScoreUtil__m_submit_1__pO(this: i64, p_myCanvas: i64) i64 {
+fun HighScoreUtil__m_submit_1__pO__xMyCanvas(this: i64, p_myCanvas: i64) i64 {
     var l_myCanvas: i64 = p_myCanvas;
         var l_commandListener: i64 = jm_getCustomCommandListener_0(l_myCanvas);
         if (jexc != 0) {

@@ -116,7 +116,7 @@ fun GameInputMappingCanvas__init_4(this: i64, p_abeClientInformation: i64, p_com
         if (jexc != 0) {
     ret 0;
     }
-        GameInputMappingCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
+        GameInputMappingCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
         if (jexc != 0) {
     ret 0;
     }
@@ -151,7 +151,7 @@ fun GameInputMappingCanvas__m_close_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun GameInputMappingCanvas__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i64 {
+fun GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener(this: i64, p_cmdListener: i64) i64 {
     var l_cmdListener: i64 = p_cmdListener;
         jm_removeAllCommands_0(this);
         if (jexc != 0) {
@@ -221,7 +221,7 @@ fun GameInputMappingCanvas__m_addGameKey_2__pIZ(this: i64, p_keyCode: i64, p_rep
     var l_keyCode: i64 = p_keyCode;
     var l_repeated: i64 = p_repeated;
         for {
-            jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_11f2f3b49ce0, "Raw Device Key Code: \0", 21)), Integer__s_toHexString_1__hI(l_keyCode))), this, jgetf_ADD_KEY_EVENT(GameInputMappingCanvas__uget_gameInputStrings(this)));
+            jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hU(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_11f2f3b49ce0, "Raw Device Key Code: \0", 21)), Integer__s_toHexString_1__hI(l_keyCode))), this, jgetf_ADD_KEY_EVENT(GameInputMappingCanvas__uget_gameInputStrings(this)));
             if (jexc != 0) {
     brk;
     }
@@ -253,7 +253,7 @@ fun GameInputMappingCanvas__m_addGameKey_2__pIZ(this: i64, p_keyCode: i64, p_rep
     ret 0;
     ret 0;
 }
-fun GameInputMappingCanvas__m_processInputMapping_2__pOO(this: i64, p_gameKey: i64, p_input: i64) i64 {
+fun GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input(this: i64, p_gameKey: i64, p_input: i64) i64 {
     var l_gameKey: i64 = p_gameKey;
     var l_input: i64 = p_input;
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -294,7 +294,7 @@ fun GameInputMappingCanvas__m_processInputMapping_2__pOO(this: i64, p_gameKey: i
     ret 0;
     ret 0;
 }
-fun GameInputMappingCanvas__m_setSelectedAction_1__pO(this: i64, p_gameKey: i64) i64 {
+fun GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey(this: i64, p_gameKey: i64) i64 {
     var l_gameKey: i64 = p_gameKey;
         jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(?jls_d830a57ae71a, "Selected GameKey: \0", 18)), jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))), this, jr_literal(?jls_470e65faac11, "setSelectedAction\0", 17));
         if (jexc != 0) {
@@ -313,7 +313,7 @@ fun GameInputMappingCanvas__m_setSelectedAction_1__pO(this: i64, p_gameKey: i64)
     ret 0;
     ret 0;
 }
-fun GameInputMappingCanvas__m_gameActionCrud_2__pOO(this: i64, p_gameKey: i64, p_input: i64) i64 {
+fun GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input(this: i64, p_gameKey: i64, p_input: i64) i64 {
     var l_gameKey: i64 = p_gameKey;
     var l_input: i64 = p_input;
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -383,7 +383,7 @@ fun GameInputMappingCanvas__m_gameActionCrud_2__pOO(this: i64, p_gameKey: i64, p
     ret 0;
     ret 0;
 }
-fun GameInputMappingCanvas__m_addNewMapping_2__pOO(this: i64, p_gameKey: i64, p_input: i64) i64 {
+fun GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input(this: i64, p_gameKey: i64, p_input: i64) i64 {
     var l_gameKey: i64 = p_gameKey;
     var l_input: i64 = p_input;
         var l_METHOD_NAME: i64 = jr_literal(?jls_45ea81b02cb6, "addNewMapping\0", 13);
@@ -527,7 +527,7 @@ fun GameInputMappingCanvas__m_update_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun GameInputMappingCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+fun GameInputMappingCanvas__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
         jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_colorFillPaintable(this), l_graphics);
         if (jexc != 0) {

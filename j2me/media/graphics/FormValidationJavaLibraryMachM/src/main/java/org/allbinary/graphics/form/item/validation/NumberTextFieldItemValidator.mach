@@ -58,13 +58,13 @@ fun NumberTextFieldItemValidator__new_4(p_textFieldItem: i64, p_maxChars: i64, p
     ret this;
     ret 0;
 }
-fun NumberTextFieldItemValidator__m_isNumberValid_1__pO(this: i64, p_value: i64) i64 {
+fun NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger(this: i64, p_value: i64) i64 {
     var l_value: i64 = p_value;
         ret jgetf_TRUE(BooleanFactory__s_getInstance_0());
     ret 0;
     ret 0;
 }
-fun NumberTextFieldItemValidator__m_toNumberVector_1__pO(this: i64, p_value: i64) i64 {
+fun NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger(this: i64, p_value: i64) i64 {
     var l_value: i64 = p_value;
         ret BasicArrayListD__new_0();
     ret 0;
@@ -150,7 +150,7 @@ fun NumberTextFieldItemValidator__m_toList_0(this: i64) i64 {
     }
         if (jt(jb(jt(jb(l_textLength > 0)) && jt(jb(l_textLength < NumberTextFieldItemValidator__uget_maxChars(this)))))) {
             for {
-                var l_number: i64 = jm_createInstance_1__hI(l_smallIntegerSingletonFactory, Integer__s_parseInt_1__hS(jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this))));
+                var l_number: i64 = jm_createInstance_1__hU(l_smallIntegerSingletonFactory, Integer__s_parseInt_1__hS(jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this))));
                 if (jexc != 0) {
     brk;
     }

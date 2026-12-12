@@ -81,7 +81,7 @@ fun LayerManagerEventHandler__new_0() i64 {
     ret this;
     ret 0;
 }
-fun LayerManagerEventHandler__m_addListener_1__pO(this: i64, p_layerManagerEventListener: i64) i64 {
+fun LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener(this: i64, p_layerManagerEventListener: i64) i64 {
     var l_layerManagerEventListener: i64 = p_layerManagerEventListener;
         if (jt(jnot(jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)))) {
             jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener);
@@ -104,7 +104,7 @@ fun LayerManagerEventHandler__m_removeAllListeners_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun LayerManagerEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) i64 {
+fun LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: i64, p_eventListenerInterface: i64) i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface);
         if (jexc != 0) {
@@ -117,13 +117,13 @@ fun LayerManagerEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerI
     ret 0;
     ret 0;
 }
-fun LayerManagerEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) i64 {
+fun LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 {
     var l_eventObject: i64 = p_eventObject;
         {
             var l_index: i64 = jm_size_0(LayerManagerEventHandler__uget_list(this));
-            var jfirst_N68378: u1 = jtrue;
+            var jfirst_N67938: u1 = jtrue;
             for {
-                jfirst_N68378 = jfalse;
+                jfirst_N67938 = jfalse;
                 if (!jt(jb(jr_predec(?l_index) >= 0))) {
                     brk;
                 }
@@ -161,13 +161,13 @@ fun LayerManagerEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) i
     ret 0;
     ret 0;
 }
-fun LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this: i64, p_eventObject: i64) i64 {
+fun LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 {
     var l_eventObject: i64 = p_eventObject;
         {
             var l_index: i64 = jm_size_0(LayerManagerEventHandler__uget_list(this));
-            var jfirst_N68870: u1 = jtrue;
+            var jfirst_N68430: u1 = jtrue;
             for {
-                jfirst_N68870 = jfalse;
+                jfirst_N68430 = jfalse;
                 if (!jt(jb(jr_predec(?l_index) >= 0))) {
                     brk;
                 }
@@ -234,7 +234,7 @@ fun LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this: i64, p_eventObject: 
     ret 0;
     ret 0;
 }
-fun LayerManagerEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
+fun LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         var l_layerManagerEventListenerInterface: i64 = (l_eventListenerInterface);

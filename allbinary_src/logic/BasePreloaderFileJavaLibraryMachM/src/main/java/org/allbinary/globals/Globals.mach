@@ -73,7 +73,7 @@ fun Globals__new_0() i64 {
     ret this;
     ret 0;
 }
-fun Globals__m_init_2__pOS(this: i64, p_classLoader: i64, p_pathString: i64) i64 {
+fun Globals__m_init_2__pOS__xClassLoader_String(this: i64, p_classLoader: i64, p_pathString: i64) i64 {
     var l_classLoader: i64 = p_classLoader;
     var l_pathString: i64 = p_pathString;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
@@ -112,7 +112,7 @@ fun Globals__m_init_2__pOS(this: i64, p_classLoader: i64, p_pathString: i64) i64
         if (jexc != 0) {
     ret 0;
     }
-        jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader));
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classObject(jclass(l_classLoader))));
         if (jexc != 0) {
     ret 0;
     }

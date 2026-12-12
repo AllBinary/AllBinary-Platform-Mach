@@ -122,7 +122,7 @@ fun PlayerGameNotificationHud__new_4(p_location: i64, p_direction: i64, p_buffer
     ret this;
     ret 0;
 }
-fun PlayerGameNotificationHud__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 {
+fun PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
         for {
             GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
@@ -188,7 +188,7 @@ fun PlayerGameNotificationHud__m_getPoint_2__pII(this: i64, p_x: i64, p_y: i64) 
     ret 0;
     ret 0;
 }
-fun PlayerGameNotificationHud__m_add_4__pSOOO(this: i64, p_string: i64, p_seconds: i64, p_basicColor: i64, p_permanent: i64) i64 {
+fun PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(this: i64, p_string: i64, p_seconds: i64, p_basicColor: i64, p_permanent: i64) i64 {
     var l_string: i64 = p_string;
     var l_seconds: i64 = p_seconds;
     var l_basicColor: i64 = p_basicColor;
@@ -348,7 +348,7 @@ fun PlayerGameNotificationHud__m_clear_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun PlayerGameNotificationHud__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+fun PlayerGameNotificationHud__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
         jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) {

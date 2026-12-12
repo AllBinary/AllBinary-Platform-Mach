@@ -67,7 +67,7 @@ fun PointsUtil__s_getInstance_0() i64 {
     ret 0;
     ret 0;
 }
-fun PointsUtil__m_adjustXY_3__pAII(this: i64, p_points: i64, p_x: i64, p_y: i64) i64 {
+fun PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int(this: i64, p_points: i64, p_x: i64, p_y: i64) i64 {
     var l_points: i64 = p_points;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -78,12 +78,12 @@ fun PointsUtil__m_adjustXY_3__pAII(this: i64, p_points: i64, p_x: i64, p_y: i64)
     }
         {
             var l_index: i64 = 0;
-            var jfirst_N66026: u1 = jtrue;
+            var jfirst_N65863: u1 = jtrue;
             for {
-                if (!jfirst_N66026) {
+                if (!jfirst_N65863) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66026 = jfalse;
+                jfirst_N65863 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -97,12 +97,12 @@ fun PointsUtil__m_adjustXY_3__pAII(this: i64, p_points: i64, p_x: i64, p_y: i64)
     }
             {
                 var l_index2: i64 = 0;
-                var jfirst_N66152: u1 = jtrue;
+                var jfirst_N65989: u1 = jtrue;
                 for {
-                    if (!jfirst_N66152) {
+                    if (!jfirst_N65989) {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N66152 = jfalse;
+                    jfirst_N65989 = jfalse;
                     if (!jt(jb(l_index2 < l_size2))) {
                         brk;
                     }
@@ -139,14 +139,14 @@ fun PointsUtil__m_adjustXY_3__pAII(this: i64, p_points: i64, p_x: i64, p_y: i64)
     ret 0;
     ret 0;
 }
-fun PointsUtil__m_adjust_2__pAI(this: i64, p_points: i64, p_both: i64) i64 {
+fun PointsUtil__m_adjust_2__pAI__xintAA_int(this: i64, p_points: i64, p_both: i64) i64 {
     var l_points: i64 = p_points;
     var l_both: i64 = p_both;
-        ret jm_adjust_3__hAII(this, l_points, l_both, l_both);
+        ret jm_adjust_3__hAII__xintAA_int_int(this, l_points, l_both, l_both);
     ret 0;
     ret 0;
 }
-fun PointsUtil__m_adjust_3__pAII(this: i64, p_points: i64, p_x: i64, p_y: i64) i64 {
+fun PointsUtil__m_adjust_3__pAII__xintAA_int_int(this: i64, p_points: i64, p_x: i64, p_y: i64) i64 {
     var l_points: i64 = p_points;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -156,12 +156,12 @@ fun PointsUtil__m_adjust_3__pAII(this: i64, p_points: i64, p_x: i64, p_y: i64) i
     }
         {
             var l_index2: i64 = 0;
-            var jfirst_N67001: u1 = jtrue;
+            var jfirst_N66838: u1 = jtrue;
             for {
-                if (!jfirst_N67001) {
+                if (!jfirst_N66838) {
                     l_index2 = ji(l_index2 + 1);
                 }
-                jfirst_N67001 = jfalse;
+                jfirst_N66838 = jfalse;
                 if (!jt(jb(l_index2 < jr_alen(l_points)))) {
                     brk;
                 }

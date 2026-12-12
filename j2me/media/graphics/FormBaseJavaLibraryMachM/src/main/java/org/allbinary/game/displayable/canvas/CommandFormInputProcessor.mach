@@ -94,7 +94,7 @@ fun CommandFormInputProcessor__new_4(p_gameKeyEventList: i64, p_playerInputId: i
 fun CommandFormInputProcessor__m_processInput_1__pI(this: i64, p_key: i64) i64 {
     var l_key: i64 = p_key;
         if (jt(jb(jt(jb(jt(jb(jt(jb(l_key == Canvas__sget_LEFT())) || jt(jb(l_key == Canvas__sget_RIGHT())))) || jt(jb(l_key == Canvas__sget_UP())))) || jt(jb(l_key == Canvas__sget_DOWN()))))) {
-            jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+            jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
             if (jexc != 0) {
     ret 0;
     }
@@ -104,7 +104,7 @@ fun CommandFormInputProcessor__m_processInput_1__pI(this: i64, p_key: i64) i64 {
     }
             ret 1;
         } or (jt(jb(l_key == Canvas__sget_FIRE()))) {
-            jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+            jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
             if (jexc != 0) {
     ret 0;
     }
@@ -169,12 +169,12 @@ fun CommandFormInputProcessor__m_processInputList_0(this: i64) i64 {
             var l_gameKeyEvent: i64 = 0;
             {
                 var l_index: i64 = 0;
-                var jfirst_N83522: u1 = jtrue;
+                var jfirst_N89174: u1 = jtrue;
                 for {
-                    if (!jfirst_N83522) {
+                    if (!jfirst_N89174) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N83522 = jfalse;
+                    jfirst_N89174 = jfalse;
                     if (!jt(jb(l_index < l_size))) {
                         brk;
                     }
@@ -201,9 +201,17 @@ fun CommandFormInputProcessor__m_processInputList_0(this: i64) i64 {
     brk;
     }
             if (jt(jb(jt(jb(l_size > 0)) || jt(jb(l_motionInputsIndex >= 0))))) {
-                ret 1;
+                val jreturn_N89512: i64 = 1;
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N89512;
             } or {
-                ret (-1);
+                val jreturn_N89492: i64 = (-1);
+if (jexc != 0) {
+brk;
+}
+ret jreturn_N89492;
             }
             brk;
         }
@@ -245,7 +253,7 @@ fun CommandFormInputProcessor__m_processMotionInputs_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun CommandFormInputProcessor__m_processMotionInput_1__pO(this: i64, p_motionGestureEvent: i64) i64 {
+fun CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this: i64, p_motionGestureEvent: i64) i64 {
     var l_motionGestureEvent: i64 = p_motionGestureEvent;
         var l_touchMotionGestureFactory: i64 = TouchMotionGestureFactory__s_getInstance_0();
         if (jexc != 0) {
@@ -266,7 +274,7 @@ fun CommandFormInputProcessor__m_processMotionInput_1__pO(this: i64, p_motionGes
     ret 0;
     }
                 if (jt(jb(l_index != (-1)))) {
-                    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+                    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
                     if (jexc != 0) {
     ret 0;
     }

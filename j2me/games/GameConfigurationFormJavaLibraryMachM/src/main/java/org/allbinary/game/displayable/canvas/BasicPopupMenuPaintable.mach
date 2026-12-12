@@ -96,7 +96,7 @@ fun BasicPopupMenuPaintable__new_3(p_rectangle: i64, p_backgroundBasicColor: i64
     ret this;
     ret 0;
 }
-fun BasicPopupMenuPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 {
+fun BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if (jexc != 0) {
@@ -153,14 +153,14 @@ fun BasicPopupMenuPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i6
     }
             }
         }
-        val jtmp_N78690: i64 = (jishr(BasicPopupMenuPaintable__uget_heightOffset(this), 1));
-    var jif_N78717: i64 = 0;
+        val jtmp_N71332: i64 = (jishr(BasicPopupMenuPaintable__uget_heightOffset(this), 1));
+    var jif_N71359: i64 = 0;
     if (jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()))) {
-    jif_N78717 = 4;
+    jif_N71359 = 4;
     } or {
-    jif_N78717 = 0;
+    jif_N71359 = 0;
     }
-    BasicPopupMenuPaintable__uset_offset(this, ji(jtmp_N78690 + (jif_N78717)));
+    BasicPopupMenuPaintable__uset_offset(this, ji(jtmp_N71332 + (jif_N71359)));
         if (jexc != 0) {
     ret 0;
     }
@@ -171,7 +171,7 @@ fun BasicPopupMenuPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i6
     ret 0;
     ret 0;
 }
-fun BasicPopupMenuPaintable__m_init_1__pO(this: i64, p_rectangle: i64) i64 {
+fun BasicPopupMenuPaintable__m_init_1__pO__xRectangle(this: i64, p_rectangle: i64) i64 {
     var l_rectangle: i64 = p_rectangle;
         BasicPopupMenuPaintable__uset_rectangle(this, l_rectangle);
         var l_width: i64 = jm_getWidth_0(BasicPopupMenuPaintable__uget_rectangle(this));
@@ -197,7 +197,7 @@ fun BasicPopupMenuPaintable__m_init_1__pO(this: i64, p_rectangle: i64) i64 {
     ret 0;
     ret 0;
 }
-fun BasicPopupMenuPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 {
+fun BasicPopupMenuPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 {
     var l_graphics: i64 = p_graphics;
         jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) {

@@ -187,12 +187,12 @@ fun DisplayInfoSingleton__init_0(this: i64) i64 {
         var l_size: i64 = jr_alen(DisplayInfoSingleton__uget_last(this));
         {
             var l_index: i64 = 0;
-            var jfirst_N78942: u1 = jtrue;
+            var jfirst_N73227: u1 = jtrue;
             for {
-                if (!jfirst_N78942) {
+                if (!jfirst_N73227) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78942 = jfalse;
+                jfirst_N73227 = jfalse;
                 if (!jt(jb(l_index < l_size))) {
                     brk;
                 }
@@ -519,7 +519,7 @@ fun DisplayInfoSingleton__m_processForced_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun DisplayInfoSingleton__m_update_2__pOS(this: i64, p_displayable: i64, p_reason: i64) i64 {
+fun DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String(this: i64, p_displayable: i64, p_reason: i64) i64 {
     var l_displayable: i64 = p_displayable;
     var l_reason: i64 = p_reason;
         var l_aLastWidth: i64 = jm_getWidth_0(l_displayable);
@@ -689,7 +689,7 @@ fun DisplayInfoSingleton__m_toString_0(this: i64) i64 {
     ret 0;
     ret 0;
 }
-fun DisplayInfoSingleton__m_toStringAppend_1__pO(this: i64, p_stringBuffer: i64) i64 {
+fun DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(this: i64, p_stringBuffer: i64) i64 {
     var l_stringBuffer: i64 = p_stringBuffer;
         jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this));
         if (jexc != 0) {
@@ -791,14 +791,14 @@ fun DisplayInfoSingleton__m_toStringAppend_1__pO(this: i64, p_stringBuffer: i64)
         if (jexc != 0) {
     ret 0;
     }
-        val jtmp_N88225: i64 = l_stringBuffer;
-    var jif_N88235: i64 = 0;
+        val jtmp_N82510: i64 = l_stringBuffer;
+    var jif_N82520: i64 = 0;
     if (jt(jm_isPortrait_0(this))) {
-    jif_N88235 = DisplayInfoSingleton__uget_PORTRAIT(this);
+    jif_N82520 = DisplayInfoSingleton__uget_PORTRAIT(this);
     } or {
-    jif_N88235 = DisplayInfoSingleton__uget_LANDSCAPE(this);
+    jif_N82520 = DisplayInfoSingleton__uget_LANDSCAPE(this);
     }
-    jm_append_1(jtmp_N88225, jr_strOf(jif_N88235));
+    jm_append_1__hO(jtmp_N82510, jif_N82520);
         if (jexc != 0) {
     ret 0;
     }
@@ -878,7 +878,7 @@ fun DisplayInfoSingleton__m_setCustom_2__pII(this: i64, p_width: i64, p_height: 
     ret 0;
     ret 0;
 }
-fun DisplayInfoSingleton__m_setScalableListener_1__pO(this: i64, p_scalableListener: i64) i64 {
+fun DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable(this: i64, p_scalableListener: i64) i64 {
     var l_scalableListener: i64 = p_scalableListener;
         DisplayInfoSingleton__uset_scalableListener(this, l_scalableListener);
     ret 0;
