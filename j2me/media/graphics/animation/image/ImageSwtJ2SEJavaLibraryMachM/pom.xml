@@ -45,6 +45,14 @@
 
             <optional>true</optional>
         </dependency>
+        <!-- Mach Tier 2 filterfix 12-17 (Component Pascal integration s5 precedent): LogJ2SE is BasePreloaderFile's own optional provider: its
+             AbPathData has getExtension/getExtensionIndex/getNameFromPath that AbFilePath/PathUtil call (strict Mach program; hidden before by the "__" unresolved filter) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2SEJavaLibraryMach</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>LogJ2MEJavaLibraryMach</artifactId>

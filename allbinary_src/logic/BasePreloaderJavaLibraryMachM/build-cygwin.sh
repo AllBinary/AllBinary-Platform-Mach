@@ -148,8 +148,18 @@ build_status=0
 run_status=0
 if [ "$errors" = "0" ]; then
     # mach build: the debug profile keeps Mach's run time checks; links against the UCRT and kernel32 only
-    build="$(timeout 1800 "$compiler" build jprogram.mach -L "$ucrt_lib" -L "$um_lib" -l ucrt -l kernel32 -o jprogram.exe < /dev/null 2>&1 | tr -d '\r')"
-    build_status=$?
+    if [ "$to_run" -ge 1000 ]; then
+        # Large Win64 modules exceed the object writer's memory budget in a single pass.
+        # Every function is compiled, and the original entry still runs every initializer.
+        builder="${MACH_OBJECT_BUILDER:-G:/mnt/bc/mydev/work/allbinary_src/LLMToolsJavaLibraryM/src/main/java/org/allbinary/llmtools/minispacewars/BuildMachDesktop.java}"
+        linker="${MACH_LINKER:-C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/Llvm/x64/bin/lld-link.exe}"
+        sdk="${ucrt_lib%/ucrt/x64}"
+        build="$(timeout 1800 java -Xmx900m "$builder" jprogram.mach objects "$(cygpath -m "$compiler")" "$linker" "$sdk" - jprogram.exe 2>&1)"
+        build_status=$?
+    else
+        build="$(timeout 1800 "$compiler" build jprogram.mach -L "$ucrt_lib" -L "$um_lib" -l ucrt -l kernel32 -o jprogram.exe < /dev/null 2>&1 | tr -d '\r')"
+        build_status=$?
+    fi
     # Mach 7.6.0's object writer (mink) puts each function in its own COFF sections and writes the regular COFF format
     # up to 65279 sections (bigobj above), but checks a symbol's section number against the signed 16 bit field, so a
     # program with about 32768..65279 sections fails with "mink did not write the object. value exceeds the width of its
